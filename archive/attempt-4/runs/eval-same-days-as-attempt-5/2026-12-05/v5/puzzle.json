@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-05",
+ "grid": [
+  "#########",
+  "T##COOGAN",
+  "O#B##D#V#",
+  "I#ARTETA#",
+  "L#R##N#T#",
+  "ELBA#K#A#",
+  "T#I##I#R#",
+  "##EMERY##",
+  "#####K###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TOILET",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Loo, more formally: a big workplace problem for female couriers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
+    "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "COOGAN",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Alan Partridge's creator, off on a new foodie jaunt in The Trip",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trip to the Northern Lights: perfect TV for the achingly sad middle-aged man",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/the-trip-to-the-northern-lights-perfect-tv-for-the-achingly-sad-middle-aged-man",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ODENKIRK",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Spotting him in stick-on facial hair is a great moment, says a TV critic",
+   "topic": "entertainment",
+   "source": {
+    "title": "It’s Florida, Man review – stupid fun with celebrities pulling idiotic stunts",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "AVATAR",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "A journalist's male one came out with a woman's voice",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BARBIE",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Mattel's famous doll, caught up in a row over a kids' wearable",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ARTETA",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Asked for a favourite memory, he quipped that there had been so many",
+   "topic": "sports",
+   "source": {
+    "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+    "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ELBA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Actor Idris, talking about going grey and directing films",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+    "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "Aston Villa's Spanish boss, in charge for a remarkable comeback",
+   "topic": "sports",
+   "source": {
+    "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+    "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "6A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "7A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "2A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "5D",
+     "guess": "BARBIE"
+    },
+    {
+     "word": "1D",
+     "guess": "LADIES"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "2A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "7A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "1D",
+     "guess": "TOILET"
+    },
+    {
+     "word": "5D",
+     "guess": "BARBIE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "ODENKIRK"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ANCHOR"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "7A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "5D",
+     "guess": "BARBIE"
+    },
+    {
+     "word": "1D",
+     "guess": "TOILET"
+    },
+    {
+     "word": "2A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "4D",
+     "guess": "AVATAR"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "BIBLE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the coach said the player had less football than a Bible, not that the book had as much as him."
+  },
+  {
+   "answer": "COVENTRY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NANCY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ESTEVAO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general biography that would work any day; the nickname isn't in the article."
+  },
+  {
+   "answer": "WREXHAM",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: Wrexham is not nicknamed after a superhero. 3: generic fact, not tied to the story."
+  },
+  {
+   "answer": "TIKTOK",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "CHEWBACCA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "TITANIC",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: generic film trivia."
+  },
+  {
+   "answer": "CHER",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "BARBIE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: works on any day."
+  },
+  {
+   "answer": "WHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "RIVALS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: series description not tied to the story."
+  },
+  {
+   "answer": "RICHARD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLMAN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic filmography."
+  },
+  {
+   "answer": "THAMES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "OFWAT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "HAIGH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: biography not tied to the story."
+  },
+  {
+   "answer": "BLACKPOOL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic description."
+  },
+  {
+   "answer": "HUANG",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic biography."
+  },
+  {
+   "answer": "ELVIS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "OPENAI",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "FTSE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "POPPINS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "DOORDASH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic definition."
+  },
+  {
+   "answer": "BULGARIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: geography not tied to the story."
+  },
+  {
+   "answer": "TURKEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: geography not tied to the story."
+  },
+  {
+   "answer": "TUVALU",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic trivia."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MARESCA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who insists supporters deserve to hear what the officials were saying",
+    "2": "Football boss demanding VAR audio after five decisions went against his side",
+    "3": "Manchester City manager Enzo, pushing for the VAR tapes from the Arsenal match"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 12,
+    "3": 55
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who has no idea how much he'll have to spend in the January window",
+    "2": "Football boss hunting for a striker, perhaps on a free transfer or a loan",
+    "3": "Scottish manager David, seeking attacking reinforcements for Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach whose talk of 'control' has yet to reveal a clear style of play",
+    "2": "Football manager spared by two stoppage-time goals before facing Liverpool",
+    "3": "Spanish former midfielder Xabi, now trying to win over the doubters at Chelsea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 88
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Club tipped to end a long wait for bragging rights against injury-hit neighbours",
+    "2": "Football club without a league derby win since 2011, but favourites on Sunday",
+    "3": "The Magpies, the club hosting Sunderland at St James' Park"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DIAZ",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who was once more interested in making dirt piles than scoring",
+    "2": "Young Chilean winger who has become the unlikely hero of an FA Cup run",
+    "3": "Ángel, the former Colo-Colo prospect now starring for non-league Wimborne"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 8,
+    "3": 30
+   }
+  },
+  {
+   "answer": "BIBLE",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "2": "Holy book used in a coach's cheeky insult to a skinny young winger",
+    "3": "Christianity's holy book, dragged into a Chilean footballer's telling-off"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 40,
+    "3": 93
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "2": "Midlands football club heading to Old Trafford with five league wins",
+    "3": "Sky Blues, the club visiting Manchester United on Saturday"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "NANCY",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "French football coach hired by LAFC after a brief, bruising time in Glasgow",
+    "3": "Wilfried, the ex-Columbus Crew boss who lasted only eight matches at Celtic"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 55
+   }
+  },
+  {
+   "answer": "MUSEUM",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Place a captain took his team-mates, despite saying it's not really his thing",
+    "2": "Attraction where footballers gazed at six European Cups on a bonding trip",
+    "3": "Kind of building housing Liverpool's trophies, toured by Van Dijk's squad"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Ground where a squad took a guided tour to learn about 134 years of history",
+    "2": "Football stadium whose trophy displays were meant to inspire new signings",
+    "3": "Liverpool's home ground, where the club keeps its collection of silverware"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ESTEVAO",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenage substitute whose 96th-minute winner may earn him a starting spot",
+    "2": "Brazilian winger who came off the bench to rescue Chelsea against Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60
+   }
+  },
+  {
+   "answer": "SURFER",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Seaside hobbyist a manager is said to be, so he knows a nasty wave",
+    "2": "Wave rider: the pastime persona of Sunderland's coast-raised manager",
+    "3": "Person who rides ocean waves on a board, as Regis Le Bris reportedly does"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WREXHAM",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Welsh football side facing Norwich as Hugh Jackman eyes a stake in the Canaries"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "JACKMAN",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Film star poised to buy a slice of a football club in yellow",
+    "2": "Hollywood actor, famous for claws, who may soon part-own Norwich City",
+    "3": "Australian actor Hugh, the big-screen Wolverine now eyeing the Canaries"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 93,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TIKTOK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "App a cricketing great uses to sum up today's taste for instant thrills",
+    "2": "Short-video app Kane Williamson contrasts with five days of Test cricket"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 78
+   }
+  },
+  {
+   "answer": "GOSLING",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor fans hope has packed his little rock pal for his next space trip",
+    "2": "Film star heading back into orbit in the new Starfighter trailer",
+    "3": "Canadian actor Ryan, who played Ken and now joins the Star Wars galaxy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHEWBACCA",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Furry favourite who helped a 2015 trailer set the previous viewing record",
+    "2": "Hairy film character seen beside Han Solo in The Force Awakens teaser"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95
+   }
+  },
+  {
+   "answer": "SLAYYYTER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pop singer whose new 'brother album' answers her last one track by track",
+    "2": "US pop star whose follow-up, Worst Man in America, targets a cheating ex",
+    "3": "Trash-pop breakout singer behind the album Worst Girl in America"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 15
+   }
+  },
+  {
+   "answer": "DION",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose return to a London park has fans bracing for a ticket scramble",
+    "2": "Canadian singing star booked for two summer nights in Hyde Park",
+    "3": "Céline, the voice of My Heart Will Go On, returning to British stages"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TITANIC",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "1997 blockbuster movie that featured Céline's My Heart Will Go On"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 99
+   }
+  },
+  {
+   "answer": "CHER",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop diva booked for the Glastonbury legends' slot in 2027"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 45
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film heroine whose pink paradise is disturbed by an existential wobble",
+    "2": "Doll movie from Greta Gerwig, showing on ITV1 this week"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "WHAM",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pop duo whose snowy festive video has been lovingly copied by a TV cast",
+    "2": "Eighties band whose Last Christmas gets a Cotswolds makeover from Rivals"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 97
+   }
+  },
+  {
+   "answer": "RIVALS",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV drama that thanked fans by restaging a snowy pop video, minus the snow",
+    "2": "Jilly Cooper TV series whose cast recreated Last Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RICHARD",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Veteran pop star who, at 86, is the oldest man to top the UK album chart",
+    "3": "Sir Cliff, the Summer Holiday singer back at number one"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MCCARTNEY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Musician who held an age record for only a few months before losing it",
+    "2": "Rock legend whose chart-topping feat at 83 has just been beaten by Cliff",
+    "3": "Sir Paul, the former Beatle behind The Boys of Dungeon Lane"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FOSTER",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV doctor returning to her designer kitchen for one last steamy series",
+    "2": "Vengeful GP played by Suranne Jones, back on the BBC after nearly a decade",
+    "3": "Surname of Jodie, the Oscar-winning star of The Silence of the Lambs... and a BBC GP"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress among the British talent joining a trio of podcasting sleuths",
+    "2": "Oscar-winning actress joining Selena Gomez's comedy as it moves to London"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who sent a long-awaited utility bill back for a bolder rewrite",
+    "2": "Prime minister delaying water reforms to pave the way for public ownership",
+    "3": "Andy, the former Manchester mayor now living in Downing Street"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Troubled utility firm that new bankruptcy rules could help the state control",
+    "2": "River-named water company that ministers may bring into public hands"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 93,
+    "2": 97
+   }
+  },
+  {
+   "answer": "OFWAT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Watchdog due to be swept away in favour of a new 'super-regulator'",
+    "2": "Water industry regulator for England and Wales facing the axe"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "HAIGH",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Senior minister plotting a state shake-up from a neon-lit seaside cafe",
+    "2": "First secretary of state, Andy Burnham's right hand, with reform plans"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town chosen to help pilot a scheme for public services to share data",
+    "2": "Lancashire seaside resort where Louise Haigh laid out her state reforms"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85
+   }
+  },
+  {
+   "answer": "HUANG",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech boss a senator told, 'you don't have credibility here'",
+    "2": "Chipmaker's chief grilled by Republicans for over three hours"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65
+   }
+  },
+  {
+   "answer": "ELVIS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Music icon a senator invoked to mock a witness's apparent naivety",
+    "2": "Rock 'n' roll legend who popped up in a quip at a Senate tech hearing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75
+   }
+  },
+  {
+   "answer": "OPENAI",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose sluggish sales sent a chill wind through tech shares",
+    "2": "ChatGPT maker falling short of its own revenue targets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90
+   }
+  },
+  {
+   "answer": "FTSE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Share index that has smashed through a five-figure milestone to a new peak",
+    "2": "London stock market index of 100 blue chips, now past 11,000 points"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 93,
+    "2": 98
+   }
+  },
+  {
+   "answer": "POPPINS",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fictional nanny whose mangled words cheered up a rejection email",
+    "2": "Magical film character, Mary, misquoted to a disappointed jobseeker"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 97
+   }
+  },
+  {
+   "answer": "DOORDASH",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "App firm that says AI tools were used to sneak into its systems",
+    "2": "Food delivery service that joined a run of Australian data breaches"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30
+   }
+  },
+  {
+   "answer": "BULGARIA",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Country allotted just 1,400 places for its young people to try life in Britain",
+    "2": "Balkan EU nation given a small share of the youth mobility scheme"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "1": "Recent climate summit host now helping to scupper a charge on ships",
+    "2": "Cop31 host nation pushing to sink a shipping carbon levy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75
+   }
+  },
+  {
+   "answer": "TUVALU",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "1": "Island state whose minister says any rethink must only raise ambition",
+    "2": "Tiny Pacific nation fighting to save a carbon charge on shipping"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65
+   }
+  }
+ ]
+}

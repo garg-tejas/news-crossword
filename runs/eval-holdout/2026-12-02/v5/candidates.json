@@ -1,0 +1,928 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "SOLANKE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not present United as struggling before the equaliser; they were heading for a win that would have put them on eight points from six games."
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LEEDS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHELSEA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLWILL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARNES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TUCHEL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "JAMAICA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MCBURNIE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FREEMAN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHURCHILL",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KAMILLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BULGARIA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LOWDEN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HUANG",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not say the delayed latest model is the one that cracked the encryption, or that the delay followed from that."
+  },
+  {
+   "answer": "BERKELEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ROSEBANK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HORSHAM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BALLOT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the ballot here is a random draw, not a vote slip."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "TOTTENHAM",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose stealthy rise rests on four shutouts in its last five league games",
+    "2": "London football club now 11 places above United after five wins in six games",
+    "3": "Club of Maddison and De Zerbi, quietly surging before hosting Arsenal this week"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SOLANKE",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Spurs forward whose late equaliser at Old Trafford sparked a run of five wins in six",
+    "3": "England striker Dominic, whose Old Trafford goal is hailed as Tottenham's turning point"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club left fuming after giving the ball away from its own throw-in",
+    "2": "London football club held 1-1 at Brentford despite Eze's fizzing strike",
+    "3": "Mikel Arteta's club, pegged back two minutes from time while he watched from the stands"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "OUATTARA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer who sliced up the inside left and left a banned manager banging a desk",
+    "2": "Brentford forward whose shot two minutes from the end earned a 1-1 draw",
+    "3": "Dango, the Brentford scorer who stunned Arteta's Arsenal with a late leveller"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 15,
+    "3": 35
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City forward who captained the side and scored against Leeds",
+    "3": "Norwegian goal machine now second only to Aguero in City's scoring list after beating Leeds"
+   },
+   "quality": {
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "2": "Yorkshire football club beaten 2-0 at the Etihad as City ended a winless run",
+    "3": "Daniel Farke's side, on the wrong end of goals from Fernandez and Haaland"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "2": "London football club whose Colwill and Estevao struck late to sink Crystal Palace",
+    "3": "Xabi Alonso's Blues, who roared back at Stamford Bridge with two added-time goals"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "COLWILL",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea defender who poked in a stoppage-time leveller against Crystal Palace",
+    "3": "England centre-back Levi, who started Chelsea's late turnaround at Stamford Bridge"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MADJO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenage forward who needed just 54 seconds and one cheeky backheel",
+    "2": "Aston Villa's 17-year-old substitute whose first touch beat Everton",
+    "3": "Brian, Villa's youngest Premier League scorer after his winning flick against Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 15
+   }
+  },
+  {
+   "answer": "SUZUKI",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose aghast face said it all after yet another troublesome corner",
+    "2": "Aston Villa keeper whose early fumble at a corner gifted Everton a goal",
+    "3": "Japan's goalkeeper Zion, shaky under crosses as Villa fought back to beat Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 25,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger whose first league goal for his new club sent his coach leaping skywards",
+    "2": "Liverpool's expensive French winger who struck in the 95th minute against Sunderland",
+    "3": "Bradley, the £123m signing who finally scored in the league to win it at Anfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker whose exquisite chip stood despite doubts the ball had gone out",
+    "2": "Liverpool's German midfielder who chipped the opening goal against Sunderland",
+    "3": "Florian, the German star with eight goal involvements in seven, on target at Anfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Newcastle winger whose double beat Pochettino's Manchester United",
+    "3": "Harvey, the Magpies attacker who scored twice to deepen United's relegation worries"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "England football manager in the stands for Brighton's goalless draw with Bournemouth",
+    "3": "German boss of the Three Lions, spotted at a 0-0 on the south coast"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MARSH",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricket captain, a new baby at home, who blasted a hundred on a dry pitch",
+    "2": "Australia's T20 cricket captain whose century flattened England in the final game",
+    "3": "Aussie all-rounder Mitch, who hit 105 from 58 balls against England's stand-ins"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "JAMAICA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Caribbean women's football team that stunned the USA 1-0 in a semi-final",
+    "3": "The Reggae Girlz' island nation, which has just beaten the mighty US women"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Hull striker whose penalty earned a 1-1 draw with Nottingham Forest",
+    "3": "Oli, the Scottish forward whose spot-kick kept Hull unbeaten at home against Forest"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 50
+   }
+  },
+  {
+   "answer": "FREEMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "British actor from The Office now playing a brutish TV detective in a hit comedy",
+    "3": "Bilbo Baggins actor Martin, joining Only Murders in the Building in London"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHURCHILL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Remote port town where troublesome animals can be sent to a special jail",
+    "2": "Canadian town with a 'polar bear jail', setting of the film Nuisance Bear"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "SPOTIFY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Streaming company accused of burying new local music in its algorithm",
+    "2": "Music app whose annual Wrapped data shows Riptide on top in Australia yet again",
+    "3": "Swedish streaming giant whose yearly Wrapped lists have just embarrassed Australia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 93,
+    "3": 96
+   }
+  },
+  {
+   "answer": "RIPTIDE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Old hit song its singer likens to a well-made chair or table",
+    "2": "Vance Joy song that is Australia's favourite home-grown track for a fourth year",
+    "3": "Ukulele-driven 2013 smash about dentists and the dark, still topping Australia's Wrapped"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "KAMILLE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Grammy-winning Little Mix songwriter chosen to sing for the UK in Bulgaria",
+    "3": "Stage name of Camille Purcell, the UK's newly announced Eurovision act"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 30
+   }
+  },
+  {
+   "answer": "BULGARIA",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Balkan country staging the next Eurovision, where Kamille will sing for the UK",
+    "3": "Nation with Sofia as capital, hosting Eurovision after Dara's Bangaranga won"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DARCY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional gentleman whose shy 2005 version tops a new ranking of screen hunks",
+    "2": "Jane Austen hero, played by Firth and Macfadyen, ranked among TV and film heart-throbs",
+    "3": "Pride and Prejudice surname of the hero Jack Lowden is about to play on Netflix"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LOWDEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Slow Horses actor, first name Jack, starring as Netflix's new Mr Darcy",
+    "3": "Scottish actor married to Saoirse Ronan, now taking on Jane Austen's Darcy"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "REACHER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Title of the streaming hit whose oversized star now plays a miscast petty thief",
+    "2": "Alan Ritchson's action series, mentioned in a review of Arnie's new Santa film",
+    "3": "Amazon thriller series based on Lee Child's drifter Jack, whose star joins Schwarzenegger"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company whose boss kept saying 'I do not recall' for much of a marathon grilling",
+    "2": "Chip maker whose chief Jensen Huang was quizzed by US lawmakers over a spy affair",
+    "3": "AI-chip giant at the centre of a Washington row over China and national security"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HUANG",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Surname of Nvidia's chief, accused of 'wilful blindness' by a top Republican",
+    "3": "Surname of the leather-jacketed AI chip tycoon Jensen, now facing Congress"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who had to be persuaded to have an AI minister and now wants a 'line in the sand'",
+    "2": "British prime minister rattled by an AI hack and seeking a global deal on controls",
+    "3": "Former Greater Manchester mayor, now PM, sounding the alarm over AI risks"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company whose executive called a benefits system hack a 'huge wake-up call'",
+    "2": "US AI firm with big NHS contracts, warning London politicians about cyber threats",
+    "3": "Data firm co-founded by Peter Thiel, warning that Britain's cyber defences are 'analogue'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "GCHQ",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Headquarters housing the cyber centre that is probing a benefits system hack",
+    "2": "Cheltenham spy agency, base of the team investigating the attack on the DWP",
+    "3": "UK intelligence agency in the 'doughnut', home to the National Cyber Security Centre"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "AI company whose model cracked an advanced form of encryption",
+    "3": "Maker of the Claude chatbot, which says its AI has broken a kind of secret code"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BERKELEY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "London-focused housebuilder warning that buyers are struggling to afford homes",
+    "3": "FTSE 100 home builder, named like a famous London square, cutting its profit target"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DEFENDER",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vehicle model that a Dutch judge decided a boxy seven-seater resembles too closely",
+    "2": "Land Rover model at the heart of BYD's EU ban over a lookalike car",
+    "3": "Rugged British 4x4, successor to the classic Land Rover, at the centre of a copycat ruling"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Undeveloped North Sea oilfield whose approval is likely to slip to 2027",
+    "3": "Contentious oil field west of Shetland that is splitting Labour MPs"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who says a state election thrashing puts every government on notice",
+    "2": "Australia's treasurer, rejecting calls for a gas tax as economic growth slows",
+    "3": "Jim, the Queensland MP minding Albanese's money, who refuses a policy reset"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "HORSHAM",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Sussex Tory association that declined to pick Simon Clarke despite Badenoch's test",
+    "3": "West Sussex market town whose Conservatives have jammed Kemi's new purity drive"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BALLOT",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Luck-of-the-draw process that will decide who gets one of 100,000 places",
+    "2": "Type of random draw each EU country will run for youth visas to the UK"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 65
+   }
+  },
+  {
+   "answer": "NAIROBI",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "1": "City hosting March talks for which a new draft guide has been branded a 'disgrace'",
+    "2": "African capital where negotiators will next discuss a plastic pollution treaty",
+    "3": "Kenya's capital, due to host the next round of global plastics talks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "APPLE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company an investor made an exception for, despite usually avoiding its whole sector",
+    "2": "Tech giant that became Berkshire Hathaway's most profitable share purchase",
+    "3": "iPhone maker, ranked among Warren Buffett's biggest investing triumphs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "OMAHA",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City that gave a famous stock picker his 'Oracle' nickname, in a list of his best bets",
+    "2": "Nebraska city whose 'Oracle' bought into candy, cards and cola",
+    "3": "Home city of Warren Buffett, whose greatest deals and flops are being recalled"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BOGONG",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Kind of moth that swarmed under the floodlights as a trophy was lifted",
+    "2": "Australian moth that crashed England's T20 cricket celebrations in Canberra",
+    "3": "Migratory Aussie moth, famed for invading Canberra, seen at Manuka Oval's cricket"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 75
+   }
+  }
+ ]
+}

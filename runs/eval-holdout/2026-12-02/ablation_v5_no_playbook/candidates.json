@@ -1,0 +1,918 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "NEWCASTLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TUCHEL",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition not tied to the story."
+  },
+  {
+   "answer": "WIRTZ",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Leverkusen signing is not in the article and the clue is a generic fact."
+  },
+  {
+   "answer": "ANFIELD",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "KIRKLAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is generic career data unrelated to the grandfather's bet, and the clubs are not in the article."
+  },
+  {
+   "answer": "STREATHAM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FREEMAN",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: the article does not say London is his wife's city. 3 is general biography that works any day."
+  },
+  {
+   "answer": "SHERLOCK",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "CHURCHILL",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general fact not tied to the story."
+  },
+  {
+   "answer": "RIPTIDE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is not tied to the story; ukulele and meaning are outside the article."
+  },
+  {
+   "answer": "AUSTEN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "PEMBERLEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "AMAZON",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "VANCOUVER",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "PALANTIR",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "PENSIONS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is essentially a dictionary definition."
+  },
+  {
+   "answer": "ROSEBANK",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "DEFENDER",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is not tied to the story."
+  },
+  {
+   "answer": "BMW",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "BERKELEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general identification not tied to the story."
+  },
+  {
+   "answer": "CHALMERS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  },
+  {
+   "answer": "REYKJAVIK",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "TOTTENHAM",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose sudden meanness at the back has a newsletter asking, 'Lads, is it really them?'",
+    "2": "Football club that climbed from bottom of the table with five wins in six, almost unnoticed",
+    "3": "North London club nicknamed Spurs, now flying under the radar after a dreadful start"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 18,
+    "2": 12,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "2": "Football boss, serving a touchline ban, left fuming by a late leveller conceded from a throw-in",
+    "3": "Arsenal's Spanish manager, 'very disappointed' after Brentford snatched a draw"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club praised for hunting in packs and boxing opponents in, earning a very late point",
+    "2": "Home side at the Gtech Stadium that stunned the visitors with a goal two minutes from time",
+    "3": "West London club, the Bees, who held Arsenal to a 1-1 draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Stand-in captain told he is now one of the oldest in the squad, who marked it with a goal",
+    "2": "Striker whose 178th goal for his club leaves only one man above him on its scoring list",
+    "3": "Manchester City's giant Norwegian forward, on target in the 2-0 win over Leeds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 72,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MADJO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Substitute who needed just 54 seconds and a single touch to turn a match around",
+    "2": "Teenage forward whose cheeky backheel off the bench ended his club's seven-game winless run",
+    "3": "Aston Villa's 17-year-old striker, now the club's youngest Premier League scorer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 4,
+    "3": 12
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who sliced one over from close range, then made amends in the 95th minute",
+    "2": "Forward with a £123m price tag who finally scored his first league goal to sink Sunderland",
+    "3": "French winger whose stoppage-time strike sent Liverpool fans wild at Anfield"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Club that climbed to ninth after a winger's double left Pochettino's side second from bottom",
+    "3": "Tyneside club, the Magpies, who beat Manchester United 2-1 at home"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JAMAICA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that ended a losing streak against mighty opponents with a first-ever goal against them",
+    "2": "Caribbean national side, the Reggae Girlz, who shocked the Olympic champions in a semi-final",
+    "3": "Island nation whose women footballers beat the United States 1-0"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SPENCE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder who scored because lots of people had been telling her to shoot more",
+    "2": "Former Chelsea player who punished a giveaway to beat a team run by her old club boss",
+    "3": "Jamaica's scorer, Drew, whose goal sank the US women's football team"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 4,
+    "3": 35
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose cool spot kick kept his side's unbeaten home start intact",
+    "2": "Forward who levelled from the penalty spot in a chaotic end to the first half against Forest",
+    "3": "Hull's Scottish striker Oli, scorer in the 1-1 draw with Nottingham Forest"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach in the stands as two high-flying sides cancelled each other out on a damp night",
+    "2": "National team boss who watched Bournemouth's winning run end in a goalless south coast derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 35
+   }
+  },
+  {
+   "answer": "SUZUKI",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose aghast face said it all after another corner got the better of him",
+    "2": "Villa's £30m keeper from Parma, whose weakness at crosses gifted Everton an early goal",
+    "3": "Japan's goalkeeper, now at Aston Villa, who shares his surname with a motorbike maker"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 45,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker who lifted a delicate chip over the keeper, after a long video check on the build-up",
+    "2": "German attacker whose disputed opener for Liverpool left Sunderland fuming"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 65
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium where a head coach leapt into the sky after a winner in the 95th minute",
+    "2": "Ground where Sunderland's stubborn resistance was broken right at the death"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Stand-in skipper who lifted a trophy amid swarming moths, then dashed off to catch a flight",
+    "2": "Cricket captain who told two debutants to keep their heads up after a batting collapse",
+    "3": "Somerset's Tom, who led England's T20 side in Australia in Harry Brook's absence"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 3,
+    "3": 50
+   }
+  },
+  {
+   "answer": "KIRKLAND",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose grandad turned a £100 flutter on his international future into £10,000",
+    "2": "Former Liverpool keeper whose first England cap paid out handsomely for a proud grandfather"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 68
+   }
+  },
+  {
+   "answer": "KAMILLE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who says people start crying every time she performs the track she has been saving",
+    "2": "Grammy-winning songwriter chosen to fly the UK flag at a song contest in Bulgaria",
+    "3": "Little Mix hitmaker picked as Britain's 2027 Eurovision act"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 10,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BULGARIA",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Country hosting a May contest after its first-ever victory, with a song called Bangaranga",
+    "2": "Balkan nation where the UK's new singing hopeful will compete in Burgas",
+    "3": "Country whose capital is Sofia, host of Eurovision 2027"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 99
+   }
+  },
+  {
+   "answer": "STREATHAM",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "South London district the UK's next Eurovision singer hails from",
+    "3": "South London area between Brixton and Croydon, home turf of singer Kamille"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 78
+   }
+  },
+  {
+   "answer": "FREEMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "British star playing a brutish TV detective in the new Only Murders in the Building"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 40
+   }
+  },
+  {
+   "answer": "SHERLOCK",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "BBC detective drama, co-created by Mark Gatiss, linked to Martin Freeman's past"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 98
+   }
+  },
+  {
+   "answer": "CHURCHILL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town of 870 people where students arrived to find everything upside down and a circus of tourists",
+    "2": "Remote Canadian port where troublesome polar bears are locked up, as seen in a new documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5
+   },
+   "guessable": {
+    "1": 72,
+    "2": 90
+   }
+  },
+  {
+   "answer": "JAIL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Unusual lock-up where a town's four-legged troublemakers can find themselves banished",
+    "2": "Place where Churchill's problem polar bears are held, as a new documentary shows",
+    "3": "Slammer for polar bears, featured in the film Nuisance Bear"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RIPTIDE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Old song likened by its maker to a sturdy chair, and still topping a national chart",
+    "2": "Vance Joy's 2013 hit that a writer wants Australia to finally let go of"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 80
+   }
+  },
+  {
+   "answer": "DRACULA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Recent song that appears twice in a national top 10, once with an extra guest",
+    "2": "Tame Impala track, one version featuring Jennie, among Australia's favourites on Spotify",
+    "3": "Vampire count who lends his name to a Tame Impala song"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 93
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author whose leading men are being ranked, floppy fringes and daft hats included",
+    "2": "Novelist whose screen heart-throbs make a top 10 ahead of a new Netflix adaptation"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 88
+   }
+  },
+  {
+   "answer": "PEMBERLEY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Grand estate whose lake produced a famously dripping-wet moment of television",
+    "2": "Stately home where Colin Firth emerged soaked in a much-loved period drama"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 82,
+    "2": 85
+   }
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company accused of simply burning through its founder's money on festive films",
+    "2": "Streaming giant whose new Arnold Schwarzenegger Santa comedy gets a lukewarm review"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75
+   }
+  },
+  {
+   "answer": "VANCOUVER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City a critic felt stuck playing make-believe in, despite lavish location work elsewhere",
+    "2": "Canadian city that a new Santa movie feels like it was faked in, rather than New York"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss told lawmakers 'I do not recall' during nearly 12 hours of questions",
+    "2": "Chipmaker whose chief Jensen Huang was grilled in Washington over an affair with an alleged spy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 92
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that held back its latest model after it managed an unexpected feat of codebreaking",
+    "2": "AI firm whose model cracked a future-use form of encryption built for quantum computers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 60
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who once needed persuading to have an AI minister, now wanting to 'draw a line in the sand'",
+    "2": "Prime minister spooked by a hack on benefits systems into seeking global AI rules"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75
+   }
+  },
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech firm whose executive told the London assembly a hack should be a 'huge wake-up call'",
+    "2": "US AI company with big NHS contracts, warning that cyber defences are still analogue"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 88
+   }
+  },
+  {
+   "answer": "PENSIONS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Payments whose online service stayed offline even as another benefits platform came back"
+   },
+   "quality": {
+    "1": 3
+   },
+   "guessable": {
+    "1": 40
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Project whose public consultation drew six times the responses of its smaller cousin",
+    "2": "Undeveloped oilfield splitting the Labour party, with a decision likely to slip to 2027"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 82
+   }
+  },
+  {
+   "answer": "LOTTERY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Method of chance that will decide who gets one of 100,000 coveted places",
+    "2": "Luck-of-the-draw system for EU citizens seeking UK youth mobility visas",
+    "3": "Draw with numbered balls and jackpots, now the model for handing out some visas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DEFENDER",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vehicle whose boxy lookalike a Dutch judge has ordered off sale across the EU",
+    "2": "Land Rover model that a Chinese seven-seater was ruled to have copied"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85
+   }
+  },
+  {
+   "answer": "BMW",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carmaker that won a sales ban in one country but not in Italy, over an alleged copycat",
+    "2": "German firm that took Shuanghuan to court, saying its SCEO aped the X5"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 95
+   }
+  },
+  {
+   "answer": "BERKELEY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose shares tumbled as it warned of an 'exceptionally challenging' climate",
+    "2": "London-focused housebuilder reining in construction as buyers struggle to afford homes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55
+   }
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who calls a state election drubbing a 'stunning reminder' that nobody is safe",
+    "2": "Australian treasurer rejecting calls for a policy reset as economic growth slows"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85
+   }
+  },
+  {
+   "answer": "REYKJAVIK",
+   "article": "a12",
+   "topic": "other",
+   "clues": {
+    "1": "Capital where experts role-played a future freeze, alongside London, Vienna and Helsinki",
+    "2": "Icelandic city that hosted a war game about a collapsing Atlantic current"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 90
+   }
+  }
+ ]
+}

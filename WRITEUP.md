@@ -3,7 +3,7 @@
 *Draft. The final three puzzles are not made yet; their results go in the last section.*
 
 ## How it works
-**Creator.** A writer model reads the day's news and proposes about 40 answers with three clues each: one only a reader of the article can solve, one in between, one open to anybody. Code rejects leaks and answers not in the article, a second model checks facts, and a third rates how guessable each clue is without the article. A plain search builds up to 2,500 valid grids and picks the grid and clues most likely to put every persona on 5 or 6.
+**Creator.** A writer model reads the day's news and proposes about 40 answers with three clues each: one only a reader of the article can solve, one in between, one open to anybody. Code rejects leaks and answers not in the article, a second model checks facts and drops weak clues, and a third rates how guessable each clue is without the article. A plain search builds up to 2,500 valid grids and picks the grid and clues most likely to put every persona on 5 or 6.
 
 **Player.** One fixed prompt and model, three personas. Each reads full articles on its own topics and headlines for the rest, answers one clue at a time, and learns only right or wrong. It is never handed answers, topics or sources. A hash check stops the run if the player changes.
 
@@ -21,29 +21,28 @@
 | Small, fast model as player | Called most, and should not know everything | One large model throughout |
 
 ## Did it improve?
-Training days differ, so the rounds alone prove nothing. Instead, the untrained (v0) and trained (v5) creators made puzzles for the same six unseen days, 8-13 December, each played three times.
+Training days differ, so the rounds alone prove nothing. Instead, the untrained (v0) and trained (v5) creators made puzzles for the same six unseen days, 1-6 December, each played three times.
 
 | Creator | Mean solved | Plays landing on 5-6 | Prediction error (words) |
 |---|---|---|---|
-| v0, untrained | 7.52 | 7% | 2.84 |
-| v5, trained | 5.80 | 89% | 0.37 |
-| v5 without its playbook | 5.61 | 85% | 0.38 |
+| v0, untrained | 7.80 | 2% | 3.15 |
+| v5, trained | 6.17 | 67% | 0.52 |
+| v5 without its playbook | 5.65 | 67% | 0.70 |
 
-The gain is 81 points (rough 95% interval 63 to 96), and v5 was better on all six days. Nearly all of it comes from the solve model; the playbook's effect on difficulty is too small to separate from noise, as intended.
+The gain is 65 points (rough 95% interval 46 to 85), and v5 was better on all six days. It comes from the solve model; the playbook is for craft and does not change the hit rate.
 
-This is my fourth version of the engine. The first reached 54% on these same days. The second made every clue too helpful; the third could not tell famous answers from obscure ones. I changed the engine between versions, never between rounds, and each version restarted untrained. All are in `archive/`.
+This is my fifth version of the engine. I changed it between versions, never between rounds, and each restarted untrained; all are in `archive/`. The fourth scored higher, 94% on these same days, and I replaced it anyway. It hit the target with clues like "Zanara is one" for MACAW, which are no fun to meet. A blind judge found that 5% of its reader-only clues said what kind of answer was wanted; now all do. Fairer clues let outsiders in more often, and that costs accuracy.
 
 ## What the creator learned
-- **Trust the guessability rating.** It started at zero weight and became one of the strongest signals.
-- **Reading the article matters most** (weight 1.0 to 2.3).
-- **The winning recipe:** about four words open to all, plus four that only one persona's reading unlocks. Nobody told it this.
-- **Craft rules:** say whether a person, work or place is wanted; skip answers mentioned only in passing.
+- **Reading the article matters most** (weight 1.0 to 1.9), and clue level matters more to outsiders than to fans (0 to 0.8).
+- **The winning recipe:** about four words open to all, plus four that mostly one persona's reading unlocks. Nobody told it this.
+- **Craft rules:** tie every clue to that day's news; say exactly what kind of thing is wanted.
 
 ## Where the player is unlike a person
 It remembers every article perfectly, knows more trivia than a casual reader, never gets bored, and always picks its surest clue. So "5 or 6 solved" is a difficulty target for this player, not proof that people will enjoy the puzzle.
 
 ## Limits
-Six days is a small test. Puzzles split into easy and hard with little in between, and some reader-only clues are too thin ("Zanara is one" for MACAW). The news is UK-centred.
+Six days is a small test. Trained puzzles still lean slightly easy, and the blind judge rates reader-only clues below the open ones. The news is UK-centred.
 
 ## Final run
 *To be added after the 2 January 2027 edition is available.*

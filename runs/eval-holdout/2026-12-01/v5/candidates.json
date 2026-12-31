@@ -1,0 +1,878 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "TUXEDO",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRITTEN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MARESCA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WEMBLEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HAYES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "REW",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FORD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FIESTA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: calling Cologne the Fiesta's 'German birthplace' is doubtful; the article only says it was produced there, and the model's launch production was not solely or originally in Cologne."
+  },
+  {
+   "answer": "CALAIS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BUNNINGS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: implies the delay was caused by the encryption finding; it was to reduce safety threats. 3: Anthropic did not sound an alarm; it said there are no practical consequences for today's systems."
+  },
+  {
+   "answer": "CORBYN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HMV",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BOND",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film character's surname: a writer wanted to be him at ten, then picked the actor instead",
+    "2": "Fictional spy's surname, as writers argue whether the tuxedo-wearing hero is still cool",
+    "3": "Secret agent's surname, with Robert Pattinson the new boy joining his film franchise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97,
+    "3": 88
+   }
+  },
+  {
+   "answer": "TENET",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film title a writer names as a top favourite, admitting it spoils their argument about cool",
+    "2": "Spy film praised for its car chases and gadgets, featuring a suave agent called Neil",
+    "3": "Christopher Nolan thriller a writer calls a fanboyish bid to recreate 007's magic"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TUXEDO",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Item of clothing that helped a card-playing hero look cool as hell to a ten-year-old",
+    "3": "Formal dinner suit a writer recalls James Bond wearing in Casino Royale"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FINCHER",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film director baffled that people's bowels are in an uproar over his new methods",
+    "2": "Director defending the use of AI to make Brad Pitt's wig move like real hair",
+    "3": "Se7en director standing by AI tweaks in his follow-up to a Tarantino hit"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 78
+   }
+  },
+  {
+   "answer": "WIG",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Item a director says has barely changed in 500 years, until he had it digitally tweaked",
+    "2": "Hairpiece that AI helped flutter naturally as an actor drove with wind in his face",
+    "3": "Brad Pitt's false hair, at the centre of David Fincher's defence of AI"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SCORSESE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film director named as an investor in a German AI outfit that helps with storyboards",
+    "2": "Veteran director cited as another AI user, having praised it for planning his shots",
+    "3": "Goodfellas director listed alongside David Fincher as a film-maker embracing AI"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 20,
+    "3": 48
+   }
+  },
+  {
+   "answer": "OSCARS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Awards a documentary could make history at, with a nomination in the top category",
+    "2": "Film awards whose race has begun, with The Invite winning early prizes",
+    "3": "Hollywood's golden statuette ceremony, due on 14 March as The Invite builds momentum"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 93,
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WILDE",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker's surname: she woke to news of prizes while busy shooting a Christmas comedy",
+    "2": "Director of The Invite, who could earn an acting nod for directing herself",
+    "3": "Surname of Olivia, the Don't Worry Darling director, now tipped for Oscar history"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CRUZ",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor's surname: a supporting performance prize was split between this star and Tom Courtenay",
+    "2": "Surname of the Penélope who shared a Gotham award for a role in The Invite",
+    "3": "Surname of the Spanish star of Vicky Cristina Barcelona, honoured at the Gothams"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRITTEN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Composer who founded the Aldeburgh festival, now due for a 50-year reassessment",
+    "3": "Peter Grimes composer whose standing in British music is being weighed up afresh"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "JENRICK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician mocked for urging an audience not to trust his own trade, in a think tank speech",
+    "2": "Reform's Treasury spokesperson, ribbed for his journey from EU believer to Brexiter",
+    "3": "Former Tory leadership hopeful Robert, now making Nigel Farage's economic case"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City boss wanting a referees' apology after a draw at Arsenal",
+    "3": "Italian coach who succeeded Guardiola, now fuming about officials' decisions"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "CHERKI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker whose training ground display got him left at home for a big match",
+    "2": "Manchester City playmaker told to knock on the boss's door if he wants a chat",
+    "3": "French attacking midfielder, ex-Lyon, dropped by City for the trip to Arsenal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager booked for miming a card, who says officials misread his two fingers",
+    "2": "Arsenal boss insisting referees still owe his side a lot, ahead of a touchline ban",
+    "3": "Spanish coach and Guardiola's old assistant, rejecting claims his Gunners get lucky"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WILCOX",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Football executive leaving after £155m on three midfielders failed to lift his side",
+    "2": "Manchester United's director of football, gone after fans chanted for him to leave",
+    "3": "Former Blackburn winger Jason, departing his senior job at struggling Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BERRADA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club chief executive jeered by fans but expected to keep his job, for now",
+    "2": "Manchester United's chief executive, spared as the director of football departs",
+    "3": "Omar, the ex-Manchester City executive now facing chants at Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 50
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach whose opposite number remembers the thankless task of man-marking him",
+    "2": "Coventry boss celebrating a home win over Ipswich, thanks to a striker's double",
+    "3": "Chelsea's record goalscorer, now enjoying a 2-0 win in the Coventry dugout"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 18,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side whose winless run hit seven, with a daunting trip to Leeds up next",
+    "2": "Promoted team beaten 2-0 at Coventry, as their manager demands a response",
+    "3": "Suffolk's Tractor Boys, floored by a Brandon Thomas-Asante double"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "STANWAY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer whose brace put her team 90 minutes from a summer tournament",
+    "2": "England midfielder who scored twice in a 4-0 World Cup playoff win over Ukraine",
+    "3": "Lioness Georgia, on the scoresheet twice as Wiegman's side close in on Brazil"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "2": "London ground where the Lionesses will try to finish off Ukraine on Saturday",
+    "3": "National stadium with the famous arch, next stop on England's road to Brazil"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HAYES",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "USWNT boss whose possible World Cup squad for Brazil is being projected",
+    "3": "Emma, the ex-Chelsea manager, now picking the American women for 2027"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SIRIUS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club that blew a 14-point lead, then won its first title in 119 years anyway",
+    "2": "Uppsala side crowned Swedish champions on a dramatic final day",
+    "3": "Club sharing its name with the Dog Star, pipping Hammarby to the Swedish title"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "UPPSALA",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "City whose outsiders came from nowhere to leave Stockholm favourites disconsolate",
+    "2": "Swedish city celebrating after Sirius snatched a first football championship",
+    "3": "University city north of Stockholm, now home of Sweden's new football champions"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RODGERS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager challenged to sue if a claim about his secret talks is wrong",
+    "2": "Ex-Celtic boss accused at the club's AGM of engineering a move to Saudi Arabia",
+    "3": "Brendan, the former Liverpool manager, under attack from a Celtic shareholder's son"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 18,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CANBERRA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Box-fresh city where a relaid outfield had visiting cricketers worried",
+    "2": "Australian city where teenage wicketkeeper Thomas Rew gets his T20 debut",
+    "3": "Australia's capital, staging the fifth T20 with England already 3-1 up"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "REW",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Somerset teenage wicketkeeper making his England T20 debut",
+    "3": "Surname of brothers James and Thomas, Taunton-reared England cricketers"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "HUSSEY",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricket coach who turned down a rival country's job, fearing stick from home fans",
+    "2": "Former Australia batter praising Mitch Marsh's side for ignoring sandpapergate",
+    "3": "Cricketer nicknamed Mr Cricket, now revealing he nearly joined England's coaches"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FORD",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "US carmaker ending German car production with the closure of its Cologne plant",
+    "3": "Blue oval motor giant, maker of the Focus, shutting a historic German line"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a plant opened in 1931 is to stop making vehicles in mid-2028",
+    "2": "German city losing 2,300 jobs as Ford ends car assembly there",
+    "3": "Rhine city famed for its cathedral and scented water, losing its Ford car line"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Car model that rolled out of a soon-to-close plant for 47 years",
+    "2": "Small Ford model once built at the Cologne factory now facing closure"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90
+   }
+  },
+  {
+   "answer": "CALAIS",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Port where a lorry of frozen meat was once stuck for 27 days",
+    "3": "Channel port across from Dover, where an EU reset could speed British meat through"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ABATTOIR",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Building where trucks once left within an hour, before stacks of forms arrived",
+    "2": "Meat works where vets must inspect each loaded lorry before it heads to Europe",
+    "3": "Slaughterhouse, by its French-derived name, at the start of a beef export's journey"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Utility whose lenders offer the state a golden share in a final £10bn proposal",
+    "2": "Water company with a £20bn debt pile, awaiting Andy Burnham's verdict on a rescue",
+    "3": "River that lends its name to London's debt-laden water supplier"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 88,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Australian hardware chain about to scan shoppers' faces against a watchlist",
+    "3": "Big Aussie DIY warehouse, famed for sausage sizzles, adopting facial recognition"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "AI firm that says it has cracked a form of advanced data encryption"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 40
+   }
+  },
+  {
+   "answer": "OPENAI",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company whose model took five hours to beat a test humans spent five months building",
+    "2": "AI firm whose GPT-6.2 Astra cracked the UK's toughest cyber-challenge",
+    "3": "Sam Altman's ChatGPT company, whose latest model stunned government testers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CORBYN",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Your Party co-founder who clashed with Zarah Sultana over how it should be led",
+    "3": "Former Labour leader Jeremy, whose new party may become The Alternative"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 93,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town said to have had almost every initiative going, yet very poor outcomes",
+    "2": "Lancashire resort where Louise Haigh launched a scheme to link public services",
+    "3": "Seaside town with a famous tower, now getting embedded AI experts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HMV",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Music shop chain whose boss Doug Putman is eyeing TG Jones",
+    "3": "Entertainment retailer with the dog-and-gramophone logo, linked to a TG Jones bid"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TIKTOK",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "App on which 44% of surveyed pupils said they saw news every week",
+    "2": "Video app where a pupil fears an influencer could turn people against maths",
+    "3": "Chinese-owned short video platform at the heart of a school misinformation report"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MILAN",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "City where a board heard a plan to reward clubs that bring through star players",
+    "2": "Italian city hosting European Football Clubs' talks on Champions League windfalls",
+    "3": "Home of La Scala and the San Siro, where football bosses met about player rewards"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 97
+   }
+  }
+ ]
+}

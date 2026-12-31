@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-06",
+ "grid": [
+  "COVENTRY#",
+  "O########",
+  "L##MOZART",
+  "O###H####",
+  "GABRIEL#M",
+  "N#E#O###O",
+  "E#L#####Y",
+  "#ELSINORE",
+  "########S"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "COVENTRY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Football opponents who had to wait 95 extra minutes while the other team's coach was blocked",
+   "topic": "sports",
+   "source": {
+    "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+    "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "COLOGNE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "City where a car factory will close in 2028 in the world's priciest place to build",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Why are Europe’s carmakers scrambling to scale back their operations?",
+    "url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "MOZART",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Magic Flute composer whose complete wind concertos have a fizzing new album",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mozart: The Complete Wind Concertos album review – recordings that ooze authenticity and fizz with bonhomie",
+    "url": "https://www.theguardian.com/music/2026/dec/06/mozart-the-complete-wind-concertos-album-review-gli-angeli-geneve-stephan-macleod",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "OHIO",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "US state whose small towns are taking ICE money, to some residents' dismay",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s completely unnecessary’: residents dismayed as Ohio towns accept ICE money",
+    "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-ohio-towns-immigration-contracts",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "GABRIEL",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Brazilian centre-back Magalhães, known by first name, who headed Arsenal level with Spurs",
+   "topic": "sports",
+   "source": {
+    "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike ",
+    "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BELL",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Object rung to open Wall Street, now losing clout as trading hours stretch",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MOYES",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Manager who gave the home stand an icy stare after fans booed his double substitution",
+   "topic": "sports",
+   "source": {
+    "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ELSINORE",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Film that walked in with 12 nominations and went home with absolutely nothing",
+   "topic": "entertainment",
+   "source": {
+    "title": "I See Buildings Fall Like Lightning named best British independent film ",
+    "url": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GABRIEL"
+    },
+    {
+     "word": "5D",
+     "guess": "BELL"
+    },
+    {
+     "word": "1A",
+     "guess": "COVENTRY"
+    },
+    {
+     "word": "2A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "3D",
+     "guess": "OHIO"
+    },
+    {
+     "word": "6D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "1D",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "7A",
+     "guess": "ELSINORE"
+    },
+    {
+     "word": "5D",
+     "guess": "BELL"
+    },
+    {
+     "word": "4A",
+     "guess": "GABRIEL"
+    },
+    {
+     "word": "3D",
+     "guess": "OHIO"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "3D",
+     "guess": "OHIO"
+    },
+    {
+     "word": "1D",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "4A",
+     "guess": "GABRIEL"
+    },
+    {
+     "word": "5D",
+     "guess": "BELL"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

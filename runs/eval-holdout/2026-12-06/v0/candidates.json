@@ -1,0 +1,856 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "FORTNUM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "OCTOPUS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BOOMER",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: 'Sitcom-free heroine' is garbled and meaningless, and it never ties clearly to Wentworth."
+  },
+  {
+   "answer": "LIGHTNING",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NIGHY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RODRI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BELL",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MOZART",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Composer whose wind works get a Swiss ensemble fizzing with bonhomie on a new album",
+    "2": "Classical composer whose Gran Partita packs a sonorous punch on a new album",
+    "3": "Salzburg-born composer whose complete wind concertos have just won a glowing album review"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 72,
+    "2": 88,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BASSOON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument that cheekily quotes the Queen of the Night during a playful solo on a new album",
+    "2": "Woodwind instrument Giorgio Mandolesi plays so genially on a new set of concertos",
+    "3": "Low double-reed woodwind praised as genial on a new album of Mozart concertos"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FORTNUM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Half of a posh Piccadilly grocer's name, whose boss is doubling down on diversity",
+    "3": "Mason's partner in the royal grocer credited with inventing the scotch egg"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FUSE",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Upstart company whose boss celebrated a billion dollars by posting that $999bn was still to go",
+    "2": "Fast-growing energy supplier, founded by two bankers, that is riling its rivals",
+    "3": "Energy firm with an electrical-safety name, boasting $1bn in annual revenues"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 60
+   }
+  },
+  {
+   "answer": "OCTOPUS",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Energy supplier with a sea-creature name, held up as the upstart success story",
+    "3": "Eight-armed namesake of the British energy supplier that a young rival hopes to emulate"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "REVOLUT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Disruptor business where both founders of a cocky new power supplier learned their trade",
+    "2": "Digital bank that produced the two founders of fast-growing Fuse Energy",
+    "3": "App-based bank, known for travel cards, whose alumni now sell cheap household energy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAWKINS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who swaps his own first name into a film theme at karaoke, and says it works every time",
+    "2": "Rock frontman Justin who says one hit paid for his house and two cars",
+    "3": "The Darkness singer, famous for falsetto and catsuits, who has shared his playlist"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "KARAOKE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pastime where a rock singer has ditched an A-ha number for a ghost-hunting anthem",
+    "2": "Sing-along entertainment where Justin Hawkins now busts out Ghostbusters",
+    "3": "Japanese-born bar pastime where a rock star confesses to singing other people's hits"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WOKING",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town where a future rock star heard a novelty hit while Dad did up the house",
+    "2": "Surrey town where Justin Hawkins first fell in love with a song on the radio",
+    "3": "Surrey commuter town, home of The Jam, where the Darkness singer recalls childhood radio"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MURRAY",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hotel owner upstaged on his own TV series by a general manager who never smiles",
+    "2": "Tennis champion Andy, whose luxury Scottish hotel is now the star of a TV show",
+    "3": "Two-time Wimbledon men's champion from Dunblane who has let cameras into his hotel"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARRY",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Scene-stealing army veteran whose face does not move, though he gets every job done",
+    "2": "Cromlix general manager a smitten TV critic says she wants to marry",
+    "3": "Hotel manager on Andy Murray's show who shares a first name with singer Manilow"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CROMLIX",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hotel where free-range chickens roam and dogs get their own special breakfasts",
+    "2": "Andy and Kim Murray's luxury hotel, now the setting for a three-part TV series",
+    "3": "Victorian mansion hotel near Dunblane owned by a tennis champion and his wife"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BOOMER",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Beloved Wentworth character, nicknamed like a generation, who returns in a reboot",
+    "3": "Nickname of Susan Jenkins, the Australian drama favourite now let out on parole"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "FROSTRUP",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Broadcaster who says she was floored to find her campfire remark had started a culture war",
+    "2": "I'm a Celebrity contestant Mariella who denies racism claims after a cooking row",
+    "3": "Husky-voiced broadcaster Mariella, lately a campmate on ITV's jungle reality show"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ODUDU",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter whose offer to help cook dinner ended in a row that drew hundreds of complaints",
+    "2": "TV host AJ, who clashed with Mariella Frostrup over cooking in camp",
+    "3": "Big Brother presenter AJ who has been a campmate on I'm a Celebrity"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First-time comedy host who finally got to sing a title song she was denied on film",
+    "2": "Mean Girls actor Amanda, who tries to rescue a weak Saturday Night Live",
+    "3": "Mamma Mia! actor Amanda, who has just made her debut hosting a sketch show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 78
+   }
+  },
+  {
+   "answer": "LIGHTNING",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Flash in the sky that completes the title of the best British independent film",
+    "3": "'I See Buildings Fall Like ___', the Birmingham drama that swept an awards night"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "NIGHY",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Love Actually star, 76, honoured for his contribution to British film",
+    "3": "Dry-witted actor Bill, the ageing rocker of Love Actually, honoured at the Bifas"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GOYA",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Artist whose duchess patron had at least 23 canvases from him for her summer pleasure palace",
+    "2": "Spanish painter whose works are back at a newly rescued Madrid palace",
+    "3": "Painter of The Naked Maja, now celebrated at a restored 18th-century Madrid palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MARZIPAN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sweet treat that dandies and bullfighters nibbled while swapping gossip at a duchess's salon",
+    "2": "Almond confection served to guests at the Duchess of Osuna's Madrid palace",
+    "3": "Almond-paste sweet, once nibbled by aristocrats at a now-reopened Spanish palace"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NORFOLK",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "County where TV sleuths must extract a young man from a tightly guarded commune",
+    "2": "English county that is home to the cult in the new series of Strike",
+    "3": "East Anglian county, home of the Broads, where a TV detective drama finds a sinister sect"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film heroine living in an eye-wateringly pink land, picked as tonight's TV movie choice",
+    "2": "Greta Gerwig's Mattel-approved film, tonight's pick on ITV1",
+    "3": "Doll played by Margot Robbie in a hit film now recommended for an evening on the sofa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 93,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who received an apology after a rival boss celebrated right in front of his bench",
+    "2": "Arsenal manager Mikel, on the receiving end of De Zerbi's derby celebrations",
+    "3": "Spanish boss of the Gunners, whose side drew the latest north London derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 95,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KUDUS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer whose acrobatic strike sent his manager into euphoria and then into saying sorry",
+    "2": "Tottenham player Mohammed, scorer of a stunning scissor kick against Arsenal",
+    "3": "Ghanaian forward, formerly of West Ham, who scored a spectacular derby goal for Spurs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GLAZER",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Co-owner who says he does not blame fans for blocking the team coach before kick-off",
+    "2": "Manchester United co-owner Avram, who concedes protesters can be frustrated",
+    "3": "American family name of the owners many Old Trafford fans want gone"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team booed off by its own fans after twice throwing away the lead",
+    "2": "Merseyside club held 2-2 by Fulham at the Hill Dickinson Stadium",
+    "3": "Blue side of Liverpool, whose home crowd jeered a draw with Fulham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who gave his own booing supporters an icy stare after a double substitution",
+    "2": "Everton manager David, unimpressed by jeers after a 2-2 draw",
+    "3": "Scottish football boss once picked to succeed Sir Alex Ferguson, now glaring at boos"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who says it hurt him to see his in-form captain sidelined for months",
+    "2": "England's German manager Thomas, hopeful about the Euro qualifying draw",
+    "3": "Former Chelsea and Bayern boss now plotting England's route to Euro 2028"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain whose coach is convinced he has a champion's mindset and will be ready in March",
+    "2": "England skipper Harry, expected back to face Norway",
+    "3": "Bayern Munich striker who is England's record goalscorer and latest Ballon d'Or winner"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NORWAY",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Opponents awaiting England in a two-legged quarter-final at the end of March",
+    "2": "Scandinavian team England must meet in the Nations League, starting in Oslo",
+    "3": "Erling Haaland's national team, next up for England in the Nations League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "RODRI",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Spanish midfielder, now at Barcelona, about to face his old club Manchester City",
+    "3": "Ballon d'Or-winning holding midfielder who swapped Guardiola's City for the Camp Nou"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BUSQUETS",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Calm midfield great to whom a new signing is constantly being compared by a team-mate",
+    "2": "Former Barcelona midfielder Sergio, the model for Rodri's style of play",
+    "3": "Spain's 2010 World Cup midfield anchor, long the metronome at Barcelona"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HADLEE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "All-rounder who took a catch that cost himself the chance of a perfect ten wickets",
+    "2": "New Zealand cricket great Richard, who demolished Australia in Brisbane",
+    "3": "Knighted Kiwi fast bowler, the first to reach 400 Test wickets"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HOBART",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "City where the Black Caps last won a red-ball match across the Tasman, 15 years ago",
+    "2": "Australian city where New Zealand's cricketers last tasted Test victory over the hosts",
+    "3": "Capital of Tasmania, scene of New Zealand's most recent Test win in Australia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PEARCE",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Board member whose name crops up 860 times in a 958-page ruling",
+    "2": "Manchester City director Simon, branded a wholly unreliable witness",
+    "3": "Manchester City executive Simon, named as driving the disguised funding scheme"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 30
+   }
+  },
+  {
+   "answer": "MEGHAN",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Royal whom one politician would bar from the country, in what a colleague calls just a tweet",
+    "2": "Duchess of Sussex at the centre of a row between senior Reform UK figures",
+    "3": "Former star of Suits who married Prince Harry, now the subject of a political row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 93,
+    "3": 98
+   }
+  },
+  {
+   "answer": "EISENKOT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who posted 'I did it' just hours before his coalition-building deadline ran out",
+    "2": "Israeli opposition leader Gadi, who says he can now form a government",
+    "3": "Former Israeli military chief seeking to replace Netanyahu as prime minister"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 30
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who told MPs that a fast-moving technology had reached a tipping point",
+    "2": "Prime minister who wants global AI rules on the G20 agenda next year",
+    "3": "Former Greater Manchester mayor, once dubbed King of the North, now weighing AI rules"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BELL",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Traditional noisemaker whose chimes will matter less as traders work almost round the clock",
+    "2": "Ringing object that has opened and closed Wall Street trading for over a century"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "NASDAQ",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Exchange whose chief economist says a more continuous market was bound to happen",
+    "2": "US stock exchange where Phil Mackintosh welcomes near round-the-clock trading",
+    "3": "Tech-heavy New York stock market, home to Apple shares, preparing for longer hours"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where Ford will shut its production plant in 2028",
+    "2": "German city losing Ford car-making as Chinese rivals turn up the heat",
+    "3": "German cathedral city, namesake of a splash-on scent, set to lose its Ford factory"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 97
+   }
+  }
+ ]
+}

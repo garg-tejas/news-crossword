@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-06",
+ "grid": [
+  "#A###E###",
+  "CROMLIX##",
+  "#T#A#S##F",
+  "PEARCE##U",
+  "#T#Z#N##S",
+  "#A#I#KANE",
+  "###P#O###",
+  "MOZART###",
+  "###N#####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Arsenal manager Mikel, on the receiving end of De Zerbi's derby celebrations",
+   "topic": "sports",
+   "source": {
+    "title": "De Zerbi apologises to ‘good guy’ Mikel Arteta for celebration after Kudus goal",
+    "url": "https://www.theguardian.com/football/2026/dec/06/de-zerbi-apologises-to-good-guy-mikel-arteta-for-celebration-after-kudus-goal",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EISENKOT",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Israeli opposition leader Gadi, who says he can now form a government",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+    "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "CROMLIX",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Victorian mansion hotel near Dunblane owned by a tennis champion and his wife",
+   "topic": "entertainment",
+   "source": {
+    "title": "Our Scottish Hotel review – I want to marry Andy Murray’s general manager ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/our-scottish-hotel-review-andy-murray-channel-4",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MARZIPAN",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Almond confection served to guests at the Duchess of Osuna's Madrid palace",
+   "topic": "entertainment",
+   "source": {
+    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+    "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FUSE",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Energy firm with an electrical-safety name, boasting $1bn in annual revenues",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The next Octopus, or echoes of Bulb? How Fuse has stirred memories of energy upstarts",
+    "url": "https://www.theguardian.com/business/2026/dec/06/fuse-energy-uk-market-next-octopus-bulb",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PEARCE",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Manchester City director Simon, branded a wholly unreliable witness",
+   "topic": "sports",
+   "source": {
+    "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+    "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "clue": "Bayern Munich striker who is England's record goalscorer and latest Ballon d'Or winner",
+   "topic": "sports",
+   "source": {
+    "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+    "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MOZART",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Salzburg-born composer whose complete wind concertos have just won a glowing album review",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mozart: The Complete Wind Concertos album review – recordings that ooze authenticity and fizz with bonhomie",
+    "url": "https://www.theguardian.com/music/2026/dec/06/mozart-the-complete-wind-concertos-album-review-gli-angeli-geneve-stephan-macleod",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "6A",
+     "guess": "PEARCE"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "8A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "2D",
+     "guess": "EISENKOT"
+    },
+    {
+     "word": "3A",
+     "guess": "CROMLIX"
+    },
+    {
+     "word": "4D",
+     "guess": "MARZIPAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FUSE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "8A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3A",
+     "guess": "CROMLIX"
+    },
+    {
+     "word": "2D",
+     "guess": "EISENKOT"
+    },
+    {
+     "word": "4D",
+     "guess": "MARZIPAN"
+    },
+    {
+     "word": "6A",
+     "guess": "PEARCE"
+    },
+    {
+     "word": "5D",
+     "guess": "FUSE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "FUSE"
+    },
+    {
+     "word": "8A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "2D",
+     "guess": "EISENKOT"
+    },
+    {
+     "word": "3A",
+     "guess": "CROMLIX"
+    },
+    {
+     "word": "6A",
+     "guess": "PEARCE"
+    },
+    {
+     "word": "4D",
+     "guess": "MARZIPAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

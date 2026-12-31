@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-04",
+ "grid": [
+  "#L#BARNES",
+  "#O###I###",
+  "#N#B#CHER",
+  "#D#U#H###",
+  "DOORDASH#",
+  "#N#N#R#A#",
+  "###H#D#I#",
+  "#DIAZ##G#",
+  "###M###H#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LONDON",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "City where a trio of podcasting sleuths take their latest sitcom run",
+   "topic": "entertainment",
+   "source": {
+    "title": "Only Murders in London to Timberlake: the seven best shows to stream this week",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/04/only-murders-in-london-to-timberlake-the-seven-best-shows-to-stream-this-week",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BARNES",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Winger tipped as the man likeliest to end a long derby drought",
+   "topic": "sports",
+   "source": {
+    "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
+    "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RICHARD",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Summer Holiday star, now the oldest man with a UK No 1 album (surname)",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
+    "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Prime minister holding back the water bill to pave way for public ownership",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham delays water industry bill after demanding route to public ownership",
+    "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CHER",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Singer booked for the legends' slot when a big festival returns in 2027",
+   "topic": "entertainment",
+   "source": {
+    "title": "Céline Dion to perform first UK concerts in eight years",
+    "url": "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "DOORDASH",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Food delivery app hit by hackers who reached customers' drop-off spots",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Woolworths hack: cyber criminal attack compromises personal details of up to 14 million Australians",
+    "url": "https://www.theguardian.com/business/2026/dec/04/personal-details-of-up-to-14m-australians-compromised-in-cyber-criminal-hack-on-woolworths",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "HAIGH",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Minister sheltering in a seaside cafe while plotting to reshape the state",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘We need to be far more innovative’: Louise Haigh outlines plans to reshape British state",
+    "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DIAZ",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Chilean Ángel who swapped Colo-Colo for seventh-tier Wimborne (surname)",
+   "topic": "sports",
+   "source": {
+    "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+    "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
+    "published_date": "2026-12-04"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "2A",
+     "guess": "BARNES"
+    },
+    {
+     "word": "3D",
+     "guess": "RICHARD"
+    },
+    {
+     "word": "5A",
+     "guess": "CHER"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "RICHARD"
+    },
+    {
+     "word": "5A",
+     "guess": "CHER"
+    },
+    {
+     "word": "1D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "8A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "6A",
+     "guess": "DOORDASH"
+    },
+    {
+     "word": "2A",
+     "guess": "BARNES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "8A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "3D",
+     "guess": "RICHARD"
+    },
+    {
+     "word": "6A",
+     "guess": "DOORDASH"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "LONDON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

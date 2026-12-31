@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-02",
+ "grid": [
+  "M###DARCY",
+  "C####P###",
+  "B####P##N",
+  "U#B##L##V",
+  "REACHER#I",
+  "N#R#####D",
+  "I#NAIROBI",
+  "E#E#####A",
+  "##SUZUKI#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MCBURNIE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Oli, the Scottish forward whose spot-kick kept Hull unbeaten at home against Forest",
+   "topic": "sports",
+   "source": {
+    "title": "McBurnie extends fine scoring form as Hull share spoils with Nottingham Forest",
+    "url": "https://www.theguardian.com/football/2026/dec/02/hull-nottingham-forest-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "DARCY",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Jane Austen hero, played by Firth and Macfadyen, ranked among TV and film heart-throbs",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "APPLE",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Tech giant that became Berkshire Hathaway's most profitable share purchase",
+   "topic": "current_affairs",
+   "source": {
+    "title": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
+    "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Tech company whose boss kept saying 'I do not recall' for much of a marathon grilling",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+    "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BARNES",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Harvey, the Magpies attacker who scored twice to deepen United's relegation worries",
+   "topic": "sports",
+   "source": {
+    "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+    "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "REACHER",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Title of the streaming hit whose oversized star now plays a miscast petty thief",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Man With the Bag review – Amazon’s Arnie Santa movie comes up empty",
+    "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NAIROBI",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "City hosting March talks for which a new draft guide has been branded a 'disgrace'",
+   "topic": "other",
+   "source": {
+    "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+    "url": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SUZUKI",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Goalkeeper whose aghast face said it all after yet another troublesome corner",
+   "topic": "sports",
+   "source": {
+    "title": "Brian Madjo’s classy touch earns comeback win for Aston Villa against Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/02/aston-villa-everton-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SUZUKI"
+    },
+    {
+     "word": "2A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "3D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "1D",
+     "guess": "MCBURNIE"
+    },
+    {
+     "word": "5D",
+     "guess": "BARNES"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "NAIROBI"
+    },
+    {
+     "word": "6A",
+     "guess": "REACHER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "6A",
+     "guess": "REACHER"
+    },
+    {
+     "word": "1D",
+     "guess": "MCBURNIE"
+    },
+    {
+     "word": "3D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "5D",
+     "guess": "BARNES"
+    },
+    {
+     "word": "8A",
+     "guess": "SOMMER"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "NAIROBI"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "2A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "1D",
+     "guess": "MCBURNIE"
+    },
+    {
+     "word": "5D",
+     "guess": "BARNES"
+    },
+    {
+     "word": "7A",
+     "guess": "NAIROBI"
+    },
+    {
+     "word": "8A",
+     "guess": "SEAMAN"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

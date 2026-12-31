@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-02",
+ "grid": [
+  "####C##C#",
+  "FIRTH##H#",
+  "##O#E##U#",
+  "E#S#L##R#",
+  "LEEDS##C#",
+  "F#B#E##H#",
+  "#PALANTIR",
+  "##N####L#",
+  "##KAMILLE"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CHELSEA",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Blues of Stamford Bridge, managed by Xabi Alonso, who won at the death",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea’s last-gasp turnaround sinks Palace and blows doors off at the Bridge",
+    "url": "https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CHURCHILL",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Manitoba town on Hudson Bay, famous as the polar bear capital of the world",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
+    "url": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "FIRTH",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Actor whose dripping-wet Mr Darcy emerged from a lake and stopped time",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ROSEBANK",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Britain's biggest undeveloped oilfield, west of Shetland, splitting the Labour party",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rosebank oilfield decision likely to be postponed until 2027",
+    "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ELF",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Christmas film with a pointy-eared title, echoed by Arnie's new Santa movie",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Man With the Bag review – Amazon’s Arnie Santa movie comes up empty",
+    "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Football club beaten 2-0 at the Etihad as Manchester City ended a dry spell",
+   "topic": "sports",
+   "source": {
+    "title": "Fernández and Haaland see off Leeds as Manchester City end winless streak",
+    "url": "https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PALANTIR",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "AI firm with big NHS contracts that called the benefits hack a huge wake-up call",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Universal credit online platform available again after DWP hack",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KAMILLE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Little Mix hitmaker from Streatham who is the UK's next Eurovision act",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grammy award-winning songwriter Kamille to represent UK at Eurovision",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/grammy-songwriter-kamille-uk-eurovision-dua-lipa-raye-little-mix",
+    "published_date": "2026-12-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "5D",
+     "guess": "ELF"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "8A",
+     "guess": "KAMILLE"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "1D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2D",
+     "guess": "CHURCHILL"
+    },
+    {
+     "word": "7A",
+     "guess": "PALANTIR"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KAMILLE"
+    },
+    {
+     "word": "3A",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "2D",
+     "guess": "CHURCHILL"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "5D",
+     "guess": "ELF"
+    },
+    {
+     "word": "7A",
+     "guess": "PALANTIR"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "3A",
+     "guess": "COLIN"
+    },
+    {
+     "word": "1D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2D",
+     "guess": "CHURCHILL"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "8A",
+     "guess": "KAMILLE"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "3A",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "5D",
+     "guess": "ELF"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

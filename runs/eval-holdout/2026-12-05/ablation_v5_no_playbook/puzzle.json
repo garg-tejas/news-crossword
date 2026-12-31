@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-05",
+ "grid": [
+  "LEEDS###N",
+  "A####C##O",
+  "MAHMOOD#R",
+  "P##A#V##W",
+  "A##N#ELBA",
+  "R##U#N##Y",
+  "D##R#T###",
+  "###E#R###",
+  "####BYD##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Elland Road club managed by Daniel Farke, chasing a place in Europe",
+   "topic": "sports",
+   "source": {
+    "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
+    "url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "LAMPARD",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Losing head coach who said \"we will never know\" whether a long hold-up hurt his team",
+   "topic": "sports",
+   "source": {
+    "title": "Pochettino keen to ‘build bridges’ after Manchester United win follows protest",
+    "url": "https://www.theguardian.com/football/2026/dec/05/pochettino-keen-to-build-bridges-after-manchester-united-win-follows-protest",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NORWAY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Country where two bickering funnymen take their midlife crises and eat scallops",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trip to the Northern Lights: perfect TV for the achingly sad middle-aged man",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/the-trip-to-the-northern-lights-perfect-tv-for-the-achingly-sad-middle-aged-man",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "COVENTRY",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Midlands side beaten 3-1 by Manchester United after a long delay",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
+    "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MAHMOOD",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Home secretary Shabana, soothing critics over police at pride marches",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
+    "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MANURE",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Farmyard substance that some are currently paid to store so it stays out of rivers",
+   "topic": "other",
+   "source": {
+    "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+    "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ELBA",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "clue": "Actor Idris, musing on greying hair and his less bulgy muscles",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+    "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BYD",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Carmaker that slashed some German prices by 40% for Black Friday",
+   "topic": "current_affairs",
+   "source": {
+    "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "published_date": "2026-12-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KIA"
+    },
+    {
+     "word": "3D",
+     "guess": "COVENTRY"
+    },
+    {
+     "word": "7A",
+     "guess": "BYD"
+    },
+    {
+     "word": "1A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "5D",
+     "guess": "SLURRY"
+    },
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "4A",
+     "guess": "MAHMOOD"
+    },
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "5D",
+     "guess": "MANURE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "1A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "7A",
+     "guess": "BMW"
+    },
+    {
+     "word": "3D",
+     "guess": "COVENTRY"
+    },
+    {
+     "word": "5D",
+     "guess": "SLURRY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BYD"
+    },
+    {
+     "word": "3D",
+     "guess": "COVENTRY"
+    },
+    {
+     "word": "1A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "5D",
+     "guess": "SLURRY"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

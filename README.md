@@ -3,9 +3,9 @@
 A creator builds a 9x9, 8-word crossword from one day's news. A frozen player solves it as three
 readers. The creator learns only from how they solved it. Python 3.13, standard library only.
 
-**Result:** on six unseen days, 7% of plays landed on the 5-6 word target before training and 89%
-after ([comparison](logs/evaluation.md), [improvement log](logs/improvement_log.md),
-[write-up](WRITEUP.md)). Earlier versions of the engine are in [archive/](archive/README.md).
+**Result:** on six unseen days, 2% of plays landed on the 5-6 word target before training and 67%
+after ([comparison](logs/evaluation.md), [clue quality](logs/clue_quality.md),
+[improvement log](logs/improvement_log.md), [write-up](WRITEUP.md)). Earlier versions of the engine are in [archive/](archive/README.md).
 
 ## Run
 
@@ -21,6 +21,7 @@ python -m crossword evaluate --dates X,Y,Z --states v0,v5 --replays 3 --run-name
 python -m crossword ablate --state v5 --out state/v5_no_playbook.json  # then add it to --states
 python -m crossword render final/final-1.json         # playable HTML
 python -m crossword check final/*.json                # the official checker
+python tools/judge_clues.py OUT.md NAME='GLOB' ...    # blind clue scores, reporting only
 ```
 
 `train` refuses to overwrite an earlier run; `--resume` continues an interrupted one (finished rounds
@@ -56,6 +57,9 @@ weight; the creator has to learn from the plays whether it is worth trusting.
 
 v0 has an empty playbook and a mild prior: readers do better on their own topic and with more direct
 clues. Everything else starts at zero.
+
+Every clue must name the kind of thing it wants, run to at least six words, and score 3 or more out of 5
+from the fact-checker, which judges each clue separately.
 
 Selection rules that are fixed for every version: at most 4 of the 8 words at any one clue level (so
 each round mixes easy and hard and says something about clue level), and a penalty for each word

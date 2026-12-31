@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-06",
+ "grid": [
+  "##HUME##B",
+  "R###O###A",
+  "E###Y###R",
+  "Y#BRENNER",
+  "N#A#S###Y",
+  "O#N######",
+  "LIGHTNING",
+  "D#O######",
+  "S#RODRI##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "HUME",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Third-choice penalty taker who looked nervous but settled a fierce derby",
+   "topic": "sports",
+   "source": {
+    "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+    "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MOYES",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Everton boss whose double substitution went down badly in a 2-2 draw",
+   "topic": "sports",
+   "source": {
+    "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BARRY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Army veteran manager who never smiles but has utterly charmed a TV critic",
+   "topic": "entertainment",
+   "source": {
+    "title": "Our Scottish Hotel review – I want to marry Andy Murray’s general manager ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/our-scottish-hotel-review-andy-murray-channel-4",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "REYNOLDS",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Minister who says a new law could cost Britain access to cutting-edge models",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK business secretary rejects calls for new law to regulate AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "BRENNER",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Doctor returning as acting agency chief who says she was 'Maha before Maha'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RFK Jr loyalist as acting FDA chief is ‘bad sign’ for political meddling, experts say",
+    "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BANGOR",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Gwynedd cathedral city whose university faces a funding squeeze",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Universities are part of the bedrock of UK plc but they are being left to sink or swim",
+    "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LIGHTNING",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Last word of the Birmingham-set winner of five British indie film awards",
+   "topic": "entertainment",
+   "source": {
+    "title": "I See Buildings Fall Like Lightning named best British independent film ",
+    "url": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RODRI",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Ballon d'Or-winning midfielder who left Manchester City for Barça this summer",
+   "topic": "sports",
+   "source": {
+    "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+    "url": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "HUME"
+    },
+    {
+     "word": "7A",
+     "guess": "RODRI"
+    },
+    {
+     "word": "6A",
+     "guess": "LIGHTNING"
+    },
+    {
+     "word": "2D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "5D",
+     "guess": "BANGOR"
+    },
+    {
+     "word": "5A",
+     "guess": "BRENNER"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RODRI"
+    },
+    {
+     "word": "2D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "6A",
+     "guess": "LIGHTNING"
+    },
+    {
+     "word": "3D",
+     "guess": "BARRY"
+    },
+    {
+     "word": "5D",
+     "guess": "BANGOR"
+    },
+    {
+     "word": "5A",
+     "guess": "BRENNER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RODRI"
+    },
+    {
+     "word": "4D",
+     "guess": "REYNOLDS"
+    },
+    {
+     "word": "5A",
+     "guess": "BRENNER"
+    },
+    {
+     "word": "5D",
+     "guess": "BANGOR"
+    },
+    {
+     "word": "2D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "LIGHTNING"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,862 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "THIAGO",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "Clues 1 and 3 call Thiago a surname, but it is part of Igor Thiago's given names, not his family name."
+  },
+  {
+   "answer": "NORWAY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CUNHA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the article times only the first goal (8th minute); it does not say both came inside ten minutes."
+  },
+  {
+   "answer": "MATTEL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WEMBLEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EMEGHA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARCOLA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the source article (a23) mentions two bookings but not kicking the ball away or a hack; those details appear only in a22."
+  },
+  {
+   "answer": "GEELY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ELBA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "STRIKE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of long dispute that led three friends, afterwards, to open a go-kart track",
+    "2": "Industrial action of nearly 1,000 days at a car parts factory, now retold on screen",
+    "3": "Workers' walkout whose 'Great' Welsh version has inspired a new three-part S4C drama"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 22,
+    "2": 72,
+    "3": 82
+   }
+  },
+  {
+   "answer": "EXTRAS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Minor screen roles filled by some of the very workers whose dispute is being retold",
+    "2": "Background performers, including former factory staff, seen in a new S4C drama",
+    "3": "Non-speaking screen players: ex-workers became these in a drama about their own picket line"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 68
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the boss whose call for fresh talent keeps losing out to local councillors",
+    "2": "Party leader weighing imposed shortlists after a stalled hunt for new candidates",
+    "3": "Surname of the Tory leader who has paused her party's picking of parliamentary hopefuls"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHAOS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "State of affairs one official summed up with 'Merry Christmas, see you in a month'",
+    "2": "Word for the total muddle activists see in a party's paused candidate selections",
+    "3": "Utter disorder, as Conservatives describe having just 18 of 635 candidates in place"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 62,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MANURE",
+   "article": "a03",
+   "topic": "other",
+   "clues": {
+    "1": "Farm substance that growers are currently paid to store so it stays out of waterways",
+    "2": "Animal waste whose safe storage may soon be enforced by rules rather than rewarded",
+    "3": "Smelly stuff at the heart of a row over paying English farmers not to pollute rivers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "EAGLE",
+   "article": "a03",
+   "topic": "other",
+   "clues": {
+    "1": "Surname of the minister due to unveil scheme changes at an Oxford gathering in January",
+    "2": "Environment secretary, named like a bird of prey, set to reshape farm nature payments",
+    "3": "Surname of Angela, the minister expected to tighten England's green farming money"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 62,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PUPPETS",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Giant figures of two tech bosses that organisers paraded past the shoppers",
+    "2": "Oversized string-and-stick likenesses carried at a London march against AI",
+    "3": "Huge models of Musk and Zuckerberg: what kind of theatrical figures joined an AI protest?"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "RAVE",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Dance party named as an unlikely place to plot strategy against a looming technology",
+    "2": "All-night style dance event where campaigners have been debating chatbots",
+    "3": "Club-music party cited, with working men's clubs, as a new haunt of anti-AI campaigners"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 88,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FLORIDA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Home state of the pipe-fitter played on screen under an enormous stick-on beard",
+    "2": "US state whose residents' daft escapades are re-enacted by TV stars in a comedy",
+    "3": "Sunshine State whose 'Man' meme has spawned a third series of celebrity re-enactments"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BEARD",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Facial feature so massive that it hides a Gossip Girl star in a new comedy episode",
+    "2": "Bushy face growth Chace Crawford wears to play a thrill-seeking pipe-fitter",
+    "3": "Chin whiskers, stuck on so thickly that an actor in a Florida comedy is unrecognisable"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "THIAGO",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "Brentford forward who pounced on a defensive muddle to deny Manchester City"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 45
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Spot-kick scorer who trudged off grumpily despite a 50-yard dash to stop a counter",
+    "2": "Manchester City striker whose penalty was not enough to beat Brentford",
+    "3": "Norwegian goal machine left frustrated as Brentford snatched a late draw"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KELLEHER",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper praised by his manager for a calm demeanour after a fine double stop",
+    "2": "Brentford keeper who twice thwarted Manchester City after Semenyo burst inside",
+    "3": "Surname of Caoimhín, Brentford's Irish keeper who shone in the draw with City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 38,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NORWAY",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Scandinavian nation where Coogan and Brydon now eat their way through a new series",
+    "3": "Fjord-filled land hosting the latest foodie road journey of The Trip"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 82
+   }
+  },
+  {
+   "answer": "BRYDON",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the comedian whose veneered teeth hint at jealousy of his dining companion",
+    "2": "Panel show comic who needles Coogan about younger women in The Trip",
+    "3": "Surname of Rob, the Welsh funnyman back doing impressions over dinner in Norway"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 82,
+    "3": 96
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side that packed in a third centre-back yet fell to a header in stoppage time",
+    "2": "Winless visitors to Elland Road, beaten 2-1 despite Florentino Luís's leveller",
+    "3": "Suffolk football club sunk by Calvert-Lewin's late winner at Leeds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 28,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FARKE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the manager who says scrappy wins beat thrashings for building unity",
+    "2": "Leeds boss urging fans to dream of a European tour after a late victory",
+    "3": "Surname of Daniel, the German in charge at Elland Road as Leeds eye Europe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 72,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who quipped 'Fortunately, we had so many' when asked for a favourite memory",
+    "2": "Arsenal boss with a fearsome derby record heading into Sunday's trip to Spurs",
+    "3": "Surname of Mikel, the Spanish coach of the champions facing De Zerbi's side"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SPURS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Team hoping a new-found steel ends four seasons of dreading one home fixture",
+    "2": "North London club managed by De Zerbi, hosting its bitter rivals on Sunday",
+    "3": "Nickname of the Tottenham side seeking rare derby joy against Arsenal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CUNHA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester United's Brazilian forward who scored a double against Coventry",
+    "3": "Surname of Matheus, whose early brace lit up Old Trafford after fan protests"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 82,
+    "3": 72
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side left waiting in the dressing room while their hosts were stuck elsewhere",
+    "2": "Frank Lampard's team, beaten 3-1 at Old Trafford after a long hold-up",
+    "3": "Midlands cathedral city whose footballers lost to Manchester United after protests"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PROTEST",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Gathering on a single-track lane that forced a squad to try escaping in minivans",
+    "2": "Fan demonstration that trapped Manchester United's team coach at Carrington",
+    "3": "Act of public dissent by supporters that delayed a match at Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 28,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Favourite toy whose name sent a Sydney mum searching for a pink wrist gadget",
+    "2": "Mattel doll on a children's smartwatch listing that wrongly touted calorie tracking",
+    "3": "Famous fashion doll at the centre of a worry about kids' watches and dieting"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 58,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MATTEL",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Toymaker behind Barbie, fixing an online description of a child's smartwatch",
+    "3": "US toy giant responding to alarm over a calorie feature listed on a kids' watch"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "RUSSO",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the scorer who met a dinked cross first time to settle any nerves",
+    "2": "Lionesses forward whose early strike against Ukraine eased England towards Brazil",
+    "3": "Surname of Alessia, England striker who opened the scoring in a qualifier at Wembley"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Country awaiting the Lionesses for next summer's football party",
+    "2": "South American host of the 2027 Women's World Cup, where England are heading",
+    "3": "Samba nation where Wiegman's squad will chase a first global title"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 97,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Famous London stadium where England's women sealed World Cup qualification",
+    "3": "Arched national stadium that saw the Lionesses stroll past Ukraine"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EMEGHA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea forward Emmanuel, who came off the bench to score against Liverpool",
+    "3": "Surname of a Chelsea striker on target in the 3-0 thumping of Liverpool"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 60,
+    "3": 30
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager hailing 'our best performance of the season' against the club he once played for",
+    "2": "Spanish Chelsea boss whose tactics undid his old side Liverpool",
+    "3": "Surname of Xabi, the coach easing pressure with a 3-0 win at Chelsea"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 78,
+    "3": 68
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Unmarked scorer at a corner who thrived once moved out of central defence",
+    "2": "Chelsea's Ecuadorian midfielder who headed the opener against Liverpool",
+    "3": "Surname of Moisés, the Blues midfield man who got Liverpool's rout under way"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool attacker sent off for two bookings in the defeat at Chelsea",
+    "3": "Surname of Bradley, the French winger whose red card sank Liverpool"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "PODEMOS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party meaning 'we can' that scraped just 0.32% and will pick a new leader in March",
+    "2": "Spanish anti-austerity party that failed to win a single seat in a snap election",
+    "3": "Left-wing movement founded by Pablo Iglesias, now wiped out at Spain's polls"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 62,
+    "3": 75
+   }
+  },
+  {
+   "answer": "AVATAR",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital persona such as 'Dr Emma', built in minutes to push jars of pills",
+    "2": "Computer-made figure posing as a medic to sell supplements in online adverts",
+    "3": "Virtual human, also a blockbuster film title, now hawking vitamins on social media"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 72,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FLOODS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "1": "Emergencies that crews in one nation attend without any legal duty or funding to do so",
+    "2": "Watery disasters that fire chiefs in England want money to tackle",
+    "3": "Deluges, rising with climate breakdown, stretching England's firefighters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 62,
+    "2": 72,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MAHMOOD",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the minister holding peacekeeping talks after remarks on uniforms at parades",
+    "2": "Home secretary soothing LGBTQ+ MPs after a row about police at pride marches",
+    "3": "Surname of Shabana, the Labour cabinet figure calming a pride march dispute"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "SLOVENIA",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Country where a gentle TV traveller saves the best until last beside turquoise water",
+    "2": "Nation of Lake Bled, where Griff Rhys Jones ends his Alpine travelogue",
+    "3": "Small Alpine republic, once part of Yugoslavia, featured on tonight's Channel 4"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 80
+   }
+  },
+  {
+   "answer": "VILLA",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side whose manager refused to celebrate a 95th-minute leveller",
+    "2": "Birmingham club that came back from three down to draw with Crystal Palace",
+    "3": "Claret-and-blue team of Unai Emery, rescued by Mbaye's last-gasp goal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GEELY",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Chinese carmaker whose British chief expects cheaper electric models",
+    "3": "Volvo's Chinese owner, forecasting an electric car price war in Britain"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 32,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TARIFFS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Charges blamed for a Wisconsin game shop no longer taking holiday special orders",
+    "2": "Import taxes squeezing small American retailers in the festive season",
+    "3": "Trump's trade levies, forcing US shops to raise prices on toys and decorations"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ELBA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Luther star, lately knighted, who is about to release his second film as director",
+    "3": "Surname of Idris, the British actor-DJ musing on age and no longer bulgy muscles"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 88,
+    "3": 96
+   }
+  },
+  {
+   "answer": "WILCOX",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the executive whose slump into his coat became a favourite camera shot",
+    "2": "Manchester United director of football ousted on Tuesday",
+    "3": "Surname of Jason, shown the door at Old Trafford despite not being the manager"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 52
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-03",
+ "grid": [
+  "##JACKMAN",
+  "R####H###",
+  "E#FARAGE#",
+  "D####W###",
+  "H###HALES",
+  "E##J#J###",
+  "ARSENAL##",
+  "D##T#####",
+  "#WESTLIFE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "JACKMAN",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Actor who plays a clawed superhero and is close to buying into Norwich City",
+   "topic": "sports",
+   "source": {
+    "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
+    "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "KHAWAJA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Author whose first promotional chat struck a match against a long-undisturbed woodpile",
+   "topic": "sports",
+   "source": {
+    "title": "England series wins in Australia should not be sniffed at despite sandpapergate frenzy",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/england-series-wins-australia-odi-t20-cricket-sandpapergate",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "REDHEAD",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Kind of bloke an actor says gets a mere 'meh', unlike the female equivalent",
+   "topic": "entertainment",
+   "source": {
+    "title": "Toby Stephens: ‘I told mum I’d got Coriolanus. She said: “Do you go on antibiotics for that?”’",
+    "url": "https://www.theguardian.com/film/2026/dec/03/toby-stephens-i-told-mum-id-got-coriolanus-she-said-do-you-go-on-antibiotics-for-that",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Politician who likened a giant donation to lending his kids £1,000",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two £36m donations to Reform UK came days before rules were tightened",
+    "url": "https://www.theguardian.com/politics/2026/dec/03/two-36m-donations-reform-uk-days-before-rules-tightened",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HALES",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Former England batter Alex, blocked from an Afghan Twenty20 league",
+   "topic": "sports",
+   "source": {
+    "title": "ECB to block English cricketers from playing in Afghanistan T20 franchise league",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "JETS",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "clue": "Private aircraft that Scotland plans to tax more heavily than anywhere",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
+    "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARSENAL",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "London club whose striker's handball went unpunished against Manchester City",
+   "topic": "sports",
+   "source": {
+    "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+    "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "WESTLIFE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Group a critic imagines running a festive hotline for lovers of dreary music",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Blobby to Robbie and Noddy: every UK Christmas No 1 single – ranked!",
+    "url": "https://www.theguardian.com/music/2026/dec/03/every-uk-christmas-no-1-single-ranked",
+    "published_date": "2026-12-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "JACKMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "HALES"
+    },
+    {
+     "word": "7A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2D",
+     "guess": "KHAWAJA"
+    },
+    {
+     "word": "6D",
+     "guess": "JETS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "JACKMAN"
+    },
+    {
+     "word": "8A",
+     "guess": "WESTLIFE"
+    },
+    {
+     "word": "5A",
+     "guess": "HALES"
+    },
+    {
+     "word": "3D",
+     "guess": "REDHEAD"
+    },
+    {
+     "word": "7A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "6D",
+     "guess": "JETS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "JACKMAN"
+    },
+    {
+     "word": "4A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "5A",
+     "guess": "HALES"
+    },
+    {
+     "word": "7A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "6D",
+     "guess": "JETS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

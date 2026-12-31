@@ -1,0 +1,713 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "LEEDS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says Leeds' social media accounts pointed out the bus had arrived, not fans."
+  },
+  {
+   "answer": "ALONSO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general biography clue with no hook to this story."
+  },
+  {
+   "answer": "LIVERPOOL",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2 and 3: Liverpool are not the champions and have no title to defend. The articles give Arsenal as champions."
+  },
+  {
+   "answer": "LUTHER",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2 and 3: general career trivia that would work on any day, with little tie to this interview."
+  },
+  {
+   "answer": "BARBIE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the clue describes the watch itself, so it does not point to BARBIE."
+  },
+  {
+   "answer": "FLOODS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'no legal duty here' is muddled and could just as well suggest RESCUE (also six letters)."
+  },
+  {
+   "answer": "MANURE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: manure is only a passing example, not the heart of the row."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "THIAGO",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "He declared \"We don't need to fear nobody\" after a week of facing the big guns",
+    "2": "Scorer Igor, whose late leveller frustrated Manchester City",
+    "3": "Igor who struck late for Brentford to deny Manchester City a win"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 50,
+    "3": 58
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "This side warmed up its crowd with a Coronation Street-themed video montage",
+    "2": "Club whose very late equaliser held Manchester City to a 1-1 draw",
+    "3": "The Bees, who have just stung Manchester City with a late leveller"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "He grumpily left the field, despite a 50-yard dash to break up a counterattack",
+    "2": "City striker Erling, whose penalty wasn't enough for victory",
+    "3": "Norway's goal machine Erling, held with his club to a draw at Brentford"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 97,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Club whose stoppage-time winner against Ipswich boosted European hopes",
+    "3": "Elland Road side now dreaming of Europe after Calvert-Lewin's double"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 40,
+    "3": 93
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "They packed in a third centre-back at the expense of an attacking midfielder",
+    "2": "Struggling team beaten 2-1 by a stoppage-time header at Elland Road",
+    "3": "The Tractor Boys, sunk late on by Calvert-Lewin"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FARKE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "He reckons a scrappy win can beat a four-goal thrashing for building unity",
+    "2": "Daniel, the Leeds boss who wants supporters to dream of a European tour",
+    "3": "Leeds United's German manager Daniel, eyeing continental football"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 75,
+    "3": 77
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Asked for a favourite memory, he quipped that there had been so many",
+    "2": "Mikel, the manager with a fearsome recent record in the north London derby",
+    "3": "Arsenal's Spanish boss, defending champion heading to Tottenham"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "SPURS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Their manager once watched their big derby as a paying fan, with two friends",
+    "2": "North London side hoping De Zerbi can end their derby misery",
+    "3": "Tottenham, by their short nickname, preparing to host Arsenal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 88,
+    "3": 98
+   }
+  },
+  {
+   "answer": "CUNHA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Twice teed up by his captain, he showed why he was trusted to wear the No 9",
+    "2": "Matheus, the Brazilian who struck twice after a delayed kick-off",
+    "3": "Matheus, Manchester United's two-goal hero against Coventry"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "These visitors had to hang around while their hosts struggled to leave training",
+    "2": "Frank Lampard's side, beaten 3-1 at Old Trafford",
+    "3": "Sky Blues who were left waiting by the Manchester United fan protest"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Only days ago rumours swirled about his job; now his side has two wins in a row",
+    "2": "Xabi, the manager whose team thumped his old club 3-0"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 55
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Their front four were ineffective and their midfield was branded flabby"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 12
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Moved out of central defence, he repaid the decision with an unmarked header",
+    "2": "Moisés, the Ecuadorian who opened the scoring against Liverpool",
+    "3": "Chelsea's Ecuador midfielder Moisés, who headed them in front"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "VILLA",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Some of their supporters foolishly left early and missed the comeback",
+    "2": "Team that came from 3-0 down to draw 3-3 with Crystal Palace",
+    "3": "Unai Emery's Birmingham side, who pulled off a stunning fightback"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "He didn't celebrate the 95th-minute leveller and blamed himself for the first half",
+    "2": "Unai, the manager furious at his side going 3-0 down to Palace",
+    "3": "Aston Villa's Spanish boss, in charge for a remarkable comeback"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A crowd's big night out before Christmas was staged here, though thrills were scarce",
+    "2": "Famous stadium where England's women sealed a World Cup place",
+    "3": "London's arched arena, where the Lionesses beat Ukraine 3-0"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A routine 3-0 win means a football party here next summer",
+    "2": "South American host of the 2027 Women's World Cup",
+    "3": "Samba nation where Sarina Wiegman's side will chase a first global title"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 18,
+    "2": 95,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WILCOX",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Cameras loved showing him sinking lower into his coat as goals flew in",
+    "2": "Jason, ousted as Manchester United's director of football",
+    "3": "Jason, the former Blackburn winger whose Old Trafford executive job has ended"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ELBA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He brought his mum to an interview, where she handed out sweeties",
+    "2": "Actor Idris, talking about going grey and directing films",
+    "3": "The Luther star, recently knighted and pondering age"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LUTHER",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hot-headed TV detective whose player now admits his muscles are less bulgy"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 60
+   }
+  },
+  {
+   "answer": "FLORIDA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shops here even sell special cakes for hurricane parties, a comedy reveals",
+    "2": "US state whose residents' daft stunts are re-enacted by TV stars",
+    "3": "The Sunshine State, home of the meme-famous \"Man\" in a new docu-comedy"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ODENKIRK",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Spotting him in stick-on facial hair is a great moment, says a TV critic",
+    "2": "Bob, an actor re-enacting real-life idiocy in a Sunshine State comedy",
+    "3": "Better Call Saul star Bob, popping up in a new docu-comedy"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "COOGAN",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He's stumped when a younger woman asks for his Harry Styles",
+    "2": "Steve, comic back with Rob Brydon for more meals and bickering",
+    "3": "Alan Partridge's creator, off on a new foodie jaunt in The Trip"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 87,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BRYDON",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His veneered teeth and odd dreams about his friend hint at jealousy",
+    "2": "Rob, the comfortably married half of The Trip's bickering duo",
+    "3": "Welsh comic and Would I Lie to You? host, back on the road with Coogan"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 82,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NORWAY",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Gravadlax-land where two middle-aged men take their latest midlife malaise",
+    "2": "Scandinavian country visited in the new series of The Trip",
+    "3": "Land of the fjords, where Coogan and Brydon are now dining"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "STRIKE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One of its leaders reckons a new drama about it is about 87% accurate",
+    "2": "Long industrial action by car parts workers, now a Welsh TV drama",
+    "3": "Walkout of nearly 1,000 days near Caernarfon, dramatised by S4C"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "WELSH",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Language of a three-part drama where real ex-workers appear as extras",
+    "2": "Nationality of the S4C drama about a marathon picket",
+    "3": "The tongue of Y Streic Fawr, a new series about a Caernarfon dispute"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 80,
+    "2": 88,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Her call for fresh talent has backfired, with old hands grabbing nominations",
+    "2": "Kemi, the leader rethinking how her party picks candidates",
+    "3": "Tory leader under fire over chaotic parliamentary selections"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PODEMOS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its name means \"we can\", but lately it couldn't win a single seat",
+    "2": "Spanish anti-austerity party that has crashed at a snap election",
+    "3": "Left-wing movement founded by Pablo Iglesias, now wiped out at the polls"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "IGLESIAS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ponytailed ex-lecturer who said heaven is taken by force, not consensus",
+    "2": "Pablo, founder of Podemos and once a deputy prime minister",
+    "3": "Spanish politician Pablo, who says his old party has effectively vanished"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 35
+   }
+  },
+  {
+   "answer": "MAHMOOD",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She has been holding peacekeeping talks after backing a uniform ban",
+    "2": "Shabana, the home secretary soothing LGBTQ+ Labour MPs",
+    "3": "Cabinet minister in charge of the Home Office, in a row over pride marches"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 70
+   }
+  },
+  {
+   "answer": "PRIDE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A judge said a police force breached impartiality by marching at this kind of event",
+    "2": "LGBTQ+ marches at the centre of a police uniform row",
+    "3": "Annual rainbow parades now causing a headache for the home secretary"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Doll brand on a child's smartwatch listed with calorie tracking",
+    "3": "Mattel's famous doll, caught up in a row over a kids' wearable"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 45,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CALORIE",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A promo video mentioning this kind of counting has now been deleted",
+    "2": "Unit whose tracking on children's smartwatches worries health experts",
+    "3": "Food energy measure that experts say kids should never be monitoring"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GEELY",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its UK boss says some newcomers don't understand the market",
+    "2": "Chinese carmaker whose British chief expects more price competition",
+    "3": "Volvo's Chinese owner, warning that an EV price war is heading to Britain"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TARIFFS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One holiday lights boss calls them \"just an empty tax\"",
+    "2": "Import levies squeezing small US shops this Christmas",
+    "3": "Trump's trade weapon, pushing up the price of toys and decorations"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KREMLIN",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It warned of retaliation after two ambassadors were summoned",
+    "2": "Russian seat of power that endorsed a disputed phone transcript",
+    "3": "Moscow's citadel, accused over a fake Macron and Burnham call"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MACRON",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A dubious Japanese-language transcript had him insulting Russians",
+    "2": "French leader targeted by a fake phone call story",
+    "3": "Élysée Palace resident who supposedly chatted with Andy Burnham"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TOILET",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Catherine got a sharp \"No\" when asking for this in an empty restaurant",
+    "2": "Basic facility that women delivery drivers struggle to access",
+    "3": "Loo, more formally: a big workplace problem for female couriers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "AVATAR",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A journalist's male one came out with a woman's voice",
+    "2": "AI-made digital persona used to hawk dietary supplements",
+    "3": "Virtual figure, like the fake \"Dr Emma\" selling vitamin pills online"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FLOODS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Watery emergencies that fire chiefs want more funding to tackle",
+    "3": "Deluges bringing firefighters nearly 20% more work than a decade ago"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MANURE",
+   "article": "a03",
+   "topic": "other",
+   "clues": {
+    "1": "Farmers are currently paid to store it properly, though spilling it is illegal anyway",
+    "3": "Muck that must be kept out of rivers, as ministers eye subsidy cuts"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "3": 75
+   }
+  }
+ ]
+}

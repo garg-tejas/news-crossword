@@ -1,0 +1,885 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [
+  {
+   "answer": "TIMBERLAKE",
+   "why": "length"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "COLMAN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EAGLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ALONSO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHELSEA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLWILL",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article's bounce is in the hypothetical 'alternative universe', where the ball bounces away from Colwill; no lucky bounce is reported."
+  },
+  {
+   "answer": "HASSABIS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DION",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says first UK concerts in eight years, not first UK visit."
+  },
+  {
+   "answer": "CHER",
+   "levels": [
+    "2"
+   ],
+   "why": "2: 'Sunday-style legends slot' is garbled and Sunday is unsupported by the article."
+  },
+  {
+   "answer": "MUSEUM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NANCY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SANTA",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "JACKMAN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KANE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: garbled wording ('first name shared by Harry's surname'), and Williamson is a former captain."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "LONDON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a trio of podcasting sleuths take their latest sitcom run",
+    "2": "European capital where Selena Gomez's crime-solving sitcom trio head next",
+    "3": "UK capital where Only Murders moves, with Olivia Colman joining the fun"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Surname of the British actress Olivia, a new recruit to Only Murders",
+    "3": "Surname of The Crown's Olivia, now joining Steve Martin's sleuthing sitcom"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GOSLING",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film star whose space adventure trailer has fans asking about his rock friend",
+    "2": "Surname of the Project Hail Mary actor now flying into a Star Wars film",
+    "3": "Barbie's Ken actor, now the big draw in the Starfighter trailer (surname)"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROCKY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Alien sidekick whose quirky way of talking is all over Star Wars trailer chat",
+    "2": "Stony alien pal from Project Hail Mary whom fans want in Starfighter",
+    "3": "Alien, also a boxer's name, who befriends Ryland Grace and excites fans"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHEWBACCA",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Furry favourite whose big-screen return helped a 2015 trailer draw 112m views",
+    "2": "Wookiee character in the old trailer whose record Starfighter has just beaten",
+    "3": "Han Solo's hairy co-pilot, recalled as Starfighter's trailer smashes records"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who sent a utility bill back for a far more radical rewrite",
+    "2": "Prime minister holding back the water bill to pave way for public ownership",
+    "3": "Former Manchester mayor, now PM, delaying plans to reshape water firms"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 88
+   }
+  },
+  {
+   "answer": "OFWAT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Regulator due to be swept away in favour of a new 'super' body",
+    "2": "Water industry watchdog set to be replaced under a delayed government bill",
+    "3": "Water regulator for England and Wales that ministers plan to scrap"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "EAGLE",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Environment secretary Angela, rewriting the water bill, who shares a bird's name",
+    "3": "Bird of prey that is also the surname of the minister redrafting the water bill"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager urging officials to let fans hear the tapes",
+    "2": "Manchester City boss demanding VAR audio from the Arsenal match",
+    "3": "Italian coach Enzo, Guardiola's successor, fuming over VAR at Man City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager hunting a free or loan striker with an unclear budget",
+    "2": "Everton boss whose only striker is playing through a shoulder injury",
+    "3": "Scottish manager, once Man United's, now seeking a forward for Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FOSTER",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of a TV GP returning to her designer kitchen for one last series",
+    "2": "Doctor played by Suranne Jones, back for a final BBC thriller (surname)",
+    "3": "Surname of the BBC's vengeful doctor, Gemma, whose husband strayed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MEDEA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Mythical sorceress who inspired a BBC thriller now back for its finale",
+    "2": "Vengeful woman of Greek myth behind the revived drama Doctor Foster",
+    "3": "Jason's betrayed wife in Greek myth, the model for TV's Gemma Foster"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "COMER",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress who played the younger lover in a returning BBC marital thriller",
+    "2": "Surname of Jodie, who played Kate, the other woman in Doctor Foster",
+    "3": "Killing Eve star once cast as the other woman in Doctor Foster (surname)"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea coach under scrutiny before Saturday's test against Liverpool",
+    "3": "Spanish World Cup-winning midfielder now struggling in the Chelsea dugout"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "London side that fought back to beat Crystal Palace before facing Liverpool",
+    "3": "The Blues of Stamford Bridge, rescued by two very late goals on Wednesday"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ESTEVAO",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenage winger pushing to start after a 96th-minute rescue act",
+    "2": "Chelsea's young Brazilian whose late winner sank Crystal Palace",
+    "3": "Brazil's ex-Palmeiras prodigy, now Alonso's late hero at Stamford Bridge"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 60
+   }
+  },
+  {
+   "answer": "COLWILL",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea centre-back Levi whose late goal began the rescue against Palace",
+    "3": "England defender Levi, scorer in Chelsea's dramatic late comeback"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger tipped as the man likeliest to end a long derby drought",
+    "2": "Newcastle's leading scorer, a left-winger Sunderland must subdue on Sunday",
+    "3": "Ex-Leicester winger Harvey, Newcastle's big hope for the Tyne-Wear derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "DOORDASH",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Delivery firm that says AI tools were used to break into its systems",
+    "2": "Food delivery app hit by hackers who reached customers' drop-off spots",
+    "3": "US-founded takeaway courier app, a rival of Uber Eats, hit by a data hack"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SLAYYYTER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pop singer whose new 'brother' album answers her breakthrough track by track",
+    "2": "US trash-pop star behind Worst Man in America, sequel to Worst Girl",
+    "3": "Triple-Y-named singer raging at a cheating boyfriend on her new album"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "HASSABIS",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Google DeepMind chief Demis, a guest at the palace's AI gathering",
+    "3": "Nobel-winning AlphaFold pioneer at Buckingham Palace for AI talks"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HAIGH",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister sheltering in a seaside cafe while plotting to reshape the state",
+    "2": "First secretary of state Louise, who says public services need a shake-up",
+    "3": "Ex-transport secretary Louise, now Burnham's right hand in government"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Seaside town piloting a plan for public services to share their data",
+    "2": "Resort with a Pleasure Beach where Louise Haigh set out her state reforms",
+    "3": "Lancashire resort famed for its Tower, visited by the first secretary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 98,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DIAZ",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger whose non-league cup heroics have young fans clamouring for selfies",
+    "2": "Chilean Ángel who swapped Colo-Colo for seventh-tier Wimborne (surname)",
+    "3": "Surname of Wimborne's FA Cup hero, shared with Liverpool old boy Luis"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DION",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Canadian diva Céline, booked for two nights in Hyde Park (surname)",
+    "3": "My Heart Will Go On singer heading back to London next July"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHER",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer booked for the legends' slot when a big festival returns in 2027",
+    "3": "Believe hitmaker picked to play Glastonbury's legends slot next summer"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HUANG",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech boss grilled for three hours and asked if Elvis was still alive",
+    "2": "Nvidia chief Jensen who got a rough ride from Republican senators",
+    "3": "Leather-jacketed chip tycoon facing a fiery US Senate hearing (surname)"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OPENAI",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech firm whose sales shortfall sent shares tumbling from Seoul to Tokyo",
+    "2": "ChatGPT maker now reported to be missing its own revenue targets",
+    "3": "Sam Altman's company, whose sluggish sales have rattled tech investors"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FTSE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Share index that has just smashed through a five-figure milestone",
+    "2": "London's blue-chip index, which topped 11,000 points for the first time",
+    "3": "The 'Footsie', enjoying a record day as investors flee AI stocks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DIAGEO",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Drinks company among the day's top risers as investors shun tech shares",
+    "2": "Booze giant up over 2% as London's share index broke a big barrier",
+    "3": "Guinness owner whose shares rose as traders favoured old-economy firms"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "1": "Recent climate summit host now helping to scupper a levy on ships",
+    "2": "Nation that hosted Cop31, now threatening a shipping carbon charge",
+    "3": "Country straddling Europe and Asia, accused of a climate U-turn on ships"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MUSEUM",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "Place at Anfield where Liverpool players toured six European Cups",
+    "3": "Home for historic exhibits, visited by Van Dijk and his Liverpool squad"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NANCY",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Frenchman Wilfried, appointed LAFC boss after his brief Celtic stay",
+    "3": "Coach sacked by Celtic after 33 days, now landing in Los Angeles"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 60
+   }
+  },
+  {
+   "answer": "CELTIC",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club where a new LAFC coach lasted only eight matches",
+    "2": "Glasgow side where Wilfried Nancy had a record-short managerial spell",
+    "3": "The Hoops of Parkhead, recalled as their ex-boss finds a new job in LA"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RIVALS",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV drama whose cast have recreated a snowy pop video as a gift to fans",
+    "2": "Jilly Cooper drama that has remade Wham!'s Last Christmas video",
+    "3": "Disney+ romp set in the Cotswolds, signing off with a festive pop video"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SANTA",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festive figure whose skimpy outfits a critic can't picture on a hospital cast",
+    "2": "Bearded gift-bringer whose little costumes feature in a TV video daydream"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RICHARD",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who, at 86, has set a new age record at the top of the album chart",
+    "2": "Sir Cliff, whose covers album Only Number Ones is top of the pops",
+    "3": "Summer Holiday star, now the oldest man with a UK No 1 album (surname)"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MCCARTNEY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Musician who held the age record for a chart-topping man since June",
+    "2": "Ex-Beatle whose album record at 83 has just been beaten by Cliff",
+    "3": "Hey Jude writer dethroned as oldest man with a UK No 1 album"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 95,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WREXHAM",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club due to face Norwich as a Hollywood star eyes a stake there",
+    "2": "Welsh side owned by Deadpool's Ryan Reynolds, set to meet the Canaries",
+    "3": "Hollywood-backed Welsh club in a box-office Championship clash"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JACKMAN",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Wolverine actor Hugh, who is set to invest in Norwich City (surname)",
+    "3": "The Greatest Showman lead now eyeing a stake in the Canaries"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Retired cricketer, fretting about the five-day game (first name)",
+    "2": "First name of New Zealand batter Williamson, worried for Test cricket"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85
+   }
+  }
+ ]
+}

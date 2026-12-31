@@ -1,0 +1,684 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "WIG",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1's 'Its director says this item' is garbled: 'Its' has nothing to refer to."
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition that would work on any day."
+  },
+  {
+   "answer": "ABATTOIR",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 says trucks 'once needed' the stamped forms, but they still do until the deal takes effect in 2028."
+  },
+  {
+   "answer": "CALAIS",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is ungrammatical: 'where 50 Wiltshire firm's trucks head'."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "DEFENCE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A thinktank says GDP comparisons disguise how steadily this budget has climbed in real terms",
+    "2": "Area of UK spending that a thinktank says has passed its cold war peak",
+    "3": "Budget that Labour slashed foreign aid to boost, now said to be £70.5bn"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 72,
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BOND",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One writer saw him at 10, wanted to be him, then decided he'd rather be the actor",
+    "2": "Fictional spy whose coolness Guardian writers are debating",
+    "3": "James who is about to be reborn in the shape of Robert Pattinson"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TENET",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A writer's all-time favourite, despite it being the snag in his own thesis",
+    "2": "Spy film, a palindrome, hailed by one writer as a fanboyish go at 007's magic",
+    "3": "Christopher Nolan spy film in which Robert Pattinson plays the suave Neil"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "JENRICK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He went to a think tank on Tuesday to argue that rejoining would bankrupt every family",
+    "2": "Politician, first name Robert, mocked in a sketch for yet another reinvention",
+    "3": "Ex-Tory who is now Reform UK's Treasury spokesperson"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A sketch writer says he was not exactly spoiled for choice when filling a money job",
+    "2": "Party leader, first name Nigel, who had a shallow talent pool to pick from",
+    "3": "Reform UK leader who has made a former Tory his Treasury spokesperson"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "He says messages from Greece and elsewhere show people are struggling to understand",
+    "2": "Football manager, first name Enzo, who wants an apology from referees' body",
+    "3": "Manchester City boss upset about decisions in the draw at Arsenal"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CHERKI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "He trained well on Monday, but his boss is still waiting for a knock on the door",
+    "2": "French playmaker, first name Rayan, left out of a big match",
+    "3": "Manchester City man dropped for the Arsenal game over his training performance"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "ELLISON",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She turned down the chance to appear in a three-part documentary about her old partner",
+    "2": "Former hedge fund CEO, first name Caroline, played on screen by Julia Garner",
+    "3": "Sam Bankman-Fried's ex, who testified against him over the FTX fraud"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 60,
+    "3": 68
+   }
+  },
+  {
+   "answer": "FINCHER",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He points out that we still work with the same things on set that Shakespeare used",
+    "2": "Film director, first name David, defending his use of artificial intelligence",
+    "3": "Director of The Further Mis-Adventures of Cliff Booth"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 72,
+    "3": 55
+   }
+  },
+  {
+   "answer": "WIG",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Item worn by Brad Pitt that was digitally tweaked to look natural",
+    "3": "Fake thatch on a star's head that David Fincher improved with AI"
+   },
+   "quality": 4,
+   "guessable": {
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OSCARS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A documentary could make history at them by getting into the top category",
+    "2": "Film awards, due on 14 March, that early prize winners are racing towards",
+    "3": "The Invite and You Can See Everything lead the early charge to these"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 80,
+    "2": 88,
+    "3": 65
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A film about her has crossed $108m worldwide and keeps surprising",
+    "2": "Elizabeth who is the subject of a prize-winning documentary",
+    "3": "Theranos founder examined by Nathan Fielder in You Can See Everything"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CRUZ",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This performer shared a Gotham supporting prize with Tom Courtenay",
+    "2": "Actor, first name Penélope, honoured for a relationship comedy",
+    "3": "Spanish star rewarded for her role in Olivia Wilde's The Invite"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 88,
+    "3": 60
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A columnist says it has taken an unforgivable 18 months to get a decent offer for it",
+    "2": "River that names a troubled utility whose lenders have made a new proposal",
+    "3": "Water company whose creditors offer to write off £6.4bn"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 95,
+    "3": 88
+   }
+  },
+  {
+   "answer": "HAIRCUT",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It has grown from 20% to 40% since June last year",
+    "2": "Slang for the loss lenders agree to take on what they are owed",
+    "3": "Barber's term for the write-down offered by Thames Water's creditors"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 5,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PUNK",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its young followers think anyone in their twenties is old, a 1976 report says",
+    "2": "New musical movement that frowns on long hair and flared jeans",
+    "3": "Genre of the Sex Pistols, profiled as they set off on their 1976 tour"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MCLAREN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "At 28, he was running both a Kings Road boutique and a notorious young group",
+    "2": "Malcolm who managed a band setting off on its first British tour",
+    "3": "Sex Pistols manager whose shop was renamed Seditionaries"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 68,
+    "2": 78,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WILCOX",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "His summer spend of £155m on three midfielders failed to transform things",
+    "2": "Football director, first name Jason, who has left after fan criticism",
+    "3": "Man who has just left the job of director of football at Manchester United"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BERRADA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Fans chanted for him to go, but his job is thought to be safe for the time being",
+    "2": "Football chief executive, first name Omar, targeted by supporters",
+    "3": "Manchester United CEO still in post as the director of football departs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "This side are now six points above the dotted line after a midweek win",
+    "2": "Midlands club whose strong home form continued against Ipswich",
+    "3": "Frank Lampard's Premier League team"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "He says going to the Emirates and the Etihad is really tough, so home form is massive",
+    "2": "Head coach, first name Frank, who got the better of Gary O'Neil",
+    "3": "Chelsea playing great now managing Coventry"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "STANWAY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Two of the four in a first-leg romp on the Spanish coast were hers",
+    "2": "England footballer, first name Georgia, who scored a double",
+    "3": "Lioness whose brace helped put England on the brink of the Brazil World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 50
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "A far grander setting than the 3,000-seater near Murcia awaits both teams here",
+    "2": "London stadium hosting the second leg of a World Cup playoff",
+    "3": "Home of English football, where the Lionesses face Ukraine on Saturday"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SIRIUS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "They blew a 14-point lead, yet still ended 119 years of waiting",
+    "2": "Swedish football club, named like a bright star, that snatched the title",
+    "3": "Uppsala side crowned champions of Sweden on the final day"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 35
+   }
+  },
+  {
+   "answer": "UPPSALA",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Outsiders from this city came from nowhere to finish ahead of a Stockholm favourite",
+    "2": "Swedish university city celebrating its first football title",
+    "3": "Home city of new Swedish champions Sirius"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 35,
+    "3": 45
+   }
+  },
+  {
+   "answer": "FORD",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its European president says no effort on the factory floor can close the cost gap",
+    "2": "US carmaker ending vehicle production in Germany",
+    "3": "Company shutting the Cologne plant that once built the Fiesta"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A union man calls the decision about this city's plant a slap in the face",
+    "2": "German city losing car production after nearly a century",
+    "3": "Rhine city where Ford will stop building cars in 2028"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "REW",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "A bumpy plastic ramp tested this newcomer's reflexes before his big night",
+    "2": "Teenage cricketer, first name Thomas, about to debut for England",
+    "3": "Somerset 19-year-old who will keep wicket in the fifth T20 against Australia"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 40
+   }
+  },
+  {
+   "answer": "CANBERRA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "A recently relaid outfield caused concern in this box-fresh city",
+    "2": "Australian city staging the last of five T20 matches",
+    "3": "Australia's capital, where a teenager makes his England bow"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HUSSEY",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "He fears he might not have been let back into his country had he taken the job",
+    "2": "Former batter, first name Mike, who nearly joined England's coaches",
+    "3": "Australian ex-batter known as 'Mr Cricket', praising Mitch Marsh"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BLANCHETT",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "1": "This famous Cate is among those saying 'Stop the Chop'",
+    "2": "Actor, first name Cate, backing a campaign to save city trees",
+    "3": "Oscar-winning Australian opposing tree felling for Adelaide's MotoGP"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 85,
+    "2": 95,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It is pausing work on its next model for at least six weeks",
+    "2": "AI company that says it has found a way to break advanced encryption"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65
+   }
+  },
+  {
+   "answer": "RODGERS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "He has been challenged to sue if a claim about Saudi talks is wrong",
+    "2": "Former football manager, first name Brendan, attacked at a club AGM",
+    "3": "Ex-Celtic boss now coaching Al-Qadsiah"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "ASTRA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It needed only $50 in tokens to beat a puzzle that took experts five months to set",
+    "2": "Name of the GPT-6.2 model that cracked a tough cyber test",
+    "3": "OpenAI's latest frontier star, which stunned the AI Security Institute"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 30
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A minister says this town has had almost every initiative going, with poor outcomes",
+    "2": "Lancashire resort picked for a pilot using AI to link public services",
+    "3": "Seaside town with a famous Tower, where Louise Haigh launched Total Place 2.0"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SULTANA",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She accused her own new outfit of being run like a 'sexist boys' club'",
+    "2": "MP, first name Zarah, who co-founded a troubled leftwing party",
+    "3": "Coventry South MP who set up Your Party with Jeremy Corbyn"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 82
+   }
+  },
+  {
+   "answer": "ABATTOIR",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Meat-processing site from which an exporter's lorries set off for Europe",
+    "3": "Slaughterhouse where, post-Brexit, lorries wait for vets before heading to the EU"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CALAIS",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A frozen load was once stuck here for 27 days",
+    "2": "French port where border officials check a British exporter's paperwork"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 70
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its fall into administration has added to worries for the former WH Smith shops",
+    "2": "Budget high street chain that went into administration last week",
+    "3": "Discount retailer famed for £1 goods, owned by Gordon Brothers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It says non-matching face images will be deleted within two seconds",
+    "2": "Australian retailer rolling out facial recognition nationally",
+    "3": "Australia's largest hardware chain, set to scan shoppers' faces from 2027"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HAYES",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "She gets to pick 26 players, so has more room for specialists",
+    "2": "Football head coach, first name Emma, facing tough squad choices",
+    "3": "Former Chelsea boss now in charge of the US women's team"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 85
+   }
+  }
+ ]
+}

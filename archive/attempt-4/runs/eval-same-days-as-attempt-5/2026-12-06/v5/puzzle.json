@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-06",
+ "grid": [
+  "##B#F#F##",
+  "##A#U#O##",
+  "#FROSTRUP",
+  "##R#E#T##",
+  "##Y###N##",
+  "###KUDUS#",
+  "GOYA##M##",
+  "###N#####",
+  "##PEARCE#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BARRY",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "His face does not move, yet one critic wants him as a husband",
+   "topic": "entertainment",
+   "source": {
+    "title": "Our Scottish Hotel review – I want to marry Andy Murray’s general manager ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/our-scottish-hotel-review-andy-murray-channel-4",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FUSE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "'$1bn done, $999bn to go,' boasted its boss",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The next Octopus, or echoes of Bulb? How Fuse has stirred memories of energy upstarts",
+    "url": "https://www.theguardian.com/business/2026/dec/06/fuse-energy-uk-market-next-octopus-bulb",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "FORTNUM",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "First name over the door of the posh Piccadilly grocer backing inclusion",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives ",
+    "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "FROSTRUP",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Mariella who denies racism after calling AJ Odudu aggressive",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mariella Frostrup denies racism claims after I’m a Celebrity row",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "KUDUS",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "clue": "Mohammed who scored Tottenham's spectacular goal in the north London derby",
+   "topic": "sports",
+   "source": {
+    "title": "De Zerbi apologises to ‘good guy’ Mikel Arteta for celebration after Kudus goal",
+    "url": "https://www.theguardian.com/football/2026/dec/06/de-zerbi-apologises-to-good-guy-mikel-arteta-for-celebration-after-kudus-goal",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "KANE",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "clue": "England captain, Harry, racing to be fit to face Norway",
+   "topic": "sports",
+   "source": {
+    "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+    "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GOYA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "The Maja artist, whose patron's restored palace now welcomes the public",
+   "topic": "entertainment",
+   "source": {
+    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+    "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PEARCE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "His name crops up 860 times in a 958-page document",
+   "topic": "sports",
+   "source": {
+    "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+    "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "PEARCE"
+    },
+    {
+     "word": "5A",
+     "guess": "KUDUS"
+    },
+    {
+     "word": "6A",
+     "guess": "GOYA"
+    },
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "FROSTRUP"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BARRY"
+    },
+    {
+     "word": "4A",
+     "guess": "FROSTRUP"
+    },
+    {
+     "word": "6A",
+     "guess": "GOYA"
+    },
+    {
+     "word": "5A",
+     "guess": "KUDUS"
+    },
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "KUDUS"
+    },
+    {
+     "word": "6A",
+     "guess": "GOYA"
+    },
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "4A",
+     "guess": "FROSTRUP"
+    },
+    {
+     "word": "3D",
+     "guess": "FORTNUM"
+    },
+    {
+     "word": "2D",
+     "guess": "FUSE"
+    },
+    {
+     "word": "1D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

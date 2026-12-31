@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-01",
+ "grid": [
+  "##B##CRUZ",
+  "##L##A###",
+  "BRAZIL###",
+  "O#N##A#C#",
+  "N#C##I#H#",
+  "D#H##S#E#",
+  "#REW###R#",
+  "##T####K#",
+  "ANTHROPIC"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BLANCHETT",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Screen star among famous names urging a premier to spare 288 trees",
+   "topic": "other",
+   "source": {
+    "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+    "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "CRUZ",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Film star who shared a supporting prize with a co-winner from a sea-themed drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+    "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CALAIS",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Port where a truckload of frozen meat was once stuck for 27 days",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EU reset deal to cut paperwork from five hours to two minutes, beef exporter tells MPs",
+    "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BRAZIL",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Samba-loving South American host of the 2027 Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil? ",
+    "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BOND",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Film spy whose coolness is put on trial as a new actor takes over",
+   "topic": "entertainment",
+   "source": {
+    "title": "Is James Bond still cool? Or should he have handed in his licence to kill decades ago?",
+    "url": "https://www.theguardian.com/film/2026/dec/01/is-james-bond-still-cool-or-should-he-have-handed-in-his-licence-to-kill-decades-ago",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CHERKI",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Playmaker dropped for his training, told the manager's door is there to be knocked on",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca",
+    "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "REW",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Somerset youngster about to keep wicket for England fresh from his A-levels",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Rew takes next step up as third youngest man to represent England",
+    "url": "https://www.theguardian.com/sport/2026/dec/01/thomas-rew-england-australia-t20-cricket",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ANTHROPIC",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Claude's maker, delaying its next model after an encryption breakthrough",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic says it has cracked form of advanced data protection encryption",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "published_date": "2026-12-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "5A",
+     "guess": "REW"
+    },
+    {
+     "word": "3A",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "4D",
+     "guess": "CHERKI"
+    },
+    {
+     "word": "3D",
+     "guess": "BOND"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "2A",
+     "guess": "CRUZ"
+    },
+    {
+     "word": "3A",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "3D",
+     "guess": "BOND"
+    },
+    {
+     "word": "2D",
+     "guess": "CALLAO"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "3A",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "2D",
+     "guess": "CALAIS"
+    },
+    {
+     "word": "3D",
+     "guess": "BOND"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

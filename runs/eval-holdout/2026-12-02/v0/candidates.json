@@ -1,0 +1,860 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CREDIT",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHURCHILL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MADDISON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DRACULA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRUSSELS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ELF",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "VANCOUVER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LEEDS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KAMILLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EVERTON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARNES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FIRTH",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SPENCE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "CREDIT",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Second word of the Universal benefit whose online platform is back after a hack",
+    "3": "Universal ___, the benefit whose online service was restored after an AI-enabled hack"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 88,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company whose executive told London politicians the defenders are stuck in an analogue world",
+    "2": "AI firm with big NHS contracts that called the benefits hack a huge wake-up call",
+    "3": "Data company, named after Tolkien's seeing stones, that warned of AI's power after the DWP hack"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BERKELEY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company now aiming for £265m profit in 2027 and letting demand steer its spending",
+    "2": "Housebuilder whose shares tumbled after it warned buyers are struggling to afford homes",
+    "3": "London-focused FTSE 100 housebuilder that shares its name with a famous London square"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 8,
+    "3": 60
+   }
+  },
+  {
+   "answer": "VISTRY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that asked shareholders for a £500m boost, then watched its stock sink",
+    "2": "Housebuilder whose shares fell 75% on a Monday as the property market soured",
+    "3": "Housebuilder formerly called Bovis Homes that is seeking £500m from shareholders"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 50
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss spent nearly 12 hours behind closed doors with lawmakers",
+    "2": "Chipmaker whose chief was accused of wilful blindness over a suspected spy",
+    "3": "AI chip giant whose boss Jensen Huang was grilled on Capitol Hill"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FREEMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose wife urged him to throw his hat in the ring for a hit streaming comedy",
+    "2": "Actor from The Office now playing a brutish British TV detective opposite Steve Martin",
+    "3": "Actor who played Bilbo Baggins and Dr Watson, now quizzed by fans about his height"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BILBO",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional character listed between a doctor and Arthur Dent on a comic actor's CV",
+    "2": "Small fantasy hero among the classic roles of the star quizzed about his height",
+    "3": "Hobbit played on film by Martin Freeman, the actor grilled by fans and friends"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHURCHILL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Canadian town with a special lock-up for troublesome animals, star of a new documentary",
+    "3": "Manitoba town on Hudson Bay, famous as the polar bear capital of the world"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BEAR",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal at the centre of a prize-winning film scored by a White Lotus composer",
+    "2": "Animal that can be sent to a special jail for being a nuisance in a Canadian town",
+    "3": "Big white Arctic animal that tourists flock to Hudson Bay to see"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TOTTENHAM",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose stealthy surge has a column asking: lads, is this really them?",
+    "2": "Football club climbing the table with clean sheets after being bottom and winless",
+    "3": "North London football club, nicknamed Spurs, suddenly keeping things tight at the back"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Spurs playmaker whose charisma is helping drive a surprise winning run",
+    "3": "England midfielder James, formerly of Leicester, now sparkling in Tottenham's revival"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who banged the desk after watching his side from a padded seat",
+    "2": "Arsenal manager left fuming from the stands by a late Brentford equaliser",
+    "3": "Spanish boss of the Gunners, serving a touchline ban for too many yellow cards"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club said to box opponents in and hunt in packs",
+    "2": "Football club whose late leveller at home left Arsenal's manager furious",
+    "3": "West London football club nicknamed the Bees, who held Arsenal 1-1"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RIPTIDE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Song its maker likens to a sturdy chair or table, still top of the pile after 13 years",
+    "2": "Vance Joy song that is Australia's favourite home-grown track yet again",
+    "3": "Ukulele-driven Vance Joy hit that Australians cannot stop streaming"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DRACULA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Tame Impala song, named after a vampire, among the year's few new Australian favourites",
+    "3": "Bram Stoker's count, lending his name to a recent Tame Impala track"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "APPLE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company a tech-shy investor backed just after its first sales slump in ten years",
+    "2": "Tech company that became Warren Buffett's most profitable stock",
+    "3": "iPhone maker whose boss Tim Cook praised Buffett for believing in it"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 82,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRITTLE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sweet treat a billionaire preferred to fancier food from a company he bought in 1972",
+    "2": "Crunchy peanut confectionery that Warren Buffett loved from See's Candies",
+    "3": "Word for easily snapped, and for the peanut sweet Buffett adored"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 72,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ICELAND",
+   "article": "a12",
+   "topic": "other",
+   "clues": {
+    "1": "Country whose government referred a sea current worry to its security council",
+    "2": "Island nation whose environment ministry joined a war game on a failing Atlantic current",
+    "3": "Volcanic North Atlantic nation, home to Reykjavik, planning for an ocean current collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LOTTERY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Method chosen so students awaiting university places don't miss out in a rush",
+    "2": "Luck-of-the-draw system that will decide which EU youngsters get UK visas",
+    "3": "Type of prize draw, like the National one, to be used for youth mobility visas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "European city where Andy Burnham agreed the youth visa scheme",
+    "3": "Belgian capital and EU headquarters where the UK struck its visa deal"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ELF",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Christmas film with a pointy-eared title, echoed by Arnie's new Santa movie",
+    "3": "Will Ferrell festive comedy that Amazon's Santa caper partly imitates"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "VANCOUVER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Canadian city that Arnie's New York holiday movie unfortunately seems to evoke",
+    "3": "Big British Columbia city, a frequent film stand-in, mentioned in a Santa movie review"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer who wore the armband and admits he sometimes peeks at an all-time table",
+    "2": "Manchester City striker chasing Sergio Agüero's record after scoring against Leeds",
+    "3": "Giant Norwegian goal machine who helped end City's winless run"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club beaten 2-0 at the Etihad as Manchester City ended a dry spell",
+    "3": "Yorkshire football club in all white, managed by Daniel Farke"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club that had 24 shots before two stoppage-time goals saved the night",
+    "2": "Football club that stunned Crystal Palace with a last-gasp turnaround",
+    "3": "Blues of Stamford Bridge, managed by Xabi Alonso, who won at the death"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MADJO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenage footballer who needed just 54 seconds off the bench to make club history",
+    "2": "Aston Villa's 17-year-old forward whose cheeky backheel beat Everton",
+    "3": "Villa youngster Brian, their youngest ever Premier League scorer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who finally opened his league account in the 95th minute",
+    "2": "Liverpool's £123m forward whose late strike sank Sunderland",
+    "3": "French winger Bradley, a PSG old boy now thrilling Anfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "KAMILLE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Grammy-winning songwriter chosen to sing for the UK in Bulgaria",
+    "3": "Little Mix hitmaker from Streatham who is the UK's next Eurovision act"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BULGARIA",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Country whose winning song by Dara earned it hosting duties for the first time",
+    "2": "Country hosting the Eurovision where a Little Mix songwriter will sing for the UK",
+    "3": "Balkan nation, capital Sofia, staging next May's Eurovision in Burgas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Andy Burnham's football team, mentioned amid his anxious weekend over AI",
+    "3": "Merseyside football club, the Toffees, supported by the prime minister"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Newcastle winger whose double deepened Manchester United's misery",
+    "3": "England forward Harvey, ex-Leicester, who scored twice for the Magpies"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DEFENDER",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vehicle that a boxy new seven-seater was judged to resemble far too closely",
+    "2": "Land Rover model that a Dutch court ruled a Chinese carmaker had copied",
+    "3": "Rugged 4x4, successor to a farming classic, at the heart of a copycat car ruling"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who calls a state election drubbing a stunning reminder for all in power",
+    "2": "Australia's treasurer, rejecting calls to reset policy after angry voters spoke",
+    "3": "Jim, Labor's money man in Canberra, facing slowing growth figures"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Project whose public consultation drew six times the replies of a smaller neighbour",
+    "2": "Disputed oilfield whose go-ahead decision looks set to slip into 2027",
+    "3": "Britain's biggest undeveloped oilfield, west of Shetland, splitting the Labour party"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Novelist whose screen heart-throbs are ranked, from boy-band looks to daft hats",
+    "2": "Author whose dashing heroes get a top ten ahead of a new Netflix adaptation",
+    "3": "Writer of Emma and Pride and Prejudice, still launching screen hunks"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "FIRTH",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor whose dripping-wet Mr Darcy emerged from a lake and stopped time",
+    "3": "Oscar winner Colin, of The King's Speech, hailed as a classic Austen heart-throb"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JAMAICA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that had lost all six earlier meetings, 35-0 on aggregate, before a historic night",
+    "2": "Caribbean side whose Reggae Girlz shocked the US women 1-0",
+    "3": "Island nation of Bob Marley and Usain Bolt, now toasting a famous football win"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPENCE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Jamaica midfielder whose strike beat her old coach Emma Hayes's team",
+    "3": "Former Chelsea player Drew, scorer of the Reggae Girlz's historic goal"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 20
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that paired its big breakthrough with a blunt note saying not to worry yet",
+    "2": "AI firm whose model cracked a future-use form of encryption",
+    "3": "Maker of the Claude chatbot, delaying its latest model over safety issues"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer whose long-range goal was foreseen in a fan's dream at 125-1",
+    "2": "Liverpool midfielder who scored from his own half, winning a dreamer's bet",
+    "3": "Spanish midfielder Xabi, whose Luton wonder goal made a fan's prophecy come true"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 90
+   }
+  }
+ ]
+}

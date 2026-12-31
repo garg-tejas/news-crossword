@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-05",
+ "grid": [
+  "SPURS####",
+  "T########",
+  "R##P###L#",
+  "I#BARBIE#",
+  "K##L#R#E#",
+  "ELBA#Y#D#",
+  "###C#D#S#",
+  "PODEMOS##",
+  "#####N###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SPURS",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "North London football club hoping to end a long derby drought against Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+    "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "STRIKE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Walkout of nearly 1,000 days near Caernarfon that S4C has turned into a drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PALACE",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "London football side that let a 3-0 half-time lead slip at Aston Villa",
+   "topic": "sports",
+   "source": {
+    "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+    "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LEEDS",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Elland Road side for whom Dominic Calvert-Lewin scored twice",
+   "topic": "sports",
+   "source": {
+    "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
+    "url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BARBIE",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Famous doll whose name is on a kids' smartwatch listed with calorie tracking",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BRYDON",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Welsh comic called Rob who trades impressions with Steve Coogan in The Trip",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trip to the Northern Lights: perfect TV for the achingly sad middle-aged man",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/the-trip-to-the-northern-lights-perfect-tv-for-the-achingly-sad-middle-aged-man",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ELBA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Screen star called Idris, musing on greying and less bulgy muscles",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+    "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PODEMOS",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Anti-austerity movement founded by Pablo Iglesias, whose name means 'we can'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+    "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+    "published_date": "2026-12-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "1A",
+     "guess": "SPURS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRYDON"
+    },
+    {
+     "word": "1D",
+     "guess": "STRIKE"
+    },
+    {
+     "word": "2D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "3D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "7A",
+     "guess": "PODEMOS"
+    },
+    {
+     "word": "4A",
+     "guess": "BARBIE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "5D",
+     "guess": "BRYDON"
+    },
+    {
+     "word": "1D",
+     "guess": "STRIKE"
+    },
+    {
+     "word": "1A",
+     "guess": "SPURS"
+    },
+    {
+     "word": "7A",
+     "guess": "PODEMOS"
+    },
+    {
+     "word": "2D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "4A",
+     "guess": "BARBIE"
+    },
+    {
+     "word": "3D",
+     "guess": "LEEDS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BARBIE"
+    },
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "5D",
+     "guess": "BRYDON"
+    },
+    {
+     "word": "3D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "7A",
+     "guess": "PODEMOS"
+    },
+    {
+     "word": "2D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "1A",
+     "guess": "SPURS"
+    },
+    {
+     "word": "1D",
+     "guess": "STRIKE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

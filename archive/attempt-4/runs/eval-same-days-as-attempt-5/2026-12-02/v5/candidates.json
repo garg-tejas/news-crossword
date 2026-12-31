@@ -1,0 +1,705 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "MARSH",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general description of Marsh with no tie to this story, and 'also called Mitch' is awkward."
+  },
+  {
+   "answer": "SPOTIFY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition of Spotify that would work any day."
+  },
+  {
+   "answer": "MAGELLAN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare encyclopaedic definition with no tie to the film review."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition of Nvidia that would work any day."
+  },
+  {
+   "answer": "BERKELEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 relies on the Berkeley Square nightingale song, which is unrelated to the story, and implies a namesake link the article does not support."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARSENAL",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Their own throw-in came back to haunt them two minutes from time",
+    "2": "Football side held 1-1 at Brentford despite Eze's fizzing strike",
+    "3": "North London title chasers pegged back late by Dango Ouattara"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 72,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "He found everything looked in slow motion from his padded seat",
+    "2": "Manager Mikel, who banged the desk after a late leveller",
+    "3": "Arsenal boss Mikel, left fuming by a 1-1 draw at Brentford"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "They box opponents in and hunt in packs, as one visiting boss had warned",
+    "2": "Football club whose late leveller came at the Gtech Stadium",
+    "3": "The Bees, who stung Arsenal with Dango Ouattara's late equaliser"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He sometimes looks at the table and sees the only name still above him",
+    "2": "Striker Erling, who wore the armband and scored against Leeds",
+    "3": "Manchester City's Norwegian goal machine, now on 178 for the club"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ETIHAD",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a run of five without a win finally came to an end",
+    "2": "Stadium where Leeds were beaten 2-0",
+    "3": "Manchester City's home ground, scene of their win over Leeds"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 94
+   }
+  },
+  {
+   "answer": "MADJO",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "He needed just 54 seconds and one cheeky backheel",
+    "2": "Teenage substitute Brian, whose first touch beat Everton",
+    "3": "Aston Villa's 17-year-old match-winner against Everton"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 20,
+    "3": 30
+   }
+  },
+  {
+   "answer": "SUZUKI",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "His aghast expression said it all as a game of head tennis ended in his net",
+    "2": "Goalkeeper Zion, troubled again by corners against Everton",
+    "3": "Aston Villa's Japanese keeper, signed from Parma"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "A deflection fell to him in the 95th minute, and this time he did not miss",
+    "2": "Winger Bradley, whose first league goal sank Sunderland",
+    "3": "Liverpool's £123m French signing, finally off the mark in the league"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Andoni Iraola soared into the sky here",
+    "2": "Stadium where Sunderland were beaten by a 95th-minute goal",
+    "3": "Liverpool's home, where Barcola struck late"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "His exquisite chip made it eight goal involvements in seven games",
+    "2": "Playmaker Florian, who opened the scoring against Sunderland",
+    "3": "Liverpool's German star, scorer of a disputed goal at home"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "COLWILL",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "His poked finish in the 94th minute gave the hosts hunger for more",
+    "2": "Defender Levi, who equalised in stoppage time against Palace",
+    "3": "Chelsea's homegrown England centre-back who began the late comeback"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MARSH",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "He has a new baby at home and reached 105 from just 58 balls",
+    "2": "Cricket captain Mitch, whose century flattened England"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75
+   }
+  },
+  {
+   "answer": "JAMAICA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Six defeats out of six, 35-0 on aggregate, and then this",
+    "2": "Caribbean nation whose women's football team shocked the US",
+    "3": "The Reggae Girlz' country, 1-0 winners over the USWNT"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "His spot-kick came amid a chaotic end to the first half",
+    "2": "Striker Oli, whose penalty earned a draw with Nottingham Forest",
+    "3": "Hull's in-form Scottish forward who levelled from 12 yards"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TOTTENHAM",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "They were nigh-on goalless after spending £300m, then found a new reality",
+    "2": "London football club with four clean sheets in five league games",
+    "3": "Spurs, by their longer name, quietly climbing under De Zerbi"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FREEMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His wife Rachel told him to throw his hat in the ring",
+    "2": "Actor Martin, quizzed by fans ahead of a London-set comedy mystery",
+    "3": "The Office's Tim, now joining Only Murders in the Building"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KAMILLE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She says people start crying every time she performs her secret song",
+    "2": "Singer-songwriter picked to fly the UK flag in Burgas",
+    "3": "Little Mix hitmaker chosen as the UK's 2027 Eurovision act"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BULGARIA",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bangaranga gave this country its first ever win",
+    "2": "Country hosting the song contest that Kamille will enter",
+    "3": "Balkan nation staging Eurovision 2027"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 80,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RIPTIDE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its maker likens it to a chair or a table: sturdy and self-sufficient",
+    "2": "Song that tops the home-grown Aussie chart for a fourth year running",
+    "3": "Vance Joy's ukulele hit that Australia just can't stop streaming"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SPOTIFY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its yearly round-up left one writer embarrassed for a whole nation",
+    "2": "Streaming service whose data shows Australia stuck on a 2013 hit"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SANTA",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A fur-lined hat completes this white-bearded role",
+    "2": "Festive figure played by Schwarzenegger in a new Amazon film",
+    "3": "Father Christmas, as Arnie plays him in The Man With the Bag"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 75,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "According to Emma Thompson, 90% of this writer is the casting",
+    "2": "Novelist whose screen heart-throbs are ranked in a top 10",
+    "3": "Pride and Prejudice author, still launching hunks at 251"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DARCY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A character who can be floppy-fringed like a bassist, or dripping from a lake",
+    "2": "Austen hero who takes the top two places in a ranking of screen hunks",
+    "3": "Elizabeth Bennet's suitor, soon to be played by Jack Lowden"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 70,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MAGELLAN",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "In Lav Diaz's film, he buys a servant and names him Enrique",
+    "2": "Explorer played by Gael García Bernal in a new slow-cinema epic"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 65,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CHURCHILL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A town of 870 where the nuisances may end up behind bars",
+    "2": "Remote Canadian port that is the setting of a wildlife documentary",
+    "3": "Manitoba's 'polar bear capital of the world'"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TUNDRA",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tourists hope to spot white behemoths roaming across it",
+    "2": "Vast windswept landscape around a town on Hudson Bay",
+    "3": "Treeless Arctic terrain where Nuisance Bear's stars wander"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "UNIVERSAL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The first word of the service that came back after six days",
+    "2": "___ credit, the benefits platform now back online",
+    "3": "Word before 'credit' in the DWP system restored after an AI hack"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 15,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PENSIONS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Along with personal independence payments, still offline on Wednesday",
+    "2": "Retirement payments whose online service stayed down after a hack",
+    "3": "The P in DWP: its online system was still out after the cyber-attack"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its boss spent nearly 12 hours saying, at times, 'I do not recall'",
+    "2": "Chipmaker whose chief was grilled by two congressional committees"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 75
+   }
+  },
+  {
+   "answer": "BERKELEY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its shares fell as much as 30% as it reined in building",
+    "2": "London-focused housebuilder warning of 'exceptionally challenging' times"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 45
+   }
+  },
+  {
+   "answer": "APPLE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The rare tech bet that grew to a $170bn stake",
+    "2": "Company whose boss Tim Cook praised Warren Buffett's faith",
+    "3": "iPhone maker that became Berkshire Hathaway's biggest winner"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LOTTERY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "How a cap of 100,000 will be fairly shared among hopefuls",
+    "2": "Luck-of-the-draw system for EU youngsters seeking UK visas",
+    "3": "Draw that will decide which young Europeans can move to Britain"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He had to be persuaded he even needed an AI minister",
+    "2": "Andy, who told MPs it was time to 'draw a line in the sand' on AI",
+    "3": "Prime minister and former Greater Manchester mayor, rattled by AI"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its public consultation drew six times the responses of Jackdaw's",
+    "2": "Oilfield whose fate is unlikely to be decided before 2027",
+    "3": "UK's biggest undeveloped oil prospect, splitting the Labour party"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He says every incumbent government is on notice",
+    "2": "Treasurer Jim, who rejected calls for a policy reset",
+    "3": "Australia's money man, responding to Labor's Victorian drubbing"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 70,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It said its breakthrough had no practical consequences for today's security",
+    "2": "AI firm whose model cracked an advanced form of encryption",
+    "3": "The company behind the Claude chatbot, in the news over code-breaking"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "QUANTUM",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The cracked code was designed to withstand this future kind of machine",
+    "2": "Type of super-fast computing that is still in development",
+    "3": "Physics term for next-generation computers that worry code-makers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DEFENDER",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A boxy seven-seater was ruled rather too like this",
+    "2": "Land Rover model that a BYD car was found to resemble too closely",
+    "3": "Rugged British 4x4 at the heart of a Dutch court's copycat ruling"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "HORSHAM",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its local party said 'Thanks, but no thanks' to a former MP",
+    "2": "Sussex town whose Tories declined to pick Simon Clarke",
+    "3": "West Sussex constituency that threw a spanner into Badenoch's purity test"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 45,
+    "3": 35
+   }
+  },
+  {
+   "answer": "COVENANT",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ken Clarke and Michael Heseltine would be hard pushed to sign it",
+    "2": "Solemn pledge that Conservative hopefuls are being asked to sign",
+    "3": "Kemi Badenoch's purity test takes the form of this binding promise"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PLASTICS",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "1": "The 'vast majority' of them fall outside the chair's new text",
+    "2": "Materials whose pollution a troubled UN treaty aims to end",
+    "3": "Subject of global talks where the US and Saudis oppose production curbs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 95,
+    "3": 85
+   }
+  },
+  {
+   "answer": "AMOC",
+   "article": "a12",
+   "topic": "other",
+   "clues": {
+    "1": "A taskforce of 100 role-players raced to deal with its tipping point",
+    "2": "Initials of a vital Atlantic current that experts fear could collapse",
+    "3": "Ocean circulation, including the Gulf Stream, that keeps Europe mild"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 65
+   }
+  }
+ ]
+}

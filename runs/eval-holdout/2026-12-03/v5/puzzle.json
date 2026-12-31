@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-03",
+ "grid": [
+  "#########",
+  "TETER####",
+  "H###O#T##",
+  "A#N#BROOK",
+  "M#V#O#K#E",
+  "E#I#T#S#N",
+  "S#D###V#Y",
+  "##I###I#A",
+  "#SAUSAGE#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "TETER",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Surname of a company lawyer who knew answers his own boss couldn't recall",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "THAMES",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "River-named water giant, deep in debt, whose pipes cracked in the summer drought",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+    "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ROBOT",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Mechanical helper that must keep reminding Chinese users it isn't a real person",
+   "topic": "current_affairs",
+   "source": {
+    "title": "China proposes ‘emotions kill switch’ for robot companions",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "TOKSVIG",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Surname of the former Bake Off co-host who says she didn't feel well treated in the tent",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sandi Toksvig ‘didn’t feel well treated’ on ‘eye-wateringly boring’ Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/sandi-toksvig-didnt-feel-well-treated-on-eye-wateringly-boring-bake-off",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Company whose board ousted its boss, then took him back after a call from the president",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "BROOK",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "clue": "Surname of England's white-ball cricket captain, who won in Australia despite a quiet bat",
+   "topic": "sports",
+   "source": {
+    "title": "England series wins in Australia should not be sniffed at despite sandpapergate frenzy",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/england-series-wins-australia-odi-t20-cricket-sandpapergate",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KENYA",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Country staging a short-format cricket contest that some ex-internationals were stopped from joining",
+   "topic": "sports",
+   "source": {
+    "title": "ECB to block English cricketers from playing in Afghanistan T20 franchise league",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SAUSAGE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Food that powered a run of charity hits a critic calls the same witless joke year after year",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Blobby to Robbie and Noddy: every UK Christmas No 1 single – ranked!",
+    "url": "https://www.theguardian.com/music/2026/dec/03/every-uk-christmas-no-1-single-ranked",
+    "published_date": "2026-12-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "2D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "6D",
+     "guess": "KENYA"
+    },
+    {
+     "word": "1D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "3D",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SAUSAGE"
+    },
+    {
+     "word": "3D",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "5A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "1D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "2D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "TETER"
+    },
+    {
+     "word": "1D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "2D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "3D",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "5A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

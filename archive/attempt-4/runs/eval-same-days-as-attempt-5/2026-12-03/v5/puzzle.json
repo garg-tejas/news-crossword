@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-03",
+ "grid": [
+  "CAMBRIDGE",
+  "O#E######",
+  "L#TOKSVIG",
+  "M#A#####I",
+  "A#####R#L",
+  "N##LAMOUR",
+  "######B#U",
+  "##TURNOUT",
+  "######T#H"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CAMBRIDGE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "University city whose United have finally won at Posh again",
+   "topic": "sports",
+   "source": {
+    "title": "Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it",
+    "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "COLMAN",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "A furious monologue from this star 'has been a long time coming', says a critic",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pride and Prejudice review – instantly up there with the Austen TV greats ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-olivia-colman",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "META",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Facebook and Instagram's parent, facing a possible fine from Brussels",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EU accuses Meta of failing to protect users of its sites from scam ads ",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TOKSVIG",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Former QI and Bake Off host who says she didn't feel well treated in the tent",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sandi Toksvig ‘didn’t feel well treated’ on ‘eye-wateringly boring’ Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/sandi-toksvig-didnt-feel-well-treated-on-eye-wateringly-boring-bake-off",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "GILRUTH",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "She insists that her budget 'pulls every lever'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
+    "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ROBOT",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Mechanical companion Beijing fears people may grow too attached to",
+   "topic": "current_affairs",
+   "source": {
+    "title": "China proposes ‘emotions kill switch’ for robot companions",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LAMOUR",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "clue": "'Even with the best will in the world,' he wrote, he couldn't see how it was possible",
+   "topic": "sports",
+   "source": {
+    "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
+    "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TURNOUT",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "Ballot participation figure that union leaders say sets too high a bar",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
+    "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
+    "published_date": "2026-12-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LAMOUR"
+    },
+    {
+     "word": "3A",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "1A",
+     "guess": "CAMBRIDGE"
+    },
+    {
+     "word": "5D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "7A",
+     "guess": "TURNOUT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "1D",
+     "guess": "COLMAN"
+    },
+    {
+     "word": "1A",
+     "guess": "CAMBRIDGE"
+    },
+    {
+     "word": "5D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "7A",
+     "guess": "TURNOUT"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "TURNOUT"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "3A",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "1A",
+     "guess": "CAMBRIDGE"
+    },
+    {
+     "word": "5D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "GILRUTH"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

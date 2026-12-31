@@ -1,0 +1,844 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "SANDPAPER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the columnist gave up explaining why the story has blown up again, not the item itself."
+  },
+  {
+   "answer": "GVARDIOL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "INFANTINO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HALES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLMAN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BLOBBY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PIRATE",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1 and 2 ask for a life or job, which points to PIRACY (also six letters), not PIRATE."
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "1"
+   ],
+   "why": "1: among the eight signatories, Microsoft also has nine letters."
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general biography not tied to the story about Church appointments; the mayoralty is not in the article."
+  },
+  {
+   "answer": "DISRAELI",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: general history clue that would work any day, not tied to the story."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "SANDPAPER",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "Abrasive material at the heart of a ball-tampering row that has blown up again",
+    "3": "Rough sheet Australian cricketers took to the ball, a scandal now being raked over again"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KHAWAJA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Author whose first promotional chat struck a match against a long-undisturbed woodpile",
+    "2": "Batter whose new book has reopened the old ball-tampering affair",
+    "3": "Australian opener Usman, whose memoir has revived the Sandpapergate row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 38,
+    "3": 82
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose blocked-header escape officials now admit deserved a second look",
+    "2": "London club whose striker's handball went unpunished against Manchester City",
+    "3": "Gunners whose 2-2 draw with City left referee chiefs admitting a VAR mistake"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 14,
+    "2": 35,
+    "3": 72
+   }
+  },
+  {
+   "answer": "GVARDIOL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City defender who was denied a late penalty when his header hit an arm",
+    "3": "Croatian defender Josko whose late header for City struck Gyokeres"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "JACKMAN",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Film star whose brunch in New York with a club's majority owner went rather well",
+    "2": "Actor who plays a clawed superhero and is close to buying into Norwich City",
+    "3": "Australian Wolverine star about to take a stake in the Canaries"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   },
+   "guessable": {
+    "1": 6,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WREXHAM",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose co-owner was spotted swapping costumes with a rival club's investor-to-be",
+    "2": "Welsh football club, part-owned by a Deadpool actor, heading to Carrow Road",
+    "3": "Ryan Reynolds' football team, the Red Dragons, about to face Norwich"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 92,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CANARIES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Team nickname that a film star says he loves, predicting they will go up this year",
+    "2": "Nickname of the football side Hugh Jackman wants to part-own",
+    "3": "Norwich City's feathered nickname, soon to have a Hollywood backer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CAMBRIDGE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose win ended a wait of nearly 32 years and delighted a fan in an Australian shed",
+    "2": "University city whose football side finally beat Peterborough on their own patch",
+    "3": "United from a famous university city, victorious over arch-rivals the Posh"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 72,
+    "3": 88
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Football chief whose US tax arrangements worried his own third-in-command",
+    "3": "Fifa president Gianni, under scrutiny over who paid his tax before the World Cup"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Side whose manager says they must keep pulling the rock after another stalemate",
+    "2": "London club fast becoming the draw specialists, held 1-1 by Tottenham",
+    "3": "Cottagers who let a lead slip at Spurs despite playing the sharper football"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 6,
+    "2": 45,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SCORCHERS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Franchise set to join a sell-off and to open the season with a historic match in Chennai",
+    "2": "Perth cricket team now putting up to 49% of itself up for sale",
+    "3": "Big Bash side from Western Australia seeking private investors, with a fiery name"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HALES",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "2": "Former England batter Alex, blocked from an Afghan Twenty20 league",
+    "3": "Big-hitting opener Alex, one of the cricketers the ECB is keeping out of Afghanistan"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 82
+   }
+  },
+  {
+   "answer": "TOKSVIG",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter whose wife told her to quit a job that came with its own cheese fridge",
+    "2": "Former Bake Off host who now says filming the show was eye-wateringly boring",
+    "3": "Sandi, the QI host who spent three series in the Great British Bake Off tent"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MERINGUE",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sweet thing a TV host says she had to watch drying for five long hours",
+    "2": "Egg-white bake that helped make filming a cookery contest so tedious",
+    "3": "Pavlova base that Sandi Toksvig recalls watching dry on the Bake Off set"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 22,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company behind a six-part retelling that a critic expects some will call woke",
+    "2": "Streaming service giving Jane Austen's Bennet sisters a new series",
+    "3": "Streaming giant whose new Pride and Prejudice stars Emma Corrin"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 78,
+    "3": 93
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Oscar-winning star who plays Mrs Bennet in a new Austen series",
+    "3": "Olivia, star of The Favourite, now fretting over five daughters on screen"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 72,
+    "3": 88
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Writer whose Regency economics lesson a critic says suits every new generation",
+    "2": "Novelist whose tale of the Bennet sisters has been remade for streaming",
+    "3": "Jane, the Pride and Prejudice author, adapted for television once again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pink spotted TV character who once topped the Christmas singles chart",
+    "3": "Noel Edmonds' pink, yellow-spotted menace, a past Christmas number one"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WESTLIFE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Group a critic imagines running a festive hotline for lovers of dreary music",
+    "2": "Irish boy band mocked in a chart ranking for their cover of an Abba song",
+    "3": "Boy band of Flying Without Wings fame, ranked low among Christmas chart-toppers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PANTHEON",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Venue whose priests and nuns took much persuading to allow four organs and maracas",
+    "2": "Ancient Roman temple hosting its first concert of experimental music",
+    "3": "Rome's great domed landmark with a hole in the roof, now staging Steve Reich"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MARACAS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instruments giving a metronomic shake to what a composer admits is his harshest work",
+    "2": "Hand-held rattles accompanying four electric organs in an ancient temple",
+    "3": "Pair of shakers keeping time for Steve Reich's Four Organs in Rome"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PIRATE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Black Sails-style sea robber that Toby Stephens says he would rather be"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 65
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Asset that slid to $51,085 after tech firms issued an unusual late-night warning",
+    "2": "Top cryptocurrency, rattled by fears that AI could crack its protections",
+    "3": "Digital money created by Satoshi Nakamoto, now at a two-year low"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DOGECOIN",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Smaller token that shed 6% as traders took fright at an encryption warning",
+    "2": "Meme cryptocurrency that fell alongside its far bigger rivals",
+    "3": "Joke digital currency with a Shiba Inu mascot, caught in the crypto slide"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 82,
+    "3": 96
+   }
+  },
+  {
+   "answer": "QUANTUM",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of future computer that, officials say, does not yet exist in a meaningful sense",
+    "2": "Physics word for the computers expected to break today's encryption",
+    "3": "Word before 'computer' for the qubit-powered machines that threaten secret codes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "AI firm that joined rivals in urging a rapid switch to tougher encryption",
+    "3": "Maker of the Claude chatbot, warning organisations to strengthen encryption"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 87
+   }
+  },
+  {
+   "answer": "META",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that could lose 6% of global turnover if preliminary findings are upheld",
+    "2": "Social media giant accused by the EU of letting scam adverts flourish",
+    "3": "Mark Zuckerberg's company, told by Brussels to tackle Facebook fraudsters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 82,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose top lawyer sat through nine hours of questions behind closed doors",
+    "2": "Chipmaker whose lawyer contradicted his own boss before US lawmakers",
+    "3": "Jensen Huang's AI chip giant, grilled over how its hardware reached China"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that paid £101m to lawyers and advisers while profits sank by nearly two-thirds",
+    "2": "Troubled water firm reporting more serious pollution from its treatment works",
+    "3": "Debt-laden water supplier named after the river that flows through London"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 62,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DROUGHT",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Weather problem blamed for shifting ground and a rash of burst pipes",
+    "2": "Long dry spell that a water company says added to its summer pollution woes",
+    "3": "Rainless stretch behind hosepipe bans, blamed by Thames Water for cracked pipes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who likened a giant donation to lending his kids £1,000",
+    "2": "Party leader hinting he will spend £72m before it can be clawed back",
+    "3": "Nigel of Reform UK, defending two enormous gifts from crypto billionaires"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who told a palace aide he would change the law because Mum would never forgive him",
+    "2": "Catholic prime minister ending an old ban on advising the King about bishops"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30
+   }
+  },
+  {
+   "answer": "DISRAELI",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Victorian prime minister of Jewish descent who joined the Church of England"
+   },
+   "quality": {
+    "2": 5
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "JETS",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Luxury transport facing a 400% duty rise to help pay for cheaper bus fares",
+    "2": "Private aircraft that Scotland plans to tax more heavily than anywhere",
+    "3": "Fast aeroplanes, the private sort, targeted in the Scottish budget"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 82
+   }
+  },
+  {
+   "answer": "SCOTLAND",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation where a budget was attacked by economists for muddying the waters",
+    "2": "Country freezing higher tax thresholds to plug a spending gap",
+    "3": "Land governed from Holyrood, where private flyers face a steep new duty"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ROBOT",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Companion that may need a one-click button to switch off its affectionate side",
+    "2": "Humanlike machine China wants to stop people getting too attached to",
+    "3": "Mechanical helper, such as C-3PO, facing new emotional rules in China"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BLACKOUT",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Fortnight in which employers could not even get in touch with their staff",
+    "2": "Protected post-season rest period that footballers' union Fifpro wants",
+    "3": "Word for a total power cut, borrowed for a proposed footballers' 14-day break"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PLAYOFFS",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Knockout stage that is expanding to 16 teams, with two-legged early ties",
+    "2": "Postseason contest getting an overhaul in America's top soccer league",
+    "3": "End-of-season knockouts that MLS is reshaping alongside a single table"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 72,
+    "3": 80
+   }
+  },
+  {
+   "answer": "UNISON",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Organisation whose leader Andrea Egan joined a rival chief to challenge a ballot rule",
+    "2": "Big public sector union wanting the 50% strike turnout rule scrapped",
+    "3": "Trade union whose name also means singing exactly the same notes together"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "REDHEAD",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of bloke an actor says gets a mere 'meh', unlike the female equivalent",
+    "2": "Hair-colour label that actor Toby Stephens says he wore when younger",
+    "3": "Ginger-haired person, the sort Toby Stephens says he was in his youth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 50,
+    "3": 90
+   }
+  }
+ ]
+}

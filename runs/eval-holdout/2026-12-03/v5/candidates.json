@@ -1,0 +1,848 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "FULHAM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SCORCHERS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BLOBBY",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1's 'between nowhere and a pop star' is garbled; the headline is 'From Blobby to Robbie and Noddy'."
+  },
+  {
+   "answer": "MERINGUE",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: meringue is the base or body of a pavlova, not its crisp topping."
+  },
+  {
+   "answer": "DISRAELI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "SANDPAPER",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Workshop material a columnist is weary of explaining to friends who don't follow his sport",
+    "2": "Abrasive sheet at the heart of an eight-year-old cricket row that has blown up all over again",
+    "3": "Rough stuff Australia's cricketers used on the ball, now being argued about all over again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose striker's block has a referees' body admitting a review was needed",
+    "2": "London football side whose 2-2 draw left Manchester City owed an admission over a penalty",
+    "3": "Gunners whose Viktor Gyökeres got away with blocking a Manchester City header with his arm"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 68,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HANDBALL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Offence a referees' body now says video officials should have sent the man in the middle to check",
+    "2": "Football offence Manchester City wanted a penalty for in their 2-2 draw at the Emirates",
+    "3": "Arm-on-leather offence that Arsenal's Gyökeres escaped when he stopped a Gvardiol header"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 82,
+    "3": 88
+   }
+  },
+  {
+   "answer": "KENYA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Country staging a short-format cricket contest that some ex-internationals were stopped from joining",
+    "2": "African nation hosting the Super 90 cricket, where English players are being denied permission",
+    "3": "Safari nation whose capital Nairobi hosts a cricket event that the ECB wants its players to skip"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CAMBRIDGE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose fan sweated through a famous derby from a shed on the far side of the world",
+    "2": "University city whose football team have just won at Peterborough for the first time in 32 years",
+    "3": "Famous university city whose United side ended a 32-year wait to beat the Posh on their own patch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SAVAGE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager's surname: he hosted a radio phone-in the day after losing a local derby",
+    "2": "Surname of the Peterborough manager who had to present 606 the day after a painful derby defeat",
+    "3": "Surname of Robbie, ex-Wales midfielder turned Posh boss, beaten by arch-rivals Cambridge"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BROOK",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain's surname: his bat stayed quiet, but his side still took two series on tour",
+    "2": "Surname of England's white-ball cricket captain, who won in Australia despite a quiet bat",
+    "3": "Surname of Harry, Yorkshire batter who led England to ODI and T20 series wins down under"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 82
+   }
+  },
+  {
+   "answer": "PERTH",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "City where a touring cricket side was rolled by a debutant who looks like a boy from the future",
+    "2": "Australian city where England's cricketers lost despite a 10-day camp to get used to the bounce",
+    "3": "Western Australia's capital, where England's white-ball tour began with a bouncy defeat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NORWICH",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose owner reports that a brunch with a film star's agent went very well",
+    "2": "East Anglian football club about to welcome Wolverine actor Hugh Jackman as a part-owner",
+    "3": "Canaries of Carrow Road, set to get a Hollywood investor just as Wrexham come to town"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "JACKMAN",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the screen star close to buying into the football club in his mother's home city",
+    "2": "Surname of the Australian actor who plays Wolverine and is nearing a stake in a football club",
+    "3": "Surname of Hugh, the Greatest Showman, about to invest in Norwich City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "WREXHAM",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose visit this weekend sets up a clash of superhero-film co-stars in the stands",
+    "2": "Welsh football club, part-owned by Deadpool's Ryan Reynolds, heading to Carrow Road",
+    "3": "Red Dragons of Welsh football whose Hollywood owner is about to get a Wolverine rival"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 98,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BLACKOUT",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Proposed fortnight when bosses couldn't even contact their sporting employees",
+    "2": "Name for the 14-day total rest the footballers' union wants guaranteed after every season",
+    "3": "Power-cut word borrowed by Fifpro for its demand that footballers get two weeks left alone"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 50
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "2": "London football side held 1-1 at Tottenham after a deflected shot spoiled their lead",
+    "3": "Craven Cottage club whose boss Álvaro Arbeloa rued dropped points at Spurs"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BERGVALL",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of a half-time substitute whose lucky deflection rescued a point for his football club",
+    "2": "Surname of the Tottenham midfielder whose deflected strike earned a 1-1 draw with Fulham",
+    "3": "Surname of Lucas, Spurs' young Swede, who scored off Calvin Bassey to deny Fulham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 50,
+    "3": 68
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of a sports boss whose $4m American tax bill made a senior colleague uncomfortable",
+    "2": "Surname of the Fifa president whose tax arrangement before the World Cup raised eyebrows",
+    "3": "Surname of Gianni, football's global chief, now facing questions over who paid his US taxes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SCORCHERS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "2": "Perth's Big Bash cricket team, now set to offer private investors up to a 49% stake",
+    "3": "Western Australia's Twenty20 side, joining the Stars in seeking private cash"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pink, spotty TV character who features in a ranking of every UK Christmas No 1 single",
+    "3": "Mr who bounced around Noel's House Party, now revisited in a ranking of festive chart-toppers"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SAUSAGE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food that powered a run of charity hits a critic calls the same witless joke year after year",
+    "2": "Meaty food in the rolls LadBaby kept singing about to top the Christmas charts",
+    "3": "Banger inside the pastry rolls that gave LadBaby a string of Christmas No 1s"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 96
+   }
+  },
+  {
+   "answer": "WESTLIFE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Boy band mocked with an imaginary festive hotline for listeners who like dreary music",
+    "2": "Irish boy band whose cover of Abba's I Have a Dream gets a roasting in a Christmas chart ranking",
+    "3": "Flying Without Wings group, teased by a critic for their 1999 Christmas No 1"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PANTHEON",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ancient building that needed much persuading of churchmen before its first experimental gig",
+    "2": "Domed Roman temple that has just hosted Steve Reich's minimalist music for electric organs",
+    "3": "Rome landmark with a hole in its roof, now echoing to avant-garde organ music"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MARACAS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Percussion instruments keeping metronomic time while four keyboards hammer out one big chord",
+    "2": "Hand-held rattles shaken throughout Steve Reich's Four Organs at a Roman festival",
+    "3": "Pair of Latin American shakers that keep the beat in a minimalist work played in the Pantheon"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 78,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DARCY",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of a romantic hero now played by Jack Lowden in a six-part streaming retelling",
+    "2": "Surname of Lizzy Bennet's proud suitor in Netflix's new take on a Jane Austen novel",
+    "3": "Mr whose lake dip Colin Firth made famous, now reborn in a new Netflix Pride and Prejudice"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Novelist who, a TV critic believes, might have said a bold new retelling will get it in the neck",
+    "2": "Regency novelist whose Bennet sisters now crackle in a six-part Netflix adaptation",
+    "3": "Jane whose Pride and Prejudice has been remade with Olivia Colman as a worried mother"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TOKSVIG",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of an ex-presenter who had a cheese fridge to get through eye-wateringly long days",
+    "2": "Surname of the former Bake Off co-host who says she didn't feel well treated in the tent",
+    "3": "Surname of Sandi, ex-QI host, who has revealed she found filming Bake Off very boring"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MERINGUE",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sweet item a former TV host remembers watching dry for five long hours",
+    "2": "Egg-white baking that Sandi Toksvig says she had to watch drying on Bake Off"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "EASTWOOD",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of a director who asked an actor, after his last scene, why he kept squinting",
+    "2": "Surname of Clint, who hired Toby Stephens for Space Cowboys after hearing him imitate him",
+    "3": "Surname of the Dirty Harry star, puzzled by an actor's squinty impression of him on set"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PIRATE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Job an actor would pick over spy or astronaut, rough but at least democratic",
+    "2": "Seafaring outlaw, the role Toby Stephens says he'd rather be in real life than a spy",
+    "3": "Jolly Roger sailor that Black Sails star Toby Stephens would happily be for real"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "META",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company that could be fined 6% of global turnover over dodgy adverts it rejects blame for",
+    "2": "Owner of Facebook and Instagram, accused by the EU of letting scam ads run riot",
+    "3": "Mark Zuckerberg's company, now in Brussels' bad books over fraudulent adverts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Utility company paying £101m in fees to advisers while trying to escape government control",
+    "2": "Water company serving London, blaming summer heatwaves for a big drop in profits",
+    "3": "River-named water giant, deep in debt, whose pipes cracked in the summer drought"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of a party leader who likens a £72m question to lending his kids £1,000",
+    "2": "Surname of the Reform UK leader defending two enormous £36m crypto-donor gifts",
+    "3": "Surname of Nigel, Clacton MP, hinting his party will spend its £72m before a cap bites"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DISRAELI",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Victorian prime minister of Jewish descent, recalled as Burnham moves to scrap an old church ban",
+    "3": "Benjamin, Queen Victoria's favourite premier, recalled in a row over faith and bishops"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of a leader who said his mum Eileen would never forgive him if he gave up his faith",
+    "2": "Surname of the Catholic prime minister changing the law so he can advise on bishops",
+    "3": "Surname of Andy, ex-Manchester mayor, who told the Palace he would not renounce his faith"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "TURNOUT",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ballot figure that union leaders fear will stop members fighting a possible pay cut",
+    "2": "Share of members voting, which must reach 50% before public sector workers can strike",
+    "3": "Election-night measure of how many voted, now at the heart of a union row over strike rules"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "UNISON",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Organisation whose chief Andrea Egan has lobbied a business secretary over ballot rules",
+    "2": "Big public sector trade union joining Unite to demand an easier route to strike",
+    "3": "Giant union whose name also means singing together, pushing ministers on strike ballots"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital asset that sank to a two-year low after tech giants sounded a code-cracking alarm",
+    "2": "Best-known cryptocurrency, which slumped nearly 14% amid fears its encryption could be broken",
+    "3": "Satoshi Nakamoto's digital money, rattled by warnings that AI may crack secret codes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose board ousted its boss, then took him back after a call from the president",
+    "2": "AI chip giant whose chief executive faced a tense Senate grilling over an affair and China",
+    "3": "Jensen Huang's graphics chip firm, accused by senators of putting US security at risk"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TETER",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of a company lawyer who knew answers his own boss couldn't recall",
+    "2": "Surname of Nvidia's top lawyer, whose nine hours of testimony clashed with his chief's",
+    "3": "Surname of Tim, chip giant Nvidia's legal chief, quizzed behind closed doors about China"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 5,
+    "3": 5
+   }
+  },
+  {
+   "answer": "ROBOT",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of companion that may soon need your consent before getting intimate",
+    "2": "Humanoid machine that China wants fitted with a switch to turn off its emotional mode",
+    "3": "Mechanical helper that must keep reminding Chinese users it isn't a real person"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SCOTLAND",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation whose new budget promises the world's highest duty rate on private jet flights",
+    "2": "UK nation freezing higher tax thresholds to help plug a gap in its spending plans",
+    "3": "Home of Holyrood, where Jenny Gilruth has just unveiled her first budget"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "AIRBNB",
+   "article": "a21",
+   "topic": "other",
+   "clues": {
+    "1": "Rental company whose mid-range listings a jail's family visit flat is said to resemble",
+    "2": "Holiday-let website evoked by the homely conjugal flats inside a Danish prison",
+    "3": "Short-stay booking app whose style is matched, knives on wires aside, by a Danish jail flat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "IKEA",
+   "article": "a21",
+   "topic": "other",
+   "clues": {
+    "1": "Retailer whose furniture fills the living room of a flat watched by CCTV cameras",
+    "2": "Flat-pack furniture chain that kits out the visitor apartments at a Danish jail",
+    "3": "Swedish store of meatballs and Billy bookcases, furnishing a Danish prison's guest flat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 99
+   }
+  }
+ ]
+}

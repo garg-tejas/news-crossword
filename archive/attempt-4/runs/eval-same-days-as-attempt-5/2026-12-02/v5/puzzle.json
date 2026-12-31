@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-02",
+ "grid": [
+  "#RIPTIDE#",
+  "######A##",
+  "#A##MARSH",
+  "#M#E##C#O",
+  "LOTTERY#R",
+  "#C#I####S",
+  "###H####H",
+  "##JAMAICA",
+  "###D####M"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "RIPTIDE",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Its maker likens it to a chair or a table: sturdy and self-sufficient",
+   "topic": "entertainment",
+   "source": {
+    "title": "Spotify Wrapped is an embarrassment for Australia. It’s time to let Vance Joy’s Riptide go",
+    "url": "https://www.theguardian.com/music/2026/dec/03/spotify-wrapped-2026-an-embarrassment-for-australia-time-to-let-vance-joy-riptide-go",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DARCY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Elizabeth Bennet's suitor, soon to be played by Jack Lowden",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AMOC",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Ocean circulation, including the Gulf Stream, that keeps Europe mild",
+   "topic": "other",
+   "source": {
+    "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+    "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MARSH",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Cricket captain Mitch, whose century flattened England",
+   "topic": "sports",
+   "source": {
+    "title": "Marsh’s century flattens England stand-ins as Australia ease to T20 consolation win",
+    "url": "https://www.theguardian.com/sport/2026/dec/02/mitch-marsh-century-australia-defeat-england-fifth-mens-t20-cricket-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "HORSHAM",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Its local party said 'Thanks, but no thanks' to a former MP",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Which Tories will survive Kemi’s purity test? Luckily, it’s not a spelling test",
+    "url": "https://www.theguardian.com/politics/2026/dec/02/kemi-badenoch-pmqs-tory-purity-test-andy-burnham",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ETIHAD",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Where a run of five without a win finally came to an end",
+   "topic": "sports",
+   "source": {
+    "title": "Fernández and Haaland see off Leeds as Manchester City end winless streak",
+    "url": "https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LOTTERY",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Draw that will decide which young Europeans can move to Britain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EU citizens to face lottery for UK youth mobility scheme visas",
+    "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JAMAICA",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "The Reggae Girlz' country, 1-0 winners over the USWNT",
+   "topic": "sports",
+   "source": {
+    "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+    "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+    "published_date": "2026-12-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MARSH"
+    },
+    {
+     "word": "8A",
+     "guess": "JAMAICA"
+    },
+    {
+     "word": "7A",
+     "guess": "LOTTERY"
+    },
+    {
+     "word": "2D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "3D",
+     "guess": "AMOC"
+    },
+    {
+     "word": "6D",
+     "guess": "ETIHAD"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "RIPTIDE"
+    },
+    {
+     "word": "2D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "4A",
+     "guess": "MARSH"
+    },
+    {
+     "word": "8A",
+     "guess": "JAMAICA"
+    },
+    {
+     "word": "3D",
+     "guess": "AMOC"
+    },
+    {
+     "word": "7A",
+     "guess": "LOTTERY"
+    },
+    {
+     "word": "6D",
+     "guess": "STREAK"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MARSH"
+    },
+    {
+     "word": "8A",
+     "guess": "JAMAICA"
+    },
+    {
+     "word": "5D",
+     "guess": "HORSHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "LOTTERY"
+    },
+    {
+     "word": "2D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "3D",
+     "guess": "AMOC"
+    },
+    {
+     "word": "6D",
+     "guess": "STREAK"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -15,7 +15,16 @@ between the rounds of a run; each attempt restarted from its untrained v0.
 - **attempt-4**: complete. Difficulty was right, 89% of plays on 5-6 words, but its reader-only clues were
   poor to meet as a solver ("Zanara is one"): a blind judge gave them 1.3 out of 5.
 
-The current engine (attempt 5) is in the main folders. For a like-for-like comparison, attempt 1's
-trained creator was also run on attempt 4's six test days: 54% of plays landed on 5-6 words, against
-89% for attempt 4 (`attempt-1/logs/evaluation_same_days_as_attempt_4.md`, `attempt-4/logs/evaluation.md`).
+The current engine (attempt 5) is in the main folders. Like-for-like checks of trained creators:
+
+| test days | version | plays on 5-6 words |
+|---|---|---|
+| 8-13 December | attempt 1 | 54% |
+| 8-13 December | attempt 4 | 89% |
+| 1-6 December | attempt 4 | 94% |
+| 1-6 December | attempt 5 (current) | 67% |
+
+Attempt 5 gives up some accuracy on purpose. A blind judge found that 5% of attempt 4's reader-only clues
+said what kind of answer was wanted, against 100% for attempt 5 (`../logs/clue_quality.md`). A clue that
+says "city" or "film" is fairer, but crossing letters then sometimes let an outsider in.
 Attempts 2 and 3 were judged on their training rounds only.

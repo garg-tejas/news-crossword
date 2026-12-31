@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-02",
+ "grid": [
+  "REYKJAVIK",
+  "########I",
+  "#DEFENDER",
+  "#R######K",
+  "MADJO###L",
+  "#C###J##A",
+  "BURNHAM#N",
+  "#L###I##D",
+  "BARCOLA##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "REYKJAVIK",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Capital where experts role-played a future freeze, alongside London, Vienna and Helsinki",
+   "topic": "other",
+   "source": {
+    "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+    "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "KIRKLAND",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Goalkeeper whose grandad turned a £100 flutter on his international future into £10,000",
+   "topic": "sports",
+   "source": {
+    "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country",
+    "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "DEFENDER",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Vehicle whose boxy lookalike a Dutch judge has ordered off sale across the EU",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
+    "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "DRACULA",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Recent song that appears twice in a national top 10, once with an extra guest",
+   "topic": "entertainment",
+   "source": {
+    "title": "Spotify Wrapped is an embarrassment for Australia. It’s time to let Vance Joy’s Riptide go",
+    "url": "https://www.theguardian.com/music/2026/dec/03/spotify-wrapped-2026-an-embarrassment-for-australia-time-to-let-vance-joy-riptide-go",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MADJO",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Teenage forward whose cheeky backheel off the bench ended his club's seven-game winless run",
+   "topic": "sports",
+   "source": {
+    "title": "Brian Madjo’s classy touch earns comeback win for Aston Villa against Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/02/aston-villa-everton-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "JAIL",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "Place where Churchill's problem polar bears are held, as a new documentary shows",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
+    "url": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Prime minister spooked by a hack on benefits systems into seeking global AI rules",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+    "published_date": "2026-12-02"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BARCOLA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Forward with a £123m price tag who finally scored his first league goal to sink Sunderland",
+   "topic": "sports",
+   "source": {
+    "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+    "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
+    "published_date": "2026-12-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MADJO"
+    },
+    {
+     "word": "2D",
+     "guess": "KIRKLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "BARCOLA"
+    },
+    {
+     "word": "5D",
+     "guess": "JAIL"
+    },
+    {
+     "word": "3A",
+     "guess": "DEFENDER"
+    },
+    {
+     "word": "1A",
+     "guess": "REYKJAVIK"
+    },
+    {
+     "word": "6A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "JAIL"
+    },
+    {
+     "word": "7A",
+     "guess": "BARCOLA"
+    },
+    {
+     "word": "1A",
+     "guess": "AMSTERDAM"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "DEFENDER"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "3D",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "3A",
+     "guess": "DEFENDER"
+    },
+    {
+     "word": "7A",
+     "guess": "BARCOLA"
+    },
+    {
+     "word": "5D",
+     "guess": "JAIL"
+    },
+    {
+     "word": "1A",
+     "guess": "REYKJAVIK"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

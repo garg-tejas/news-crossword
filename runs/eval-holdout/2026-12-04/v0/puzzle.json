@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-04",
+ "grid": [
+  "MARESCA##",
+  "####L####",
+  "H#DIAZ###",
+  "U#I#Y####",
+  "A#O#Y####",
+  "NANCY#W##",
+  "G###T#H##",
+  "##OPENAI#",
+  "####R#M##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MARESCA",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Manchester City manager Enzo, pushing for the VAR tapes from the Arsenal match",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
+    "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SLAYYYTER",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "US pop star whose follow-up, Worst Man in America, targets a cheating ex",
+   "topic": "entertainment",
+   "source": {
+    "title": "Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop",
+    "url": "https://www.theguardian.com/music/2026/dec/04/slayyyter-worst-man-in-america-review",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HUANG",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Chipmaker's chief grilled by Republicans for over three hours",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DIAZ",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Ángel, the former Colo-Colo prospect now starring for non-league Wimborne",
+   "topic": "sports",
+   "source": {
+    "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+    "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "DION",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Céline, the voice of My Heart Will Go On, returning to British stages",
+   "topic": "entertainment",
+   "source": {
+    "title": "Céline Dion to perform first UK concerts in eight years",
+    "url": "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "NANCY",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Wilfried, the ex-Columbus Crew boss who lasted only eight matches at Celtic",
+   "topic": "sports",
+   "source": {
+    "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
+    "url": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "WHAM",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "clue": "Eighties band whose Last Christmas gets a Cotswolds makeover from Rivals",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rivals recreates Wham!’s Last Christmas, complete with longing looks",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/04/rivals-recreates-wham-last-christmas-video-longing-looks",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "OPENAI",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "ChatGPT maker falling short of its own revenue targets",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "published_date": "2026-12-04"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "4A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "2D",
+     "guess": "SLAYYYTER"
+    },
+    {
+     "word": "5A",
+     "guess": "NANCY"
+    },
+    {
+     "word": "4D",
+     "guess": "DION"
+    },
+    {
+     "word": "7A",
+     "guess": "OPENAI"
+    },
+    {
+     "word": "6D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "HUANG"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "DION"
+    },
+    {
+     "word": "6D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "SLAYYYTER"
+    },
+    {
+     "word": "1A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "3D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "7A",
+     "guess": "OPENAI"
+    },
+    {
+     "word": "4A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "5A",
+     "guess": "NANCY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "OPENAI"
+    },
+    {
+     "word": "1A",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "5A",
+     "guess": "NANCY"
+    },
+    {
+     "word": "2D",
+     "guess": "SLAYYYTER"
+    },
+    {
+     "word": "6D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "DION"
+    },
+    {
+     "word": "3D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

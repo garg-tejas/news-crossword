@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-01",
+ "grid": [
+  "###P#CRUZ",
+  "###U#A###",
+  "BUNNINGS#",
+  "U##K#B#I#",
+  "R####E#R#",
+  "N#CHERKI#",
+  "H####R#U#",
+  "A#CALAIS#",
+  "M########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "PUNK",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Musical craze led by the Sex Pistols on their first British tour in 1976",
+   "topic": "entertainment",
+   "source": {
+    "title": "And then there was punk: the Sex Pistols’ journey to fame – archive, 1976",
+    "url": "https://www.theguardian.com/music/2026/dec/01/punk-sex-pistols-anarchy-bill-grundy-fame-1976",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "CRUZ",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Penélope, the Spanish star of Vicky Cristina Barcelona, picking up a new prize",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+    "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CANBERRA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Australia's purpose-built capital, where Thomas Rew makes his England bow",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Rew takes next step up as third youngest man to represent England",
+    "url": "https://www.theguardian.com/sport/2026/dec/01/thomas-rew-england-australia-t20-cricket",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BUNNINGS",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Aussie DIY warehouse giant, famed for weekend sausage sizzles, now scanning faces",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Privacy advocates raise alarm as Bunnings announces national rollout of facial recognition technology",
+    "url": "https://www.theguardian.com/technology/2026/dec/01/bunnings-shoppers-to-be-scanned-with-facial-recognition-technology-in-national-rollout",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Prime minister deciding the fate of Thames Water after months of delay",
+   "topic": "current_affairs",
+   "source": {
+    "title": "It’s time for Burnham to choose his poison at Thames Water",
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SIRIUS",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Swedish champions who share their name with the brightest star in the night sky",
+   "topic": "sports",
+   "source": {
+    "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+    "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CHERKI",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Manchester City footballer dropped for the Arsenal trip over his training",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca",
+    "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CALAIS",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "French port where border staff check a British exporter's paperwork",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EU reset deal to cut paperwork from five hours to two minutes, beef exporter tells MPs",
+    "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
+    "published_date": "2026-12-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SIRIUS"
+    },
+    {
+     "word": "2D",
+     "guess": "CANBERRA"
+    },
+    {
+     "word": "2A",
+     "guess": "CRUZ"
+    },
+    {
+     "word": "5A",
+     "guess": "CHERKI"
+    },
+    {
+     "word": "3A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "1D",
+     "guess": "PUNK"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "CALAIS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CRUZ"
+    },
+    {
+     "word": "3A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "2D",
+     "guess": "CANBERRA"
+    },
+    {
+     "word": "1D",
+     "guess": "PUNK"
+    },
+    {
+     "word": "5A",
+     "guess": "CITY"
+    },
+    {
+     "word": "4D",
+     "guess": "SIRIUS"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "CALAIS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CALAIS"
+    },
+    {
+     "word": "3A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "1D",
+     "guess": "PUNK"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "SIRIUS"
+    },
+    {
+     "word": "2D",
+     "guess": "CANBERRA"
+    },
+    {
+     "word": "2A",
+     "guess": "CRUZ"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

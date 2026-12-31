@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-05",
+ "grid": [
+  "##P###E##",
+  "S#U#CHAOS",
+  "L#P#U#G#P",
+  "O#P#N#L#U",
+  "V#E#H#E#R",
+  "EXTRAS##S",
+  "N#S######",
+  "I########",
+  "ALONSO###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "PUPPETS",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Giant figures of two tech bosses that organisers paraded past the shoppers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation ",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EAGLE",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Surname of the minister due to unveil scheme changes at an Oxford gathering in January",
+   "topic": "other",
+   "source": {
+    "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+    "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SLOVENIA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Country where a gentle TV traveller saves the best until last beside turquoise water",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: a gruesome, noirish drama from rural France",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/tv-tonight-a-gruesome-noirish-drama-from-rural-france",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CHAOS",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Utter disorder, as Conservatives describe having just 18 of 635 candidates in place",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+    "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CUNHA",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Surname of Matheus, whose early brace lit up Old Trafford after fan protests",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
+    "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SPURS",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Nickname of the Tottenham side seeking rare derby joy against Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+    "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "EXTRAS",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Non-speaking screen players: ex-workers became these in a drama about their own picket line",
+   "topic": "entertainment",
+   "source": {
+    "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+    "published_date": "2026-12-05"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ALONSO",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Manager hailing 'our best performance of the season' against the club he once played for",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+    "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+    "published_date": "2026-12-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ALONSO"
+    },
+    {
+     "word": "4D",
+     "guess": "CUNHA"
+    },
+    {
+     "word": "5D",
+     "guess": "SPURS"
+    },
+    {
+     "word": "4A",
+     "guess": "CHAOS"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRAS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "PUPPETS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SPURS"
+    },
+    {
+     "word": "4A",
+     "guess": "CHAOS"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRAS"
+    },
+    {
+     "word": "4D",
+     "guess": "CUNHA"
+    },
+    {
+     "word": "3D",
+     "guess": "SLOVENIA"
+    },
+    {
+     "word": "7A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "LAMMY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CHAOS"
+    },
+    {
+     "word": "4D",
+     "guess": "CUNHA"
+    },
+    {
+     "word": "1D",
+     "guess": "PUPPETS"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRAS"
+    },
+    {
+     "word": "5D",
+     "guess": "SPURS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-03",
+ "grid": [
+  "###P#M###",
+  "W#ARSENAL",
+  "E##I#T###",
+  "SANDPAPER",
+  "T##E####E",
+  "L#######F",
+  "INFANTINO",
+  "F#######R",
+  "E#BURNHAM"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "PRIDE",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Vice paired with Prejudice in Netflix's new period drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pride and Prejudice review – instantly up there with the Austen TV greats ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-olivia-colman",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "META",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Facebook's owner, facing a possible EU fine over dodgy adverts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EU accuses Meta of failing to protect users of its sites from scam ads ",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "WESTLIFE",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Irish boy band mocked for their Christmas cover of an Abba song",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Blobby to Robbie and Noddy: every UK Christmas No 1 single – ranked!",
+    "url": "https://www.theguardian.com/music/2026/dec/03/every-uk-christmas-no-1-single-ranked",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ARSENAL",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "London football club that escaped a penalty against Manchester City",
+   "topic": "sports",
+   "source": {
+    "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+    "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SANDPAPER",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Gritty DIY sheet that shamed Australia's cricketers in 2018",
+   "topic": "sports",
+   "source": {
+    "title": "What do we talk about when we talk about sandpaper? Not cricket, that’s for sure",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/cricket-ball-tampering-sandpaper-scandal-australia-pat-cummins-usman-khawaja",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "REFORM",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Nigel Farage's party, fighting to hang on to two giant donations",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two £36m donations to Reform UK came days before rules were tightened",
+    "url": "https://www.theguardian.com/politics/2026/dec/03/two-36m-donations-reform-uk-days-before-rules-tightened",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "INFANTINO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Fifa president whose $4m US tax bill troubled a senior colleague",
+   "topic": "sports",
+   "source": {
+    "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
+    "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Former Manchester mayor, now the first lifelong Catholic in No 10",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham to end ban on Catholic and Jewish PMs advising monarch on Church of England appointments",
+    "url": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments",
+    "published_date": "2026-12-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "8A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "PRIDE"
+    },
+    {
+     "word": "6D",
+     "guess": "REFORM"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "5A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "4A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "WESTLIFE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "1D",
+     "guess": "PRIDE"
+    },
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "6D",
+     "guess": "REFORM"
+    },
+    {
+     "word": "5A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "4A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "WESTLIFE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "2D",
+     "guess": "META"
+    },
+    {
+     "word": "6D",
+     "guess": "REFORM"
+    },
+    {
+     "word": "5A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "4A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "WESTLIFE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

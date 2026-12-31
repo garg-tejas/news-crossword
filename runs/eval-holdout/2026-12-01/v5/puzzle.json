@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-01",
+ "grid": [
+  "B####C###",
+  "LAMPARD##",
+  "A#A##U##H",
+  "C#R##Z##U",
+  "K#E#M#W#S",
+  "P#S#I#I#S",
+  "O#COLOGNE",
+  "O#A#A###Y",
+  "L###N####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BLACKPOOL",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Town said to have had almost every initiative going, yet very poor outcomes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI experts to be embedded around England to link up public services",
+    "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CRUZ",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Actor's surname: a supporting performance prize was split between this star and Tom Courtenay",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+    "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "LAMPARD",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Chelsea's record goalscorer, now enjoying a 2-0 win in the Coventry dugout",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
+    "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MARESCA",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Manchester City boss wanting a referees' apology after a draw at Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca",
+    "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "HUSSEY",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Former Australia batter praising Mitch Marsh's side for ignoring sandpapergate",
+   "topic": "sports",
+   "source": {
+    "title": "Australia’s next generation blocking out sandpapergate ‘distractions’, Hussey says",
+    "url": "https://www.theguardian.com/sport/2026/dec/01/current-australian-cricket-team-blocks-sandpapergate-noise-mike-hussey",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MILAN",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "City where a board heard a plan to reward clubs that bring through star players",
+   "topic": "sports",
+   "source": {
+    "title": "Clubs could receive vital windfalls for developing Champions League stars",
+    "url": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "WIG",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Item a director says has barely changed in 500 years, until he had it digitally tweaked",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
+    "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "COLOGNE",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Rhine city famed for its cathedral and scented water, losing its Ford car line",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ford to end car production in Germany after nearly a century",
+    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+    "published_date": "2026-12-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "8A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "4D",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "5D",
+     "guess": "HUSSEY"
+    },
+    {
+     "word": "6D",
+     "guess": "MILAN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "CRUZ"
+    },
+    {
+     "word": "8A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "3A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "7D",
+     "guess": "WIG"
+    },
+    {
+     "word": "4D",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "5D",
+     "guess": "HUSSEY"
+    },
+    {
+     "word": "6D",
+     "guess": "MALMO"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "3A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "1D",
+     "guess": "BLACKPOOL"
+    },
+    {
+     "word": "4D",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "5D",
+     "guess": "HUSSEY"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "MILAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,877 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "NETFLIX",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "THAMES",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition with no tie to the creditor-deal story."
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a standing description of the company that would work on any day."
+  },
+  {
+   "answer": "COVENTRY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general club trivia with no tie to the match."
+  },
+  {
+   "answer": "TUXEDO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is essentially a general definition, and 'favourite' is unsupported."
+  },
+  {
+   "answer": "CHERKI",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is career biography not tied to the story."
+  },
+  {
+   "answer": "LAMPARD",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography not tied to the match."
+  },
+  {
+   "answer": "PADEL",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition of the sport; 'loved by young cricketers' is a generalisation the article does not support."
+  },
+  {
+   "answer": "FIESTA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition not tied to the Cologne closure."
+  },
+  {
+   "answer": "CORBYN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography; the allotments and constituency are not in the story."
+  },
+  {
+   "answer": "CHURCHILL",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is stock Churchill trivia unconnected to the cyber speech."
+  },
+  {
+   "answer": "POUNDLAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition that would work on any day."
+  },
+  {
+   "answer": "FARAGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography not tied to the Jenrick appointment."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BALLAS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Head judge who can't abide praise and keeps a reindeer and silver tree at home",
+    "3": "Head judge on Strictly, known as the 'Queen of Latin'"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BOND",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional hero one writer wanted to be at ten, until deciding the actor was far cooler",
+    "2": "Film spy whose coolness is put on trial as a new actor takes over",
+    "3": "Agent 007, whose licence to seem cool is now being questioned by critics"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JENRICK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician mocked for telling a think-tank crowd that rejoining would bankrupt every family",
+    "2": "Tory defector, now a Treasury spokesman, ribbed as 'Honest Bob'",
+    "3": "Reform UK's would-be chancellor, who lost a Tory leadership race to Kemi Badenoch"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who says messages poured in from Greece and beyond about 'something strange'",
+    "2": "Football boss demanding a referees' apology after a fiery draw at Arsenal",
+    "3": "Manchester City's Italian manager, seeking a sorry from match officials"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Streaming giant behind a drama about a fallen crypto whizz",
+    "3": "Streaming service with the red N, maker of crypto drama The Altruists"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FINCHER",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Director baffled that 'people's bowels are in an uproar' over his digital tinkering",
+    "2": "Film director defending computer tweaks to a star's fake hair",
+    "3": "Director of Se7en and Fight Club, now defending his use of artificial intelligence"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OSCARS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Prizes where a film about a disgraced tech boss could be the first of its genre up for top film",
+    "2": "Film awards whose race has just begun, with a comedy and a documentary out in front",
+    "3": "Hollywood's golden statuettes, to be handed out on 14 March"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PUNK",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Youth craze whose 1976 followers, a writer said, thought anyone in their twenties was old",
+    "2": "Rowdy music scene that had short-haired youths sneering at flares and hippies",
+    "3": "Music movement led by the Sex Pistols as they set off on tour in 1976"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Utility whose lenders now dangle a 'golden share' after 18 agonising months",
+    "2": "Debt-soaked water company giving the Prime Minister a tricky choice"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85
+   }
+  },
+  {
+   "answer": "WILCOX",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Football executive leaving after a £155m spree on three midfielders failed to lift the side",
+    "2": "Director of football who has quit Manchester United after fans chanted for him to go",
+    "3": "Ex-Blackburn winger Jason, who has just left his top job at Old Trafford"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 55
+   }
+  },
+  {
+   "answer": "STANWAY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfield scorer who struck twice near Murcia to leave a dream trip all but booked",
+    "2": "England footballer whose double helped thrash Ukraine in a World Cup playoff",
+    "3": "Georgia, the Lionesses midfielder who bagged two in a 4-0 playoff win"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SIRIUS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that blew a 14-point lead, then won the title with a late header into an empty net",
+    "2": "Football underdogs from Uppsala, crowned champions on a wild final day",
+    "3": "Swedish champions who share their name with the brightest star in the night sky"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FORD",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carmaker whose boss says no factory-floor effort can close the cost gap",
+    "2": "US motor giant ending vehicle production at its Cologne plant",
+    "3": "Blue-oval carmaker behind the Fiesta, pulling the plug on German car-building"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RODGERS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Ex-manager dared at a shareholders' meeting to sue if claims about his exit are wrong",
+    "2": "Former Celtic boss accused of plotting a Saudi move while grumbling about the board",
+    "3": "Brendan, the Northern Irish manager who swapped Celtic for Al-Qadsiah"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager booked for holding up two fingers while miming a referee's card",
+    "2": "Football boss who insists his Gunners are still 'owed a lot' by referees",
+    "3": "Arsenal's Spanish manager, facing a touchline ban at Brentford"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer promising unmatched face scans will vanish within two seconds",
+    "2": "Hardware chain that plans to check shoppers' faces against a watchlist",
+    "3": "Australia's giant DIY warehouse chain, bringing in facial recognition"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company that says it cracked a lock built to withstand machines of the future",
+    "2": "Claude's maker, delaying its next model after an encryption breakthrough"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Host country where squads of 26 will be a first for this particular tournament",
+    "2": "Nation where Emma Hayes hopes to lead her US footballers next summer",
+    "3": "Samba-loving South American host of the 2027 Women's World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that rose six points clear of the drop zone after a striker's midweek double",
+    "2": "Frank Lampard's side, whose home comforts proved too much for Ipswich"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85
+   }
+  },
+  {
+   "answer": "REW",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenage debutant who practised glovework with balls bouncing off a bumpy plastic ramp",
+    "2": "Somerset youngster about to keep wicket for England fresh from his A-levels",
+    "3": "Thomas, 19, set to be England's third youngest man to play international cricket"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "WIG",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Item of costume a director says has barely changed since Shakespeare's day",
+    "2": "Fake hairpiece on Brad Pitt that got a computer-generated touch-up",
+    "3": "Hairpiece that an actor wears, the toupee's bigger cousin, now tweaked by computer"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CRUZ",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film star who shared a supporting prize with a co-winner from a sea-themed drama",
+    "2": "Actor honoured at the Gotham awards for a turn in comedy The Invite",
+    "3": "Penélope, the Spanish star picking up an early supporting-performance prize"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WILDE",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker who woke to 'crazy' prize news while busy shooting a festive comedy",
+    "2": "Director-star of The Invite who could make awards history",
+    "3": "Olivia, the Booksmart director, tipped for a double Oscar nod"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose suave agent Neil is one writer's idea of a truly cool spy",
+    "2": "Film star unveiled as the new boy taking on the role of 007",
+    "3": "Robert, the Twilight heart-throb now stepping into 007's shoes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 15,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TUXEDO",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment that made a card player look 'cool as hell' to a ten-year-old film fan",
+    "2": "Smart evening suit that helped make a young viewer want to be 007"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80
+   }
+  },
+  {
+   "answer": "SCORSESE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker who praises a German tech outfit for helping him storyboard",
+    "2": "Veteran director who has invested in artificial intelligence, as a rival defends its use",
+    "3": "Director of Goodfellas, now a backer of artificial intelligence tools"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MCLAREN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shopkeeper aged 28 whose Kings Road boutique dressed a rowdy new band",
+    "2": "Manager of the Sex Pistols who sold shocking T-shirts in his boutique",
+    "3": "Malcolm, the punk impresario who steered the Sex Pistols to fame"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHERKI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker dropped for his training, told the manager's door is there to be knocked on",
+    "2": "French footballer left out of Manchester City's squad at Arsenal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach whom his opposite number once found a thankless man to mark",
+    "2": "Coventry boss who got the better of Ipswich's Gary O'Neil"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85
+   }
+  },
+  {
+   "answer": "PADEL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Racket sport a captain says two cricketing brothers are great at, along with squash",
+    "2": "Trendy court game played by the Rew brothers away from cricket"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CANBERRA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Box-fresh city where a relaid outfield had the visiting team worried",
+    "2": "Australian city where a teenage wicketkeeper gets his England debut",
+    "3": "Australia's capital city, hosting the last of five T20 cricket matches"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CALAIS",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Port where a truckload of frozen meat was once stuck for 27 days",
+    "2": "French port receiving 50 weekly meat trucks from a Wiltshire exporter",
+    "3": "French ferry port facing Dover, where exporters' paperwork is checked"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ABATTOIR",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Workplace where five trucks left with a wad of health certificates, stamps galore",
+    "2": "Meat plant where lorries wait for a vet before heading to Europe",
+    "3": "Slaughterhouse, by its French name, where an exporter's beef run begins"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Model that rolled out of a Rhineland plant for 47 years until 2023",
+    "2": "Popular small Ford once built in Cologne and loved by British drivers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95
+   }
+  },
+  {
+   "answer": "CORBYN",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician surprised to learn he would be co-leading a brand new party",
+    "2": "Former Labour leader whose troubled new party may soon get a new name"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92
+   }
+  },
+  {
+   "answer": "CHURCHILL",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "MP recalled by a watchdog chief for urging faster preparation, alongside a Scot",
+    "2": "Famous 1939 voice of warning, invoked in a speech about cyber threats"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 90
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town that had 'almost every initiative going', yet got poor results for the money",
+    "2": "Seaside town where Louise Haigh launched a scheme to link up public services",
+    "3": "Lancashire resort famous for its Tower and illuminations, now piloting data sharing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BLANCHETT",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "1": "Screen star among famous names urging a premier to spare 288 trees",
+    "2": "Oscar-winning actor backing Adelaide's 'Stop the Chop' tree protesters",
+    "3": "Cate, the Australian star of Tár, speaking up for city parklands"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TIKTOK",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "App where a year 6 pupil fears one star could talk people out of using maths",
+    "2": "Video app on which 44% of surveyed pupils see news every week",
+    "3": "Chinese-owned short video app, famous for dance trends, now a pupils' news source"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 98
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Budget retailer whose recent collapse has deepened worries about shopping streets",
+    "2": "Discount chain put into administration as TG Jones faces more closures"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party boss said to be hardly spoiled for choice when picking a money spokesman",
+    "2": "Reform UK leader who handed a Tory defector the Treasury brief"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 98
+   }
+  }
+ ]
+}

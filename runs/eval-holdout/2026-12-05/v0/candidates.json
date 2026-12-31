@@ -1,0 +1,864 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "TORY",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRENTFORD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "THIAGO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FERNANDES",
+   "levels": [
+    "2"
+   ],
+   "why": "Fernandes set up both of Cunha's goals, not just one."
+  },
+  {
+   "answer": "ENGLAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WEMBLEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRAZIL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHELSEA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARCOLA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EMEGHA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PALACE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MATETA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GEELY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TOILET",
+   "levels": [
+    "3"
+   ],
+   "why": "'Loo, in politer terms' is muddled, and toilet access was only one of several problems in the study, not its heart."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "STRIKE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of action that led a trio of sacked friends, in the end, to open a go-kart track",
+    "2": "Marathon industrial action at a car parts factory, now retold in a three-part drama",
+    "3": "Walkout of nearly 1,000 days near Caernarfon that S4C has turned into a drama"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 68,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TORY",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of hopeful left waiting until January, with a 'Merry Christmas, see you in a month'",
+    "3": "Nickname for a member of Kemi Badenoch's party, now rethinking how it picks candidates"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader weighing imposed shortlists after newcomers kept losing to old hands",
+    "2": "Party leader whose call for fresh political talent has run into grumbling local activists",
+    "3": "Kemi, the Conservative leader who has paused her party's choosing of candidates"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 72,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FARMERS",
+   "article": "a03",
+   "topic": "other",
+   "clues": {
+    "1": "Workers who may need 'joined-up plans', not just scattered bird seed, to get paid",
+    "2": "Rural workers in England who may see their nature payments squeezed",
+    "3": "NFU members, facing possible cuts to their sustainable farming incentive"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LONDON",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where two giant puppets joined a march that set off from a broadcaster's front door",
+    "2": "Capital city where marchers headed to Downing Street to demand rules for AI",
+    "3": "Home of Big Ben, where protesters marched against the machines on Saturday"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 93,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon who loomed over marchers as a giant puppet, alongside a fellow tech boss",
+    "2": "Tech billionaire first-named Elon, mocked in puppet form at an AI protest",
+    "3": "Tesla and SpaceX boss whose giant likeness was paraded at a march against AI"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 98,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FLORIDA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "State where shops even sell specially decorated cakes for the arrival of a big storm",
+    "2": "American state whose residents' daft escapades are re-enacted in a TV comedy",
+    "3": "Sunshine State whose famous 'Man' meme has inspired a docu-comedy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ODENKIRK",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose turn in stick-on facial hair is hailed as a great moment in a silly comedy",
+    "2": "Actor called Bob who dons a disguise to re-enact a real-life act of daftness",
+    "3": "Better Call Saul star popping up in the comedy It's Florida, Man"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NORWAY",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Country where two bickering diners down granitas and lambs' hearts for a fifth series",
+    "2": "Scandinavian country where a comic duo take their latest foodie road trip on TV",
+    "3": "Land of fjords now hosting Steve Coogan and Rob Brydon's latest TV jaunt"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRYDON",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian whose veneered teeth and odd dreams about a friend hint at simmering envy",
+    "2": "Panel show regular who needles his dining companion about dating younger women on TV",
+    "3": "Welsh comic called Rob who trades impressions with Steve Coogan in The Trip"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "London football club whose dying-moments equaliser frustrated Manchester City",
+    "3": "Premier League side nicknamed the Bees, who held City to a 1-1 draw"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 93
+   }
+  },
+  {
+   "answer": "THIAGO",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "Brentford forward called Igor whose late goal pegged back Manchester City",
+    "3": "Brazilian Bees marksman, Igor, who cancelled out a Haaland penalty"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose manager wants supporters dreaming of a continental tour next season",
+    "2": "Yorkshire football club whose stoppage-time header sank Ipswich",
+    "3": "Elland Road side for whom Dominic Calvert-Lewin scored twice"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SPURS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Team whose new boss once watched them from the stands with two friends, as a fan",
+    "2": "North London football club hoping to end a long derby drought against Arsenal",
+    "3": "Tottenham's nickname, as Roberto De Zerbi readies the side for Sunday's big derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 88,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CUNHA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose boss's choice to field him as the No 9 paid off twice in ten minutes",
+    "2": "Manchester United's Brazilian scorer of two quick goals against Coventry",
+    "3": "Matheus, the Old Trafford forward who struck twice after a protest-hit start"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FERNANDES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who smashed one into the roof of the net, then punched the air over and over",
+    "3": "Portuguese playmaker Bruno, who apologised to visitors for a delayed kick-off"
+   },
+   "quality": {
+    "1": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Team left waiting in the dressing room while their opponents were stuck behind protesters",
+    "2": "Midlands football club beaten 3-1 at Old Trafford after a long delay",
+    "3": "Frank Lampard's side, who had an extra hour and a half to kill before kick-off"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach who shrugged 'we will never know' about the effect of a 95-minute wait",
+    "2": "Coventry manager pondering whether a protest delay cost his side the match",
+    "3": "Former Chelsea and England midfielder Frank, beaten 3-1 at Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Favourite toy that a six-year-old in Sydney wanted emblazoned on her Christmas present",
+    "2": "Famous doll whose name is on a kids' smartwatch listed with calorie tracking",
+    "3": "Mattel's glamorous doll, caught up in a row over a children's gadget"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Website where a mum's Christmas search turned up a shock in pink silicone",
+    "2": "Online retail giant whose listing said a children's watch counted calories",
+    "3": "Jeff Bezos's company, where a disputed smartwatch listing was spotted"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ENGLAND",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "National women's football side that cruised past Ukraine to reach the World Cup",
+    "3": "Sarina Wiegman's Lionesses, booking their ticket to Brazil"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Famous London stadium where the Lionesses sealed their World Cup place",
+    "3": "National stadium with the arch, scene of a 3-0 win over Ukraine"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 98,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "South American country hosting the next Women's World Cup",
+    "3": "Samba nation where the Lionesses will chase a first global title"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "RUSSO",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who met a dinked, curling cross first time to settle any lingering nerves",
+    "2": "Lionesses striker called Alessia who opened the scoring against Ukraine",
+    "3": "Arsenal and England forward whose early goal eased the path to Brazil"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 93,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "London football side that thumped Liverpool 3-0 to ease pressure on their boss",
+    "3": "Stamford Bridge club managed by Xabi Alonso, flying high after a big win"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool forward called Bradley who saw red in the defeat at Chelsea",
+    "3": "French winger whose two yellow cards left the Anfield side a man short"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 20
+   }
+  },
+  {
+   "answer": "EMEGHA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea forward off the bench who helped to sink Liverpool 3-0",
+    "3": "Dutch striker Emmanuel, who joined the Blues from Strasbourg, scoring against Liverpool"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 45
+   }
+  },
+  {
+   "answer": "PODEMOS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party whose leader is stepping down after it managed just 0.32% of the vote",
+    "2": "Spanish leftwing party, born of protest camps, that has lost all its seats",
+    "3": "Anti-austerity movement founded by Pablo Iglesias, whose name means 'we can'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "IGLESIAS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ex-lecturer who declared that 'you don't take heaven by consensus'",
+    "2": "Ponytailed founder of Podemos who says his old party has vanished as a force",
+    "3": "Pablo, the former Spanish deputy prime minister who led an anti-austerity surge"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MAHMOOD",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister on a peacemaking round of meetings after remarks about uniforms at parades",
+    "2": "Home secretary trying to reassure LGBTQ+ Labour MPs about police at pride",
+    "3": "Shabana, the Cabinet minister in charge of the Home Office, soothing party critics"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 82,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MACRON",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader quoted in a purported Japanese-language transcript that was branded a forgery",
+    "2": "European president targeted, with Andy Burnham, by a fake phone call story",
+    "3": "Emmanuel, the Elysee Palace resident, dismissing a Kremlin-backed tale"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DOHA",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a spy chief warned that the world need not become a runaway train",
+    "2": "Gulf city where the head of MI6 spoke about the catastrophic risks of AI",
+    "3": "Capital of Qatar, venue for a British intelligence chief's big AI speech"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "London football side that let a 3-0 half-time lead slip at Aston Villa",
+    "3": "Selhurst Park's Eagles, pegged back to 3-3 in the 95th minute"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 50,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MATETA",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Crystal Palace forward with two first-half goals at Villa Park",
+    "3": "French frontman Jean-Philippe, bagging a brace for the Eagles"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 82,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GEELY",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Chinese carmaker whose British chief predicts an electric vehicle price war",
+    "3": "Chinese owner of Volvo, warning that cheaper electric cars may hit Britain"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TARIFFS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Charges that have stopped a Sheboygan game shop taking holiday special orders",
+    "2": "Import levies that American small retailers say are pushing up festive prices",
+    "3": "Trump's favourite trade weapon, squeezing US toy shops this Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ELBA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who brought his mum to an interview, where she offered round sweets",
+    "2": "Screen star called Idris, musing on greying and less bulgy muscles",
+    "3": "Luther star, newly knighted, who is about to release his second film as director"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "IBIZA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Island where a greying actor popped up this summer to play alongside Solomun",
+    "2": "Spanish party island where Idris Elba did a turn as a DJ",
+    "3": "Balearic clubbing hotspot that featured in a Luther star's busy summer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FLOODS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "1": "Emergencies that England's crews, unlike Scotland's, have no legal duty to attend",
+    "2": "Watery disasters that fire chiefs say they need more money to tackle",
+    "3": "Deluges like those brought by storm Babet, stretching England's fire services"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TOILET",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Facility a courier was flatly refused, though the restaurant was completely empty",
+    "2": "Convenience that women delivery drivers struggle to get access to on shift"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85
+   }
+  }
+ ]
+}

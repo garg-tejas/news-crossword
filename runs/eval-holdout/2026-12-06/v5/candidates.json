@@ -1,0 +1,840 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "POTTER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PEARCE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BOOMER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'Sitcom-sized' is meaningless and misleading; Wentworth is a drama."
+  },
+  {
+   "answer": "DUNBLANE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MURRAY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FORTNUM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SCOTCH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: muddled; reads as if whisky is credited to Fortnum's, and 'scotch' alone is not a sausage-wrapped egg."
+  },
+  {
+   "answer": "JENRICK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KUDUS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer whose airborne scissor kick lit up a half where nobody had dared to blink",
+    "2": "Spurs forward whose spectacular scissor kick opened the scoring in the derby",
+    "3": "Ghana forward whose acrobatic scissor kick put Spurs ahead against Arsenal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 35,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who got an unprompted sorry after a rival celebrated right in front of his bench",
+    "2": "Derby manager owed an apology by De Zerbi for a bench-side celebration",
+    "3": "Arsenal manager who got De Zerbi's apology after the north London derby"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GABRIEL",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender who got the run on his marker and headed a free-kick to spoil the party",
+    "2": "Arsenal defender, known by his first name, whose header rescued a derby point",
+    "3": "Brazilian centre-back Magalhães, known by first name, who headed Arsenal level with Spurs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GLAZER",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Co-owner who says he can't blame supporters for blocking the team coach",
+    "2": "Manchester United co-owner, by surname, who says protesting fans may be frustrated",
+    "3": "American family name of the Old Trafford co-owner who says angry fans have a point"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RODRI",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder, once a business student, whose old club is about to visit his new one",
+    "2": "Barça midfielder, a former student, preparing to face Manchester City",
+    "3": "Spain's Ballon d'Or-winning midfielder, now at Barça, about to face Man City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who says there is still enough time for his captain before the Oslo trip",
+    "2": "England manager weighing up his side's two possible Euro 2028 qualifying paths",
+    "3": "German boss of the Three Lions, hopeful his captain will be fit to face Norway"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DEDIC",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Substitute whose idiotic double booking left him apologising to team-mates",
+    "2": "Newcastle defender, a £30m summer signing, sent off in the derby with Sunderland",
+    "3": "Bosnian full-back whose red card for Newcastle helped Sunderland win the derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 1,
+    "2": 10,
+    "3": 18
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who gave the home stand an icy stare after fans booed his double substitution",
+    "2": "Everton manager booed after letting a lead slip twice against Fulham",
+    "3": "Scottish manager, once of Man United, who glared at booing Everton fans"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club that twice came from behind, then heard the other side's fans booing",
+    "2": "London football club whose late Tete goal earned a 2-2 draw at Everton",
+    "3": "Craven Cottage club that battled back twice for a point at Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "POTTER",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "2": "English coach of Sweden, by surname, who may meet England in Euro 2028 qualifying",
+    "3": "Former Chelsea boss Graham, now Sweden's coach, who may face England"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HADLEE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who caught a batter out to gift a debutant his first wicket, at his own expense",
+    "2": "New Zealand cricket great recalled for taking nine wickets in a Brisbane Test innings",
+    "3": "Sir Richard, Kiwi all-rounder starring in a look back at trans-Tasman Test classics"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Football opponents who had to wait 95 extra minutes while the other team's coach was blocked",
+    "2": "Midlands football club beaten 3-1 after protests delayed the Old Trafford kick-off",
+    "3": "Sky Blues football club whose match at Man United started very late"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ETIHAD",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Airline whose 10-year deal gave a football ground a new name, recalled in a club timeline",
+    "2": "Airline sponsor of Manchester City, featured in a timeline of the club's spending saga",
+    "3": "Abu Dhabi airline whose name is on Man City's stadium, amid the club's charges saga"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "PEARCE",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City director, by surname, found to have lied to the commission",
+    "3": "Simon, the Man City board member at the heart of the sham sponsorship ruling"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BOOMER",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "2": "TV drama character, a nickname, freed on parole into a halfway house",
+    "3": "Nickname of Susan Jenkins, the beloved Wentworth character back in a reboot"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 5,
+    "3": 45
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First-time comedy host who finally got to sing a title song her films never gave her",
+    "2": "Actress who hosted Saturday Night Live for the first time in a letdown episode",
+    "3": "Mean Girls and Mamma Mia! actress whose SNL hosting debut fell flat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MOZART",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Composer whose bassoon showpiece now cheekily quotes the Queen of the Night",
+    "2": "Classical composer whose wind concertos get a bubbly new Swiss recording",
+    "3": "Magic Flute composer whose complete wind concertos have a fizzing new album"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BASSOON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Woodwind instrument whose cadenza sneaks in a tune from a queen of opera",
+    "2": "Low woodwind instrument, played genially by Mandolesi on a new Mozart album",
+    "3": "Deep double-reed woodwind praised as 'genial' on a new set of Mozart concertos"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KARAOKE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pastime where a rock frontman slips his own name into a ghost-hunting film theme",
+    "2": "Sing-along pastime where Justin Hawkins now favours the Ghostbusters theme",
+    "3": "Bar-room singing pastime where The Darkness frontman busts out Ghostbusters"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DARKNESS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rock band whose one hit, says its singer, bought a house and two cars",
+    "2": "Justin Hawkins' rock band, whose big song put his daughter through school",
+    "3": "Glam-rock band behind 'I Believe in a Thing Called Love', in a singer's playlist"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DUNBLANE",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Scottish town beside the luxury hotel starring in a new Channel 4 series",
+    "3": "Andy Murray's home town, near the hotel now getting its own TV series"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MURRAY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Tennis family name of Kim and Andy, whose Cromlix hotel is now on TV",
+    "3": "Surname of the Wimbledon champion whose luxury hotel stars on Channel 4"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film heroine from a pink fantasy land, tonight's pick despite feminist misgivings",
+    "2": "Doll turned film title, tonight's TV movie choice with Margot Robbie",
+    "3": "Mattel doll whose Greta Gerwig movie is the film choice on ITV1 tonight"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NIGHY",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor famed for dry wit who was handed an outstanding contribution prize at 76",
+    "2": "British actor from Love Actually, honoured at the independent film awards",
+    "3": "Bill, the veteran Pirates of the Caribbean actor honoured at the Bifas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ELSINORE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film that walked in with 12 nominations and went home with absolutely nothing",
+    "2": "Film starring Andrew Scott that was snubbed at the British independent awards",
+    "3": "Hamlet's castle, also the title of the Andrew Scott film shut out at the Bifas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 1,
+    "2": 8,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GOYA",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Painter thought to have made 23 canvases for a duchess's long-ruined summer home",
+    "2": "Spanish painter whose works are on loan to a newly opened Madrid palace",
+    "3": "Spanish master of the Maja portraits, honoured as a restored Madrid palace opens"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MADRID",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a palace with black swans in its grounds has finally let the public in",
+    "2": "Capital city that spent €9m rescuing an 18th-century palace from ruin",
+    "3": "Spanish capital, home of the Prado, where a lost palace has just opened"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FORTNUM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "First name in a posh Piccadilly grocer whose boss is backing diversity",
+    "3": "Partner of Mason in the royal grocer doubling down on inclusion"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SCOTCH",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of egg a royal grocer says it invented back in 1738",
+    "2": "Word before 'egg' for the snack Fortnum's invented, noted as it backs diversity"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 90,
+    "2": 93
+   }
+  },
+  {
+   "answer": "OCTOPUS",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Energy firm with a sea-creature name that a brash newcomer hopes to emulate",
+    "2": "Sea-creature-named energy supplier whose success upstart Fuse may or may not match",
+    "3": "British energy giant, named like an eight-armed animal, that Fuse is measured against"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "REVOLUT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital bank where the two founders of a fast-growing energy supplier cut their teeth",
+    "2": "Banking app company whose alumni, Chang and Orr, founded Fuse Energy",
+    "3": "London fintech bank, a Monzo rival, that bred the bosses of Fuse Energy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a car factory will close in 2028 in the world's priciest place to build",
+    "2": "German city where Ford has announced it will stop making cars",
+    "3": "Cathedral city on the Rhine that is losing its Ford car plant"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BANGOR",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "University city joining Bournemouth and Middlesex in warning of job cuts",
+    "2": "Welsh university city where staff face redundancy as overseas students dwindle",
+    "3": "North Wales cathedral city whose university is planning possible redundancies"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MEGHAN",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Royal whose possible ban from Britain was waved away as 'just a tweet'",
+    "2": "Duchess, by first name, at the centre of a Reform UK row over entry to Britain",
+    "3": "Prince Harry's wife, whom Zia Yusuf says he would bar from the UK"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "JENRICK",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Senior Reform UK figure, a former Tory, distancing himself from Yusuf's Meghan remark",
+    "3": "Ex-Conservative Robert, now in Reform, who says a Meghan ban isn't policy"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "EISENKOT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Political newcomer who posted 'I did it' just hours before his deadline ran out",
+    "2": "Israeli opposition leader who says he can now form a government",
+    "3": "Former Israeli army chief Gadi, bidding to unseat Netanyahu"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 12,
+    "3": 30
+   }
+  },
+  {
+   "answer": "KNESSET",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Parliament of 120 seats where a new coalition faces a vote within days",
+    "2": "Israeli parliament that will vote on Eisenkot's emergency government",
+    "3": "Jerusalem's parliament, where Netanyahu could soon be voted out"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 88
+   }
+  },
+  {
+   "answer": "NASDAQ",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Exchange whose chief economist says round-the-clock dealing was bound to happen",
+    "2": "US stock exchange whose economist welcomed 23-hour share trading",
+    "3": "Tech-heavy New York stock market, as US shares move to 23-hour days"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BELL",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ringing object whose century-old daily ritual matters less with 23-hour dealing",
+    "2": "Object rung to open Wall Street, now losing clout as trading hours stretch",
+    "3": "Object that chimes to start New York share trading, now set to run 23 hours"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "OHIO",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "State where a village of four police officers has signed up for federal cash",
+    "2": "US state whose small towns are taking ICE money, to some residents' dismay",
+    "3": "Midwestern Buckeye State where ICE contracts have become a small-town cash cow"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 93
+   }
+  }
+ ]
+}
