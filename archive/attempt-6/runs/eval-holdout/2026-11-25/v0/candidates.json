@@ -1,0 +1,1335 @@
+{
+ "proposed": 64,
+ "rejected_by_code": [
+  {
+   "answer": "PORRIDGE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "SANDPAPER",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "STIG",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TIDAL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MAHLER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ALI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TARANTINO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "POUNDLAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EASYJET",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "META",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FARAGE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GOVE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WIRTZ",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NEWLANDS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RINGDOWN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "USDAW",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SAYERS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LAMMENS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a biographical fact with no tie to this story."
+  },
+  {
+   "answer": "MARCINIAK",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general fact with no tie to this story."
+  },
+  {
+   "answer": "GLAMBOT",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition with no tie to this story."
+  },
+  {
+   "answer": "VANADIUM",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "DUNSFOLD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MCBRIDE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SOMMER",
+   "levels": [
+    "3"
+   ],
+   "why": "3 relies on a Euro 2020 penalty save, not this story."
+  },
+  {
+   "answer": "LAPTOPS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 has no tie to Rabada or the story and is vague."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RAMSAY",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New host who has already been a guest on the programme three times",
+    "2": "Chef and car enthusiast taking the wheel of a revived BBC motoring show",
+    "3": "Fiery TV chef swapping the kitchen for the Top Gear test track"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 3,
+    "2": 18,
+    "3": 62
+   }
+  },
+  {
+   "answer": "STIG",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Mystery figure from a car show, confirmed to return for its new series",
+    "3": "Anonymous helmeted driver who will be back when Top Gear returns"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BEATLES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose old headquarters worries the neighbouring tailors about crowded pavements",
+    "2": "Band whose famous rooftop will open to fans, though live music is banned up there",
+    "3": "Fab Four whose Savile Row building is set to become a visitor attraction"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 82,
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TIDAL",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Music streaming service planning to delete millions of songs made wholly by machines",
+    "3": "Spotify rival, once championed by Jay-Z, now banning entirely AI-made music"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 18,
+    "3": 72
+   }
+  },
+  {
+   "answer": "MAHLER",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Composer whose Sixth Symphony turns up on a Grand Theft Auto VI radio station",
+    "3": "Austrian symphony giant now blaring from car radios in the new Grand Theft Auto"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 38
+   }
+  },
+  {
+   "answer": "PITT",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who has agreed to say no more about a long quarrel over some vineyards",
+    "2": "Film star who has settled a court fight with his ex-wife over a French winery",
+    "3": "Hollywood Brad who has made peace with Angelina Jolie over their château"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 93,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ALI",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Boxer who, an actress recalls, wandered onstage after her Broadway play to act a scene",
+    "3": "Boxing great called Muhammad who saw his own story in a Broadway hit"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 88,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CULKIN",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who took fresh graffiti across the street as a sign when naming his baby",
+    "2": "Scream 4 actor, youngest of seven acting-family siblings, who now enjoys playing creeps",
+    "3": "Rory, kid brother of the Home Alone star, interviewed about his new crime drama"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ODUDU",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Campmate whose offer of help with dinner led to hundreds of complaints to a regulator",
+    "2": "Big Brother presenter at the centre of a jungle row on I'm a Celebrity",
+    "3": "TV host AJ, whose camp cooking clash with Mariella Frostrup got viewers talking"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 6,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TARANTINO",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Director whose childhood memories of old Los Angeles fed the story of stuntman Cliff Booth",
+    "3": "Pulp Fiction director leading Hollywood's wave of nostalgia for itself"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Budget shop chain with 600 stores that has called in administrators before Christmas",
+    "3": "High street discount chain, famed for one-coin bargains, that has collapsed"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EASYJET",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Budget airline whose profits plunged 96% as fuel prices soared",
+    "3": "Orange-liveried Luton carrier warning that some rival airlines could go bust"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PORRIDGE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Humble dish that trendy cooks are now topping with chilli oil and bone broth",
+    "2": "Breakfast food billed as 'nature's Ozempic' because it keeps shoppers full for longer",
+    "3": "Goldilocks's favourite breakfast, now the unlikely star of a health craze"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 55,
+    "3": 98
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer whose annual report spots shoppers doing 'fibre-maths' in their own kitchens",
+    "2": "Supermarket reporting a 124% jump in sales of its own Scottish oats",
+    "3": "Upmarket John Lewis grocer saying weight-loss jabs are reshaping shopping baskets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Giant FTSE 100 caterer planning to shift its main share listing to New York",
+    "3": "School canteen giant, named like a navigator's tool, heading for Wall Street"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "META",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Social media firm whose staff fear AI moderators are removing the wrong posts",
+    "3": "Facebook's owner, facing worries from insiders about robots policing content"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Prime minister defending his courting of influencers after a TikTok storm",
+    "3": "Former Manchester mayor whose Downing Street party for TikTokers backfired"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister promising 'substantial savings' in a budget update due in three weeks",
+    "2": "Treasurer calling a jump in inflation to 4.9% a 'very serious moment'",
+    "3": "Australia's money chief, Jim, facing a surge in prices before Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 40,
+    "3": 68
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Politician reuniting with Arron Banks as the 'Bad Boys' gear up for another vote",
+    "3": "Reform UK's Nigel, back for a sequel to the Brexit referendum fight"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 88,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GOVE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Politician fronting Stay Out, a rival to the hardline anti-EU campaigners",
+    "3": "Michael, the former Tory minister who is back campaigning against rejoining the EU"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ISAK",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer who poked the ball between a veteran goalkeeper's legs on a bitterly cold night",
+    "2": "Liverpool striker whose two goals helped sink Club Brugge",
+    "3": "Swedish forward Alexander, scoring twice in the Champions League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool playmaker whose fine finish helped see off Club Brugge",
+    "3": "German star Florian, on the scoresheet in a 3-0 Champions League win"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GARNACHO",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who has wiped every trace of his current club from his social media",
+    "2": "Winger frozen out at Aston Villa while on loan from Chelsea",
+    "3": "Argentina's overhead-kick wonderkid Alejandro, now stuck on the sidelines"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who named one substitute fewer than the rules allowed him",
+    "2": "Aston Villa boss leaving a loan winger out of his squad for a third game running",
+    "3": "Spanish coach Unai, famed for Europa League wins, with an outcast on his hands"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GUARDIOLA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach who says his stomach will tell him when the time is right to return",
+    "2": "Former Manchester City boss who says his next job will be with a national team",
+    "3": "Pep, the serial trophy winner who turned down the chance to manage Italy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose owners want partners to help pay for a new or rebuilt ground",
+    "2": "Premier League club whose Saudi owners want to sell up to a quarter through new shares",
+    "3": "Magpies of St James' Park, looking for fresh investors"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "KHAWAJA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter who dictated his suggested group apology to two podcast hosts",
+    "2": "Former Test opener proposing a peace deal to end Australia's ball-tampering row",
+    "3": "Australian left-hander Usman, whose memoir reignited sandpapergate"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Item a young player was filmed holding, starting a saga that refuses to die",
+    "2": "Rough material at the heart of Australia's 2018 cricket cheating scandal",
+    "3": "DIY abrasive that got Steve Smith and David Warner banned, and is in the news again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SCHOLES",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder who unretired after seven months to help his club through an injury crisis",
+    "2": "Manchester United veteran recalled in a column on players who came out of retirement",
+    "3": "Ginger-haired England great Paul, cited as a famous football comeback"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who urged fans to bring their laptops to help create some atmosphere",
+    "2": "South African fast bowler who lamented empty stands despite being player of the match",
+    "3": "Proteas paceman Kagiso, wishing more people had come to watch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NEWLANDS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "2": "Cape Town cricket ground where locals struggle to get New Year Test tickets",
+    "3": "Famous ground beneath Table Mountain, braced for the Barmy Army"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 78
+   }
+  },
+  {
+   "answer": "ASTEROID",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Space rock that Nasa deliberately rammed, now seen up close four years on",
+    "3": "Dinosaur-dooming kind of space rock that humanity is learning to nudge aside"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAMSTER",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal whose wheel a busy composer borrowed to describe her most frantic spell",
+    "2": "Small pet whose wheel summed up Caroline Shaw's overloaded working life",
+    "3": "Furry pet on a wheel, a composer's image for being far too busy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RINGDOWN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Caroline Shaw's 'electronic cinematic' pop duo, its name starting like a phone call",
+    "3": "Duo of Caroline Shaw and Danni Lee Parpan, making electronic cinematic pop"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 20,
+    "3": 10
+   }
+  },
+  {
+   "answer": "BOCHUM",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a composer gazed up in awe at giant exhaust pipes before her gig",
+    "2": "German city whose old steelworks now hosts string quartets as an arts venue",
+    "3": "Ruhr city, home of the Jahrhunderthalle, where Caroline Shaw came to play"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "USDAW",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Shopworkers' union angry that Poundland's owners failed to engage with it",
+    "3": "Britain's big shop staff union, speaking up for Poundland workers, in initials"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "PEPCO",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retail group that let a bargain chain go last year for a single pound",
+    "2": "European retailer that sold Poundland to Gordon Brothers for just £1",
+    "3": "Warsaw-listed European discount group that used to own Poundland"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "TAILORS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Craftspeople who feared narrow pavements would clog with visiting music fans",
+    "2": "Savile Row suit makers who objected to plans for a Beatles attraction",
+    "3": "Makers of bespoke suits, worried about their new Fab Four neighbours"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PRESTON",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Keyboard player who joined a famous lunchtime-style gig high above a London street",
+    "2": "Billy, the American electric piano player on the Beatles' rooftop",
+    "3": "Billy, the musician often called the Fifth Beatle for playing on Get Back"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BANJO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dancer and ex-campmate who asked viewers to give a broadcaster 'a bit of grace'",
+    "2": "Jordan, a Diversity dancer, who spoke up about the I'm a Celebrity row",
+    "3": "Jordan of Diversity, who shares his surname with a plucked instrument"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 88
+   }
+  },
+  {
+   "answer": "TELEGRAPH",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word after 'bush' naming the camp cabin where producers reportedly had a quiet chat",
+    "2": "Jungle show's 'bush' cabin, named after an old way of sending messages",
+    "3": "I'm a Celebrity's Bush ___, the hut where campmates confide to camera"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "STAVELEY",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Businesswoman whose exit two years ago left a state fund owning more of a club",
+    "2": "Amanda, the former minority shareholder who departed Newcastle United",
+    "3": "Amanda, the dealmaker who fronted the Saudi-backed takeover of Newcastle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SAYERS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Chadd, the Australian seamer now supporting Khawaja's sandpaper claims",
+    "3": "Chadd, South Australian seamer whose lone Test was in Johannesburg in 2018"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 40
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who saved one penalty, then dropped a high ball late on",
+    "2": "Manchester United keeper, Senne, whose fumble gifted Sporting a draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70
+   }
+  },
+  {
+   "answer": "MARCINIAK",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Referee sent to the screen to wipe out what looked like a late winner",
+    "2": "Referee Szymon, whose cards left Manchester United fuming in Lisbon"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50
+   }
+  },
+  {
+   "answer": "SKELETON",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Word insiders use for the bare-bones teams now left checking posts",
+    "2": "Bony frame that describes Meta's thinned-out moderator crews",
+    "3": "Bony framework, also the word for a bare minimum staff at Meta"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NUGGET",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bite-sized snack that ended a string of odd words mouthed outside a famous door",
+    "2": "Chicken snack in an influencer's phrase that caused a Downing Street storm",
+    "3": "Breaded chicken morsel that somehow got caught up in a No 10 political row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GLAMBOT",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Camera gadget that influencers were posing for when their host said hello",
+    "2": "Robot camera, the red carpet kind, set up for creators inside No 10"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 50
+   }
+  },
+  {
+   "answer": "DOORMAN",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Theatre worker who stayed behind while a banned champion roared to empty seats",
+    "3": "Stage employee who minds the entrance, present for Ali's private performance"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "VANADIUM",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal in a British firm's batteries, picked for just one shortlisted project",
+    "2": "Metal used in flow batteries that lost out to Chinese-made lithium ones"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RAVENNA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Third-tier club where a 46-year-old star ended an 11-year break",
+    "2": "Italian Serie C side that gave Ronaldinho a surprise comeback",
+    "3": "Italian city of dazzling mosaics whose football club fielded Ronaldinho"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who quit for a year to get ready for the end of the world",
+    "2": "Carlos, Argentine keeper who took a religious retreat before 2000"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50
+   }
+  },
+  {
+   "answer": "ALLIGATOR",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Blameless reptile a gamer can bother to a 24-minute symphony soundtrack",
+    "2": "Snappy swamp reptile that shares GTA VI's world with Mahler's music",
+    "3": "Florida swamp reptile with a broad snout, roaming the latest GTA"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MIRAVAL",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Winery where a couple wed, then spent years in court over its shares",
+    "2": "French château at the heart of Brad Pitt and Angelina Jolie's wine feud",
+    "3": "Provence rosé estate once jointly owned by Brangelina"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 72,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DIMORPHOS",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Small asteroid that Nasa's Dart craft deliberately knocked off course",
+    "3": "Moonlet of Didymos, target of humanity's first asteroid-nudging test"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BOULDERS",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Large rocks found swarming around Dimorphos after Nasa's deliberate crash",
+    "3": "Huge rounded rocks, a surprise find floating round a struck asteroid"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DUNSFOLD",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Surrey airfield that has been Top Gear's home track since 2002",
+    "3": "Surrey village whose aerodrome hosts the Stig's famous test laps"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 78,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HAVOC",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Baby's name an actor took as settled after seeing fresh graffiti across the street",
+    "2": "Chaotic first name Rory Culkin chose for his baby daughter",
+    "3": "Word for mayhem that Rory Culkin has given his daughter as a name"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "HARP",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument a father predicts his spookily named baby girl will one day play",
+    "2": "Gentle stringed instrument Rory Culkin imagines his daughter playing",
+    "3": "Angelic stringed instrument, Culkin's vision of a sweet, quiet child"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MCBRIDE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Catherine, the newcomer joining Farage and Banks for another EU fight",
+    "3": "Catherine, pro-Brexit economist now teaming up with the Bad Boys"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 12
+   }
+  },
+  {
+   "answer": "SOMMER",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Veteran goalkeeper whose unpressured stray pass set up the opening goal",
+    "2": "Club Brugge's Swiss keeper, whose mistake handed Liverpool the lead"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "LAPTOPS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Work gadgets a fast bowler urged fans to bring along to liven up empty stands",
+    "2": "Portable computers Rabada suggested fans take to the Centurion Test"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 90,
+    "2": 88
+   }
+  }
+ ]
+}

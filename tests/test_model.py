@@ -16,6 +16,12 @@ class ModelTests(unittest.TestCase):
         mixed, _ = model.fit([(x, 1, 1.0)] * 8 + [(x, 0, 1.0)] * 8)
         self.assertLess(model.predict(mean, x), model.predict(mixed, x))
 
+    def test_guessability_is_on_a_log_odds_scale_and_only_for_outsiders(self):
+        self.assertAlmostEqual(0.0, model.log_odds(50))
+        self.assertGreater(model.log_odds(20) - model.log_odds(2), model.log_odds(60) - model.log_odds(42))
+        i = model.NAMES.index("guessable")
+        self.assertEqual(0.0, model.vector("sports_fan", True, False, False, 0.0, 1, 6, 2, guessable=2)[i])
+
     def test_recovers_known_weights_from_simulated_plays(self):
         rng = random.Random(1)
         truth = {"intercept": -0.5, "own_topic": 1.5, "headline_self": 1.0, "directness": 0.9,

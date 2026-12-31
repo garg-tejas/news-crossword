@@ -1,0 +1,808 @@
+{
+ "proposed": 39,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FRIMPONG",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GREALISH",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHRISTMAS",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: 'long-needled' is not supported; the article only praises the Nordmann fir's needle retention."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MADDISON",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker whose ingenious flicked finish came after a full-back's overlap down the left",
+    "2": "Spurs midfielder who scored twice at Sunderland, once straight from a corner",
+    "3": "England No 10, once of Leicester, whose Olimpico helped Tottenham beat ten men"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 68,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MARMOUSH",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose ankle was caught by a studs-up lunge, turning a yellow card red",
+    "2": "Egypt forward whose clever ball helped Spurs take the lead at Sunderland",
+    "3": "Egyptian ex-Man City forward, now at Spurs, whose ankle got Meunier sent off"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 25,
+    "3": 70
+   }
+  },
+  {
+   "answer": "OLIMPICO",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Rare type of goal that capped a midfielder's two-goal afternoon on Wearside",
+    "2": "Football term for Maddison's goal at Sunderland, scored straight from a corner kick",
+    "3": "Games-flavoured name for a direct corner goal, as Maddison managed for Spurs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 68
+   }
+  },
+  {
+   "answer": "GYOKERES",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose 'outstanding reflex save' in added time was ruled a natural arm position",
+    "2": "Arsenal forward whose handball went unpunished late on against Manchester City",
+    "3": "Swedish Arsenal striker who blocked Gvardiol's header with his arm, yet no penalty"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Man City striker who scored first in the stormy 2-2 draw at Arsenal",
+    "3": "Norwegian goal machine who opened the scoring for City at the Emirates"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 93,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who ran onto the pitch and had to be calmed by his opposite number",
+    "2": "Man City manager who fumed that a hair-pulling defender should have been sent off",
+    "3": "Italian successor to Guardiola, furious at the referee after City's draw at Arsenal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 72
+   }
+  },
+  {
+   "answer": "IRAOLA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who grumbled that his side lacked 'cleanness' and refused to blame his full-back",
+    "2": "Liverpool boss left frustrated by a 1-1 draw in the Merseyside derby",
+    "3": "Basque ex-Bournemouth boss whose Anfield side were held by Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "FRIMPONG",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool full-back whose own goal gifted a point in the derby",
+    "3": "Dutch full-back, ex-Leverkusen, who put through his own net against Everton"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 30,
+    "3": 82
+   }
+  },
+  {
+   "answer": "GREALISH",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Midfield star brought into Everton's line-up for the draw with Liverpool",
+    "3": "Sock-rolled-down England playmaker who helped Everton hold Liverpool"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Talisman striker who headed across goal into the side netting after a looped corner",
+    "2": "Hull's Scottish forward who scored first in the 3-2 win at Crystal Palace",
+    "3": "Scotland striker, ex-Sheffield United, on target as the Tigers won at Selhurst Park"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 4,
+    "2": 35,
+    "3": 45
+   }
+  },
+  {
+   "answer": "WILSHERE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Young manager whose pragmatic side rescued a point with a veteran's late penalty",
+    "2": "Luton boss who faced his old Arsenal team-mate in a 2-2 draw with Oxford",
+    "3": "Ex-Arsenal midfield prodigy, now Luton manager, held by his pal Ramsey's side"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who tucked away the first penalty of his senior career with an old hand's poise",
+    "2": "Newcastle player whose early spot kick proved enough to beat Brighton",
+    "3": "Ex-Leicester winger, first name Harvey, who sank Brighton from the spot"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CROCOMBE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Young bowler who called the last over 'the toughest situation I have ever been in'",
+    "2": "England T20 quick whose slower-ball bouncer got Marsh with victory in the balance",
+    "3": "Sussex-reared seamer, first name Henry, who sealed England's T20 series in Sydney"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 20
+   }
+  },
+  {
+   "answer": "MARSH",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter nicknamed for a hefty beast, who hit six, four, six to end an over",
+    "2": "Australia's T20 century-maker who still finished on the losing side in Sydney",
+    "3": "Australian all-rounder whose brother Shaun also played; 100-plus, but England won"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COLE",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "2": "Former England left-back being lined up to manage Bristol Rovers",
+    "3": "Ex-Chelsea and Arsenal defender with 107 caps, now eyeing the Bristol Rovers job"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PLACEBO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rock band who asked for no filming, then walked on after digitally youthful footage",
+    "2": "Indie group marking a '30th birthday party' with songs from their first two albums",
+    "3": "Molko's alt-rock band, back playing Nancy Boy thirty years after their debut"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 8,
+    "3": 82
+   }
+  },
+  {
+   "answer": "MOLKO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose thicker, more controlled voice sent spines tingling on My Sweet Prince",
+    "2": "Placebo frontman, surname wanted, who still looks youthful 30 years on",
+    "3": "Brian who fronts the Nancy Boy band, now revisiting its first two albums on tour"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 68
+   }
+  },
+  {
+   "answer": "MESSIAH",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Choral work billed among the hottest festive tickets, beside swashbucklers and a pop diva",
+    "2": "Handel oratorio tipped as a must-book Christmas night out",
+    "3": "Work with the Hallelujah Chorus, a hot ticket for this Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MOWGLI",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Storybook toddler getting a spinning-stage adventure with puppets at the National",
+    "2": "Kipling's man-cub hero, starring in a National Theatre family show this Christmas",
+    "3": "Jungle Book boy raised by wolves, swinging into London's Olivier for the holidays"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 92,
+    "3": 94
+   }
+  },
+  {
+   "answer": "PANTO",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festive show you might skip to be seduced by Sondheim in Manchester instead",
+    "2": "Traditional Christmas stage romp that A Little Night Music offers an alternative to",
+    "3": "'Oh no it isn't!' seasonal show, up against Sondheim in this year's holiday picks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 82,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GROUCHO",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian whose repeated order in a crammed ship's cabin delighted a letter writer",
+    "2": "Marx brother whose 'hard-boiled' demands were nominated as a great egg scene",
+    "3": "Cigar-waving comic, hailed by a reader for calling for three hard-boiled eggs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "POPEYE",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film detective, nickname wanted, who got pickled chatting up girls in a bar",
+    "2": "Gene Hackman's French Connection cop, put forward for his pickled egg moment",
+    "3": "Nickname shared by a spinach-loving sailor and Hackman's egg-eating cop"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LEONIDA",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional state where a PR boss says an alligator ruined his boat mission",
+    "2": "GTA VI's version of Florida, lately packed with time-poor fortysomething gamers",
+    "3": "Made-up sunshine state home to Vice City in the new Grand Theft Auto"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "ALLIGATOR",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Reptile that gobbled up a middle-aged gamer right at the end of a boat mission",
+    "2": "Snappy swamp creature that foiled a PR chief's first goes at GTA VI",
+    "3": "Florida's toothy reptile, lurking to eat rusty players in the new Grand Theft Auto"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 78
+   }
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game studio whose 'rare but cyclical feast' has a Radio 1 DJ struggling to keep up",
+    "2": "Developer behind GTA VI, keeping parents up after the kids' bedtime",
+    "3": "Grand Theft Auto maker whose name suggests a guitar-smashing celebrity"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MULLET",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fish that two angling comics hope to catch despite a lack of water",
+    "2": "Fish sought by Bob and Paul in the New Forest on Gone Fishing",
+    "3": "Fish sharing its name with a hairstyle, targeted on tonight's Mortimer & Whitehouse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHRISTMAS",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Holiday arriving early, with mince pies and party food already selling fast",
+    "3": "December 25 feast that Britons are bringing into their homes earlier than ever"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer where searches for freezer-to-oven nibbles have jumped 201%",
+    "2": "Upmarket supermarket reporting a 157% rise in chilled party food sales since 2024",
+    "3": "John Lewis's grocery chain, already selling stacks of mince pies in November"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 40,
+    "3": 94
+   }
+  },
+  {
+   "answer": "SPRUCE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Norway tree that one veteran retailer says has lost ground to a needle-holding rival",
+    "2": "Traditional Christmas conifer now less prevalent than the Nordmann fir",
+    "3": "Norway conifer whose name also means to smarten up, losing festive favour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 82,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Debt-laden water firm whose lenders promise no dividend for ten years",
+    "2": "London's water supplier, whose creditors may offer ministers a golden share",
+    "3": "River lending its name to the troubled utility Burnham may yet nationalise"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 88,
+    "2": 92,
+    "3": 94
+   }
+  },
+  {
+   "answer": "REFORM",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party that 58% of Green and Lib Dem voters in a poll would switch to stop",
+    "2": "Nigel Farage's party, which some Tories would back Labour to block",
+    "3": "UK party, formerly the Brexit Party, facing tactical voting at the next election"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 93,
+    "3": 96
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leftwing group whose director says voters are backing their 'least bad option'",
+    "2": "Pressure group, led by Neal Lawson, behind a new poll on tactical voting",
+    "3": "Navigation tool that shares its name with the group finding Tories open to Labour"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "POWELL",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cabinet minister who warned that online raids could become more frequent",
+    "2": "Education secretary, surname wanted, facing questions on the benefits system hack",
+    "3": "Lucy of the Cabinet, who would not say if Russia hacked the DWP"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DEUTSCHE",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bank whose economists say a youth scheme will deliver less than ministers hope",
+    "2": "German lender estimating the UK-EU reset is worth half the official figure",
+    "3": "Frankfurt banking giant, first word of its name, doubting Burnham's EU deal boost"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a landmark pact was struck on food checks and youth visas",
+    "2": "EU capital with which Burnham's government agreed its reset deal",
+    "3": "Belgian capital, famed for sprouts, where Britain's EU reset was agreed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 94,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ATWOOD",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "1": "Writer who warns a proposed traders' mast would be a sushi tower for birds",
+    "2": "Canadian novelist fighting a 183-metre tower on Pelee Island",
+    "3": "The Handmaid's Tale author, now campaigning to protect migrating songbirds"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SUSHI",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "1": "Japanese food in a novelist's scathing nickname for a 600ft mast",
+    "2": "Raw-fish dish that Atwood invokes to warn of a tower's threat to birds",
+    "3": "Nigiri and maki, lending a name to Pelee Island's feared 'bird tower'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SHUTTLE",
+   "article": "a37",
+   "topic": "other",
+   "clues": {
+    "1": "Type of reusable craft Europe would have to build under a €10bn plan",
+    "2": "Space vehicle Europe needs if ministers approve flying its own astronauts",
+    "3": "Kind of spaceplane Nasa retired in 2011, now on Europe's €10bn wish list"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 78,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RIEMANN",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "1": "Mathematician whose 160-year-old puzzle drew a claimed answer 250,000 pages long",
+    "2": "German name on the famous hypothesis that Anthropic says AI has helped solve",
+    "3": "Bernhard whose hypothesis on prime numbers Anthropic claims to have cracked"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88,
+    "3": 93
+   }
+  }
+ ]
+}

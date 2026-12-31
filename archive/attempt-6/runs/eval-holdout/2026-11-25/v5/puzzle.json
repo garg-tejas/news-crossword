@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-25",
+ "grid": [
+  "#STIG####",
+  "####R###P",
+  "MAHLER##O",
+  "I###E###R",
+  "RAVENNA#R",
+  "A###B###I",
+  "V##HERA#D",
+  "A###R###G",
+  "L#WIGMORE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "STIG",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Top Gear's anonymous racing driver in a white helmet, confirmed for the comeback",
+   "topic": "entertainment",
+   "source": {
+    "title": "Top Gear to return with Gordon Ramsay as lead host",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/top-gear-to-return-with-gordon-ramsay-as-lead-host",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "GREENBERG",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Surname of the boss who doubts a batter's peace statement is 'going to fly'",
+   "topic": "sports",
+   "source": {
+    "title": "Usman Khawaja reveals peace deal text sent to Cricket Australia CEO over sandpapergate",
+    "url": "https://www.theguardian.com/sport/2026/nov/25/usman-khawaja-sandpapergate-peace-deal-text-cricket-australia-ceo",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PORRIDGE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Humble bowl of hot oats that has suddenly become a trendy wellness food",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Nature’s Ozempic’: oat sales soar as shoppers seek out foods that mimic effect of GLP-1s",
+    "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MAHLER",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Composer's surname: 24 minutes of his work can accompany some alligator trouble",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steal a chopper listening to Liszt! I love how Grand Theft Auto VI went crazy for classical",
+    "url": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-yuja-wang-piano-mahler-sibelius-liszt",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MIRAVAL",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "French wine estate at the heart of the Brad Pitt and Angelina Jolie fight",
+   "topic": "entertainment",
+   "source": {
+    "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
+    "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "RAVENNA",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Italian club that handed a 46-year-old a comeback after over 11 years",
+   "topic": "sports",
+   "source": {
+    "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? ",
+    "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HERA",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Queen of the Greek gods, lending her name to Europe's asteroid inspector",
+   "topic": "other",
+   "source": {
+    "title": "Nasa knocked an asteroid off course. New closeup photos shed light on aftermath",
+    "url": "https://www.theguardian.com/science/2026/nov/25/dimorphos-asteroid-spacecraft-crash-closeup-images",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "WIGMORE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Surname of the man on comms as a band of political 'Bad Boys' reforms",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ten years on … the Bad Boys of Brexit are back in town",
+    "url": "https://www.theguardian.com/politics/2026/nov/25/ten-years-on-the-bad-boys-of-brexit-are-back-in-town",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "GREENBERG"
+    },
+    {
+     "word": "6A",
+     "guess": "HERA"
+    },
+    {
+     "word": "5A",
+     "guess": "RAVENNA"
+    },
+    {
+     "word": "1A",
+     "guess": "STIG"
+    },
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "3D",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "4A",
+     "guess": "MAHLER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "4A",
+     "guess": "MAHLER"
+    },
+    {
+     "word": "1A",
+     "guess": "STIG"
+    },
+    {
+     "word": "6A",
+     "guess": "HERA"
+    },
+    {
+     "word": "3D",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "5A",
+     "guess": "REGGINA"
+    },
+    {
+     "word": "7A",
+     "guess": "WIGMORE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "WIGMORE"
+    },
+    {
+     "word": "6A",
+     "guess": "HERA"
+    },
+    {
+     "word": "3D",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "1A",
+     "guess": "STIG"
+    },
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "4A",
+     "guess": "MOZART"
+    },
+    {
+     "word": "2D",
+     "guess": "GREENBERG"
+    },
+    {
+     "word": "5A",
+     "guess": "RAVENNA"
+    },
+    {
+     "word": "4A",
+     "guess": "MAHLER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,1217 @@
+{
+ "proposed": 62,
+ "rejected_by_code": [
+  {
+   "answer": "AZAZ",
+   "why": "duplicate"
+  },
+  {
+   "answer": "ROSEBANK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MUSE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "JELLYCAT",
+   "why": "duplicate"
+  },
+  {
+   "answer": "OVERTON",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "GABBA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FOREST",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article never says Gibbs-White is captain."
+  },
+  {
+   "answer": "LOKI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHANEL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "POUNDLAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ORWELL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MUSE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CURRYS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ECHOBELLY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MELWAYS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PENRITE",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "2: the article says Instagram post, not that Penrite filmed him."
+  },
+  {
+   "answer": "TISSUES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ROUGH",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ATWICK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HOLIDAZE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MEANTIME",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SWEPSON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARTETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who wants his squad to match a feat he once witnessed as an assistant",
+    "2": "Football boss setting his champions a target of 100 league points",
+    "3": "Arsenal manager aiming to copy Manchester City's century of points"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 25,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FERNANDES",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who turned down two new offers, only for his club to trigger a clause anyway",
+    "2": "Midfield skipper kept until 2028 before he could talk to clubs abroad",
+    "3": "Bruno, the Manchester United captain whose contract now runs to 2028"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AZAZ",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who sprinted the length of the pitch to mock-cry at his old club's fans",
+    "2": "Southampton playmaker whose boo-hoo celebration riled Middlesbrough",
+    "3": "Finn, the Saints scorer whose cry-baby antics stoked the Spygate feud"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 12,
+    "3": 30
+   }
+  },
+  {
+   "answer": "OVERTON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who says back-to-basics drills with his coach turned a frustrating tour around",
+    "2": "England quick who grabbed five wickets for 12 runs and two catches",
+    "3": "Jamie, the Surrey paceman who ripped through Australia in a Brisbane T20"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 60
+   }
+  },
+  {
+   "answer": "GABBA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricket venue where England bowled out their hosts for just 108",
+    "3": "Brisbane fortress where England's T20 side romped to a seven-wicket win"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SPURS",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Team whose manager may replay their own glum faces to fire them up",
+    "2": "Football side revisiting Sunderland, where relegation fears once loomed",
+    "3": "Tottenham, as De Zerbi's in-form side are nicknamed before a Wearside trip"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 20,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FOREST",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club that beat Chelsea 3-2 on a foggy Friday at the City Ground",
+    "3": "Nottingham team fired to victory by Gibbs-White and Igor Jesus"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Item at the heart of a saga that a new listening forum is revisiting, with no punishments",
+    "2": "Rough material Cameron Bancroft was caught using on a cricket field",
+    "3": "Abrasive sheet behind Australian cricket's ball-tampering scandal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DARCY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Role whose latest star proclaims himself the first redhead to take it on",
+    "2": "Romantic hero played by Jack Lowden in a glitzy new TV retelling",
+    "3": "Jane Austen heartthrob returning to Netflix opposite Emma Corrin's Lizzy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FIRTH",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose unbearably slow TV passion had to rescue 'the very blades of grass'",
+    "2": "Star whose drenched white shirt still flies the flag for costume drama",
+    "3": "Colin, the Mr Darcy whose dripping 1990s dip is still swooned over"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "OASIS",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose wild reputation an old touring pal says was largely cooked up by press people",
+    "2": "Britpop group whose Liam was 'such a sweetheart', says a fellow singer",
+    "3": "Gallagher brothers' band that Echobelly hung out with on a US tour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "STYLES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Visitor whose stop for an almond flat white helped send a whole city into a frenzy",
+    "2": "Pop star whose red short shorts were spotted all over Melbourne",
+    "3": "Harry, the former One Direction singer causing a stir Down Under"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRIDGERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose overhead dome turns into a sort of crystal ball mid-show",
+    "2": "Arena performer who had fans' phones locked away for the whole gig",
+    "3": "Phoebe, the Grammy winner touring her album Lost Weekend"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 5,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LOKI",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "2": "God of mischief now holding Marvel's multiverse together",
+    "3": "Tom Hiddleston's trickster, popping up in the Avengers: Endgame re-release"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author an actor plays in all but name, as a crotchety chap who can't believe his luck",
+    "2": "Victorian writer behind the tale adapted as The Bride's Chamber",
+    "3": "A Christmas Carol creator, played by Martin Freeman in a spooky special"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CONCORDE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Aircraft whose old seats are the prized possession of a Hollywood set supplier",
+    "2": "Retired jet whose pair of seats greets visitors to a prop warehouse",
+    "3": "Supersonic airliner that a British ex-pilot keeps a souvenir of in LA"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company whose modest slate of six is dwarfed by a card-maker's 34",
+    "2": "Streaming giant that turned so-bad-it's-good Christmas films into a ritual",
+    "3": "Home of A Christmas Prince, lining up fresh festive romcoms"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 88
+   }
+  },
+  {
+   "answer": "JELLYCAT",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "British soft toy maker getting its own brunch cafe in a posh store",
+    "3": "Plushie firm adored by 'kidults', including actor Bill Nighy"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 88,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HARRODS",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "London department store opening a cafe for soft toy fans",
+    "3": "Famous Knightsbridge emporium serving up a Jellycat brunch"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHANEL",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "French fashion house among David Jones's biggest unpaid suppliers",
+    "3": "Luxury label of the No 5 scent, owed millions by a Sydney retailer"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Budget chain with 600 stores, including Dealz, now in administration",
+    "3": "High street bargain shop, once famed for £1 prices, seeking a buyer"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Project that has some ministerial aides thinking of quitting if it gets the nod",
+    "2": "Giant undeveloped oilfield splitting Labour MPs down the middle",
+    "3": "North Sea drilling scheme off Shetland that campaigners want blocked"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader being bombarded with rival letters from his own side about drilling",
+    "2": "Prime minister caught between warring Labour camps over an oilfield",
+    "3": "Former Greater Manchester mayor, now deciding Rosebank's fate at No 10"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister whose first budget gave lenders a temporary extra bill",
+    "2": "Chancellor whose bank tax rise may be passed on to customers",
+    "3": "Labour's John, now running the Treasury and taxing bank profits"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CENTRICA",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss sent a memo vowing to fight for jobs off the Yorkshire coast",
+    "2": "Energy firm seeking urgent talks over its Rough gas storage site",
+    "3": "FTSE 100 owner of British Gas, pressing ministers for help"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ORWELL",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Author whose 'memory hole' a Meta whistleblower likened to gagging deals",
+    "3": "Creator of Big Brother, invoked in a London speech against NDAs"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Meta's new AI shopping assistant, launched in time for Black Friday",
+    "3": "Digital agent sharing its name with an artist's source of inspiration"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CURRYS",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Electrical chain teaming up with Meta's AI shopping assistant",
+    "3": "High street seller of TVs and laptops signing up to shop-by-bot"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PIZZA",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food that arrived after a chatty bot suggested flavours and quantities",
+    "2": "Papa John's treat bought by an AI agent without any bank card",
+    "3": "Italian favourite, often a margherita, that made UK shopping history"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GATWICK",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airport losing planned winter getaways to Thailand as a budget carrier folds",
+    "2": "London hub where Norse Atlantic's long-haul flights are now scrapped",
+    "3": "Sussex airport, London's second busiest, hit by an airline's collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MILK",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "Dairy drink that Britons are swapping for oat and other plant versions",
+    "3": "White stuff from cows that UK shoppers are pouring less than ever"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ALOYSIUS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Teddy bear carried by a floppy-fringed fop in a costume drama favourite",
+    "2": "Toy bear toted by a student in cricket whites in TV's Brideshead Revisited",
+    "3": "Sebastian Flyte's teddy bear, saluted in a list of the greatest period dramas"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ECHOBELLY",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Britpop band, back as a duo, who say they were rowdier than Oasis",
+    "3": "Sonya Madan's Britpop band, returning with the album Eye-magi-nation"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 35
+   }
+  },
+  {
+   "answer": "MELWAYS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Street directory invoked as a pop star in red shorts roamed Melbourne",
+    "3": "Melbourne's pre-GPS street directory, dusted off during Harry Styles fever"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "CIBI",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cafe that had to ban photos after a pop star stopped in for breakfast",
+    "2": "Collingwood cafe where Harry Styles's Japanese breakfast drew a fan invasion",
+    "3": "Japanese-style Collingwood cafe swamped by Harry Styles fans in 2023"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 1,
+    "2": 8,
+    "3": 8
+   }
+  },
+  {
+   "answer": "PENRITE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Australian oil brand whose Instagram proved Harry Styles was in town"
+   },
+   "quality": {
+    "3": 3
+   },
+   "guessable": {
+    "3": 3
+   }
+  },
+  {
+   "answer": "TISSUES",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "2": "Box of nose wipes left to mock a manager after a heated football rematch",
+    "3": "Kleenex-style items Southampton laid out as a cry-baby jibe at Boro"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DEALZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sister chain of shops caught up as a budget retailer calls in administrators",
+    "2": "Poundland's other shop chain, facing an anxious Christmas alongside it",
+    "3": "Poundland's Irish sister chain, with a plural-of-bargain name ending in Z"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "EDISON",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Machine that promised hundreds of tests from a mere finger prick",
+    "2": "Theranos blood-testing machine, named after a famous inventor",
+    "3": "Elizabeth Holmes's much-hyped gadget, sharing its name with a lightbulb pioneer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ROUGH",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Centrica's gas storage site off Yorkshire, with a name meaning not smooth",
+    "3": "Britain's biggest gas store, off east Yorkshire, facing closure in March"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 50
+   }
+  },
+  {
+   "answer": "ATWICK",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "SSE's east Yorkshire gas storage site, facing closure like its neighbour",
+    "3": "SSE gas cavern site near Hornsea, named after a Yorkshire coastal village"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 10,
+    "3": 15
+   }
+  },
+  {
+   "answer": "HOLIDAZE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Netflix romcom 'In a ___', in which Maddie Ziegler is stuck in a time loop",
+    "3": "Netflix festive film title that puns on a seasonal break and confusion"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "MAELYN",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Heroine doomed to relive the same cabin Christmas until she trusts her gut",
+    "2": "Maddie Ziegler's restless character in a Netflix time-loop romcom",
+    "3": "Romcom heroine of In a Holidaze, played by a former Dance Moms star"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 3,
+    "3": 3
+   }
+  },
+  {
+   "answer": "PETAL",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Flowery name of Sarah Jessica Parker's cuddly Jellycat rabbit",
+    "3": "Part of a flower that lends its name to a star's plush bunny"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TEABAGS",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Brewing items that Jellycat has made into soft toys adults collect",
+    "3": "Cuppa essentials given smiley faces by a British plush toy maker"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TOILET",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Oversized fixture a former pilot proudly built for a pop video",
+    "2": "Giant plane loo made for Britney Spears, a highlight for a set supplier",
+    "3": "Supersized aircraft convenience seen in the video for Britney's Toxic"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MEANTIME",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Early Mike Leigh film that its maker admits he's especially fond of",
+    "3": "Mike Leigh's 1980s drama with Tim Roth, meaning 'in the interim'"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GILET",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment swaddling a snowy-bearded film director on a dark November day",
+    "2": "Sleeveless jacket worn by Mike Leigh as he discusses his last film",
+    "3": "Padded sleeveless top, spotted on director Mike Leigh at King's Cross"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GOODCHILD",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crotchety gentleman who keeps nearly introducing himself as a novelist",
+    "2": "Martin Freeman's character, really Dickens, in a BBC Christmas ghost tale",
+    "3": "Francis, Dickens's alter ego in Mark Gatiss's The Bride's Chamber"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 20
+   }
+  },
+  {
+   "answer": "RECEIPTS",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Slips of shop paper a singer covered in old songs and tucked in her waistband",
+    "2": "Till slips on which Jennifer Reid scribbled folk ballads at work",
+    "3": "Proofs of purchase that doubled as song sheets for a shop worker"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHAMPOO",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bottled product that hid a shop worker's secret song lyrics in summer",
+    "2": "Hair product on the shelves where a singer stashed her ballads",
+    "3": "Hair wash whose bottles concealed Jennifer Reid's scribbled folk songs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DINGWALL",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Town whose football side has rattled in over 100 goals by November",
+    "2": "Highland town home to Ross County and their record-breaking start",
+    "3": "Scottish town near Inverness where Ross County play their football"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GABBATOIR",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Grim nickname for a ground where touring teams usually get carved up",
+    "2": "Butchery-style nickname for Brisbane's cricket ground, defied by England",
+    "3": "Pun merging the Brisbane cricket ground with a slaughterhouse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SWEPSON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "2": "Queensland legspinner who out-bowled Nathan Lyon this week",
+    "3": "Mitchell, the Queensland leg-break bowler with a handful of Test caps"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose midweek fumble let a rival striker snatch a draw",
+    "2": "Manchester United keeper on red alert after a howler at Sporting",
+    "3": "Senne, the young Belgian now guarding the net at Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "AVONMOUTH",
+   "article": "a26",
+   "topic": "other",
+   "clues": {
+    "2": "Bristol port district where Natural England objected to an AI datacentre",
+    "3": "Severnside docks area of Bristol, proposed home for a 40MW datacentre"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WATERSURE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Discount scheme that 250,000 households may be missing out on",
+    "2": "Scheme capping bills for thirsty households on benefits in England",
+    "3": "Social tariff scheme for metered utility bills, to be boosted by DWP data"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 30
+   }
+  }
+ ]
+}

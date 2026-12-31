@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-29",
+ "grid": [
+  "OLSDAL#B#",
+  "##H####I#",
+  "BRUSSELS#",
+  "U#T####O#",
+  "S#T##M#N#",
+  "T#LUMO###",
+  "E#E##Y###",
+  "R####E###",
+  "###SUSHI#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "OLSDAL",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Musician who snaked about the stage in a shiny, skin-tight vest",
+   "topic": "entertainment",
+   "source": {
+    "title": "Placebo review – indie veterans roll back the years with spine-tingling ‘30th birthday party’",
+    "url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SHUTTLE",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Type of winged spacecraft Nasa once flew, and which Europe may now build",
+   "topic": "other",
+   "source": {
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BISON",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Animal nickname for a broad-shouldered batter seeing the ball like a beach ball",
+   "topic": "sports",
+   "source": {
+    "title": "England hold off mighty Marsh in T20 thriller to seal series against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BRUSSELS",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Belgian capital and EU headquarters, where Britain has been patching things up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+    "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BUSTER",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Fussy horse, a hater of strange stables, at the heart of a copying claim",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+    "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MOYES",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Scottish boss David, back at Everton, who took a derby point off Liverpool",
+   "topic": "sports",
+   "source": {
+    "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LUMO",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Train operator whose service once took a junction with some wheels airborne",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Are Britain’s railways becoming less safe?",
+    "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SUSHI",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Raw-fish dish Margaret Atwood invokes to mock a bird-threatening tower",
+   "topic": "other",
+   "source": {
+    "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+    "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SUSHI"
+    },
+    {
+     "word": "3D",
+     "guess": "BISON"
+    },
+    {
+     "word": "5D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "2D",
+     "guess": "SHUTTLE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "LOCO"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "OLSDAL"
+    },
+    {
+     "word": "5D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "7A",
+     "guess": "SUSHI"
+    },
+    {
+     "word": "4D",
+     "guess": "BUSTER"
+    },
+    {
+     "word": "2D",
+     "guess": "SHUTTLE"
+    },
+    {
+     "word": "3D",
+     "guess": "BISON"
+    },
+    {
+     "word": "6A",
+     "guess": "LUMO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LUMO"
+    },
+    {
+     "word": "5D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "7A",
+     "guess": "SUSHI"
+    },
+    {
+     "word": "3D",
+     "guess": "BISON"
+    },
+    {
+     "word": "2D",
+     "guess": "SHUTTLE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

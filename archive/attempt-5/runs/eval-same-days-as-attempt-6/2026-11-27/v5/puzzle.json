@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-27",
+ "grid": [
+  "####F####",
+  "###JESUS#",
+  "L#H#R####",
+  "A#Y#N#P##",
+  "M#U#A#E#D",
+  "M#N#NORSE",
+  "E#D#D#E#A",
+  "N#A#E#L#L",
+  "SKIMS###Z"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "FERNANDES",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Manchester United's Portuguese skipper Bruno, kept from leaving on a free next summer",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
+    "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "JESUS",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Forest forward Igor, sharing a holy name, whose volley helped sink struggling Chelsea",
+   "topic": "sports",
+   "source": {
+    "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
+    "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LAMMENS",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Goalkeeper hoping his errors are over after fumbling a simple high ball late on",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HYUNDAI",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Car maker whose i30 was photographed being topped up with engine oil by a visiting star",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Styles comes to town and Melbourne loses its mind over a pair of red short shorts ",
+    "url": "https://www.theguardian.com/music/2026/nov/27/popstar-harry-styles-melbourne-red-short-shorts-together-together-tour-australia",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "PEREL",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "Therapist who tells a host to imagine saying goodbye to her own programme",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Genuinely emotional’: the world-conquering Chicken Shop Date’s final, eye-opening episode",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/chicken-shop-dates-final-episode",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DEALZ",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Sister store chain included among 600 shops that administrators hope to sell as a whole",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
+    "url": "https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures-job-losses-suppliers",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NORSE",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "Low-cost Atlantic carrier that has gone bankrupt and scrapped all Gatwick flights",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
+    "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SKIMS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Kim Kardashian's shapewear brand, caught up in David Jones's debts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next?",
+    "url": "https://www.theguardian.com/business/2026/nov/28/david-jones-owed-250m-to-chanel-calvin-klein-and-others-when-it-collapsed-what-comes-next",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "2A",
+     "guess": "JESUS"
+    },
+    {
+     "word": "8A",
+     "guess": "SKIMS"
+    },
+    {
+     "word": "3D",
+     "guess": "HOWLERS"
+    },
+    {
+     "word": "4D",
+     "guess": "HYUNDAI"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "DEALZ"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "4D",
+     "guess": "HYUNDAI"
+    },
+    {
+     "word": "2A",
+     "guess": "JESUS"
+    },
+    {
+     "word": "8A",
+     "guess": "SKIMS"
+    },
+    {
+     "word": "5D",
+     "guess": "PEREL"
+    },
+    {
+     "word": "1D",
+     "guess": "FERNANDES"
+    },
+    {
+     "word": "3D",
+     "guess": "SLIPUPS"
+    },
+    {
+     "word": "6D",
+     "guess": "DEALZ"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SKIMS"
+    },
+    {
+     "word": "7A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "2A",
+     "guess": "JESUS"
+    },
+    {
+     "word": "6D",
+     "guess": "DEALZ"
+    },
+    {
+     "word": "4D",
+     "guess": "HYUNDAI"
+    },
+    {
+     "word": "3D",
+     "guess": "REDEEMS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "FERNANDES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

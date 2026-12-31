@@ -132,14 +132,14 @@ def write_candidates(llm, edition, playbook):
                 "".join(f"- {r['text']}\n" for r in playbook)
     user = "\n\n".join(f"[{a['id']}] ({a['topic']}) {article_text(a)}" for a in edition["articles"])
 
-    def batch(focus):
-        system = WRITER.format(n=config.CANDIDATES_WANTED // len(FOCUS), lo=config.ANSWER_LEN[0],
+    def batch(name):
+        system = WRITER.format(n=config.CANDIDATES_WANTED[name], lo=config.ANSWER_LEN[0],
                                hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
-                               min_words=config.CLUE_MIN_WORDS, focus=focus, playbook=rules)
+                               min_words=config.CLUE_MIN_WORDS, focus=FOCUS[name], playbook=rules)
         return llm.call_json("writer", system, user, "candidates")["candidates"]
 
     with ThreadPoolExecutor(len(FOCUS)) as pool:
-        return [c for found in pool.map(batch, FOCUS.values()) for c in found]
+        return [c for found in pool.map(batch, FOCUS) for c in found]
 
 
 def verify(llm, edition, candidates):

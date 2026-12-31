@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-24",
+ "grid": [
+  "#MINI####",
+  "#A#####P#",
+  "#R##HOWAT",
+  "#S#M###N#",
+  "MEGASPEED",
+  "#I#G###N#",
+  "KLOPP##K#",
+  "#L#I###A#",
+  "HEXED####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MINI",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Small British motoring icon, star of The Italian Job, that may pass as European",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Irish plan offers Burnham breakthrough on Made in Europe",
+    "url": "https://www.theguardian.com/business/2026/nov/24/uk-eu-made-in-europe-trade-cars-tariffs",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MARSEILLE",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "French football club now captained by American winger Timothy Weah",
+   "topic": "sports",
+   "source": {
+    "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
+    "url": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PANENKA",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Dinked down-the-middle penalty, named after a Czech, that misfired in the Afcon final",
+   "topic": "sports",
+   "source": {
+    "title": "Senegal restored as Africa Cup of Nations champions after court ruling",
+    "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HOWAT",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Kirsty, the footballer sent on in a fourth substitution window, breaking WSL rules",
+   "topic": "sports",
+   "source": {
+    "title": "Crystal Palace docked three WSL points for extra substitution against Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MAGPIE",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Sweary, chicken-mad bird that acts as town gossip in the film The Fox",
+   "topic": "entertainment",
+   "source": {
+    "title": "Olivia Colman as a fox and Sam Neill as a sweary magpie: The Fox is one of the best Australian movies in years",
+    "url": "https://www.theguardian.com/film/2026/nov/25/the-fox-movie-trailer-olivia-colman-sam-neill-dario-russo-comedy",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MEGASPEED",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Firm with a very fast-sounding name, accused of routing Nvidia chips to China",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "KLOPP",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Germany coach advising Florian Wirtz on how to succeed at Anfield",
+   "topic": "sports",
+   "source": {
+    "title": "Florian Wirtz hails Iraola and Klopp as he reaches new levels for Liverpool",
+    "url": "https://www.theguardian.com/football/2026/nov/24/florian-wirtz-hails-iraola-and-klopp-as-he-reaches-new-levels-for-liverpool",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HEXED",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Disney's new witchy animation, dismissed in a review as a dusty disappointment",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hexed review – Disney’s witchy caper is a wicked disappointment",
+    "url": "https://www.theguardian.com/film/2026/nov/24/hexed-movie-review-disney",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "1A",
+     "guess": "MINI"
+    },
+    {
+     "word": "1D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "2D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "7A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "3A",
+     "guess": "HOWAT"
+    },
+    {
+     "word": "5A",
+     "guess": "MEGASPEED"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "6A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "2D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "4D",
+     "guess": "MAGPIE"
+    },
+    {
+     "word": "1A",
+     "guess": "MINI"
+    },
+    {
+     "word": "1D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "MEGASPEED"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MINI"
+    },
+    {
+     "word": "6A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "2D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "1D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "5A",
+     "guess": "MEGASPEED"
+    },
+    {
+     "word": "7A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "4D",
+     "guess": "MAGPIE"
+    },
+    {
+     "word": "3A",
+     "guess": "CHEAT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

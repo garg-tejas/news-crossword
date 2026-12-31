@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-27",
+ "grid": [
+  "DEALZ##B#",
+  "##R##S#R#",
+  "MUSE#P#A#",
+  "##E##U#C#",
+  "CONCORDE#",
+  "I#A##S#L#",
+  "B#L####E#",
+  "I######T#",
+  "##HOLMES#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DEALZ",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Poundland's sister chain, swept into its owner's administration",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
+    "url": "https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures-job-losses-suppliers",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ARSENAL",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "The Gunners, whose women's team are hunting for a new head coach",
+   "topic": "sports",
+   "source": {
+    "title": "Renée Slegers leaves job as Arsenal Women’s coach after dismal run of results",
+    "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BRACELETS",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Accessories cited by a pundit as a sign that a manager has gone soft",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
+    "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SPURS",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Club whose boss may show players footage of their own glum faces",
+   "topic": "sports",
+   "source": {
+    "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
+    "url": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MUSE",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Digital helper promising to find ingredients for a romantic dinner",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+    "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CONCORDE",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Needle-nosed supersonic airliner whose seats now sit in a film-set office",
+   "topic": "entertainment",
+   "source": {
+    "title": "Get me a 747 and deploy the oxygen masks! The British pilot behind Hollywood’s greatest inflight scenes",
+    "url": "https://www.theguardian.com/film/2026/nov/27/british-pilot-plane-film-hollywood-focker-in-law-britney-spears-aero-mock-ups",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "CIBI",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "Cafe that had to put up signs banning snaps after one breakfast visitor",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Styles comes to town and Melbourne loses its mind over a pair of red short shorts ",
+    "url": "https://www.theguardian.com/music/2026/nov/27/popstar-harry-styles-melbourne-red-short-shorts-together-together-tour-australia",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HOLMES",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Theranos boss Elizabeth, now the talk of the big screen",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything: what to know before watching this year’s ‘must-see’ film",
+    "url": "https://www.theguardian.com/film/2026/nov/27/you-can-see-all-what-you-need-to-know-elizabeth-holmes",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "1A",
+     "guess": "DEALZ"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "6A",
+     "guess": "CONCORDE"
+    },
+    {
+     "word": "3D",
+     "guess": "BRACELETS"
+    },
+    {
+     "word": "4D",
+     "guess": "SPURS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "6A",
+     "guess": "CONCORDE"
+    },
+    {
+     "word": "6D",
+     "guess": "CIBI"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "1A",
+     "guess": "DEALZ"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "5A",
+     "guess": "MUSE"
+    },
+    {
+     "word": "1A",
+     "guess": "DEALZ"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "6A",
+     "guess": "CONCORDE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

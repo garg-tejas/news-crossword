@@ -1,0 +1,1237 @@
+{
+ "proposed": 61,
+ "rejected_by_code": [
+  {
+   "answer": "BANTON",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "MATETA",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Mateta did not have the last word; McNeil scored the winner afterwards."
+  },
+  {
+   "answer": "LILLE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not attribute the 'monster' quote to the captain; it reads as Ancelotti's."
+  },
+  {
+   "answer": "LIVERPOOL",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Tottenham (also 9 letters) hired Wiggin too."
+  },
+  {
+   "answer": "CARTMAN",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "2: also fits Butters (7 letters)."
+  },
+  {
+   "answer": "MATARAZZO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TEESDALE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SKECHERS",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: general fact about Kane's sponsor, not tied to the story."
+  },
+  {
+   "answer": "LAMMENS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: biography only, not tied to the story."
+  },
+  {
+   "answer": "WIGGIN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the Harry Potter slang wordplay is spurious and the clue is not tied to the story."
+  },
+  {
+   "answer": "OPPENHEIM",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: biography only, not tied to the story."
+  },
+  {
+   "answer": "JUKEBOX",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article says Butters' house, not a bedroom."
+  },
+  {
+   "answer": "DITCHLEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general description, not tied to the story."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MATETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Palace striker whose penalty sparked a comeback against Real Sociedad",
+    "3": "French striker Jean-Philippe who levelled from the spot for Crystal Palace in Europe"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "HENDERSON",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose stunning late save sealed a new manager's first home win",
+    "2": "Palace goalkeeper Dean who kept Real Sociedad out at the death",
+    "3": "England goalkeeper Dean whose late heroics revived Palace's Europa League hopes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club where a loyal fan says light shows and loud music drove him away",
+    "2": "London football club whose Holmesdale Fanatics supporters' group has disbanded",
+    "3": "Football club nicknamed the Eagles, now strangely quiet at Selhurst Park"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LILLE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "French football club coached by Davide Ancelotti that stunned a German giant",
+    "3": "French football club from the city near Belgium that just beat Bayern Munich"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose bosses grumbled in public about a young star's wages",
+    "2": "German football club that lost in France thanks to a comical own goal",
+    "3": "Munich football giants who fielded a lineup full of reserves and came unstuck"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MUSIALA",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Young footballer whose club bosses wonder aloud if he is worth his wages",
+    "2": "Bayern Munich playmaker whose pay was publicly questioned by club grandees",
+    "3": "Germany's young attacking star Jamal, at the centre of a Bayern pay row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CANTONA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Ex-footballer in a natty trilby who calls himself 'a flower of evil'",
+    "2": "Former Manchester United forward starring in a revealing new documentary",
+    "3": "French football icon Eric, famous for his turned-up collar, now the star of a new film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 50,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter pulled aside at an airport to be told of a surprise promotion",
+    "2": "Somerset batter named England's new white-ball vice-captain",
+    "3": "England cricketer Tom, a big-hitting Somerset man now second-in-command"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CRICKET",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Sport whose bosses are eyeing fresh American soil for a 2034 showpiece",
+    "2": "Sport whose 2034 T20 World Cup may be shared by the USA and West Indies",
+    "3": "Bat-and-ball sport of wickets and overs that America may help host in 2034"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KEANE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Pundit who shrugs that a big club should always be winning, in a spoof podcast",
+    "2": "Ex-Manchester United captain lampooned for shrugging off a Brentford fixture",
+    "3": "Fiery Irish pundit Roy, sent up alongside Gary Neville in a football sketch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "2": "Anfield club preparing a damages claim over a rival's rule breaches",
+    "3": "Merseyside football club of the Kop, lining up to sue Manchester City"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "DELPY",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker who is juggling six scripts and can write for 18 hours at a stretch",
+    "2": "French actor-director behind the refugee comedy Meet the Barbarians",
+    "3": "French star of Before Sunrise, now directing a comedy about a village"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who admits she blabbed to lots of people about a top-secret film",
+    "2": "Actor from The Dropout who stood in for a jailed fraudster in a hit documentary",
+    "3": "Mamma Mia! actress Amanda, who says she could not keep a film secret"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film subject whose boyfriend seizes the bowl to show how eggs are done",
+    "2": "Disgraced Theranos boss whose breakfast-making stars in a hit documentary",
+    "3": "Blood-test fraudster Elizabeth, now the talk of cinemas for scrambling eggs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "OMELETTE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dish that a director had to break some eggs to make, a film writer jokes",
+    "2": "Folded egg dish invoked to praise Nathan Fielder's mind-bending film",
+    "3": "French egg dish used as a metaphor in a ranking of cinema's best egg scenes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "VERTIGO",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Classic film that a buzzy new docufiction openly riffs on",
+    "2": "Hitchcock thriller echoed by the Elizabeth Holmes film You Can See Everything",
+    "3": "James Stewart thriller about a fear of heights, now echoed in a new hit film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TULISA",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who reveals an alphabetised spice cupboard and a plan to 'raise hell'",
+    "2": "N-Dubz singer taking on the tabloids in a three-part documentary",
+    "3": "Former X Factor judge, known by her first name, fighting back against the press"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COWELL",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV boss who hired a young judge on the spot after her bold sales pitch",
+    "2": "X Factor supremo who was promised a judge who could cry and be blunt",
+    "3": "Music mogul Simon, famed for high trousers, recalled in a Tulisa documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CARTMAN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Loud-mouthed South Park kid who says 'Respect my authoritah!', back in a finale"
+   },
+   "quality": {
+    "3": 5
+   },
+   "guessable": {
+    "3": 95
+   }
+  },
+  {
+   "answer": "DURAN",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First half of a band's name whose guitarist looked dressed for heavy metal",
+    "2": "First word of the Birmingham pop band that Andy Taylor gave a rock edge",
+    "3": "Word said twice to name the Rio hitmakers, whose rock side is now praised"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAGARDE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bank president whose successor has been picked in an EU package deal",
+    "2": "European Central Bank chief due to hand over to a Spaniard in February",
+    "3": "French former IMF boss Christine, soon to leave the top job at the euro's bank"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MARLBORO",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brand whose maker is weighing a cash swoop on a British rival",
+    "2": "Cigarette brand whose owner Altria has its eye on Imperial Brands",
+    "3": "Cigarette brand of cowboy advert fame, whose maker may bid for a UK firm"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HEATHROW",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "London airport whose third runway case MPs say ministers failed to make",
+    "3": "Britain's busiest airport, home of Terminal 5, in a fresh expansion row"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GATWICK",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airport where long-haul trips to Orlando and Cape Town are suddenly off",
+    "2": "London airport hit as Norse Atlantic suspends every one of its flights",
+    "3": "Sussex airport, London's second busiest, caught up in an airline's cash crisis"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Lender told to press pause on its payout offers while sums are rechecked",
+    "2": "First big bank to offer car finance settlements, now asked to stop",
+    "3": "High street bank with an eagle logo, told to halt car loan payouts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TESCO",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Supermarket whose returned slow cookers turned up on a tip in Ghana",
+    "3": "Britain's biggest supermarket, home of the Clubcard, probing an e-waste scandal"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TOASTER",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Kitchen gadget returned as faulty to UK shops and found on a Ghana dump",
+    "3": "Bread-browning gadget among British cast-offs discovered in Accra"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Self-styled newspaper author who awards himself medals in a spoof column",
+    "2": "Reform leader mocked in a satire about his party's monthly newspaper",
+    "3": "Brexit champion Nigel, lampooned for untying his way out of battle heroics"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WALES",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation whose leader says it is being treated like a round peg in a square hole",
+    "2": "Nation whose first minister says Burnham brushed aside its call for more powers",
+    "3": "Land of the red dragon, locked in a devolution row with the prime minister"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a summit produced a trio of deals with a costly exit clause",
+    "2": "Belgian city where the UK and EU unveiled Burnham's reset agreements",
+    "3": "EU capital, famous for sprouts, where Britain struck new trade terms"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "SYDNEY",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Australian city fighting its second fire ant outbreak of the year",
+    "3": "Harbour city with a famous opera house, now battling invasive ants"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MCNEIL",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer who went from own-goal villain on Saturday to comeback hero in midweek",
+    "2": "Palace player called Dwight who struck the winner against Real Sociedad",
+    "3": "Ex-Everton winger Dwight, who sealed Crystal Palace's comeback in Europe"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MATARAZZO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Real Sociedad boss who blamed the referee after losing at Selhurst Park",
+    "3": "American coach Pellegrino, whose Real Sociedad side lost 2-1 at Palace"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 45
+   }
+  },
+  {
+   "answer": "TEESDALE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Palace supporter Simon, who quit his seat despite seeing his club lift trophies",
+    "3": "Simon, a Selhurst Park regular since the 1980s who has not renewed his seat"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 1,
+    "3": 1
+   }
+  },
+  {
+   "answer": "UNWRITTEN",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Matchday song about authoring your own tale that a fan says drowns supporters out",
+    "2": "Natasha Bedingfield song that grates on some Crystal Palace fans",
+    "3": "Bedingfield hit about a blank page, now blared out at Selhurst Park"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LAIMER",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Veteran defender asked to fill some very famous boots up front, without success",
+    "2": "Austrian right-back Konrad, pressed into service as Bayern's striker in Lille",
+    "3": "Bayern's Austrian utility man Konrad, who stood in for the injured Harry Kane"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SKECHERS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "2": "Brand of Harry Kane's boots, left for a right-back to fill in Lille"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 70
+   }
+  },
+  {
+   "answer": "DIVOT",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Flaw in the turf, made by a scorer's own stumble, that then fooled the keeper",
+    "2": "Chunk gouged from the Lisbon pitch that helped Bruno Fernandes score",
+    "3": "Scrap of torn-up turf that gave Manchester United a farcical goal at Sporting"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who saved a spot-kick, then dropped a late cross, yet got a family hug",
+    "2": "Manchester United keeper Senne, defended by Pochettino after a spill in Lisbon"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MARCINIAK",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Referee whose fussy night chalked off goals and left a manager baffled",
+    "2": "Polish referee Szymon, blamed for Manchester United's woes in Lisbon",
+    "3": "Polish official who refereed the 2022 World Cup final, under fire in Lisbon"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TRILBY",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Natty piece of headgear a footballing rebel wore to meet his interviewer",
+    "2": "Style of hat Eric Cantona sported while chatting in Marseille",
+    "3": "Short-brimmed hat that Cantona wore to discuss his new documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "WIGGIN",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Law firm that three football clubs have all hired to chase the same rival",
+    "2": "London media law firm helping Liverpool and Spurs seek damages from City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8
+   }
+  },
+  {
+   "answer": "POMONA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Town getting a temporary cricket ground that could be reused for a World Cup",
+    "2": "Southern California city that will host Olympic cricket in 2028",
+    "3": "Californian city named after the Roman goddess of fruit, due to stage cricket"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SABZIAN",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Jobless loner who told a family he would shoot his next film in their home",
+    "2": "Impostor at the heart of Kiarostami's Close-Up, who posed as a director",
+    "3": "Hossein, the real-life fraudster who pretended to be film-maker Makhmalbaf"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "OPPENHEIM",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Lance, who made the Elizabeth Holmes docufiction with Nathan Fielder"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 15
+   }
+  },
+  {
+   "answer": "REPTILES",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Creatures sharing a house with some children that made a visiting actor wonder",
+    "2": "Cold-blooded pets Amanda Seyfried found at dinner in a fraudster's family home",
+    "3": "Animal class, including snakes, that Seyfried met at Holmes' partner's house"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BUTTERS",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cartoon boy whose oddly powered-up house gives his friends cause for suspicion",
+    "2": "South Park child who suddenly sings the praises of billionaires",
+    "3": "Sweet, naive South Park pupil whose real first name is Leopold"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JUKEBOX",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Music machine helping to make one cartoon boy's home suspiciously power-hungry",
+    "2": "Coin-operated music player found humming in Butters' house during blackouts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90
+   }
+  },
+  {
+   "answer": "SPICE",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sort of cupboard a singer keeps in alphabetical order, running a tight ship",
+    "2": "Seasoning whose jars Tulisa arranges from A to Z at her quiet home",
+    "3": "Kitchen ingredient, like cumin, that Tulisa files alphabetically on camera"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 95,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "KNOT",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Banking candidate who lost the race to take Christine Lagarde's chair",
+    "2": "Dutch former central bank chief Klaas, beaten to the top job at the ECB",
+    "3": "Klaas, who ran the Netherlands' central bank and hoped to lead Europe's"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "SALES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Judge who fears lawyers may lose the knack of spotting when a machine is wrong",
+    "2": "Supreme court judge, a Lord, worried that AI will deskill the legal profession",
+    "3": "UK Supreme Court justice whose surname is what shops hold in January"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RADAR",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Detection device an ambassador wished to keep a cosy trade lunch beneath",
+    "2": "Mandelson wanted his lunch with a Trump adviser kept 'under' this gadget",
+    "3": "Tracking system Mandelson invoked when asking for a meeting to stay discreet"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DITCHLEY",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Foundation awaiting a speech that an envoy let his old lobbying colleagues check",
+    "2": "Oxfordshire-based foundation for which Mandelson softened a China lecture"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55
+   }
+  },
+  {
+   "answer": "TOASTERS",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Bread-browning gadgets returned to Tesco and found dumped in Ghana",
+    "3": "Breakfast appliances from UK supermarkets discovered on an Accra megadump"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KHAPRA",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Name of a South Asian beetle that Australia's biosecurity system frets over",
+    "3": "Destructive grain-store beetle, Trogoderma granarium, on Australia's watch list"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 20,
+    "3": 35
+   }
+  },
+  {
+   "answer": "RIZLA",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brand of thin smoking accessory that could change hands in a takeover battle",
+    "2": "Rolling paper brand owned by Imperial, a target for the maker of Marlboro",
+    "3": "Famous cigarette paper brand with a cross in its name's logo, owned by Imperial"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PEG",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Round object a leader says the PM is trying to force into an English hole",
+    "2": "Wooden pin Rhun ap Iorwerth invoked to say Wales is not just another England",
+    "3": "Proverbially ill-fitting item in Wales' row with Burnham over devolution"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 90,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CORK",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bobbing bottle stopper that a minister likens Britain to since leaving a club",
+    "2": "Floating object Douglas Alexander says the UK has been on history's tides",
+    "3": "Buoyant stopper used by a Scottish secretary to picture post-Brexit Britain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "VENGEANCE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Submarine whose crew spent a record 217 days under water before coming home",
+    "2": "HMS boat carrying Trident that returned after a marathon dive",
+    "3": "One of Britain's four Vanguard-class nuclear subs, named for payback"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FALCON",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird that lent its name to an airline's cost-cutting plan, which axed jobs",
+    "2": "Swift bird of prey naming Norse Atlantic's drive to save $50m",
+    "3": "Bird of prey used as the project name for a Norwegian airline's savings"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 70
+   }
+  }
+ ]
+}

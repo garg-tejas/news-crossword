@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-26",
+ "grid": [
+  "###BREXIT",
+  "########E",
+  "###HOLMES",
+  "#K####A#C",
+  "SABZIAN#O",
+  "#N####B##",
+  "LEWISHAM#",
+  "######N##",
+  "##CRICKET"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BREXIT",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Britain's EU departure, which Labour's new reset deal seeks to soften",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour’s EU reset deal will be ‘floor not ceiling’, says Burnham cabinet ally",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/uk-bill-to-implement-eu-deal-closer-future-ties",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TESCO",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Britain's biggest supermarket, probing how its toasters ended up in Accra",
+   "topic": "other",
+   "source": {
+    "title": "Faulty electrical goods returned to UK supermarkets ending up on Ghana ‘megadump’",
+    "url": "https://www.theguardian.com/environment/2026/nov/26/ghana-waste-tip-faulty-electrical-goods-uk-supermarkets-returns",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HOLMES",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Documentary subject who had a film-maker living with her for a month",
+   "topic": "entertainment",
+   "source": {
+    "title": "Amanda Seyfried needed ‘five-factor authentication’ to read You Can See Everything script but still ‘told everyone’",
+    "url": "https://www.theguardian.com/film/2026/nov/26/amanda-seyfried-you-can-see-everything-elizabeth-holmes-the-dropout",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MANBANK",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Sponsor whose app promises money matters among friends, in a room",
+   "topic": "sports",
+   "source": {
+    "title": "Neville, Carragher and the inescapable podcasting feedback loop of doom",
+    "url": "https://www.theguardian.com/football/2026/nov/26/gary-neville-jamie-carragher-podcast-manchester-united-michael-carrick",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "KANE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "England captain Harry, absent as his German club slipped up in France",
+   "topic": "sports",
+   "source": {
+    "title": "Bayern Munich go from bad to worse with own goals on and off the pitch",
+    "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SABZIAN",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Loner who told a court he was no conman, merely a lover of cinema",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything overtly riffs on Vertigo. But how big is its debt to Kiarostami’s Close-Up?",
+    "url": "https://www.theguardian.com/film/2026/nov/26/you-can-see-everything-vertigo-kiarostami-close-up",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LEWISHAM",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Borough whose new council wanted more cheap homes, stalling a revamp",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s in quite a dark place’: why UK housebuilding is struggling",
+    "url": "https://www.theguardian.com/business/2026/nov/26/why-uk-housebuilding-is-struggling",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CRICKET",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Sport that may bring a 2034 World Cup to American and Caribbean grounds",
+   "topic": "sports",
+   "source": {
+    "title": "United States lined up to co-host 2034 men’s T20 World Cup with West Indies",
+    "url": "https://www.theguardian.com/sport/2026/nov/26/united-states-co-host-2034-cricket-mens-t20-world-cup-west-indies",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "1A",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "4D",
+     "guess": "MANBANK"
+    },
+    {
+     "word": "2D",
+     "guess": "TESCO"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "SABZIAN"
+    },
+    {
+     "word": "1A",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "3A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "8A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "TESCO"
+    },
+    {
+     "word": "7A",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "KANE"
+    },
+    {
+     "word": "1A",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "8A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "7A",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "TESCO"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "PAYBACK"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

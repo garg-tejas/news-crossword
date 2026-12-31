@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-26",
+ "grid": [
+  "L#U######",
+  "E#N#W#H##",
+  "W#W#A#O#D",
+  "I#R#LILLE",
+  "SPICE#M#L",
+  "H#T#S#E#P",
+  "A#T###S#Y",
+  "M#E######",
+  "##NEVILLE"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LEWISHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "London borough where a new council's demands put a big rebuild on hold",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s in quite a dark place’: why UK housebuilding is struggling",
+    "url": "https://www.theguardian.com/business/2026/nov/26/why-uk-housebuilding-is-struggling",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "UNWRITTEN",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Song title a fed-up fan says is blasted out to drown supporters' own story",
+   "topic": "sports",
+   "source": {
+    "title": "No drums, no tifo … no point? The impact of Palace’s missing Holmesdale Fanatics",
+    "url": "https://www.theguardian.com/football/2026/nov/26/no-drums-no-tifo-no-point-the-impact-of-palaces-missing-holmesdale-fanatics",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "WALES",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Nation led by Rhun ap Iorwerth, who wants more powers handed to Cardiff",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Welsh first minister accuses Burnham of ‘casually’ rejecting devolution calls ",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/welsh-first-minister-rhun-ap-iorwerth-andy-burnham-devolution-wales",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HOLMES",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Film subject, by surname, who had a director as a houseguest for a month",
+   "topic": "entertainment",
+   "source": {
+    "title": "Amanda Seyfried needed ‘five-factor authentication’ to read You Can See Everything script but still ‘told everyone’",
+    "url": "https://www.theguardian.com/film/2026/nov/26/amanda-seyfried-you-can-see-everything-elizabeth-holmes-the-dropout",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DELPY",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Film-maker, by surname, who can sit writing for 18 hours until the steam runs out",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
+    "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LILLE",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "clue": "French club, coached by Davide Ancelotti, that toppled a German giant",
+   "topic": "sports",
+   "source": {
+    "title": "Champions League review: Lille monster Bayern, De Bruyne’s sad return and more United chaos",
+    "url": "https://www.theguardian.com/football/2026/nov/26/champions-league-review-lille-bayern-munich-kevin-de-bruyne-napoli",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SPICE",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Cumin or paprika, say: the sort of thing filling Tulisa's neatly alphabetised cupboard",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tulisa: The Reckoning review – it’s hard to believe how far the disgusting drugs set-up went ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/26/tulisa-the-reckoning-review-n-dubz-paramount-plus",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "NEVILLE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Surname of the pundit spoofed for declaring a football crisis worse than wartime bombing",
+   "topic": "sports",
+   "source": {
+    "title": "Neville, Carragher and the inescapable podcasting feedback loop of doom",
+    "url": "https://www.theguardian.com/football/2026/nov/26/gary-neville-jamie-carragher-podcast-manchester-united-michael-carrick",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "NEVILLE"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "2D",
+     "guess": "UNWRITTEN"
+    },
+    {
+     "word": "7A",
+     "guess": "SPICE"
+    },
+    {
+     "word": "3D",
+     "guess": "WALES"
+    },
+    {
+     "word": "1D",
+     "guess": "HOUNSLOW"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "DELPY"
+    },
+    {
+     "word": "3D",
+     "guess": "WALES"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "7A",
+     "guess": "SPICE"
+    },
+    {
+     "word": "4D",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "8A",
+     "guess": "NEVILLE"
+    },
+    {
+     "word": "1D",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "WALES"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "1D",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "SPICE"
+    },
+    {
+     "word": "8A",
+     "guess": "NEVILLE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "LEIGH"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

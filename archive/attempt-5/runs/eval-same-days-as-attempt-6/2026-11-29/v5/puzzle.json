@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-29",
+ "grid": [
+  "F##POWELL",
+  "R##O#####",
+  "I##P####T",
+  "MARESCA#H",
+  "P##Y##T#A",
+  "O##E##W#M",
+  "N####COLE",
+  "G#####O#S",
+  "#LEONIDA#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "FRIMPONG",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Liverpool full-back whose own goal gifted a point in the derby",
+   "topic": "sports",
+   "source": {
+    "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "POWELL",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Cabinet minister who warned that online raids could become more frequent",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "POPEYE",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Film detective, nickname wanted, who got pickled chatting up girls in a bar",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cracking cinematic moments involving eggs that we can’t get un oeuf of",
+    "url": "https://www.theguardian.com/film/2026/nov/29/cracking-cinematic-moments-involving-eggs-that-we-cant-get-un-oeuf-of",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "THAMES",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "London's water supplier, whose creditors may offer ministers a golden share",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal ",
+    "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MARESCA",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Manager who ran onto the pitch and had to be calmed by his opposite number",
+   "topic": "sports",
+   "source": {
+    "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+    "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ATWOOD",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "The Handmaid's Tale author, now campaigning to protect migrating songbirds",
+   "topic": "other",
+   "source": {
+    "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+    "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "COLE",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "Former England left-back being lined up to manage Bristol Rovers",
+   "topic": "sports",
+   "source": {
+    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LEONIDA",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Fictional state where a PR boss says an alligator ruined his boat mission",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+    "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "1D",
+     "guess": "FRIMPONG"
+    },
+    {
+     "word": "4A",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "5D",
+     "guess": "ATWOOD"
+    },
+    {
+     "word": "3D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "2A",
+     "guess": "REEVES"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LEONIDA"
+    },
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "2D",
+     "guess": "POPEYE"
+    },
+    {
+     "word": "3D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "5D",
+     "guess": "ATWOOD"
+    },
+    {
+     "word": "1D",
+     "guess": "FRIMPONG"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "POWELL"
+    },
+    {
+     "word": "3D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "ATWOOD"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

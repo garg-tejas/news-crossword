@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-25",
+ "grid": [
+  "##WIRTZ#R",
+  "R##T####O",
+  "I#LAMMENS",
+  "N##L##A#S",
+  "G##Y##S#I",
+  "D#####Y##",
+  "O##BANJO#",
+  "W#####E##",
+  "NEWCASTLE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "WIRTZ",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "German playmaker Florian, on the scoresheet as Liverpool win in Belgium",
+   "topic": "sports",
+   "source": {
+    "title": "Isak and Wirtz on target as resurgent Liverpool sweep aside Club Brugge",
+    "url": "https://www.theguardian.com/football/2026/nov/25/club-brugge-liverpool-champions-league-match-report",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ITALY",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Country whose job offer a coach turned down, calling it a great honour",
+   "topic": "sports",
+   "source": {
+    "title": "Pep Guardiola says next coaching role will be with a national team amid USA links",
+    "url": "https://www.theguardian.com/football/2026/nov/25/pep-guardiola-coaching-job-usmnt-italy",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ROSSI",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Investment boss who wrote to a newspaper urging ministers to 'take a stand'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
+    "url": "https://www.theguardian.com/business/2026/nov/25/m-and-g-boss-urges-uk-stem-firms-leaving-lse-compass-exit",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "RINGDOWN",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Pop duo, electronic and cinematic, that a composer formed with her wife",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Working with Kanye West? Talk about intractable egos!’ Caroline Shaw: the Pulitzer-winning composer everyone wants to work with",
+    "url": "https://www.theguardian.com/music/2026/nov/25/working-with-kanye-west-talk-about-intractable-egos-caroline-shaw-the-pulitzer-winning-composer-everyone-wants-to-work-with",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LAMMENS",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Manchester United keeper whose fumble let Sporting draw level",
+   "topic": "sports",
+   "source": {
+    "title": "Lammens errors cost Manchester United victory in frantic finale at Sporting",
+    "url": "https://www.theguardian.com/football/2026/nov/25/sporting-lisbon-manchester-united-champions-league-match-report",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "EASYJET",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Orange-liveried carrier founded by Stelios, hit hard by fuel costs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EasyJet boss unable to rule out further job losses after profits collapse by 96%",
+    "url": "https://www.theguardian.com/business/2026/nov/25/easyjet-unable-to-rule-out-further-jobs-losses-profits-collapse-fuel-prices-iran-war",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BANJO",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Dancer and ex-campmate who asked viewers to give a presenter 'a bit of grace'",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hundreds complain after Mariella Frostrup calls AJ Odudu ‘aggressive’ on I’m a Celebrity",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/hundreds-complain-ofcom-mariella-frostrup-aj-odudu-im-a-celebrity",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "NEWCASTLE",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "St James' Park club, the Magpies, seeking fresh investors",
+   "topic": "sports",
+   "source": {
+    "title": "Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue",
+    "url": "https://www.theguardian.com/football/2026/nov/25/saudi-arabia-pif-newcastle-share-issue",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "1A",
+     "guess": "WIRTZ"
+    },
+    {
+     "word": "5A",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "2D",
+     "guess": "ITALY"
+    },
+    {
+     "word": "6D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BANJO"
+    },
+    {
+     "word": "5A",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "1A",
+     "guess": "WIRTZ"
+    },
+    {
+     "word": "4D",
+     "guess": "RINGDOWN"
+    },
+    {
+     "word": "8A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "6D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "1A",
+     "guess": "WIRTZ"
+    },
+    {
+     "word": "6D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "5A",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "3D",
+     "guess": "ROSSI"
+    },
+    {
+     "word": "2D",
+     "guess": "ITALY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

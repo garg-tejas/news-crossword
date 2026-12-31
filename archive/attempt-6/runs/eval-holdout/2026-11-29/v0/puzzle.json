@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-29",
+ "grid": [
+  "#####R###",
+  "S##G#E#W#",
+  "P##Y#V#A#",
+  "R#POWELL#",
+  "U##K#N#R#",
+  "COLE#G#U#",
+  "E##ROEFS#",
+  "###E#####",
+  "BRUSSELS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "REVENGE",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Highly strung horse in Riders whose name means getting your own back",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+    "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SPRUCE",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Christmas tree type, also a word for smartening up, facing a needle-proof rival",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Christmas comes earlier as more Britons order trees and party food in November",
+    "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GYOKERES",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Arsenal's Swedish striker, cleared by VAR after City screamed for a late handball",
+   "topic": "sports",
+   "source": {
+    "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+    "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "WALRUS",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Tusked animal a reader could not spot alongside the egg man in Pink Flamingos",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cracking cinematic moments involving eggs that we can’t get un oeuf of",
+    "url": "https://www.theguardian.com/film/2026/nov/29/cracking-cinematic-moments-involving-eggs-that-we-cant-get-un-oeuf-of",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "POWELL",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Lucy in the Cabinet, whose surname matches US central banker Jerome's",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "COLE",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Former Chelsea defender in talks to become the new manager of Bristol Rovers",
+   "topic": "sports",
+   "source": {
+    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROEFS",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Dutch goalkeeper Robin who guards Sunderland's net, beaten twice by Spurs",
+   "topic": "sports",
+   "source": {
+    "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
+    "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BRUSSELS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "European capital with which Britain has just sealed its much-trumpeted reset",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+    "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "3D",
+     "guess": "GYOKERES"
+    },
+    {
+     "word": "8A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "5A",
+     "guess": "POWELL"
+    },
+    {
+     "word": "1D",
+     "guess": "REVENGE"
+    },
+    {
+     "word": "2D",
+     "guess": "SPRUCE"
+    },
+    {
+     "word": "4D",
+     "guess": "WALRUS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "REVENGE"
+    },
+    {
+     "word": "3D",
+     "guess": "GYOKERES"
+    },
+    {
+     "word": "8A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "4D",
+     "guess": "WALRUS"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "5A",
+     "guess": "POWELL"
+    },
+    {
+     "word": "2D",
+     "guess": "SPRUCE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "3D",
+     "guess": "GYOKERES"
+    },
+    {
+     "word": "5A",
+     "guess": "POWELL"
+    },
+    {
+     "word": "6A",
+     "guess": "COLE"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "2D",
+     "guess": "SPRUCE"
+    },
+    {
+     "word": "1D",
+     "guess": "REVENGE"
+    },
+    {
+     "word": "4D",
+     "guess": "WALRUS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

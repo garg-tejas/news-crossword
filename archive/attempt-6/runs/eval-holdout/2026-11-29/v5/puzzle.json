@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-29",
+ "grid": [
+  "########L",
+  "#PUPPET#E",
+  "#L######A",
+  "#A##BISON",
+  "#C##U####",
+  "WELLS##N#",
+  "#B##T##A#",
+  "#O##E##S#",
+  "##BURNHAM"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LEAN",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Proof-checking computer language whose name also means thin, now testing AI maths",
+   "topic": "other",
+   "source": {
+    "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+    "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "PUPPET",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "Toy worked by hand, like the sock mascot of dotcom flop Pets.com in AI bubble warnings",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who will reap the riches of the AI Gilded Age?",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PLACEBO",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "'Nancy Boy' rock band whose name is also a dummy pill, still thrilling crowds after 30 years",
+   "topic": "entertainment",
+   "source": {
+    "title": "Placebo review – indie veterans roll back the years with spine-tingling ‘30th birthday party’",
+    "url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BISON",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "clue": "Beast whose name is pinned on a broad-shouldered batter seeing the ball like a beach ball",
+   "topic": "sports",
+   "source": {
+    "title": "England hold off mighty Marsh in T20 thriller to seal series against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BUSTER",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Name of a horse that hated any box but his own, in a suspiciously familiar passage",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+    "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "WELLS",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Surname of the veteran striker, older than both managers, who rescued a late point",
+   "topic": "sports",
+   "source": {
+    "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+    "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "NASA",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "clue": "Moon-landing American space agency that Europe wants a backup plan for",
+   "topic": "other",
+   "source": {
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Leader (surname) whose claimed £17bn-a-year windfall a bank reckons is about twice too rosy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+    "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "BISON"
+    },
+    {
+     "word": "4A",
+     "guess": "WELLS"
+    },
+    {
+     "word": "1D",
+     "guess": "LEAN"
+    },
+    {
+     "word": "2D",
+     "guess": "PLACEBO"
+    },
+    {
+     "word": "2A",
+     "guess": "PUPPET"
+    },
+    {
+     "word": "5D",
+     "guess": "NASA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "BUSTER"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "PLACEBO"
+    },
+    {
+     "word": "2A",
+     "guess": "PUPPET"
+    },
+    {
+     "word": "1D",
+     "guess": "LEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "BUSTER"
+    },
+    {
+     "word": "5D",
+     "guess": "NASA"
+    },
+    {
+     "word": "3A",
+     "guess": "BISON"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "BURNHAM"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "NASA"
+    },
+    {
+     "word": "2D",
+     "guess": "PLACEBO"
+    },
+    {
+     "word": "2A",
+     "guess": "PUPPET"
+    },
+    {
+     "word": "1D",
+     "guess": "LEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "BOXER"
+    },
+    {
+     "word": "3A",
+     "guess": "BISON"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

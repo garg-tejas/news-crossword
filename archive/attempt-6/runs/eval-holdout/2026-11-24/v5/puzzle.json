@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-24",
+ "grid": [
+  "PROTEA###",
+  "O########",
+  "L#####N##",
+  "A#CISSIE#",
+  "N#H###G##",
+  "S#O##HERD",
+  "KLOPP#L##",
+  "I#K###L##",
+  "####NDALA"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "PROTEA",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "South African flower likened to a toddler's medieval flail",
+   "topic": "entertainment",
+   "source": {
+    "title": "Prue and Sandi’s South African Adventure review – you’ll feel lucky to have this joyful show in your life",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/prue-and-sandis-south-african-adventure-review-channel-four",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "POLANSKI",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Surname of Zack, the leader of the Green party in England and Wales",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Zack Polanski backs report endorsing Nato membership and maintaining nuclear weapons",
+    "url": "https://www.theguardian.com/politics/2026/nov/24/zack-polanski-backs-report-endorsing-nato-membership-maintaining-nuclear-weapons",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NIGELLA",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "First name of the domestic goddess who has taken Prue Leith's seat in the Bake Off tent",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The icing on the cake’: how Nigella saved Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/how-nigella-lawson-saved-bake-off",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "CISSIE",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "First name of the daughter told to 'catch a grip' for suggesting a potato scone video",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Two million people tuned in to see me mash potatoes!’ Gregor Fisher on his remarkable rebirth after Rab C Nesbitt",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/two-million-people-tuned-in-to-see-me-mash-potatoes-gregor-fisher-on-his-remarkable-rebirth-after-rab-c-nesbitt",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CHOOK",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Australian slang for a chicken, the going rate for gossip in a new film comedy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Olivia Colman as a fox and Sam Neill as a sweary magpie: The Fox is one of the best Australian movies in years",
+    "url": "https://www.theguardian.com/film/2026/nov/25/the-fox-movie-trailer-olivia-colman-sam-neill-dario-russo-comedy",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HERD",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "clue": "Surname of the music industry boss who called a copyright proposal gaslighting",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’ ",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/kate-bush-grace-jones-australian-artists-copyright-law-ai",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "KLOPP",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Germany manager, surname, who keeps telling his playmaker how much he loved life at Liverpool",
+   "topic": "sports",
+   "source": {
+    "title": "Florian Wirtz hails Iraola and Klopp as he reaches new levels for Liverpool",
+    "url": "https://www.theguardian.com/football/2026/nov/24/florian-wirtz-hails-iraola-and-klopp-as-he-reaches-new-levels-for-liverpool",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "NDALA",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Surname of the referee whose whistle at minute 109 ended up deciding a court case",
+   "topic": "sports",
+   "source": {
+    "title": "Senegal restored as Africa Cup of Nations champions after court ruling",
+    "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "6A",
+     "guess": "NDALA"
+    },
+    {
+     "word": "1D",
+     "guess": "POLANSKI"
+    },
+    {
+     "word": "2D",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "3D",
+     "guess": "CHOOK"
+    },
+    {
+     "word": "1A",
+     "guess": "PROTEA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "CHOOK"
+    },
+    {
+     "word": "2D",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "3A",
+     "guess": "CISSIE"
+    },
+    {
+     "word": "1A",
+     "guess": "PROTEA"
+    },
+    {
+     "word": "1D",
+     "guess": "POLANSKI"
+    },
+    {
+     "word": "5A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "HERD"
+    },
+    {
+     "word": "3D",
+     "guess": "CHOOK"
+    },
+    {
+     "word": "1D",
+     "guess": "POLANSKI"
+    },
+    {
+     "word": "2D",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "5A",
+     "guess": "KLOPP"
+    },
+    {
+     "word": "1A",
+     "guess": "PROTEA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

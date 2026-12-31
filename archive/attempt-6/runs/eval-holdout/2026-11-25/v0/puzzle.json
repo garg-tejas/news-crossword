@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-25",
+ "grid": [
+  "RABADA###",
+  "##E###C#H",
+  "GUARDIOLA",
+  "L#T###M#V",
+  "A#L#PEPCO",
+  "M#E###A#C",
+  "B#S###S##",
+  "O##RAMSAY",
+  "T########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "RABADA",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "South African fast bowler who lamented empty stands despite being player of the match",
+   "topic": "sports",
+   "source": {
+    "title": "South Africa fans are furious over tickets for New Year Test, but are they right to be?",
+    "url": "https://www.theguardian.com/sport/2026/nov/25/south-africa-england-test-series-tickets-kagiso-rabada-barmy-army-cricket-the-spin",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BEATLES",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Band whose famous rooftop will open to fans, though live music is banned up there",
+   "topic": "entertainment",
+   "source": {
+    "title": "Beatles attraction at 3 Savile Row approved – with ban on rooftop gigs",
+    "url": "https://www.theguardian.com/music/2026/nov/25/beatles-attraction-savile-row-approved-ban-rooftop-gigs",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "COMPASS",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "School canteen giant, named like a navigator's tool, heading for Wall Street",
+   "topic": "current_affairs",
+   "source": {
+    "title": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
+    "url": "https://www.theguardian.com/business/2026/nov/25/m-and-g-boss-urges-uk-stem-firms-leaving-lse-compass-exit",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HAVOC",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Word for mayhem that Rory Culkin has given his daughter as a name",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was physically beating myself up before a take’: Rory Culkin on anxiety, fatherhood and his famous brothers",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/rory-culkin-interview-anxiety-fatherhood-famous-brothers",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "GUARDIOLA",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Former Manchester City boss who says his next job will be with a national team",
+   "topic": "sports",
+   "source": {
+    "title": "Pep Guardiola says next coaching role will be with a national team amid USA links",
+    "url": "https://www.theguardian.com/football/2026/nov/25/pep-guardiola-coaching-job-usmnt-italy",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "GLAMBOT",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Robot camera, the red carpet kind, set up for creators inside No 10",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Max Balegde: how influencer turned a cunning comms plan into a No 10 nightmare",
+    "url": "https://www.theguardian.com/politics/2026/nov/25/max-balegde-how-influencers-cunning-comms-plan-no-10-nightmare",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PEPCO",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Warsaw-listed European discount group that used to own Poundland",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundland collapses, putting more than 10,000 jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RAMSAY",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Fiery TV chef swapping the kitchen for the Top Gear test track",
+   "topic": "entertainment",
+   "source": {
+    "title": "Top Gear to return with Gordon Ramsay as lead host",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/top-gear-to-return-with-gordon-ramsay-as-lead-host",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RAMSAY"
+    },
+    {
+     "word": "5A",
+     "guess": "GUARDIOLA"
+    },
+    {
+     "word": "1A",
+     "guess": "RABADA"
+    },
+    {
+     "word": "6A",
+     "guess": "PEPCO"
+    },
+    {
+     "word": "2D",
+     "guess": "BEATLES"
+    },
+    {
+     "word": "3D",
+     "guess": "COMPASS"
+    },
+    {
+     "word": "4D",
+     "guess": "HAVOC"
+    },
+    {
+     "word": "5D",
+     "guess": "GIMBALS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "GORDON"
+    },
+    {
+     "word": "5A",
+     "guess": "GUARDIOLA"
+    },
+    {
+     "word": "1A",
+     "guess": "RABADA"
+    },
+    {
+     "word": "4D",
+     "guess": "HAVOC"
+    },
+    {
+     "word": "2D",
+     "guess": "BEATLES"
+    },
+    {
+     "word": "6A",
+     "guess": "PEPCO"
+    },
+    {
+     "word": "3D",
+     "guess": "COMPASS"
+    },
+    {
+     "word": "7A",
+     "guess": "RAMSAY"
+    },
+    {
+     "word": "5D",
+     "guess": "GIMBALS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "GUARDIOLA"
+    },
+    {
+     "word": "6A",
+     "guess": "PEPCO"
+    },
+    {
+     "word": "7A",
+     "guess": "RAMSAY"
+    },
+    {
+     "word": "3D",
+     "guess": "COMPASS"
+    },
+    {
+     "word": "5D",
+     "guess": "GLAMBOT"
+    },
+    {
+     "word": "2D",
+     "guess": "BEATLES"
+    },
+    {
+     "word": "1A",
+     "guess": "RABADA"
+    },
+    {
+     "word": "4D",
+     "guess": "HAVOC"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-25",
+ "grid": [
+  "R#U#####M",
+  "A#S#M#W#E",
+  "V#D#I#A#N",
+  "E#A#R#I#D",
+  "NEWCASTLE",
+  "N###V#R#S",
+  "A##HAVOC#",
+  "####L#S##",
+  "#####META"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RAVENNA",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Third-tier club where a 46-year-old played 45 minutes and hopes to be recalled",
+   "topic": "sports",
+   "source": {
+    "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? ",
+    "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "USDAW",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Shopworkers' union angry that Poundland's owners failed to engage with it",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundland collapses, putting more than 10,000 jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MENDES",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Film director whose four-part project will feature a tailoring street's address",
+   "topic": "entertainment",
+   "source": {
+    "title": "Beatles attraction at 3 Savile Row approved – with ban on rooftop gigs",
+    "url": "https://www.theguardian.com/music/2026/nov/25/beatles-attraction-savile-row-approved-ban-rooftop-gigs",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MIRAVAL",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Provence rosé estate that Brad and Angelina have finally stopped fighting over",
+   "topic": "entertainment",
+   "source": {
+    "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
+    "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WAITROSE",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Retailer reporting a 124% leap in sales of its own Scottish breakfast staple",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Nature’s Ozempic’: oat sales soar as shoppers seek out foods that mimic effect of GLP-1s",
+    "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "NEWCASTLE",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Magpies of St James' Park, where a quarter stake could soon be up for sale",
+   "topic": "sports",
+   "source": {
+    "title": "Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue",
+    "url": "https://www.theguardian.com/football/2026/nov/25/saudi-arabia-pif-newcastle-share-issue",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HAVOC",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Baby's unusual first name, confirmed for her parents by fresh graffiti",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was physically beating myself up before a take’: Rory Culkin on anxiety, fatherhood and his famous brothers",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/rory-culkin-interview-anxiety-fatherhood-famous-brothers",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "META",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Social media giant whose staff fear AI moderators are making big mistakes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+    "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "1D",
+     "guess": "RAVENNA"
+    },
+    {
+     "word": "2D",
+     "guess": "USDAW"
+    },
+    {
+     "word": "6A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "5D",
+     "guess": "WAITROSE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HAVOC"
+    },
+    {
+     "word": "6A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "3D",
+     "guess": "MENDES"
+    },
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "2D",
+     "guess": "USDAW"
+    },
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "2D",
+     "guess": "USDAW"
+    },
+    {
+     "word": "5D",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "4D",
+     "guess": "MIRAVAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "NEWCASTLE"
+    },
+    {
+     "word": "5D",
+     "guess": "WAITROSE"
+    },
+    {
+     "word": "3D",
+     "guess": "MENDES"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

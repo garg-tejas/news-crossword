@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-28",
+ "grid": [
+  "#########",
+  "##C#BONO#",
+  "##H#R####",
+  "#ARNAULT#",
+  "##I#Z###M",
+  "MESSI###U",
+  "##T#LEEDS",
+  "##I#####K",
+  "FIELDER##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CHRISTIE",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Surname of the novelist who vanished for 11 days and resurfaced at a spa hotel",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+    "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BONO",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Singer whose rockers 'bring the noise' beneath some gallery artworks",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BRAZIL",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "South American country hosting the World Cup that the USWNT just qualified for",
+   "topic": "sports",
+   "source": {
+    "title": "USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador",
+    "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ARNAULT",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Family (surname) whose Succession-watching matriarch denies any rift",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MUSK",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Elon, the Space X boss and world's richest man (surname)",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+    "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MESSI",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Footballer (surname) whose 14th-minute chance went begging on a cold, rainy night",
+   "topic": "sports",
+   "source": {
+    "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
+    "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "clue": "Yorkshire football club that put three past Coventry and sit sixth",
+   "topic": "sports",
+   "source": {
+    "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
+    "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "FIELDER",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Film-maker (surname) whose teenage magic act explains a lot, says a professor",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Guide #271: The strange success of You Can See Everything gives me hope for the future of risk-taking creatives",
+    "url": "https://www.theguardian.com/culture/2026/nov/27/the-strange-success-of-you-can-see-everything-gives-me-hope-for-the-future-of-risk-taking-creatives",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "5A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "4D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "1D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "2A",
+     "guess": "BONO"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "NOLAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "7A",
+     "guess": "FIELDER"
+    },
+    {
+     "word": "4D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "2A",
+     "guess": "BONO"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "4D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3A",
+     "guess": "ARNAULT"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

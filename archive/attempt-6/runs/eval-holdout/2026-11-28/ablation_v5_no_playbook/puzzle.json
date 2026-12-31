@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-28",
+ "grid": [
+  "######B##",
+  "BRENTFORD",
+  "#U####N#I",
+  "#SOAP#O#O",
+  "#S###D##R",
+  "BECKWITH#",
+  "#L###V###",
+  "#L###O###",
+  "###META##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BONO",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Singer whose bombastic rockers bring the noise beneath a gallery's artworks",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BRENTFORD",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "London club that spoiled Pochettino's first home match at Old Trafford",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+    "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RUSSELL",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Mercedes driver who answered a rival's 'absolute joke' jibe by grabbing pole",
+   "topic": "sports",
+   "source": {
+    "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "DIOR",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Fashion label whose matching suits help a rich clan look like royalty",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SOAP",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Washroom lather that let a prisoner slide his wrist out of a metal cuff",
+   "topic": "other",
+   "source": {
+    "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
+    "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DIVOT",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Tiny flaw in the ground credited with a goal on a chaotic night in Lisbon",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable",
+    "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BECKWITH",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Politician a novelist calls his nemesis after a tussle over library shelves",
+   "topic": "entertainment",
+   "source": {
+    "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+    "url": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "META",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Mark Zuckerberg's company, now letting AI pester restaurants for tables",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "2A",
+     "guess": "BRENTFORD"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSSELL"
+    },
+    {
+     "word": "5A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "6D",
+     "guess": "DIVOT"
+    },
+    {
+     "word": "4D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "1D",
+     "guess": "BONO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "2A",
+     "guess": "BRENTFORD"
+    },
+    {
+     "word": "1D",
+     "guess": "BONO"
+    },
+    {
+     "word": "5A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "7A",
+     "guess": "BECKWITH"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSSELL"
+    },
+    {
+     "word": "4D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "6D",
+     "guess": "DIVOT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "META"
+    },
+    {
+     "word": "2A",
+     "guess": "BRENTFORD"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSSELL"
+    },
+    {
+     "word": "5A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "4D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "1D",
+     "guess": "BONO"
+    },
+    {
+     "word": "6D",
+     "guess": "DIVOT"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

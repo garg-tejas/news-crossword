@@ -16,7 +16,7 @@ ROLES = {
 PERSONAS = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 TARGET_BAND = (5, 6)
 
-CANDIDATES_WANTED = 60       # over two batches: open to all, and rewarding readers
+CANDIDATES_WANTED = {"open": 28, "readers": 48}  # two batches: open to all, and rewarding readers
 ANSWER_LEN = (3, 9)
 CLUE_MAX_CHARS = 100
 CLUE_MIN_WORDS = 6           # shorter clues give a solver too little to work with

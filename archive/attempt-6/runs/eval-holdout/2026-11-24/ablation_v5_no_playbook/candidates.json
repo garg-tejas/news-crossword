@@ -1,0 +1,1264 @@
+{
+ "proposed": 63,
+ "rejected_by_code": [
+  {
+   "answer": "KEDGEREE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MAGPIE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "PANENKA",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "PATTINSON",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Sweeney is only speculated as a Bond girl, so calling her his co-star is wrong."
+  },
+  {
+   "answer": "MCCARTNEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EVERTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Everton's defeat did not cost Palace points; the extra substitution window did."
+  },
+  {
+   "answer": "POLANSKI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HALIBUT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article never mentions smoked haddock or a choice between fish."
+  },
+  {
+   "answer": "LARGS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WOODSBORO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the town is not revisited 15 years after Scream 4; it is Scream 4 that is 15 years old."
+  },
+  {
+   "answer": "PALOMA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PICKLE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FORKFULS",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BALEGDE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not say he removed the clip after a telling-off; Downing Street only said it was right that he had."
+  },
+  {
+   "answer": "UNDERLAND",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MEGASPEED",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article does not describe Megaspeed as a datacentre business."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "TOKSVIG",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter who mislaid a friend on a hillside while hunting for a spiky pink flower",
+    "2": "TV host who hops with glee at seeing owls on a South African travel jaunt",
+    "3": "Sandi, the Danish former Bake Off host now pootling round South Africa with Prue Leith"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 22,
+    "3": 97
+   }
+  },
+  {
+   "answer": "KEDGEREE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brunch dish an actor had waiting under clingfilm in his larder for a visiting writer",
+    "2": "Rice dish with halibut and eggs that a comedy star cooks with an interviewer",
+    "3": "Ricey, eggy brunch classic that Rab C Nesbitt's star serves up to his interviewer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BUTTER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ingredient that a host asks his nervous guest whether she or he is frightened of",
+    "2": "Dairy ingredient that a TV star insists must go into the pan in a really good dollop",
+    "3": "Yellow spread that Rab C Nesbitt's Gregor Fisher piles generously into his brunch pan"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NIGELLA",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Judge who says eating is her superpower and won't hear food called naughty",
+    "2": "Food writer whose arrival in a famous TV tent has sent viewing figures rising",
+    "3": "Domestic goddess named Lawson who has taken over from Prue Leith on Bake Off"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Star whose casting as a secret agent has set off a guessing game over his leading ladies",
+    "3": "Twilight and Batman actor who has just been signed up to play James Bond"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 8,
+    "3": 35
+   }
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress judged too big a star to play second banana to her old black comedy partner",
+    "2": "Film star whom a writer rules out as a spy's love interest despite a shared comedy",
+    "3": "Euphoria and Dune actress mentioned, then dismissed, as a possible new Bond girl"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 12,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BEATLES",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose old headquarters may open to tourists, but with no live music up top",
+    "2": "Pop group whose famous rooftop may welcome fans, to the dismay of nearby tailors",
+    "3": "Fab Four whose Savile Row rooftop faces a ban on any more gigs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MCCARTNEY",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Rock legend who calls plans to open his band's old London building terrific",
+    "3": "Sir Paul, the bassist cheering plans for a Beatles attraction on Savile Row"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MAGPIE",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Chicken-mad bird that will dish dirt on a cheating spouse for a price",
+    "2": "Gossipy black-and-white bird voiced by a film star in an oddball Australian comedy",
+    "3": "Sweary bird that Sam Neill voices opposite Olivia Colman's talking fox"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 60
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress who topped a director's list of dream gets to voice a janky puppet",
+    "2": "Star heard as a trickster animal who talks a man into a very bad idea",
+    "3": "Olivia, the Oscar-winning star of The Crown, now voicing a crafty talking fox"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 5,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DISNEY",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Studio accused of serving up a soulless witchy caper with one eye on year-end sales",
+    "2": "Animation giant whose new tale of spells and cauldrons gets a wicked review",
+    "3": "Mouse House studio whose new film Hexed leaves a critic far from enchanted"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Side that fired off 30 shots yet still could not find a winner",
+    "2": "Football club held to a draw at home by German visitors despite a thunderbolt goal",
+    "3": "Mikel Arteta's Gunners, pegged back by Borussia Dortmund in the Champions League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DORTMUND",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Visiting side who had a goal ruled offside but still gave their fans a night to remember",
+    "2": "German club that survived a late siege in north London to snatch a point",
+    "3": "Bundesliga side in yellow and black who frustrated Arsenal with a 1-1 draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KLOPP",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "National coach who shares small private tips with a player about winning over a club's fans",
+    "2": "Manager who tells his Germany playmaker how much he loved life at Liverpool",
+    "3": "Jürgen, the former Anfield boss now coaching Germany and advising Florian Wirtz"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker who says self-belief got him through criticism after a difficult first season",
+    "2": "Liverpool midfielder who says his new coach has brought back his best football",
+    "3": "Germany star Florian, bought from Leverkusen for up to £116m, now flying at Anfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who grumbles that football is easy when you win and difficult when you don't",
+    "2": "Goal machine who barely had a sniff as Manchester City drew with Napoli",
+    "3": "Erling, the towering Norwegian striker stuck in a rare three-game City drought"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PANENKA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Style of spot-kick that went wrong after a team finally came back onto the pitch",
+    "2": "Cheeky chipped penalty that Brahim Díaz fluffed in a chaotic African final",
+    "3": "Audacious dinked penalty, named after a Czech, that flopped in the Afcon final"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SENEGAL",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that celebrated winning the same title twice, once on grass and once in court",
+    "2": "African side handed back their crown despite walking off the pitch during the final",
+    "3": "West African nation restored as Cup of Nations champions ahead of Morocco"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that told a tribunal a late change had broken its flow, but got no points",
+    "2": "Women's side left empty-handed although their opponents broke a substitution rule"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 8
+   }
+  },
+  {
+   "answer": "MARSEILLE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that cheered up a gloomy winger by handing him the captain's armband",
+    "2": "French football club where an American winger hopes to play his way back into favour",
+    "3": "Southern French port whose football team Timothy Weah now captains"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SALT",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Opening batter who raced to 58 from 30 balls beside a self-confessed slogger",
+    "2": "England cricketer whose big-hitting partnership flattened Australia on the Gold Coast",
+    "3": "Phil, the England T20 opener whose surname sits beside pepper on the table"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Firm where staff chanted the boss's first name and likened his return to a second coming",
+    "2": "Chipmaker whose shares leapt by nearly a third when its ousted chief came back",
+    "3": "World's most valuable chip company, which has just taken back CEO Jensen Huang"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HUANG",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Boss who promises staff he will be better the second time around",
+    "2": "Tech chief back in the top job who told workers he made some terrible mistakes",
+    "3": "Jensen, the Nvidia co-founder reinstated after a boardroom drama"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital helper that must ask permission before it buys your festive presents",
+    "2": "Meta's new AI assistant that offers to do the Christmas shopping for you",
+    "3": "AI agent from Zuckerberg's firm, named like a poet's source of inspiration"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader accused of using his own front door as a personal video studio",
+    "2": "Prime minister under fire after inviting social media influencers round for a reception",
+    "3": "Andy, the former Manchester mayor whose No 10 party sparked a TikTok row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 98
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader who says he doesn't kiss chaps much but might manage a civil chat",
+    "2": "Politician who rules out a pact with Rupert Lowe's party unless it drops some backers",
+    "3": "Nigel, the Reform UK leader cold-shouldering a deal with Restore Britain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "POLANSKI",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Green chief whose praise for a defence paper raised eyebrows over Nato and weapons",
+    "3": "Zack, the Green party leader rethinking how to talk about national security"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 96
+   }
+  },
+  {
+   "answer": "NISSAN",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carmaker whose vast plant could count as European under an Irish compromise",
+    "2": "Japanese car firm whose Sunderland factory may get a Made in Europe boost",
+    "3": "Maker of the Qashqai, hoping its British-built cars can count as European"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Caterer saying au revoir to its main London share listing in favour of America",
+    "2": "Giant school and office meals firm planning to move its stock listing to New York",
+    "3": "FTSE catering giant, named like a navigator's tool, that is heading for Wall Street"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MARS",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "2": "Planet that a nature writer says tech bros eye up after chucking this one away",
+    "3": "Red planet whose colonisation Robert Macfarlane scorns in his Reith lecture"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "PROTEA",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Flower a TV host was hunting when she mislaid her pal, likened to a toddler's flail",
+    "2": "National flower that lured Sandi Toksvig away from Prue Leith on a hillside",
+    "3": "South Africa's king of blooms, sought by Sandi Toksvig in the Table Mountain foothills"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CAGOULE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment that served as a presenter's unofficial mascot, and was Britain's orangest",
+    "2": "Bright orange rainwear that accompanied Sandi Toksvig on her Extraordinary Escapes",
+    "3": "Hooded waterproof that a reviewer recalls as Sandi Toksvig's loud orange travel companion"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HALIBUT",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fish from a local fishmonger that went into an actor's brunch for a journalist",
+    "2": "Large flatfish Gregor Fisher bought in Largs for his kedgeree"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75
+   }
+  },
+  {
+   "answer": "LARGS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Ayrshire seaside town where Gregor Fisher's halibut came from",
+    "3": "Scottish resort on the Clyde that provided fish for Rab C Nesbitt star's kedgeree"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CISSIE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Daughter who told her dad to whip up potato scones online, then did the filming",
+    "2": "Gregor Fisher's daughter, the camera operator behind his hit cooking clips",
+    "3": "Daughter behind the Rab C Nesbitt star's Instagram kitchen fame, a short form of Cecilia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 8,
+    "3": 50
+   }
+  },
+  {
+   "answer": "WOODSBORO",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town a heroine returns to, for more chases up and down staircases and dark hallways",
+    "2": "Fictional town where Sidney Prescott faces Ghostface again in the fourth film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75
+   }
+  },
+  {
+   "answer": "PALOMA",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Ana de Armas's spy character, praised for dodging the old Bond girl stereotypes",
+    "3": "No Time to Die agent played by Ana de Armas, recalled in the hunt for new Bond girls"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 72
+   }
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word naming the cottage a TV couple shockingly plan to sell",
+    "2": "Tangy word in the name of Stacey Solomon and Joe Swash's home, now up for flogging"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80
+   }
+  },
+  {
+   "answer": "SHETLAND",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Breed of pony a dad rashly promises his young daughter on a reality show",
+    "2": "Island pony breed Joe Swash offers to add to the family menagerie",
+    "3": "Small, shaggy pony from Scotland's northern isles, promised by Joe Swash to his daughter"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "CHOOK",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rotisserie item that is the going price for gossip about a cheating partner",
+    "2": "Aussie slang for the roast bird that buys a magpie's secrets in new comedy The Fox",
+    "3": "Australian word for a chicken, used as currency for tittle-tattle in the film The Fox"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TAXIDERMY",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Craft whose creations, come to life, inspired the look of a film's janky puppets",
+    "2": "Animal-stuffing art that The Fox's animatronic creatures are designed to resemble",
+    "3": "The art of stuffing animals, the odd visual model for Olivia Colman's puppet fox"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FORKFULS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Generous mouthfuls that sent a new TV judge viral, and she was unrepentant",
+    "2": "Big helpings on cutlery that Nigella Lawson defends taking when judging cakes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35
+   }
+  },
+  {
+   "answer": "WHITTAKER",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the hairdresser finalist the bookies fancy to take the baking crown",
+    "2": "Tom, the three-time Star Baker among this year's Bake Off finalists",
+    "3": "Surname of Bake Off's favourite, shared with the actress Jodie of Doctor Who"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BASSOONS",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Trio of instruments that brought gusty comedy to a concert at a grand London hall",
+    "2": "Deep woodwinds that got a jazzy comic break in Joe Hisaishi's concerto",
+    "3": "Low double-reed woodwinds that raised a smile at Studio Ghibli composer's London night"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "RAILINGS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Street fixtures a company boss says are unchanged since a famous day in 1969",
+    "2": "Iron barriers outside 3 Savile Row, still the same as when the Beatles played the roof",
+    "3": "Metal fencing fans can see at the Beatles' old HQ, soon to be a tourist attraction"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BEIER",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer whose equaliser answered a thunderbolt and earned travelling fans a happy night",
+    "2": "Dortmund's Max, the player who levelled against Arsenal",
+    "3": "German forward Maximilian, whose goal held Arsenal to a 1-1 Champions League draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 40,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BARCOLA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose touch on a defensive wall should have ruled out a goal, says an angry coach",
+    "2": "Liverpool forward Bradley, accused by Pochettino of touching United's free-kick wall",
+    "3": "French winger who left PSG for Liverpool, at the centre of Manchester United's VAR gripe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 5,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CAR",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Unbelievable machine a coach says English football has but isn't driving well enough",
+    "3": "Four-wheeled metaphor in Manchester United boss's grumble about video referees"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SPACESHIP",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Giant craft a football stadium resembles from outside, despite its poor pitch within",
+    "2": "Sci-fi vehicle that Galatasaray's home ground is likened to on Aston Villa's visit",
+    "3": "Interstellar vessel, the image for the Istanbul arena where Villa lost"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "HOWAT",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose arrival in the 97th minute cost her own side three points",
+    "2": "Kirsty, the Crystal Palace substitute who came on in one window too many",
+    "3": "Scottish forward Kirsty, whose late entry against Everton got Palace docked points"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "CARRARA",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Oval where two openers rained sixes, on a ground with a high-flying history",
+    "2": "Gold Coast cricket ground where Salt and Donald flattened Australia",
+    "3": "Queensland oval sharing its name with an Italian marble town, scene of England's T20 romp"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SLOGGING",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "What a modest batter says he's quite good at, having admitted he isn't great at batting",
+    "2": "Wild big hitting that Aneurin Donald hopes can give him a cricket career",
+    "3": "Cricket slang for swinging hard at everything, England's recipe for beating Australia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RUST",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Colour of a special new kit that left a home crowd nonplussed",
+    "2": "Reddish-brown shade Manchester City debuted against Napoli",
+    "3": "Iron's orange-brown decay, lending its hue to Man City's new Champions League shirt"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 98
+   }
+  },
+  {
+   "answer": "KOVACS",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Referee booed for seeming to blow 20 seconds early, though the stadium clock was wrong",
+    "2": "Istvan, the official who angered Man City fans at the end of the Napoli draw",
+    "3": "Romanian referee who took charge of Manchester City's 2-2 draw with Napoli"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 30
+   }
+  },
+  {
+   "answer": "NUGGETS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chicken snacks that turned up in a mimed lyric on a very grand doorstep",
+    "2": "Bite-size food in the song an influencer mouthed outside No 10, to Tory fury",
+    "3": "Breaded chicken bites that somehow ended up in a Downing Street political row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BALEGDE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Max, the TikToker whose miming outside No 10 landed Andy Burnham in hot water",
+    "3": "Surname of the social media star Max at the centre of the No 10 reception row"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 10
+   }
+  },
+  {
+   "answer": "CANTEEN",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Aptly named vending firm whose 1994 purchase gave a caterer its American foothold",
+    "2": "US food service business, named like a works dining hall, that Compass bought",
+    "3": "Word for a staff dining room, also the US company that launched Compass stateside"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "UNDERLAND",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "3": "Nature writer Macfarlane's journey beneath our feet, noted alongside his Reith talks"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 55
+   }
+  },
+  {
+   "answer": "VERDANT",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leafy-sounding thinktank whose defence report stirred up a party debate",
+    "2": "Green-linked thinktank urging that Britain stay in Nato, to Zack Polanski's interest",
+    "3": "Adjective meaning lush and green, also the thinktank behind a Green defence row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Very fast-sounding company accused of sending a chipmaker's goods the wrong way",
+    "2": "Singapore firm once run by Alice Huang, probed over Nvidia chips reaching China"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25
+   }
+  }
+ ]
+}

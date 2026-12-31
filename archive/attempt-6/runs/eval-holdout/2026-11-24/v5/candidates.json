@@ -1,0 +1,1153 @@
+{
+ "proposed": 60,
+ "rejected_by_code": [
+  {
+   "answer": "DONALD",
+   "why": "duplicate"
+  },
+  {
+   "answer": "PANENKA",
+   "why": "duplicate"
+  },
+  {
+   "answer": "KEDGEREE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MAGPIE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "HISAISHI",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MUSE",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "BEATLES",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HISAISHI",
+   "levels": [
+    "3"
+   ],
+   "why": "3 overstates: the article cites his long association with Ghibli, not that he scores all its films."
+  },
+  {
+   "answer": "CHERKI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WIRTZ",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KLOPP",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: the tips are about succeeding at Liverpool, not settling into a city. 3: general trivia not tied to this story or supported by the article."
+  },
+  {
+   "answer": "ISTANBUL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COMPASS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a compass is not a needle; it contains one."
+  },
+  {
+   "answer": "NISSAN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general car trivia with no tie to the Made in Europe story."
+  },
+  {
+   "answer": "RICKETTS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WOODSBORO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MEGASPEED",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article says Alice Huang formerly ran it and does not call it a datacentre company."
+  },
+  {
+   "answer": "UNDERLAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general book description, not supported by or tied to the article."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "TOKSVIG",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter, by surname, who loses a friend while hunting a spiky pink flower",
+    "2": "Broadcaster, surname, who tells her old baking-show pal she has seen owls and is having a ball",
+    "3": "Sandi, the tiny Danish presenter pootling round South Africa with Prue Leith: her surname"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 88
+   }
+  },
+  {
+   "answer": "NIGELLA",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Judge, by first name, who insists that eating is her superpower",
+    "2": "TV food writer's first name: her hearty forkfuls have helped freshen up a stale baking contest",
+    "3": "First name of the domestic goddess who has taken Prue Leith's seat in the Bake Off tent"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KEDGEREE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brunch dish waiting under clingfilm in an actor's spotless larder",
+    "2": "Rice-and-fish brunch that a comedy star turned online cook prepares with halibut from Largs",
+    "3": "Eggy, fishy rice dish that Rab C Nesbitt's Gregor Fisher serves his interviewer for brunch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BUTTER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ingredient a kitchen host asks whether his timid guest is frightened of",
+    "2": "Dairy ingredient an actor turned online chef wants added to the pan in a really good dollop",
+    "3": "Yellow spread that Rab C Nesbitt star Gregor Fisher urges cooks not to be stingy with"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BEATLES",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Group whose old headquarters may open to visitors, if the neighbouring tailors can bear it",
+    "3": "Fab Four whose Savile Row rooftop is set to become a tourist attraction"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ROOFTOP",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Part of a building where a council wants no live music, whatever happened there before",
+    "2": "High-up spot on Savile Row where fans may soon stand but bands may not play",
+    "3": "Place atop 3 Savile Row where the Beatles gave their final public performance"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MAGPIE",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bird that trades gossip about a cheating partner for a hot rotisserie chicken",
+    "2": "Sweary bird, a puppet in a new Australian comedy, that serves as the town gossip",
+    "3": "Black-and-white bird voiced by Sam Neill in the talking-animal film The Fox"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star, by surname, who tops a director's list of 'dream gets' and agrees to voice a puppet",
+    "2": "Actor, surname, lending her voice to a sly animal that talks a man into a very odd deed",
+    "3": "Olivia, the Oscar-winning star of The Crown, who now voices a talking fox: her surname"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 8,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor, by surname, whose slightly alien charm may make casting his love interests tricky",
+    "2": "Film star, surname, newly handed a tuxedo role, sparking chatter about who will play opposite him",
+    "3": "Surname of the Twilight heart-throb officially cast as the new James Bond"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SWEENEY",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star, by surname, tipped by some for a spy caper but called a profound mismatch by a writer",
+    "2": "Actor, surname, of Anyone But You, whom some fans predict will romance the new 007",
+    "3": "Surname of Sydney, the Euphoria star being floated as a possible Bond girl"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HISAISHI",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Japanese surname of a maestro who packs a grand London hall without playing any film music",
+    "2": "Japanese composer, surname, leading a London orchestra through the UK premiere of his concerto"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35
+   }
+  },
+  {
+   "answer": "DISNEY",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Studio accused of serving up a dusty, mostly magic-free tale of teenage witchcraft",
+    "2": "Animation giant whose new witch caper Hexed gets a wickedly disappointed review",
+    "3": "Mouse-eared studio whose original cartoons, says a critic, are stuck in a rut"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GYOKERES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Swedish surname of a player who fires a thunderbolt and later fluffs a close-range header",
+    "2": "Sweden striker, surname, who scores a screamer but misses a sitter in a Champions League draw",
+    "3": "Surname of Viktor, Arsenal's Swedish centre-forward, on target against Dortmund"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PANENKA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Cheeky style of kick, named after a Czech, that goes wrong at a crucial moment",
+    "2": "Czech-named chipped penalty that Brahim Díaz fluffed in a hotly disputed African final",
+    "3": "Audacious penalty, a soft chip down the middle, that cost Morocco dear in the Afcon final"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SENEGAL",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Team celebrating winning the same trophy twice, first on grass and then in a courtroom",
+    "2": "African football side handed back their title despite walking off the pitch mid-final",
+    "3": "West African nation restored as Africa Cup of Nations champions over Morocco"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club punished because a late replacement came on in one window too many",
+    "2": "London club docked three WSL points over a substitute who got just 46 seconds of live play",
+    "3": "Crystal ___, the south London side penalised after beating Everton in the Women's Super League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHERKI",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City playmaker, surname, whose late strike rescues a draw against Napoli",
+    "3": "Surname of Rayan, the French wizard Manchester City signed from Lyon, scorer against Napoli"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Player, by surname, who muses that football is both easy and difficult",
+    "2": "Striker, surname, described as a happy-go-lucky goal machine now growing doubtful",
+    "3": "Surname of Erling, Manchester City's towering Norwegian, who barely had a sniff against Napoli"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool playmaker, surname, who says coach Iraola has brought back his sparkle",
+    "3": "Surname of Florian, the German whom Liverpool signed from Leverkusen for up to £116m"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KLOPP",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Germany manager, surname, who keeps telling his playmaker how much he loved life at Liverpool"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "DONALD",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter, by surname, who admits he isn't great at batting but is quite good at slogging",
+    "2": "England opener, surname, who smashes nine sixes on the Gold Coast as his parents well up",
+    "3": "Surname of Aneurin, the Welsh-born hitter who blasted 85 as England thrashed Australia in a T20"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 25
+   }
+  },
+  {
+   "answer": "ISTANBUL",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "Turkish city where Aston Villa, happy there in May, come away with a bloody nose",
+    "3": "City on the Bosphorus where Galatasaray sank Aston Villa with a late goal"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MARSEILLE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "French club that cheers up a dejected World Cup returnee by handing him the armband",
+    "2": "French port side where winger Timothy Weah is rebuilding his case for a USA recall",
+    "3": "Ligue 1 club from France's great Mediterranean port, now captained by an American winger"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital helper that users can give a name, a look and a personality before handing it chores",
+    "2": "Meta's new AI agent, landing in Britain and offering to tackle your Christmas shopping",
+    "3": "AI assistant from Mark Zuckerberg's firm that shares its name with a poet's inspiration"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company where staff greet a returning boss with chants and a researcher hails him as Jesus",
+    "2": "Chipmaker whose shares leap as its ousted chief makes a startling comeback",
+    "3": "Silicon Valley giant, led by Jensen Huang, whose chips power the AI boom"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Firm saying au revoir to London as its main stock market home, and hello to New York",
+    "2": "Catering giant that feeds tech firms and schools and now wants its main share listing in the US"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader, by surname, who says he doesn't kiss chaps all that much",
+    "2": "Surname of a party boss offering a rival no deal, though perhaps a 'civil chat'",
+    "3": "Surname of Nigel, the Reform UK leader ruling out a pact with Restore Britain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader, by surname, accused of turning his famous front door into a TikTok studio",
+    "2": "Prime minister, surname, under fire after inviting influencers round for a reception",
+    "3": "Surname of Andy, the former Greater Manchester mayor now living at No 10"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "POLANSKI",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader, by surname, who welcomes a think tank report, then disowns two of its big ideas",
+    "2": "Party leader, surname, who says national security is about food on the table and warm homes",
+    "3": "Surname of Zack, the leader of the Green party in England and Wales"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 93
+   }
+  },
+  {
+   "answer": "NISSAN",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carmaker whose vast plant could count as European under a friendly Irish compromise",
+    "2": "Japanese car firm whose Sunderland factory stands to gain from a 'Made in Europe' deal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92
+   }
+  },
+  {
+   "answer": "HOWAT",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the substitute whose 46 seconds of live play proved very costly",
+    "2": "Surname of Kirsty, the Crystal Palace substitute whose late entrance cost three points",
+    "3": "Surname of Kirsty, sent on in a fourth window, so Palace were docked WSL points"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 8,
+    "3": 5
+   }
+  },
+  {
+   "answer": "GUL",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the substitute who took a boot to the face and needed a bandage",
+    "2": "Surname of Deniz, the bandaged substitute whose late winner sank Aston Villa",
+    "3": "Surname of Deniz, Galatasaray's match-winner against Aston Villa in Istanbul"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 20,
+    "3": 30
+   }
+  },
+  {
+   "answer": "BEIER",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the scorer who answered a thunderbolt and spoiled a half-time lead",
+    "2": "Surname of Max, the scorer whose leveller halted Arsenal's charge",
+    "3": "Surname of Max, Borussia Dortmund's equaliser scorer in the 1-1 draw at Arsenal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 50
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the goalkeeper a striker would never have beaten to the ball, his club insists",
+    "2": "Surname of Senne, the Manchester United goalkeeper at the heart of a red card row",
+    "3": "Surname of Senne, Man United's Belgian keeper, whose side insist he'd have reached Isak's ball"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "NDALA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the referee whose whistle at minute 109 ended up deciding a court case",
+    "2": "Surname of Jean-Jacques, the referee who resumed a final after a team's walk-off",
+    "3": "Surname of the Congolese referee of the stormy Senegal v Morocco Africa Cup final"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 4,
+    "3": 8
+   }
+  },
+  {
+   "answer": "RICKETTS",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of Michael, the Jamaican football president sure his team will be seeded in 2031",
+    "3": "Surname of Michael, head of Jamaica's football federation, a 2031 World Cup co-host"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 10
+   }
+  },
+  {
+   "answer": "PROTEA",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "South African flower likened to a toddler's medieval flail",
+    "2": "King flower that lured Sandi Toksvig away from Prue Leith on a mountain",
+    "3": "South Africa's national flower, hunted by Sandi Toksvig in her new travel show"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CAGOULE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment that served as a presenter's unofficial travel mascot, in the brightest of oranges",
+    "2": "Britain's orangest rain jacket, Sandi Toksvig's companion on Extraordinary Escapes",
+    "3": "Hooded waterproof that accompanied Sandi Toksvig on one of her pootling travel shows"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "WOMBLE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Furry creature imagined fleeing a bakery after a misunderstanding over a bun",
+    "2": "Litter-collecting creature that a scurrying Sandi Toksvig is said to resemble",
+    "3": "Wimbledon Common creature that a reviewer compares to the scarf-clad Sandi Toksvig"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CISSIE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First name of the daughter told to 'catch a grip' for suggesting a potato scone video",
+    "2": "First name of Gregor Fisher's daughter, who films his surprise-hit cookery clips",
+    "3": "First name of the daughter behind the camera as Rab C Nesbitt's star cooks on Instagram"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   }
+  },
+  {
+   "answer": "CHOOK",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Australian slang for the roast bird that buys you dirt on a cheating partner",
+    "2": "Aussie word for the rotisserie bird a gossipy magpie accepts as payment in The Fox",
+    "3": "Australian slang for a chicken, the going rate for gossip in a new film comedy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WOODSBORO",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Fictional town where Sidney Prescott returns to face online-fame-hungry teens",
+    "3": "Fictional town that is home to Ghostface's mischief in the Scream films"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TAILORS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Craftspeople who fear crowds will clog their narrow pavements",
+    "2": "Savile Row craftspeople unhappy about plans for a Beatles tourist attraction",
+    "3": "Suit makers of Savile Row, wary of Fab Four fans flocking to their street"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BASSOONS",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Trio of instruments that brought gusty comedy to a London concert premiere",
+    "2": "Woodwind trio that got the laughs in Joe Hisaishi's new concerto",
+    "3": "Deep double-reed woodwinds, a comic threesome at the Royal Albert Hall"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SUMPTUOUS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word a judge purred that left a co-presenter thinking he might be pregnant",
+    "2": "Luxurious adjective from Nigella Lawson that had Noel Fielding swooning in the tent",
+    "3": "Adjective meaning lavish, purred by Nigella on her Bake Off judging debut"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BALEGDE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the guest whose miming outside a famous front door caused a political row",
+    "2": "Surname of Max, the influencer who took down his TikTok filmed outside No 10",
+    "3": "Surname of Max, whose explicit-lyric TikTok in Downing Street embarrassed Andy Burnham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   }
+  },
+  {
+   "answer": "HAMNETT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the party guest who copied a film prime minister's dance in the real PM's home",
+    "2": "Surname of Luke, the influencer who did Hugh Grant's dance inside No 10",
+    "3": "Surname of Luke, who recreated a Love Actually dance at a Downing Street reception"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 3,
+    "3": 4
+   }
+  },
+  {
+   "answer": "CANTEEN",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vending firm whose 1994 purchase gave a British business its American foothold",
+    "2": "US food service firm, named like a works cafeteria, that Compass bought in 1994",
+    "3": "Caterer Compass's first big American buy, a name also meaning a staff dining room"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "VERDANT",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thinktank whose defence report gave a party leader something awkward to explain",
+    "2": "Green-sounding thinktank that says Britain should stay in Nato",
+    "3": "Thinktank, its name meaning lush and leafy, whose defence report Zack Polanski backed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 70
+   }
+  },
+  {
+   "answer": "HERD",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the music industry boss who called a copyright proposal gaslighting",
+    "2": "Surname of Annabelle, the Aria chief fighting AI firms over creators' rights",
+    "3": "Surname of Australia's recording industry chief, spelt like a group of cattle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BRISKEY",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the committee chair who says current law keeps AI models off local work",
+    "2": "Surname of Jo, the Labor MP who chaired an inquiry into AI and copyright",
+    "3": "Surname of the Australian MP whose committee produced a 400-page report on AI"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 3,
+    "3": 2
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company under scrutiny over where a chipmaker's prized wares ended up",
+    "3": "Firm at the centre of claims that Nvidia chips slipped through to China"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "3": 20
+   }
+  },
+  {
+   "answer": "UNDERLAND",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "2": "Nature book by Robert Macfarlane, this year's Reith lecturer"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 60
+   }
+  },
+  {
+   "answer": "LIVESTOCK",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "2": "Word for farm animals that Robert Macfarlane cites as revealing human arrogance",
+    "3": "Collective term for cattle and sheep, criticised in this year's Reith lectures"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 65,
+    "3": 75
+   }
+  }
+ ]
+}

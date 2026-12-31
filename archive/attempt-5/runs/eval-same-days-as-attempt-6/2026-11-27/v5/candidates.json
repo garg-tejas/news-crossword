@@ -1,0 +1,832 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "STETSON",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MARVEL",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MIKADO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PIZZA",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CURRYS",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 calls Marks & Spencer a food retailer (one of 'two food retailers'), but it is also a major clothing and homeware seller."
+  },
+  {
+   "answer": "LEGO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARTETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who says his squad hasn't yet hit the level he once saw as another boss's assistant",
+    "2": "Football manager who wants his champions to chase a 100-point Premier League season",
+    "3": "Arsenal's Spanish boss, setting a century of points as his target before facing Manchester City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 62,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LYON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who swapped booze for gym sessions to squeeze every last bit out of his career",
+    "2": "Veteran spin bowler, with 577 Test wickets, expected to be left out of the squad for Perth",
+    "3": "Nathan, Australia's long-serving off-spinner, now set to be axed for the New Zealand opener"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 72,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FERNANDES",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who turned down two offers, then had a clause triggered to keep him until 2028",
+    "2": "Midfielder surname: a club captain, doubtful with a virus, is now tied down until 2028",
+    "3": "Manchester United's Portuguese skipper Bruno, kept from leaving on a free next summer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "AZAZ",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker who ran the length of the pitch to mock-cry at fans who once cheered him",
+    "2": "Southampton footballer whose cry-baby celebration riled his old club in the Spygate rematch",
+    "3": "Finn, the Saints playmaker who scored against Middlesbrough and then pretended to weep"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 12,
+    "3": 20
+   }
+  },
+  {
+   "answer": "ECKERT",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager shocked to find a box of tissues waiting at his press conference",
+    "2": "Southampton's manager, surname wanted, whose side won the Spygate rematch 2-0",
+    "3": "Tonda, the Saints boss who owned up to spying and has now beaten Middlesbrough"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 22,
+    "3": 30
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium seen in a pre-match video where a stoppage-time goal sank a rival's promotion hopes",
+    "2": "Famous football ground where Hull won the playoff final that Southampton were barred from",
+    "3": "London's national stadium, replayed on Southampton's big screens to needle Middlesbrough"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "JESUS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who swivelled and shinned a volley into the top corner on a foggy Friday night",
+    "2": "Footballer Igor's surname: his early wonder strike set Nottingham Forest on course to win",
+    "3": "Forest forward Igor, sharing a holy name, whose volley helped sink struggling Chelsea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DELAP",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who humiliated a defender, then won a penalty from him against his old employers",
+    "2": "Nottingham Forest forward, surname wanted, fouled by Wesley Fofana for a spot-kick",
+    "3": "Liam, the striker Chelsea discarded, who came back to torment them for Forest"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 6,
+    "2": 20,
+    "3": 62
+   }
+  },
+  {
+   "answer": "OVERTON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Fast bowler who credits back-to-basics drills after taking two catches and five wickets",
+    "2": "England paceman whose five for 12 skittled Australia for 108 in the third T20",
+    "3": "Surrey's Devonian giant Jamie, whose fiery five-wicket haul flipped the script at the Gabba"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "SLEGERS",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who leaves after six straight home draws, despite a contract running to 2029",
+    "2": "Football coach, surname wanted, who has left Arsenal Women by mutual consent",
+    "3": "Renée, the Dutch boss who won Arsenal a Champions League and has now departed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 60
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Rough material behind a saga now getting a safe, confidential forum with no punishments",
+    "2": "Abrasive sheet caught on a cricket field, the subject of a newly widened inquiry",
+    "3": "What Cameron Bancroft used on the ball, in a scandal Cricket Australia is revisiting"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DINGWALL",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Small town whose free-scoring football side has a goal difference of plus 45 in the league",
+    "2": "Scottish town, home of the club that has banged in 102 goals this season",
+    "3": "Highland town where Ross County are enjoying British football's best start"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 12,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper hoping his errors are over after fumbling a simple high ball late on",
+    "2": "Manchester United keeper, surname wanted, on red alert after a howler in Lisbon",
+    "3": "Senne, the United No 1 whose Sporting blunder let Luis Suárez snatch a draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "CORSETS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Undergarments readers are told to lace up before a feast of the best costume dramas",
+    "2": "Tight-laced clothing to fasten as Netflix prepares its new Pride and Prejudice",
+    "3": "Whalebone-style waist cinchers, a must for Emma Corrin's era of Bennet sisters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ALOYSIUS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Name of a teddy bear carried by a floppy-haired fop in a list of great period dramas",
+    "2": "Teddy bear's name in Brideshead Revisited, praised among the finest costume dramas",
+    "3": "Sebastian Flyte's famous bear, resurfacing as Pride and Prejudice revives period drama fever"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OASIS",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose wild reputation was half made up by press people, says a fellow touring singer",
+    "2": "Britpop band that Echobelly's singer recalls as sweethearts and drinking mates",
+    "3": "The Gallagher brothers' group, defended by Echobelly as less riotous than legend says"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "STETSON",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Black hat worn by a tall stranger who boarded a tour bus and introduced himself as Satan",
+    "2": "Cowboy-style hat sported by a drug dealer who surprised Echobelly in Chicago"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65
+   }
+  },
+  {
+   "answer": "SHORTS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Skimpy red clothing that kept cropping up all over a city, like news of a gold rush",
+    "2": "Red legwear worn by Harry Styles that had Melbourne spotting him everywhere",
+    "3": "Knee-baring garment, in scarlet, that turned a pop star's Australian visit into a frenzy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HYUNDAI",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Car maker whose i30 was photographed being topped up with engine oil by a visiting star",
+    "2": "South Korean car brand Harry Styles was seen servicing in an Instagram post",
+    "3": "Maker of the i30 hatchback, an unlikely co-star in Melbourne's Harry Styles mania"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company offering six original festive films, a modest slate beside a rival's 34",
+    "2": "Streaming service whose so-bad-it's-good Christmas movies have become a tradition",
+    "3": "Home of A Christmas Prince, now serving up Maddie Ziegler's time-loop romcom"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HALLMARK",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Greetings firm turned film giant, churning out at least 34 new festive movies this year",
+    "2": "American card company whose name has become shorthand for cheesy Christmas films",
+    "3": "US card-maker with its own channel, outproducing Netflix on seasonal romance"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 95,
+    "2": 96,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Studio accused of setting fans more homework than ever before its next big release",
+    "2": "Superhero studio whose multiverse puzzles are piling up ahead of Avengers: Doomsday"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 96
+   }
+  },
+  {
+   "answer": "LOKI",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Mischievous god who turns up to offer a happy couple some nebulous help",
+    "2": "Trickster deity, holding the multiverse together, who may have moved Captain America",
+    "3": "Thor's scheming brother, now a suspect in Steve Rogers' mysterious house move"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PEREL",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Therapist who tells a host to imagine saying goodbye to her own programme",
+    "2": "Relationship guru Esther's surname: the final guest on Chicken Shop Date",
+    "3": "Belgian psychotherapist beloved by Oprah, who turned Amelia's last interview into therapy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 6,
+    "2": 45,
+    "3": 35
+   }
+  },
+  {
+   "answer": "MIKADO",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Gilbert and Sullivan operetta at the heart of Mike Leigh's Topsy-Turvy",
+    "3": "Japanese-set operetta behind the costume romp Mike Leigh still happily rewatches"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 82,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BROADBENT",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor playing a big-eyed, grim spook who tells a famous author a very dark tale",
+    "2": "Actor Jim's surname: he plays the ghost in this year's festive chiller The Bride's Chamber",
+    "3": "Oscar winner of Iris, now haunting Martin Freeman in Mark Gatiss's Christmas ghost story"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CONCORDE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Aircraft whose two seats greet visitors to a Hollywood warehouse of cabin sets",
+    "2": "Supersonic airliner that provides film-set supplier Richard Chan's favourite keepsake",
+    "3": "Droop-nosed Anglo-French jet, pride of the ex-pilot who builds Hollywood's plane interiors"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer whose Birmingham shop worker says its owners punched staff in the guts",
+    "2": "Discount chain with 600 stores, now in administration and seeking a buyer before Christmas",
+    "3": "Budget high-street chain, sold for just £1 last year, now running low on stock"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DEALZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sister store chain included among 600 shops that administrators hope to sell as a whole",
+    "2": "Shop name, ending in a Z, belonging to the Poundland group now up for sale",
+    "3": "Poundland's bargain-bin sibling brand, caught up in the retailer's administration"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Undeveloped field that has prompted almost 100 MPs to put their names to a letter",
+    "2": "Giant North Sea oilfield splitting Labour as Burnham weighs whether to approve it",
+    "3": "Contested drilling project west of Shetland, urged off the table by Labour backbenchers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CHANEL",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Luxury brand owed $5.7m by a struggling department store chain, its report shows",
+    "2": "French fashion house among the creditors of collapsed Australian retailer David Jones",
+    "3": "Parisian house of the No 5 scent, left out of pocket by David Jones's collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "QANTAS",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airline owed $1m by a collapsed department store chain, alongside the post service",
+    "2": "Australian airline, flying kangaroo on its tail, listed among David Jones's creditors",
+    "3": "Carrier whose name has a Q but no U, now waiting on money from David Jones"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 98,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SKIMS",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Underwear label owed more than $1m after a department store chain went under",
+    "2": "Kim Kardashian's shapewear brand, caught up in David Jones's debts",
+    "3": "Celebrity shapewear line from a reality TV mogul, now a creditor of an Australian retailer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 90,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NORSE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airline that told customers to stay away from airports as fuel costs wrecked its finances",
+    "2": "Low-cost Atlantic carrier that has gone bankrupt and scrapped all Gatwick flights",
+    "3": "Oslo-listed budget long-haul airline, sharing its name with Viking mythology, now grounded"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GATWICK",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airport losing next month's Thailand trips after a low-cost carrier went bankrupt",
+    "2": "London airport where Norse had flown long-haul until cancelling everything",
+    "3": "Sussex hub, London's second busiest, hit by the Norse Atlantic collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PIZZA",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food bought nine at a time, in miniature, by a software helper with no card details",
+    "2": "Takeaway favourite at the centre of the UK's first AI agent cardless purchase"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60
+   }
+  },
+  {
+   "answer": "CURRYS",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Electrical goods chain signed up to Meta's new Muse shopping assistant",
+    "3": "UK seller of TVs and laptops, letting an AI helper into its Black Friday trade"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "JELLYCAT",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "1": "Brand whose smiley teabags and croissants are snapped up by grown-ups",
+    "2": "British soft toy maker opening a brunch cafe in a London department store",
+    "3": "Plush brand, adored by Bill Nighy, serving edible and cuddly granola bowls at Harrods"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 82,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HARRODS",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "1": "Store opening a first-of-its-kind cafe where diners can eat a dish and cuddle it too",
+    "2": "Famous London department store hosting a brunch for grown-up soft toy fans",
+    "3": "Knightsbridge emporium, once owned by Mohamed Al Fayed, now welcoming Jellycat diners"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 98
+   }
+  },
+  {
+   "answer": "LEGO",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Brick-building toy named as part of the booming 'kidult' trend",
+    "3": "Danish plastic bricks, popular with adults in the same craze as cuddly Jellycats"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 96,
+    "3": 99
+   }
+  }
+ ]
+}

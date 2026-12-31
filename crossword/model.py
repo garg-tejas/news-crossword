@@ -24,13 +24,20 @@ PRIOR = {
 NAMES = tuple(PRIOR)
 
 
+def log_odds(percent):
+    """Rating 1-99 on a log-odds scale (50 is 0). The gap between 2 and 20 matters as much as that
+    between 80 and 98; on a plain scale the model could not tell a closed clue from a leaky one."""
+    p = min(98, max(1, percent)) / 100
+    return math.log(p / (1 - p)) / 2
+
+
 def vector(persona, own_topic, headline_self, headline_other, clue_overlap, directness, length,
            crossings, guessable=50):
     values = {
         "intercept": 1.0, "own_topic": float(own_topic), "headline_self": float(headline_self),
         "headline_other": float(headline_other), "own_x_headline": float(own_topic and headline_self),
         "clue_overlap": clue_overlap, "directness": directness - 2.0,
-        "off_x_directness": 0.0 if own_topic else directness - 2.0, "guessable": (guessable - 50) / 25,
+        "off_x_directness": 0.0 if own_topic else directness - 2.0, "guessable": 0.0 if own_topic else log_odds(guessable),
         "length": (length - 6) / 3,
         "crossings": (crossings - 2) / 2,
         **{f"is_{p}": float(p == persona) for p in config.PERSONAS},

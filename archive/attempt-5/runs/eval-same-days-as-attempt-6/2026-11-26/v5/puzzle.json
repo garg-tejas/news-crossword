@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-26",
+ "grid": [
+  "####H#B#C",
+  "####O#A#A",
+  "A#DELPY#D",
+  "L###M#ECB",
+  "T###E#R#U",
+  "ROEFS#N#R",
+  "I#######Y",
+  "AUBURN###",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HOLMES",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Film subject whose boyfriend grabs the bowl to show her how to do breakfast",
+   "topic": "entertainment",
+   "source": {
+    "title": "You’re cracking me up: cinema’s greatest egg scenes – ranked! ",
+    "url": "https://www.theguardian.com/film/2026/nov/26/cinemas-greatest-egg-scenes-ranked",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BAYERN",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Munich club, Harry Kane's team, beaten by Lille thanks to a comical own goal",
+   "topic": "sports",
+   "source": {
+    "title": "Bayern Munich go from bad to worse with own goals on and off the pitch",
+    "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CADBURY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Committee chair who told ministers to go 'back to the drawing board'",
+   "topic": "other",
+   "source": {
+    "title": "Ministers have ‘failed to make the case’ for Heathrow third runway, MPs say",
+    "url": "https://www.theguardian.com/environment/2026/nov/26/ministers-fail-to-make-case-for-heathrow-third-runway-mps-report-says",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ALTRIA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Company that told the City its possible offer would likely be all cash",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Marlboro maker Altria considering takeover bid for Imperial Brands",
+    "url": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "DELPY",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Before Sunrise star, Julie, now busy writing six screenplays at once (surname)",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
+    "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ECB",
+   "direction": "across",
+   "row": 4,
+   "col": 7,
+   "clue": "Frankfurt bank that Pablo Hernández de Cos will lead after Lagarde (initials)",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
+    "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROEFS",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Dutch keeper Robin, who made Sunderland's harder saves against Jagiellonia",
+   "topic": "sports",
+   "source": {
+    "title": "Reinildo error extends Sunderland woe as Jagiellonia grab Europa League draw",
+    "url": "https://www.theguardian.com/football/2026/nov/26/sunderland-jagiellonia-bialystok-europa-league-match-report",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "AUBURN",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Suburb where a big nest has put thousands of businesses under a control order",
+   "topic": "other",
+   "source": {
+    "title": "‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ECB"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "2D",
+     "guess": "BAYERN"
+    },
+    {
+     "word": "5A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ALTRIA"
+    },
+    {
+     "word": "8A",
+     "guess": "AUBURN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "5A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "2D",
+     "guess": "BAYERN"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "6A",
+     "guess": "ECB"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ALTRIA"
+    },
+    {
+     "word": "8A",
+     "guess": "AUBURN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ECB"
+    },
+    {
+     "word": "2D",
+     "guess": "BAYERN"
+    },
+    {
+     "word": "4D",
+     "guess": "ALTRIA"
+    },
+    {
+     "word": "5A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "7A",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "8A",
+     "guess": "AUBURN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

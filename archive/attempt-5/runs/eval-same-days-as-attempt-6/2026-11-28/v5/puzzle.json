@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-28",
+ "grid": [
+  "##LVMH###",
+  "J###U####",
+  "A###S####",
+  "MADDEN#T#",
+  "A##E#O#O#",
+  "I##N#R#Y#",
+  "C##C#R#O#",
+  "A##H#I#T#",
+  "#####SOAP"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "LVMH",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Luxury group whose heirs are said to be vying to succeed Bernard Arnault",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MUSE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Meta's new AI helper, blamed for headaches at UK restaurants",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "JAMAICA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Team whose coach said it had three days to get ready for a date with the favourites",
+   "topic": "sports",
+   "source": {
+    "title": "USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador",
+    "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MADDEN",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Actor playing a dashing defence secretary who keeps asking for the room",
+   "topic": "entertainment",
+   "source": {
+    "title": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked! ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/trinity-jed-mercurios-nuclear-thriller-is-a-phallus-slapping-freudian-nightmare-youll-be-hooked",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DENCH",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Interviewee who had to be coaxed into the den with the promise of a word game",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Celia Imrie, Lethal Bizzle and more",
+    "url": "https://www.theguardian.com/culture/2026/nov/28/judi-dench-actor-interview-answers-questions-ian-mckellen-celia-imrie-lethal-bizzle",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "NORRIS",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "McLaren driver who qualified third for the Qatar Grand Prix",
+   "topic": "sports",
+   "source": {
+    "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "TOYOTA",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Firm held up as proof that listening to workers beats chasing profit, in advice to a PM",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+    "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SOAP",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Slippery liquid a Manchester prisoner is thought to have used to slide out of a handcuff",
+   "topic": "other",
+   "source": {
+    "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
+    "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "6D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "1A",
+     "guess": "LVMH"
+    },
+    {
+     "word": "3D",
+     "guess": "JAMAICA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "1A",
+     "guess": "LVMH"
+    },
+    {
+     "word": "4A",
+     "guess": "MADDEN"
+    },
+    {
+     "word": "6D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "5D",
+     "guess": "DENCH"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "OILY"
+    },
+    {
+     "word": "1A",
+     "guess": "LVMH"
+    },
+    {
+     "word": "7D",
+     "guess": "TOYOTA"
+    },
+    {
+     "word": "8A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "6D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

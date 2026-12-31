@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-26",
+ "grid": [
+  "#########",
+  "#S#LAIMER",
+  "#A####A##",
+  "#BUTTERS#",
+  "#Z#U##L##",
+  "LILLE#B##",
+  "#A#I#CORK",
+  "#N#S##R##",
+  "##FALCON#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SABZIAN",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Hossein, the real-life fraudster who pretended to be film-maker Makhmalbaf",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything overtly riffs on Vertigo. But how big is its debt to Kiarostami’s Close-Up?",
+    "url": "https://www.theguardian.com/film/2026/nov/26/you-can-see-everything-vertigo-kiarostami-close-up",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "LAIMER",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Bayern's Austrian utility man Konrad, who stood in for the injured Harry Kane",
+   "topic": "sports",
+   "source": {
+    "title": "Bayern Munich go from bad to worse with own goals on and off the pitch",
+    "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MARLBORO",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Cigarette brand of cowboy advert fame, whose maker may bid for a UK firm",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Marlboro maker Altria considering takeover bid for Imperial Brands",
+    "url": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BUTTERS",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "South Park child who suddenly sings the praises of billionaires",
+   "topic": "entertainment",
+   "source": {
+    "title": "South Park’s season finale skewers billionaires and power-sucking datacentres via GTA VI",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/26/south-park-season-finale-episode-6-skewers-billionaires-datacentres-gta-6",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TULISA",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "N-Dubz singer taking on the tabloids in a three-part documentary",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tulisa: The Reckoning review – it’s hard to believe how far the disgusting drugs set-up went ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/26/tulisa-the-reckoning-review-n-dubz-paramount-plus",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LILLE",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "French football club coached by Davide Ancelotti that stunned a German giant",
+   "topic": "sports",
+   "source": {
+    "title": "Champions League review: Lille monster Bayern, De Bruyne’s sad return and more United chaos",
+    "url": "https://www.theguardian.com/football/2026/nov/26/champions-league-review-lille-bayern-munich-kevin-de-bruyne-napoli",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CORK",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "Buoyant stopper used by a Scottish secretary to picture post-Brexit Britain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour’s EU reset deal will be ‘floor not ceiling’, says Burnham cabinet ally",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/uk-bill-to-implement-eu-deal-closer-future-ties",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "FALCON",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Swift bird of prey naming Norse Atlantic's drive to save $50m",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Norse Atlantic Airways suspends all flights as it makes urgent funding plea",
+    "url": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "LAIMER"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "1D",
+     "guess": "SABZIAN"
+    },
+    {
+     "word": "5D",
+     "guess": "TULISA"
+    },
+    {
+     "word": "3D",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "4A",
+     "guess": "BUTTERS"
+    },
+    {
+     "word": "7A",
+     "guess": "CORK"
+    },
+    {
+     "word": "8A",
+     "guess": "FALCON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "TULISA"
+    },
+    {
+     "word": "1D",
+     "guess": "SABZIAN"
+    },
+    {
+     "word": "3D",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "2A",
+     "guess": "LAIMER"
+    },
+    {
+     "word": "4A",
+     "guess": "BUTTERS"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "7A",
+     "guess": "CORK"
+    },
+    {
+     "word": "8A",
+     "guess": "FALCON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "2A",
+     "guess": "LAIMER"
+    },
+    {
+     "word": "7A",
+     "guess": "CORK"
+    },
+    {
+     "word": "8A",
+     "guess": "FALCON"
+    },
+    {
+     "word": "5D",
+     "guess": "TULISA"
+    },
+    {
+     "word": "6A",
+     "guess": "LILLE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "SABZIAN"
+    },
+    {
+     "word": "4A",
+     "guess": "BUTTERS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

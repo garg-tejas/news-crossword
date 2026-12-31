@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-28",
+ "grid": [
+  "META####R",
+  "##A##M##O",
+  "BURNHAM#U",
+  "R#A##D##B",
+  "A#N##D##A",
+  "Z#T#MESSI",
+  "I#I##N##X",
+  "L#N######",
+  "#YOUTUBE#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "META",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Tech giant whose Muse assistant is causing headaches for restaurant bookings",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TARANTINO",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Pulp Fiction maker who scripted the further adventures of Cliff Booth",
+   "topic": "entertainment",
+   "source": {
+    "title": "From The Slightest Touch to Bob Dylan: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/28/from-the-slightest-touch-to-bob-dylan-the-week-in-rave-reviews",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ROUBAIX",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Northern French town where LVMH boss Bernard Arnault spent his childhood",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MADDEN",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Bodyguard star from Scotland now tangled in a nuclear conspiracy on Netflix",
+   "topic": "entertainment",
+   "source": {
+    "title": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked! ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/trinity-jed-mercurios-nuclear-thriller-is-a-phallus-slapping-freudian-nightmare-youll-be-hooked",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Former Greater Manchester mayor, now PM, with a big 10-year plan due",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
+    "url": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BRAZIL",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "South American host of the 2027 Women's World Cup, where the USWNT are heading",
+   "topic": "sports",
+   "source": {
+    "title": "USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador",
+    "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MESSI",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "Superstar forward whose title defence was sunk by a stoppage-time strike in Ohio",
+   "topic": "sports",
+   "source": {
+    "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
+    "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "YOUTUBE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Video site where John Green and brother Hank launched their vlogs in 2007",
+   "topic": "entertainment",
+   "source": {
+    "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+    "url": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "2D",
+     "guess": "TARANTINO"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "YOUTUBE"
+    },
+    {
+     "word": "3D",
+     "guess": "ROUBAIX"
+    },
+    {
+     "word": "1A",
+     "guess": "META"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "YOUTUBE"
+    },
+    {
+     "word": "6A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "2D",
+     "guess": "TARANTINO"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "1A",
+     "guess": "META"
+    },
+    {
+     "word": "3D",
+     "guess": "ROUBAIX"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "META"
+    },
+    {
+     "word": "6A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "2D",
+     "guess": "TARANTINO"
+    },
+    {
+     "word": "3D",
+     "guess": "ROUBAIX"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "YOUTUBE"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

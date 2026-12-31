@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-27",
+ "grid": [
+  "##TOILET#",
+  "###A#A##M",
+  "###S#MUSE",
+  "#P#I#M##A",
+  "TISSUES#N",
+  "#Z###N##T",
+  "#Z###S##I",
+  "DARCY###M",
+  "########E"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "TOILET",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Supersized aircraft convenience seen in the video for Britney's Toxic",
+   "topic": "entertainment",
+   "source": {
+    "title": "Get me a 747 and deploy the oxygen masks! The British pilot behind Hollywood’s greatest inflight scenes",
+    "url": "https://www.theguardian.com/film/2026/nov/27/british-pilot-plane-film-hollywood-focker-in-law-britney-spears-aero-mock-ups",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OASIS",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Britpop group whose Liam was 'such a sweetheart', says a fellow singer",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘We had a drug dealer called Satan on our tour bus’: Britpop stars Echobelly on debauchery, being pals with Oasis – and their spiritual return",
+    "url": "https://www.theguardian.com/music/2026/nov/27/we-had-a-drug-dealer-called-satan-on-our-tour-bus-britpop-stars-echobelly-on-debauchery-being-pals-with-oasis-and-their-spiritual-return",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LAMMENS",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Senne, the young Belgian now guarding the net at Old Trafford",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MEANTIME",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Mike Leigh's 1980s drama with Tim Roth, meaning 'in the interim'",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Everybody tells me how I can keep working. My answer begins with ‘F’ and ends with ‘off’: Mike Leigh on 55 years of films – and why he’s just made his last",
+    "url": "https://www.theguardian.com/film/2026/nov/27/mike-leigh-interview-last-film-tender-loving-care",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MUSE",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Meta's new AI shopping assistant, launched in time for Black Friday",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+    "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "PIZZA",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Papa John's treat bought by an AI agent without any bank card",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pizza history: AI agent’s cardless purchase is a first for UK",
+    "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TISSUES",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Box of nose wipes left to mock a manager after a heated football rematch",
+   "topic": "sports",
+   "source": {
+    "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
+    "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DARCY",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Jane Austen heartthrob returning to Netflix opposite Emma Corrin's Lizzy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "2D",
+     "guess": "OASIS"
+    },
+    {
+     "word": "7A",
+     "guess": "TISSUES"
+    },
+    {
+     "word": "6D",
+     "guess": "PIZZA"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "4D",
+     "guess": "MEANTIME"
+    },
+    {
+     "word": "1A",
+     "guess": "TOILET"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "2D",
+     "guess": "OASIS"
+    },
+    {
+     "word": "1A",
+     "guess": "TOILET"
+    },
+    {
+     "word": "6D",
+     "guess": "PIZZA"
+    },
+    {
+     "word": "4D",
+     "guess": "MEANTIME"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "BRIDGES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "MUSE"
+    },
+    {
+     "word": "6D",
+     "guess": "PIZZA"
+    },
+    {
+     "word": "8A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "4D",
+     "guess": "MEANTIME"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMMENS"
+    },
+    {
+     "word": "2D",
+     "guess": "OASIS"
+    },
+    {
+     "word": "1A",
+     "guess": "TOILET"
+    },
+    {
+     "word": "7A",
+     "guess": "TISSUES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,928 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "DENCH",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the popcorn cramming happened during memoir sessions, not to dodge this Q&A."
+  },
+  {
+   "answer": "PARROT",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FEDERER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ODDBOX",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KIOSK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NORRIS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "QATAR",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WISDEN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LEEDS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LONGSTAFF",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MAGUIRE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the 'famously large head' is not supported by the article and is a gratuitous jibe."
+  },
+  {
+   "answer": "BRAZIL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GRANDE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MUSE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "1"
+   ],
+   "why": "1: it is a No 10 insider and Downing Street who say he will write it, not Burnham himself."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Interviewee who had to be coaxed into the den with the promise of a word game",
+    "3": "Surname of the dame and former M, now quizzed by famous friends about her parrot and more"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PARROT",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pet whose 'bizarro' sayings prompted a comedian's nosy question",
+    "3": "Kind of chatty bird Judi Dench is asked about, over the rudest thing it has said to her"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BABYBEL",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Snack whose coating an interviewee moulded into comedy lips while questions waited",
+    "2": "Little cheese whose red wax Judi Dench turns into comedy lips to put off work",
+    "3": "Brand of small round red-waxed cheese that Judi Dench plays with instead of answering"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LVMH",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose family holding firm now lets its 77-year-old boss carry on until 95",
+    "2": "Luxury group whose heirs are said to be vying to succeed Bernard Arnault",
+    "3": "Owner of Louis Vuitton and Tiffany, where a succession battle is rumoured"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FEDERER",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Tennis champion who plays with luxury tycoon Arnault, 77",
+    "3": "Swiss tennis great named as a playing partner of the LVMH boss in the succession saga"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NEMESIS",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "What a publicist would rather an author didn't discuss, though he happily names one",
+    "2": "Sworn foe: John Green says his is a politician who targeted his library books",
+    "3": "Word for an arch-enemy, which the Fault in Our Stars author admits he has"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Book series a novelist says he adores 'without apology'",
+    "2": "Vampire romance that John Green unashamedly defends in a new Q&A",
+    "3": "Stephenie Meyer's vampire saga, praised by the author of The Fault in Our Stars"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Crop whose undersized specimens are flooding a wonky-food seller this year",
+    "2": "Christmas vegetables that will be smaller after the hot, dry summer",
+    "3": "Brussels festive staple, stunted by UK heatwaves and best not over-boiled"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ODDBOX",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Wonky-veg seller taking in this year's glut of tiny Christmas sprouts",
+    "3": "Low-waste food retailer, its name suggesting a strange carton, handling small sprouts"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "POSTBOX",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Village fixture that a company says stony ground now prevents it from restoring",
+    "2": "Royal Mail fixture that vanished from a Devon village and won't be replaced",
+    "3": "Red roadside receptacle for letters that Devon villagers have fought 11 months to get back"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KIOSK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Public telephone booth next to the spot where a Devon postbox disappeared",
+    "3": "Word for a small booth, like the phone one beside North Huish's missing postbox"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SOAP",
+   "article": "a12",
+   "topic": "other",
+   "clues": {
+    "1": "Bathroom product believed to have helped a hospital visitor slip away for 13 hours",
+    "2": "Slippery liquid a Manchester prisoner is thought to have used to slide out of a handcuff",
+    "3": "Everyday washing product that reportedly greased an inmate's wrist free of a cuff"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MESSI",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer whose 14th-minute chance went begging before a rainy playoff exit",
+    "2": "Inter Miami superstar whose future is in question after an MLS knockout",
+    "3": "Argentine great whose side lost its title defence to Columbus"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 95,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COLUMBUS",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Side that went from bottom of its conference to toppling the champions",
+    "2": "Ohio city whose Crew knocked Inter Miami out of the MLS playoffs",
+    "3": "City named after an explorer, whose Crew sent Messi's team home in stoppage time"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RUSSELL",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Driver who says his Saturdays have been good but his Sundays 'pretty rubbish'",
+    "2": "Mercedes driver who took Qatar pole after a war of words with Verstappen",
+    "3": "British Formula One driver George, fastest in qualifying at Lusail"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NORRIS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "McLaren driver who qualified third for the Qatar Grand Prix",
+    "3": "British F1 driver Lando, behind the two Mercedes cars on the Qatar grid"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "QATAR",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Gulf state whose Grand Prix has George Russell starting on pole",
+    "3": "Country of the Lusail circuit, where Mercedes locked out the F1 front row"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Sportsman whose life a young American colleague needed explaining in five sentences",
+    "2": "Cricket all-rounder, now a great-grandfather at 71, hard to sum up",
+    "3": "England's 1981 Ashes hero, Sir Ian, newly a great-grandad"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WISDEN",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricket almanack whose record lists still include Ian Botham",
+    "3": "Yellow-covered cricket annual cited in a tribute to Botham's career"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BASQUE",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Word for a region whose derby a new head coach likens to the one he now faces",
+    "2": "Spanish region whose people Everton's manager compares to scousers",
+    "3": "Home region of Athletic Bilbao and Real Sociedad, recalled before the Merseyside derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that had 30 shots in a midweek game yet still set off talk of a wobble",
+    "2": "Premier League leaders, six points clear despite two draws in a row",
+    "3": "Mikel Arteta's London football club, the side everyone is chasing for the title"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Yorkshire club that beat Coventry 3-0 and whose fans now dream of Europe",
+    "3": "Daniel Farke's Elland Road side, riding high in the Premier League"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 94
+   }
+  },
+  {
+   "answer": "LONGSTAFF",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Leeds midfielder Sean, whose double sank Coventry",
+    "3": "Surname of the ex-Newcastle midfielder who bagged two for Leeds against Coventry"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Visiting team that ended an 89-year wait for a particular away win",
+    "2": "West London club that thrashed Manchester United 4-0 at Old Trafford",
+    "3": "Premier League side nicknamed the Bees, who spoilt Pochettino's home debut"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MAGUIRE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose header struck the bar before he was turned for the opening goal",
+    "2": "Manchester United defender Harry, beaten by Callum Wilson's turn"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 90
+   }
+  },
+  {
+   "answer": "JAMAICA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Team whose coach said it had three days to get ready for a date with the favourites",
+    "2": "Caribbean side that beat Costa Rica 3-0 to reach the Women's World Cup",
+    "3": "Reggae island whose women footballers have qualified for Brazil 2027"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "South American host of the 2027 Women's World Cup, where the USWNT are now bound",
+    "3": "Samba football nation staging the tournament the US women just qualified for"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHRISTIE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Writer who once checked into a spa hotel under her husband's lover's surname",
+    "2": "Crime novelist now celebrated with a British Library exhibition",
+    "3": "Queen of Crime Agatha, creator of Miss Marple, still big business a century on"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "HARROGATE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town where a missing guest danced the Charleston, 'not very well'",
+    "2": "Yorkshire spa town where Agatha Christie turned up after vanishing for 11 days",
+    "3": "North Yorkshire town of Turkish baths, setting of the film Eleven Missing Days"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MINOTAUR",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New film that moves a Claude Chabrol marriage drama to a Russian town",
+    "2": "Andrey Zvyagintsev's latest film, named after a mythical beast",
+    "3": "Film titled after the bull-headed creature of the Cretan labyrinth, out now in cinemas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GRANDE",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop singer Ariana, who joins De Niro and Stiller in Focker-in-Law",
+    "3": "Wicked star and pop singer now playing Ben Stiller's prospective daughter-in-law"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 96,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TRINITY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Series in which a naval officer is warned that what happens at sea stays at sea",
+    "2": "Jed Mercurio's Netflix nuclear submarine thriller with Richard Madden",
+    "3": "New Mercurio political thriller whose title also means a holy threesome"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MADDEN",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor playing a dashing defence secretary who keeps asking for the room",
+    "2": "Scottish actor Richard, starring in Jed Mercurio's new submarine thriller",
+    "3": "Bodyguard star now paired with Gugu Mbatha-Raw in Netflix's Trinity"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Disgraced boss who gave a comedian unlimited access for a much-debated documentary",
+    "2": "Theranos founder Elizabeth, subject of Nathan Fielder's docu-drama",
+    "3": "Blood-testing fraudster, sharing a surname with Sherlock, now the star of a talked-about film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BOMBSHELL",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Word experts use for what tech labs may be keeping quiet about old maths problems",
+    "2": "Explosive-sounding secret revelation AI firms are said to be sitting on",
+    "3": "Word for a shocking announcement, which AI labs may have in store for code-makers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "RIEMANN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Mathematician whose hypothesis is said to have been proved with help from Claude",
+    "2": "German mathematician behind a famous hypothesis that AI may have cracked",
+    "3": "Bernhard of the prime-number hypothesis, now reportedly proved with an AI model"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 88,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Meta's new AI helper, blamed for headaches at UK restaurants",
+    "3": "Meta's AI bot named like an artist's inspiration, newly launched in Britain"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BOOKINGS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "What owners now take by telephone to keep swarms of automated agents at bay",
+    "2": "Restaurant reservations that AI bots are snapping up and disrupting",
+    "3": "Table reservations, the latest thing AI assistants are causing chaos with"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon who spent about $450m on midterm campaigns that mostly failed",
+    "2": "Space X mogul facing scrutiny from a Democrat-controlled Congress",
+    "3": "World's richest man and Tesla boss, whom Democrats plan to investigate"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 90,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TOYOTA",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Firm held up as proof that listening to workers beats chasing profit, in advice to a PM",
+    "2": "Japanese car maker cited as a model for Andy Burnham's 10-year plan",
+    "3": "World's biggest car maker by volume, praised in a column on wellbeing and growth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Prime minister whose 10-year plan has MPs scrambling for influence",
+    "3": "Andy, former Manchester mayor now in No 10, holding the pen on the UK's future"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SEATTLE",
+   "article": "a36",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where two teenage sweethearts planned to live out bohemian dreams",
+    "2": "US home of grunge where a writer and her guitarist boyfriend meant to move",
+    "3": "Washington state's rainy city of Nirvana, dreamed of in a riot grrrl memoir"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLARINET",
+   "article": "a36",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument a teenager played in jazz before her musical ambitions turned louder",
+    "2": "Woodwind instrument a writer played before discovering riot grrrl and guitar",
+    "3": "Black reed instrument played by a schoolgirl who later found Sleater-Kinney"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 85
+   }
+  }
+ ]
+}

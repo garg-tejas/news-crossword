@@ -1,0 +1,1339 @@
+{
+ "proposed": 63,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "LAGARDE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: de Cos is still the BIS general manager, so 'former Basel-based manager' is wrong as of the article."
+  },
+  {
+   "answer": "MATETA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LILLE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not clearly attribute 'played like a monster' to the captain; it appears to be Ancelotti's."
+  },
+  {
+   "answer": "CARRICK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ARSENAL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LIVERPOOL",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1: also fits Tottenham (9 letters). 2: 'twice-rivalled by City' is unclear and does not pick out Liverpool."
+  },
+  {
+   "answer": "SEYFRIED",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "VERTIGO",
+   "levels": [
+    "2"
+   ],
+   "why": "2: 'Hitchcock-era' is misleading, since it is Hitchcock's own film."
+  },
+  {
+   "answer": "TESCO",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Argos (5 letters) slow cookers were also found on the dump."
+  },
+  {
+   "answer": "MATARAZZO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TEESDALE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DIVOT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic golf definition with no tie to the story."
+  },
+  {
+   "answer": "MARCINIAK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BANTON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TAUNTON",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: bare geographical definition."
+  },
+  {
+   "answer": "MARYMOOR",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: general fact not tied to the story."
+  },
+  {
+   "answer": "TRILBY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare definition that would work any day."
+  },
+  {
+   "answer": "HUEL",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: bare product definition."
+  },
+  {
+   "answer": "REPTILES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BUTTERS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: series trivia not tied to this episode."
+  },
+  {
+   "answer": "JUKEBOX",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare definition."
+  },
+  {
+   "answer": "MONTROSE",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: general rock trivia not tied to the story."
+  },
+  {
+   "answer": "SANREMO",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: bare definition."
+  },
+  {
+   "answer": "KNOT",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SALES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DITCHLEY",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3: general description not tied to the story."
+  },
+  {
+   "answer": "CROCKPOT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general fact not tied to the story."
+  },
+  {
+   "answer": "ROSYTH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare geographical definition."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "LAGARDE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Central bank president who will hand her job to a Spanish economist",
+    "3": "Christine at the European Central Bank, whose successor has now been picked"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPAIN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Country whose leader boasts it is leading in Europe 'as never before'",
+    "2": "Country celebrating its first ever European Central Bank president",
+    "3": "Nation of Pedro Sánchez, cheering its economist's big job in Frankfurt"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose matchday music drove a loyal fan to give up his season ticket",
+    "2": "London football club whose noisy supporters' group has packed away its drums",
+    "3": "Selhurst Park football club that has lost its Holmesdale Fanatics"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FRANK",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who wanted the atmosphere 'through the roof' on his home debut",
+    "2": "Football manager savouring a first win since replacing Pierre Sage",
+    "3": "Danish manager Thomas, once of Brentford, now winning at Crystal Palace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MATETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Crystal Palace striker whose penalty sparked a European comeback",
+    "3": "French forward Jean-Philippe, on the spot as Palace stun Real Sociedad"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LILLE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "French football club that handed Bayern Munich a first loss of the season",
+    "3": "Northern French club, coached by Davide Ancelotti, that toppled Bayern"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team so short-handed that a right-back had to lead the line",
+    "2": "German football giants beaten in France thanks to their own player's goal",
+    "3": "Munich football giants left red-faced by a comic own goal in Lille"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose Skechers proved far too big for his stand-in to fill",
+    "2": "Bayern Munich's star striker, sorely missed in the defeat at Lille",
+    "3": "England captain Harry, absent as his German club slipped up in France"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 97,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CANTONA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Ex-footballer in a natty trilby who declares himself 'a flower of evil'",
+    "2": "Retired Manchester United forward starring in a revealing new documentary",
+    "3": "Eric the King of Old Trafford, now musing on his angel and demon sides"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NEVILLE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Podcast host fussing that the drink bottles aren't showing their labels",
+    "2": "Football pundit spoofed as a podcast boss hunting a Manchester United crisis",
+    "3": "Gary the ex-defender, lampooned for his Stick to Football-style chatter"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CARRICK",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "2": "Former Manchester United manager dropped into a spoof football podcast",
+    "3": "Michael, ex-England midfielder and United boss, facing Gary's podcast crew"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "2": "North London football club preparing to sue Manchester City for damages",
+    "3": "The Gunners, the football club lining up its own legal claim against City"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "3": "Anfield football club joining the queue to claim damages from Man City"
+   },
+   "quality": {
+    "3": 3
+   },
+   "guessable": {
+    "3": 85
+   }
+  },
+  {
+   "answer": "CRICKET",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Sport whose bosses met in Bali and mapped out events all the way to 2035",
+    "2": "Sport that may bring a 2034 World Cup to American and Caribbean grounds",
+    "3": "Bat-and-ball sport the US may co-host with the West Indies"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SWEDEN",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Country whose top women's league is losing both its biggest sponsors",
+    "2": "Scandinavian country where the Damallsvenskan is struggling for a TV deal",
+    "3": "Home of Malmö, where women's football fears for its future"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DELPY",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker juggling six screenplays who can write for 18 hours at a stretch",
+    "2": "French actor-director whose refugee comedy is now reaching American cinemas",
+    "3": "Julie, star of Before Sunrise, back with the comedy Meet the Barbarians"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Hollywood actor who stood in for a jailed fraudster in a hit documentary",
+    "3": "Mamma Mia! star Amanda, spilling secrets on Jimmy Fallon's show"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 8,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Documentary subject who had a film-maker living with her for a month",
+    "2": "Theranos fraudster at the centre of the hit film You Can See Everything",
+    "3": "Elizabeth, the blood-testing boss whose story is a box office smash"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EGGS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Breakfast food that sparks a kitchen takeover in a much-discussed film",
+    "2": "Food whose greatest movie scenes have been ranked from 20 downwards",
+    "3": "Shelled food, scrambled or fried, getting its own cinema countdown"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 8,
+    "3": 95
+   }
+  },
+  {
+   "answer": "VERTIGO",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Classic film openly riffed on by this year's buzziest documentary",
+    "3": "Alfred Hitchcock thriller with James Stewart, echoed in a new docufiction"
+   },
+   "quality": {
+    "1": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TAYLOR",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guitarist whose ripped vest and scarves clashed with his bandmates' look",
+    "2": "Duran Duran guitarist whose rock edge helped the band crack America",
+    "3": "Surname shared by Andy and Roger, two of Duran Duran's famous five"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MARLBORO",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brand whose maker may swoop on the company behind Rizla papers",
+    "2": "Cigarette brand whose American owner is eyeing Imperial Brands",
+    "3": "Cowboy-advertised cigarette brand whose maker may bid for a UK rival"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TESCO",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "3": "Britain's biggest supermarket, probing how its toasters ended up in Accra"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 75
+   }
+  },
+  {
+   "answer": "GHANA",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "African country where faulty UK supermarket toasters are being dumped",
+    "3": "West African nation, capital Accra, receiving Britain's broken gadgets"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEATHROW",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "London airport whose third runway has been savaged by a committee of MPs",
+    "3": "Britain's busiest airport, where ministers want an extra runway"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RUNWAY",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "Strip of tarmac, third of its kind, that MPs want Heathrow to shelve",
+    "3": "Where planes take off, and Heathrow is bidding to build another one"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Lender told to stop sending settlement offers while sums are rechecked",
+    "2": "Big British bank asked to pause its car finance payouts to drivers",
+    "3": "High street bank with the eagle logo, told to hold off paying motorists"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Spoof newspaper author who claims an untied shoelace kept him from battle",
+    "2": "Party leader mocked in a spoof of his own monthly paper, the Reformer",
+    "3": "Reform UK's Nigel, lampooned for his warnings about Burnham's EU deal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a youth mobility scheme was unveiled at last week's summit",
+    "2": "Belgian city where Britain and the EU announced three new deals",
+    "3": "Home of the European Commission, host of Burnham's big reset summit"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BREXIT",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Event that left Britain a 'cork bobbing on the tides of history'",
+    "2": "Political split whose damage a Scottish cabinet minister wants to mend",
+    "3": "Britain's EU departure, which Labour's new reset deal seeks to soften"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WALES",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation likened to a round peg being forced into a square hole",
+    "2": "Nation whose first minister says the PM brushed aside its call for powers",
+    "3": "Home of the Senedd, rebuffed by Burnham over policing and rail powers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANTS",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Fiery red insects that have set up a second colony in Sydney this year",
+    "3": "Tiny colony-building insects causing a biosecurity alarm in Australia"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MATARAZZO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Real Sociedad manager who blamed the referee after losing in London",
+    "3": "American coach Pellegrino, beaten at Selhurst Park with Real Sociedad"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 50
+   }
+  },
+  {
+   "answer": "TEESDALE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Crystal Palace fan Simon, who quit his seat over fireworks and loud music",
+    "3": "Surname of a Palace devotee that sounds like a northern English valley by a river"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 3,
+    "3": 55
+   }
+  },
+  {
+   "answer": "UNWRITTEN",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Song a fed-up supporter says is played to drown out the crowd's own story",
+    "2": "Natasha Bedingfield song that grates on some Crystal Palace fans",
+    "3": "Bedingfield hit song whose title describes a page still left blank"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DIVOT",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Flaw in the ground that a scorer made himself, then profited from",
+    "2": "Lump of damaged turf that helped Bruno Fernandes's shot fool a keeper"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MARCINIAK",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Polish referee who ruled out a Manchester United goal in Lisbon",
+    "3": "Referee Szymon, the Pole who took charge of the 2022 World Cup final"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 50
+   }
+  },
+  {
+   "answer": "URBIG",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper beaten by a teammate after the post had seemed to save him",
+    "2": "Young Bayern goalkeeper, a stand-in for Neuer, undone by an own goal",
+    "3": "German goalkeeper Jonas, Manuel Neuer's young understudy at Bayern"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 50
+   }
+  },
+  {
+   "answer": "WIGGIN",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Law firm suddenly popular with three rivals who share a grievance",
+    "2": "London law firm helping Spurs, United and Liverpool pursue Man City",
+    "3": "Media law firm engaged by three big clubs seeking damages from City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Somerset batter named England's new white-ball vice-captain",
+    "3": "England batter Tom who smashed 371 for Somerset in 2025"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 60
+   }
+  },
+  {
+   "answer": "TAUNTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Somerset town whose club side Tom Banton has captained a few times"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 75
+   }
+  },
+  {
+   "answer": "MARYMOOR",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "2": "Seattle-area park that could stage T20 World Cup cricket in 2034"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 5
+   }
+  },
+  {
+   "answer": "TRILBY",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Item of headwear that a famous rebel sports for a mellow interview",
+    "2": "Natty brimmed hat worn by Éric Cantona as he meets a writer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90
+   }
+  },
+  {
+   "answer": "HUEL",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "2": "Meal-shake brand a spoof Gary Neville fusses over in his studio"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 65
+   }
+  },
+  {
+   "answer": "MANBANK",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Sponsor whose app promises money matters among friends, in a room",
+    "2": "Made-up banking app plugged by Gary Neville in a podcast spoof",
+    "3": "Spoof bank for blokes, its name joining an adult male to a lender"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 45
+   }
+  },
+  {
+   "answer": "CALCIFER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Character whose banter livens up a celebrated cartoon fry-up",
+    "2": "Fire demon who banters with Howl over a bacon and egg breakfast",
+    "3": "Talking flame voiced by Billy Crystal in a Miyazaki film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SABZIAN",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Loner who told a court he was no conman, merely a lover of cinema",
+    "2": "Man who posed as a director in Kiarostami's film Close-Up",
+    "3": "Hossein, the Iranian impostor who passed himself off as Makhmalbaf"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 35
+   }
+  },
+  {
+   "answer": "REPTILES",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Cold-blooded pets in the house where Amanda Seyfried dined on camera",
+    "3": "Animal class including snakes and lizards, spotted at a film dinner"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BUTTERS",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cartoon boy whose house hums with gadgets while the town loses power",
+    "2": "South Park boy who suddenly starts praising billionaires"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40
+   }
+  },
+  {
+   "answer": "JUKEBOX",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Machine among the power guzzlers in a suspiciously kitted-out home",
+    "2": "Music machine draining electricity at Butters' house in South Park"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55
+   }
+  },
+  {
+   "answer": "MONTROSE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "American hard rock band whose song Andy Taylor covered in 1990"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 25
+   }
+  },
+  {
+   "answer": "SANREMO",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Italian resort where Duran Duran were snapped at a 1985 pop festival"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 75
+   }
+  },
+  {
+   "answer": "KNOT",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Dutch former central banker who lost the race to lead the ECB",
+    "3": "Klaas, the ex-Dutch central bank chief whose surname could be tied"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SALES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Supreme Court judge, a Lord, worried that AI will deskill lawyers",
+    "3": "UK Supreme Court justice whose surname sounds like shop bargains"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DITCHLEY",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Foundation for which Mandelson had lobbyists check his draft speech"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 15
+   }
+  },
+  {
+   "answer": "CORK",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Humble object a minister will liken his weakened country to",
+    "2": "Bobbing object Douglas Alexander says Britain has been since Brexit",
+    "3": "Bottle stopper a Scottish secretary sees adrift on history's tides"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FALCON",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird that lent its name to a plan for saving an airline money",
+    "2": "Bird in the title of Norse Atlantic's cost-cutting project",
+    "3": "Swift bird of prey that gave its name to an airline savings drive"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LEWISHAM",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Borough whose new council wanted more cheap homes, stalling a revamp",
+    "2": "South-east London borough where a shopping centre rebuild is paused",
+    "3": "London borough between Greenwich and Southwark, with a Green council"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LANDSEC",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Property firm rethinking its plan to flatten a red-brick mall",
+    "2": "Developer that paused a Lewisham shopping centre scheme"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30
+   }
+  },
+  {
+   "answer": "CROCKPOT",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Slow cooker brand, sold at Tesco, found on a Ghana waste tip"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "TOASTER",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Breakfast gadget returned as faulty, then found dumped in Ghana",
+    "3": "Kitchen gadget that pops up bread, many now discarded in Accra"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ROSYTH",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Dockyard town where a contractor's new warships have hit cost trouble",
+    "2": "Scottish town where Babcock is building Royal Navy frigates"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75
+   }
+  },
+  {
+   "answer": "KHAPRA",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Grain-loving beetle that Australia's quarantine system fears",
+    "3": "South Asian beetle, a notorious pest of stored grain"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 45,
+    "3": 30
+   }
+  }
+ ]
+}

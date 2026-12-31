@@ -1,0 +1,1161 @@
+{
+ "proposed": 59,
+ "rejected_by_code": [
+  {
+   "answer": "STIG",
+   "why": "duplicate"
+  },
+  {
+   "answer": "TIDAL",
+   "why": "duplicate"
+  },
+  {
+   "answer": "HAVOC",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "WIRTZ",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "STIG",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CULKIN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 relies on general film trivia (Home Alone), not tied to this story; it would work on any day."
+  },
+  {
+   "answer": "TIDAL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FARAGE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SWITTER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'you may have heard' is the journalist's wording, not something the supermarket is quoted as saying."
+  },
+  {
+   "answer": "JARVIS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LUTON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "GUARDIOLA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach, by surname, who says his stomach will tell him when it's time to return",
+    "2": "Football coach, by surname, who turned down Italy because he needed time to himself",
+    "3": "Pep, the ex-Manchester City boss who says his next job will be with a national team"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose owner hopes new shares might help pay for building work",
+    "2": "Premier League club weighing whether to expand its ground or build a new one next door",
+    "3": "Saudi-owned Magpies, a football club now seeking buyers for up to a quarter of itself"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KHAWAJA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter's surname: he drafted a group apology and read it out on a podcast",
+    "2": "Former Test opener, by surname, pitching a peace deal to end a ball-tampering row",
+    "3": "Usman, the Australian cricketer who wants the 2018 team to own up together"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Workshop item that a player was filmed holding, sparking a saga that refuses to die",
+    "2": "Rough material at the heart of a cricket scandal that has flared up again",
+    "3": "Abrasive sheet Australia's Cameron Bancroft used on a cricket ball in Cape Town"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ISAK",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker's surname: he poked a shot between a veteran keeper's legs on a bitter night",
+    "2": "Liverpool striker, by surname, who reached double figures with two goals in Belgium",
+    "3": "Alexander, the Swedish forward who scored twice as Liverpool beat Club Brugge"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WIRTZ",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool playmaker, by surname, who scored between a teammate's two goals in Belgium",
+    "3": "Florian, Liverpool's German playmaker, on the scoresheet against Club Brugge"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "GARNACHO",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger's surname: he scrubbed every trace of his current club from his Instagram",
+    "2": "On-loan winger, by surname, left at home while his side played in Istanbul",
+    "3": "Alejandro, the Argentina winger frozen out at Aston Villa after leaving Chelsea on loan"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricketer's surname: he urged fans to bring their laptops to liven up the ground",
+    "2": "South African bowler, by surname, who found playing to empty seats a real struggle",
+    "3": "Kagiso, the Proteas fast bowler who says a quiet Test felt like a domestic match"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BEATLES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose old headquarters will open to visitors, minus any live tunes up top",
+    "2": "Famous group whose Savile Row rooftop is to become part of a tourist attraction",
+    "3": "Fab Four whose final public gig site is being turned into a seven-storey attraction"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ROOFTOP",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Part of a building where visitors may stand, though nobody may play live music",
+    "2": "Spot above Savile Row where a famous band gave its last public performance",
+    "3": "High-up London stage where the Beatles last played, soon open to fans"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RAMSAY",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New lead presenter, by surname, promising 'just the right amount of chaos'",
+    "2": "TV chef, by surname, taking the wheel of a revived BBC motoring show",
+    "3": "Gordon, the fiery Hell's Kitchen chef who is to front the new Top Gear"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 96
+   }
+  },
+  {
+   "answer": "STIG",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Mystery character set to return when a BBC car show is revived",
+    "3": "Top Gear's anonymous racing driver in a white helmet, confirmed for the comeback"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 82,
+    "3": 94
+   }
+  },
+  {
+   "answer": "CULKIN",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor's surname: his baby daughter's name matched graffiti across the street",
+    "2": "Actor, by surname, who played creeps in Scream 4 and Black Mirror and enjoys it"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25
+   }
+  },
+  {
+   "answer": "HAVOC",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Unusual baby's first name, chosen after fresh graffiti seemed a sign from the gods",
+    "2": "First name of actor Rory Culkin's daughter, a word usually meaning chaos",
+    "3": "Chaotic first name Rory Culkin gave his daughter, as in 'wreak ...'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TIDAL",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Streaming service planning to delete millions of songs made wholly by machines",
+    "3": "Music streamer, a Spotify rival once relaunched by Jay-Z, that is banning all-AI tracks"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 92
+   }
+  },
+  {
+   "answer": "JOLIE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star's surname: a sale to a spirits firm led to years of legal wrangling, now settled",
+    "2": "Actress, by surname, who has settled with her ex over their French wine estate",
+    "3": "Angelina, the Maleficent star who has ended a vineyard dispute with Brad Pitt"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WINERY",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Business that two famous exes have stopped fighting over, out of court",
+    "2": "French property, where grapes become drink, at the centre of a star couple's deal",
+    "3": "Kind of business Château Miraval is, long disputed by Brad Pitt and Angelina Jolie"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MAHLER",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Composer's surname: 24 minutes of his work can accompany some alligator trouble",
+    "2": "Composer, by surname, whose Sixth Symphony turns up in a blockbuster video game",
+    "3": "Gustav, the Austrian composer whose music now features in Grand Theft Auto VI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TARANTINO",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker's surname: aged six, he cruised the streets in his stepdad's Karmann Ghia",
+    "2": "Director, by surname, whose nostalgia for old Los Angeles gave us stuntman Cliff Booth",
+    "3": "Quentin, the Pulp Fiction director whose Hollywood stuntman is back in a sequel"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer whose owner picked it up for a token sum and now won't put in more cash",
+    "2": "Budget chain of 600 stores that has called in administrators before Christmas",
+    "3": "High-street discount chain, named after a coin, that has collapsed into administration"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 94
+   }
+  },
+  {
+   "answer": "PORRIDGE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Unlikely star dish now being tried with miso, chilli oil or bone broth",
+    "2": "Filling breakfast that shoppers are hailing as nature's answer to weight-loss jabs",
+    "3": "Humble bowl of hot oats that has suddenly become a trendy wellness food"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer whose yearly report says shoppers are doing 'fibre-maths' at home",
+    "2": "Supermarket reporting that sales of its Scottish oats have more than doubled",
+    "3": "Upmarket grocer, part of the John Lewis Partnership, seeing a porridge boom"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EASYJET",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss warns that not all of its rivals are hedged and some could fail",
+    "2": "Airline whose profits fell 96% after the price of fuel soared",
+    "3": "Orange-liveried budget airline from Luton, reporting a steep slump in profits"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Firm whose planned move has a big investor urging ministers to 'take a stand'",
+    "2": "Giant caterer to schools and the NHS that wants its main share listing in New York",
+    "3": "FTSE 100 catering group, named like a direction finder, looking to leave London"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader, by surname, who showed invited guests a reel of his own video bloopers",
+    "2": "Prime minister, by surname, defending influencers after a No 10 video backfired",
+    "3": "Andy, the former Manchester mayor now facing a row over a Downing Street party"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Leave campaigner, by surname, reuniting the 'Bad Boys' for another Europe fight",
+    "3": "Nigel, the Reform UK leader gearing up to refight the Europe argument"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BREXIT",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cause whose 'Bad Boys' have reformed, this time with a woman in the line-up",
+    "2": "Political project that a columnist fears will face a referendum every decade",
+    "3": "Britain's departure from the EU, now being argued over all over again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 65,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ASTEROID",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Space rock that Nasa nudged off course, now seen close up four years on",
+    "3": "Rocky body like Dimorphos, which a spacecraft deliberately bumped into a new orbit"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NASA",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Agency whose Dart mission shortened a space rock's orbit by about 33 minutes",
+    "3": "US space agency that put astronauts on the Moon and has now shifted an asteroid"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BOCHUM",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "German city where a composer gazes up in awe at giant old exhaust pipes",
+    "2": "German city whose old steelworks now hosts a Pulitzer-winning composer's gig",
+    "3": "Ruhr city where Caroline Shaw plays the Jahrhunderthalle with a string quartet"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 45
+   }
+  },
+  {
+   "answer": "HAMSTER",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal whose wheel a busy composer says she had reached the 'peak' of",
+    "2": "Small pet whose wheel sums up a composer's frantic post-Covid workload",
+    "3": "Furry pet with a wheel, invoked by Caroline Shaw when she needed to slow down"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 94
+   }
+  },
+  {
+   "answer": "OATZEMPIC",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cheeky social media nickname for a humble food said to mimic a jab",
+    "2": "Punny nickname blending a breakfast grain with a weight-loss drug, says Waitrose",
+    "3": "Online nickname for porridge as a budget rival to a famous slimming jab"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SWITTER",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "New word for a sweet-bitter taste, tipped as a coming trend by Waitrose",
+    "3": "Waitrose's mash-up of 'sweet' and 'bitter', a flavour word tipped for the shelves"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TAILORS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Craftspeople who fret that narrow pavements will be jammed by music fans",
+    "2": "Savile Row craftspeople worried about crowds flocking to a Beatles attraction",
+    "3": "Suit makers, neighbours of the Beatles' old rooftop, who objected to new crowds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TELEGRAPH",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bush ___: the camp cabin where producers reportedly had a quiet word",
+    "2": "Old-fashioned message system that names the I'm a Celebrity chat cabin",
+    "3": "'Bush ___', jungle cabin where ITV reportedly spoke to Mariella Frostrup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GREENBERG",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the boss who doubts a batter's peace statement is 'going to fly'",
+    "2": "Surname of Cricket Australia's chief, sent a peace plan over ball tampering",
+    "3": "Todd ___, Cricket Australia chief weighing Usman Khawaja's sandpaper truce"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 45
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of a keeper who saved a penalty, then later spilled a high ball",
+    "2": "Surname of Manchester United's goalkeeper, whose late drop gifted a draw",
+    "3": "Senne ___, United keeper whose fumble let Sporting equalise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MARCINIAK",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the referee sent to the screen to scrub out a late winner",
+    "2": "Surname of the referee whose cards left Manchester United fuming in Lisbon",
+    "3": "Szymon ___, Polish referee in the thick of Manchester United's 2-2 chaos"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 55
+   }
+  },
+  {
+   "answer": "GLAMBOT",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fancy camera gadget that influencers posed for inside a very grand house",
+    "2": "Robotic camera that creators posed before at a Downing Street party",
+    "3": "Red-carpet style robot camera wheeled into No 10 for the influencers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "BALEGDE",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of a TikToker whose doorstep video sparked a political storm",
+    "2": "Surname of influencer Max, whose clip outside No 10 caused a government headache",
+    "3": "Max ___, TikToker whose No 10 video was raised at Prime Minister's Questions"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 12
+   }
+  },
+  {
+   "answer": "VANADIUM",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal behind a British firm's 'flow' alternative that barely made a shortlist",
+    "2": "Metal used in British flow batteries that lost out to Chinese lithium",
+    "3": "Metallic element, symbol V, in Invinity's rival to lithium-ion batteries"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "JARVIS",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Surname of easyJet's chief, facing a 96% plunge in profit",
+    "3": "Kenton ___, easyJet boss blaming fuel prices for a profit nosedive"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 25
+   }
+  },
+  {
+   "answer": "LUTON",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Bedfordshire town where easyJet may trim up to 50 head office roles",
+    "3": "Airport town north of London that easyJet calls its headquarters"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "RAVENNA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Italian club that handed a 46-year-old a comeback after over 11 years",
+    "2": "Italian third-tier club where Ronaldinho made his surprise return",
+    "3": "Italian city famed for mosaics, whose football team fielded Ronaldinho"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GRONINGEN",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Dutch boyhood club that tempted a retired winger back onto the pitch",
+    "2": "Dutch club where Arjen Robben came out of retirement",
+    "3": "Northern Dutch university city whose club Robben returned to after Bayern"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MIRAVAL",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "French château whose vineyard sparked a years-long ex-couple's lawsuit",
+    "2": "French wine estate at the heart of the Brad Pitt and Angelina Jolie fight",
+    "3": "Provence château and rosé maker where Pitt and Jolie married in 2014"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 55
+   }
+  },
+  {
+   "answer": "KARMANN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "___ Ghia, the car a director remembers cruising in as a six-year-old",
+    "2": "First half of the classic car model driven by stuntman Cliff Booth",
+    "3": "___ Ghia: the sporty Volkswagen that Tarantino's stepdad drove round LA"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "DIMORPHOS",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "Small asteroid that Nasa's Dart craft knocked off course, now photographed",
+    "3": "Moonlet of the asteroid Didymos that Nasa deliberately rammed in 2022"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HERA",
+   "article": "a28",
+   "topic": "other",
+   "clues": {
+    "2": "European spacecraft, named for a goddess, inspecting Nasa's asteroid dent",
+    "3": "Queen of the Greek gods, lending her name to Europe's asteroid inspector"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KONSTAS",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of a 21-year-old batter in red-hot form and eyeing a recall",
+    "2": "Surname of Sam, the young Australian opener topping the Sheffield Shield runs",
+    "3": "Sam ___, teenage sensation of the 2024 Boxing Day Test, pushing for a return"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DUNSFOLD",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surrey aerodrome where a revived car show will once again burn rubber",
+    "2": "Surrey airfield that is home to the Top Gear test track",
+    "3": "Surrey aerodrome where Gordon Ramsay's motoring reboot will be based"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MOPED",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Revving vehicle that an interviewer hears whenever one actor chuckles",
+    "2": "Little motorised two-wheeler that Rory Culkin's chuckle is likened to",
+    "3": "Small-engined bike whose revs describe a Culkin's laugh in an interview"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "WIGMORE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the man on comms as a band of political 'Bad Boys' reforms",
+    "2": "Surname of Andy, the Brexit 'Bad Boy' handling comms alongside Farage",
+    "3": "Andy ___, Arron Banks's spin doctor sidekick, back for another EU fight"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "LAPTOPS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Gadgets a fast bowler urged fans to bring along to liven up the ground",
+    "2": "Portable computers Kagiso Rabada suggested fans bring to a quiet Test",
+    "3": "Work computers that fans were invited to tote to Centurion's Test match"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NEWLANDS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricket ground where home fans are scrambling for New Year seats",
+    "2": "Cape Town ground whose New Year Test tickets sold out within minutes",
+    "3": "Cricket ground beneath Table Mountain awaiting England and the Barmy Army"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SOMMER",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of a veteran keeper whose stray pass gifted the opening goal",
+    "2": "Surname of Club Brugge's Swiss goalkeeper, caught out by Liverpool",
+    "3": "Yann ___, ex-Switzerland keeper whose blunder helped Isak score"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 75
+   }
+  }
+ ]
+}

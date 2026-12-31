@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-24",
+ "grid": [
+  "###S####E",
+  "##ZENDAYA",
+  "#N#N####S",
+  "NIGELLA#Y",
+  "#S#G####J",
+  "#S#A#P##E",
+  "TAILORS#T",
+  "#N###U###",
+  "####BEIER"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SENEGAL",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "West African side declared champions again by a court in Switzerland",
+   "topic": "sports",
+   "source": {
+    "title": "Senegal restored as Africa Cup of Nations champions after court ruling",
+    "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EASYJET",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Travel firm joining a supermarket and Currys in a deal with a new AI agent",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Meta launches Muse in UK – the AI agent that can do your Christmas shopping",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ZENDAYA",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Star thought too big to play second banana to her co-star from The Drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Robert Pattinson is not enough: who should become the new Bond girl?",
+    "url": "https://www.theguardian.com/film/2026/nov/24/who-next-bond-girl-robert-pattinson",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NISSAN",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Japanese car maker that could benefit from Ireland's Made in Europe plan",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Irish plan offers Burnham breakthrough on Made in Europe",
+    "url": "https://www.theguardian.com/business/2026/nov/24/uk-eu-made-in-europe-trade-cars-tariffs",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "NIGELLA",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Food writer credited with lifting Bake Off's viewing figures past Strictly",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The icing on the cake’: how Nigella saved Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/how-nigella-lawson-saved-bake-off",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "PRUE",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "Retired restaurateur showing a pal round her childhood haunts in a new travelogue",
+   "topic": "entertainment",
+   "source": {
+    "title": "Prue and Sandi’s South African Adventure review – you’ll feel lucky to have this joyful show in your life",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/prue-and-sandis-south-african-adventure-review-channel-four",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TAILORS",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Craftspeople who fear narrow pavements will clog if a new attraction opens",
+   "topic": "entertainment",
+   "source": {
+    "title": "Proposed Beatles attraction on Savile Row faces rooftop gigs ban ",
+    "url": "https://www.theguardian.com/music/2026/nov/24/beatles-attraction-savile-row-live-music-ban-westminster-council",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BEIER",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Scorer whose equaliser cancelled out a thunderbolt and frustrated a 30-shot side",
+   "topic": "sports",
+   "source": {
+    "title": "Dortmund’s Beier halts Arsenal charge after thunderbolt from Gyökeres ",
+    "url": "https://www.theguardian.com/football/2026/nov/24/arsenal-borussia-dortmund-champions-league-match-report",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BEIER"
+    },
+    {
+     "word": "1D",
+     "guess": "SENEGAL"
+    },
+    {
+     "word": "6D",
+     "guess": "PRUE"
+    },
+    {
+     "word": "5A",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "2D",
+     "guess": "EXPEDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "NISSAN"
+    },
+    {
+     "word": "7A",
+     "guess": "WALLERS"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BEIER"
+    },
+    {
+     "word": "5A",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "3A",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "7A",
+     "guess": "TAILORS"
+    },
+    {
+     "word": "1D",
+     "guess": "SENEGAL"
+    },
+    {
+     "word": "6D",
+     "guess": "PRUE"
+    },
+    {
+     "word": "4D",
+     "guess": "NISSAN"
+    },
+    {
+     "word": "2D",
+     "guess": "EASYJET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BEIER"
+    },
+    {
+     "word": "1D",
+     "guess": "SENEGAL"
+    },
+    {
+     "word": "7A",
+     "guess": "TAILORS"
+    },
+    {
+     "word": "4D",
+     "guess": "NISSAN"
+    },
+    {
+     "word": "2D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "5A",
+     "guess": "NIGELLA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

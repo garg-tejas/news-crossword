@@ -18,7 +18,11 @@ between the rounds of a run; each attempt restarted from its untrained v0.
 - **attempt-5**: complete. Every clue says what kind of answer it wants, but famous members of small groups
   (NVIDIA, NAIROBI) leaked once crossing letters were in, so only 67% of plays landed on 5-6 words.
 
-The current engine (attempt 6) is in the main folders. Like-for-like checks of trained creators:
+- **attempt-6**: complete. Asked for reader-only answers in their own batch. A trial on already-used days gave
+  80%, but untouched days gave 57%: the trial was luck. The solve model still could not tell a
+  reader-only clue that outsiders never get from one they get half the time.
+
+The current engine (attempt 7) is in the main folders. Like-for-like checks of trained creators:
 
 | test days | version | plays on 5-6 words |
 |---|---|---|
@@ -26,6 +30,8 @@ The current engine (attempt 6) is in the main folders. Like-for-like checks of t
 | 8-13 December | attempt 4 | 89% |
 | 1-6 December | attempt 4 | 94% |
 | 1-6 December | attempt 5 | 67% |
+| 24-29 November | attempt 5 | 70% |
+| 24-29 November | attempt 6 | 57% |
 
 Attempt 5 gives up some accuracy on purpose. A blind judge found that 5% of attempt 4's reader-only clues
 said what kind of answer was wanted, against 100% for attempt 5 (`attempt-5/logs/clue_quality.md`). A clue that

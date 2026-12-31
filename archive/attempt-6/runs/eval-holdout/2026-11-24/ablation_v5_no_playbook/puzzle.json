@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-24",
+ "grid": [
+  "##BURNHAM",
+  "########A",
+  "V#####S#R",
+  "E##KOVACS",
+  "R#C###L#E",
+  "D#HOWAT#I",
+  "A#O#####L",
+  "N#O#####L",
+  "TOKSVIG#E"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Andy, the former Manchester mayor whose No 10 party sparked a TikTok row",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham under fire over influencers’ No 10 reception after TikTok video row",
+    "url": "https://www.theguardian.com/politics/2026/nov/24/andy-burnham-influencers-no-10-reception-max-balegde-tiktok-explicit-lyrics",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MARSEILLE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Southern French port whose football team Timothy Weah now captains",
+   "topic": "sports",
+   "source": {
+    "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
+    "url": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "VERDANT",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Leafy-sounding thinktank whose defence report stirred up a party debate",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Zack Polanski backs report endorsing Nato membership and maintaining nuclear weapons",
+    "url": "https://www.theguardian.com/politics/2026/nov/24/zack-polanski-backs-report-endorsing-nato-membership-maintaining-nuclear-weapons",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SALT",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Phil, the England T20 opener whose surname sits beside pepper on the table",
+   "topic": "sports",
+   "source": {
+    "title": "Salt and Donald vaporise target as England crush Australia in 13.1 overs to win second T20",
+    "url": "https://www.theguardian.com/sport/2026/nov/24/salt-donald-blast-england-crushing-twenty20-victory-australia",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "KOVACS",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "clue": "Istvan, the official who angered Man City fans at the end of the Napoli draw",
+   "topic": "sports",
+   "source": {
+    "title": "Rayan Cherki magic denies Napoli but Manchester City’s struggles continue",
+    "url": "https://www.theguardian.com/football/2026/nov/24/manchester-city-napoli-champions-league-match-report",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "CHOOK",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Rotisserie item that is the going price for gossip about a cheating partner",
+   "topic": "entertainment",
+   "source": {
+    "title": "Olivia Colman as a fox and Sam Neill as a sweary magpie: The Fox is one of the best Australian movies in years",
+    "url": "https://www.theguardian.com/film/2026/nov/25/the-fox-movie-trailer-olivia-colman-sam-neill-dario-russo-comedy",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HOWAT",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Player whose arrival in the 97th minute cost her own side three points",
+   "topic": "sports",
+   "source": {
+    "title": "Crystal Palace docked three WSL points for extra substitution against Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TOKSVIG",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Presenter who mislaid a friend on a hillside while hunting for a spiky pink flower",
+   "topic": "entertainment",
+   "source": {
+    "title": "Prue and Sandi’s South African Adventure review – you’ll feel lucky to have this joyful show in your life",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/prue-and-sandis-south-african-adventure-review-channel-four",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5A",
+     "guess": "KOVACS"
+    },
+    {
+     "word": "4D",
+     "guess": "SALT"
+    },
+    {
+     "word": "7A",
+     "guess": "HOWAT"
+    },
+    {
+     "word": "2D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "8A",
+     "guess": "THISTLE"
+    },
+    {
+     "word": "6D",
+     "guess": "SHISH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "1A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5A",
+     "guess": "KOVACS"
+    },
+    {
+     "word": "6D",
+     "guess": "CHOOK"
+    },
+    {
+     "word": "4D",
+     "guess": "SALT"
+    },
+    {
+     "word": "2D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SALT"
+    },
+    {
+     "word": "1A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5A",
+     "guess": "KOVACS"
+    },
+    {
+     "word": "2D",
+     "guess": "MARSEILLE"
+    },
+    {
+     "word": "3D",
+     "guess": "VERDANT"
+    },
+    {
+     "word": "8A",
+     "guess": "TOKSVIG"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
