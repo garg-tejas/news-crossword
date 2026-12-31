@@ -1,0 +1,690 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CORNWALL",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: the article says Cornwall gained residents from the rest of the UK, not specifically people who quit London."
+  },
+  {
+   "answer": "RODRIGO",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the writers' choices listed with Fontaines DC include Harding, also seven letters, so the answer is ambiguous."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "FORTRESS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It offered to wipe about £20m off the slate to help Poundstretcher find a buyer",
+    "2": "US private equity firm that owns struggling Poundstretcher",
+    "3": "Owner of a budget chain now lining up administrators; its name suggests a stronghold"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 22,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LEICESTER",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Home of the depot that sends stock out to about 300 Poundstretcher shops",
+    "2": "Midlands city where Poundstretcher runs its distribution centre",
+    "3": "East Midlands city hosting a key hub for the troubled chain Poundstretcher"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 22,
+    "2": 55,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its fate will sit at the top of ministerial in-trays at the start of 2027",
+    "2": "Undeveloped oilfield that has split Labour over whether to allow drilling",
+    "3": "Big North Sea oil prospect awaiting a government yes or no"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 68
+   }
+  },
+  {
+   "answer": "FOSSIL",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Michael Shanks wants to snap a link with this sort of thing 'once and for all'",
+    "2": "Word for the kind of fuels ministers say leave Britain exposed to price swings",
+    "3": "Kind of fuel, such as gas, that the UK government wants to wean Britain off"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 45,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Alex Gibney made do with an avatar of him, plus a chat with his outspoken dad",
+    "2": "Tech billionaire Elon, subject of a four-hour documentary",
+    "3": "Tesla boss getting an epic big-screen documentary in 2027"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ALTMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Andrew Garfield swaps sides of the tech table to play him for Luca Guadagnino",
+    "2": "OpenAI boss Sam, whose sacking and return inspire a new film",
+    "3": "ChatGPT chief whose boardroom drama is heading to cinemas as 'Artificial'"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 88,
+    "3": 82
+   }
+  },
+  {
+   "answer": "GODZILLA",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It has a date to duke it out with Kong on the 2027 cinema slate",
+    "2": "Giant movie monster returning to fight in one of 2027's films",
+    "3": "Japan's most famous screen giant, due another cinema bout in 2027"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 88,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "A players' meeting called by James Tarkowski seemed to do the trick for them",
+    "2": "Football club that held Manchester City to a goalless draw",
+    "3": "David Moyes's side, who frustrated City at Hill Dickinson Stadium"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RULLI",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "He once said 'I'd lost count' after a shootout that finished 11-10",
+    "2": "Argentinian keeper Gerónimo who has taken Donnarumma's place",
+    "3": "Man City's back-up goalkeeper, suddenly first choice after an Italian's blunder"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 25
+   }
+  },
+  {
+   "answer": "EXODUS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The OECD says one from London adds up to about 1.8 million people",
+    "2": "Biblical-sounding word for the mass departure of residents from the capital",
+    "3": "Word for the great outflow of Londoners to other parts of the UK"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CORNWALL",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It netted 101,000 newcomers from elsewhere in the UK, fewer than its neighbour",
+    "3": "Land of pasties and surf, a big winner as people leave UK cities"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MOJO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Jim O'Neill wants London to find this again, or growth elsewhere will suffer",
+    "2": "Slang for magic spark that an economist says the capital must rediscover",
+    "3": "What an ex-Goldman economist says London has lost and needs back"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GRID",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bottlenecks in it helped push one October bill to almost £745m",
+    "2": "Electricity network that costs billions to keep in balance",
+    "3": "National system of power lines whose operator is under fire over soaring costs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GEMINI",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Two versions, Hydrogen and Carbon, were copied over Christmas",
+    "2": "Google's AI models whose code was stolen by a hacker",
+    "3": "Star sign that shares its name with Google's answer to ChatGPT, lately hacked"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HYDROGEN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carbon's partner in misfortune when a test environment was raided",
+    "2": "Lightest element, and the name of one Gemini 4 model hit by hackers",
+    "3": "Element that lends its name to one of the Google AI models just raided"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 95,
+    "3": 50
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her long-awaited film would be a total shock if it flopped next year",
+    "2": "Video game princess whose 'Legend' is heading to cinemas",
+    "3": "Nintendo title whose hero Link is due on the big screen in 2027"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 95,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BEAVERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hundreds of them appear in a slapstick comedy with a very gamer-like shop",
+    "2": "Dam-building animals in the title of a game-inspired cult comedy",
+    "3": "Toothy river builders starring by the hundred in a cult film likened to a video game"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FLEMING",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He wants to add 'a bit of old school' to a 27-year-old's batting",
+    "2": "England head coach Stephen, 'annoyed' by his team's collapse",
+    "3": "New Zealander now coaching England's Test side, beaten in Centurion"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BROOK",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "His captain calls him a genius despite 49 runs in four innings",
+    "2": "England batter Harry, defended by Joe Root after a rash shot",
+    "3": "Yorkshire's Harry, under fire for his daring approach against South Africa"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "He insists he's not at his best, yet shared eight wickets with a team-mate",
+    "2": "South African fast bowler Kagiso who helped wreck England's chase",
+    "3": "Proteas pace spearhead who helped level the series at Centurion"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MARMOUSH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "A blunt list of things to improve seemed to work: he struck within four minutes",
+    "2": "Spurs forward Omar, who hit back at criticism with an early goal",
+    "3": "Egyptian striker on loan to Tottenham from Man City, on target against Brighton"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "A disputed quick free-kick helped them leave north London with a point",
+    "2": "Seaside club that drew 1-1 at Tottenham",
+    "3": "The Seagulls, whose teenager Kostoulas scored against Spurs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FRANCO",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A new compilation explores the weird music that bubbled up once he was gone",
+    "2": "General whose dictatorship preceded Spain's wild 1980s underground",
+    "3": "Spanish strongman whose era was followed by la Transición and La Movida"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MAXWELL",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He announced over lunch that it had 'been a fun innings'",
+    "2": "ABC cricket commentator Jim, stepping back after 53 years",
+    "3": "Australia's 'voice of the summer', soon to call a last Test as lead"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 15
+   }
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Marie Strickland greets old customers across the road from where she once worked",
+    "2": "Derbyshire town with a new shared banking hub",
+    "3": "Town sharing its name with Sigourney Weaver's Alien heroine, now with a bank hub"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PRINTER",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fewer than 20 sites have a dedicated one, to the frustration of customers",
+    "2": "Office machine missing from most banking hubs",
+    "3": "Device you'd need for a paper statement, scarce at Britain's shared bank sites"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "REED",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His firm saw graduate adverts slump from 180,000 to 40,000",
+    "2": "James, recruitment boss who says AI is 'devouring' jobs",
+    "3": "Big UK job-hunting firm warning about AI; it sounds like something in a marsh"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RODRIGO",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop star Olivia, whose album made critics' and readers' picks",
+    "3": "'Drivers License' singer Olivia, among 2026's favourite album makers"
+   },
+   "quality": 2,
+   "guessable": {
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Their manager hailed the perfect ending to 2026 after a five-goal night",
+    "2": "Football side that thrashed Hull 5-0 to go fourth",
+    "3": "Daniel Farke's Whites, now in the Champions League places"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TIGERS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "They were cornered and too tame, with a makeshift right-back in their ranks",
+    "2": "Big-cat nickname of the Hull side beaten 5-0",
+    "3": "Nickname of Hull City, whose unbeaten home run has just ended"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "George Kurtz said it lost a big bucket of trust",
+    "2": "AI company that pulled a test which scanned users' computers",
+    "3": "Maker of Claude, under fire over a hidden tool"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its umber variety was quietly gathering information until researchers spotted it",
+    "2": "Small bird in the codename of Anthropic's controversial tool",
+    "3": "Darwin's famous Galápagos bird, also half a codename in a Claude privacy row"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FREEVIEW",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A Y2K-style glitch could leave its on-screen guide stuck come 2038",
+    "2": "UK service bringing TV through an aerial, threatened by a date bug",
+    "3": "Britain's no-subscription digital telly platform, facing a 2038 problem"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "GUPTA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A champagne party with fireworks and a Ganesh sculpture marked his UK debut",
+    "2": "Tycoon Sanjeev, whose metals empire is crumbling",
+    "3": "Businessman once called the saviour of steel, now battling in courts"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 60
+   }
+  },
+  {
+   "answer": "GANESH",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A steel likeness of him was meant to bring luck to a Newport venture",
+    "2": "Hindu god whose sculpture graced Sanjeev Gupta's steelworks party",
+    "3": "Elephant-headed deity invoked for good fortune at a tycoon's launch bash"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Kaylane became its youngest debutant at 17",
+    "2": "Country hosting the 2027 Women's World Cup",
+    "3": "Samba nation staging next summer's big women's football tournament"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 10,
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "A pre-agreed professional deal kicks in as he blows out 17 candles",
+    "2": "Arsenal teenager Max, tipped by Arteta to flourish",
+    "3": "Youngest-ever Premier League scorer, a Gunner turning 17 on New Year's Eve"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "FOFANA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "His agents reminded him how much money was left on his contract",
+    "2": "Chelsea defender Wesley, sorry after an ill-judged interview",
+    "3": "French centre-back booed by the Blues faithful over penalty remarks"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TOSCA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Some southern stations refused to air this 1955 broadcast",
+    "2": "Puccini opera in which Leontyne Price broke a TV barrier",
+    "3": "Opera with a diva heroine, a landmark for a soprano now nearing 100"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SOPRANO",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "What Price is, with a voice Jessye Norman likened to a cloud filled with silver",
+    "2": "Type of high singing voice belonging to Leontyne Price",
+    "3": "Highest female voice type, like that of an American opera great turning 100"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BINFACE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He wants Ceefax back and a pub hand dryer moved",
+    "2": "Count who is a novelty political candidate, grilled on BBC Breakfast",
+    "3": "Self-styled intergalactic warrior with rubbish headgear who took on Farage"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 55,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Her relatives run one of the contests caught up in the Kailum Graves row",
+    "2": "Novelist Jane, whose family runs a prize drawn into an AI row",
+    "3": "'Emma' author whose kin's literary award features in a chatbot scandal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 95
+   }
+  }
+ ]
+}

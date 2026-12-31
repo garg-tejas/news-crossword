@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#S####R#M",
+  "#U#THIAGO",
+  "#L####M#N",
+  "#E#COWS#E",
+  "#Y#H##E#T",
+  "#M#I##Y##",
+  "OATES####",
+  "#N#S#####",
+  "##MADONNA"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SULEYMAN",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "He foresees a battle to kick agents out of a datacentre",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RAMSEY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Aaron, ex-Arsenal and Wales midfielder now in charge at Bristol City",
+   "topic": "sports",
+   "source": {
+    "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+    "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MONET",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Water lilies master, a highlight of the 2027 art calendar",
+   "topic": "entertainment",
+   "source": {
+    "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "THIAGO",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Igor, the Brentford striker with a goal and two assists at Coventry",
+   "topic": "sports",
+   "source": {
+    "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "COWS",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "clue": "A luxury boss apologised for saying customers were milked like these",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CHIESA",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "He now boasts more league goals than starts, and has a nose for second balls",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+    "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "OATES",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Prolific author of Blonde, who said sorry to Seth Rogen's mother",
+   "topic": "entertainment",
+   "source": {
+    "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+    "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MADONNA",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "A writer's new favourite of hers has percussion seemingly made of crystal",
+   "topic": "entertainment",
+   "source": {
+    "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+    "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "COWS"
+    },
+    {
+     "word": "4A",
+     "guess": "THIAGO"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "6A",
+     "guess": "OATES"
+    },
+    {
+     "word": "5D",
+     "guess": "CHIESA"
+    },
+    {
+     "word": "3D",
+     "guess": "MONET"
+    },
+    {
+     "word": "7A",
+     "guess": "MARIMBA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "OATES"
+    },
+    {
+     "word": "5A",
+     "guess": "COWS"
+    },
+    {
+     "word": "3D",
+     "guess": "MONET"
+    },
+    {
+     "word": "4A",
+     "guess": "THIAGO"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "7A",
+     "guess": "EROTICA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "COWS"
+    },
+    {
+     "word": "4A",
+     "guess": "THIAGO"
+    },
+    {
+     "word": "1D",
+     "guess": "SULEYMAN"
+    },
+    {
+     "word": "6A",
+     "guess": "OATES"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "3D",
+     "guess": "MONET"
+    },
+    {
+     "word": "7A",
+     "guess": "CELESTA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

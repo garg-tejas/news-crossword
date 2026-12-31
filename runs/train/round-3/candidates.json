@@ -1,0 +1,679 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "MANGA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the research centre covers manga, anime and games, so ANIME or GAMES also fit five letters."
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a generic description of Burnham that isn't tied to this story."
+  },
+  {
+   "answer": "QANTAS",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "Clues 1 and 2 apply equally to VIRGIN, which also has six letters."
+  },
+  {
+   "answer": "DRAUGHT",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 relies only on the headline pun and is too vague to settle on DRAUGHT."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "FULHAM",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Board weighing a change after Boxing Day brought a third straight league defeat",
+    "2": "London club eyeing a new manager after nine league games without a win",
+    "3": "Arbeloa's struggling side, lining up Vítor Pereira as a possible successor"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 12,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ARBELOA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "He was barracked by the home crowd but is still expected to be in charge tomorrow",
+    "2": "Under-pressure manager Álvaro, nine league games without a win",
+    "3": "Spanish boss Álvaro, clinging to his job at Fulham"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 45
+   }
+  },
+  {
+   "answer": "PEREIRA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His record of keeping clubs up has put him in the frame at Craven Cottage",
+    "2": "Vítor, a manager Fulham have identified as a possible replacement",
+    "3": "Portuguese coach Vítor, ex-Wolves and Forest, now on Fulham's radar"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "His finish on Sunday ended a wait of more than two years",
+    "2": "Marcus, a forward back in favour under a new head coach",
+    "3": "England's Marcus, scoring for Manchester United again after his Barcelona loan"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BARCELONA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a forgotten man helped win a title while on loan",
+    "2": "Spanish club where Marcus Rashford spent last season",
+    "3": "Catalan giants who borrowed Rashford and won La Liga"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RAYA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "He fumed that what was good enough last year isn't good enough now",
+    "2": "David, a goalkeeper upset by a late equaliser at Selhurst Park",
+    "3": "Arsenal's Spanish keeper David, warning that the league is getting harder"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 50,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Their 19 clean sheets last time round are proving hard to repeat",
+    "2": "Title holders held to a draw by Crystal Palace",
+    "3": "The Gunners, four points clear of Manchester City"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A month ago he challenged his players to reach 100 points",
+    "2": "Mikel, the manager of the Premier League leaders",
+    "3": "Arsenal's Spanish boss, whose side are having a winter wobble"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Sone Aluko has been minding the shop while they hunt for someone permanent",
+    "2": "Bottom-of-the-table club in talks with a new head coach",
+    "3": "The Tractor Boys, chasing Carlos Corberán to keep them up"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CORBERAN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He jumped to the front of the queue when talks with another candidate collapsed",
+    "2": "Carlos, a former West Brom boss in talks to become a head coach",
+    "3": "Spaniard lately of Valencia, wanted by Ipswich"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 3,
+    "2": 50,
+    "3": 40
+   }
+  },
+  {
+   "answer": "BEDINGHAM",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "He had never faced these bowlers before this match, despite studying them for years",
+    "2": "David, a South African batter whose 182 left England reeling",
+    "3": "Proteas batter who honed his craft at Durham, then punished England with 182"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 1,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He has promised to reveal the bill for a scrapped plan",
+    "2": "Gianni, a sports chief under fire over advisers' and lawyers' fees",
+    "3": "FIFA president who wanted to sell a slice of its commercial rights"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "POPOVIC",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "His pre-match shave was scoured for clues about his future",
+    "2": "Tony, a coach whose exit leaves a national team searching",
+    "3": "Socceroos boss Tony, heading back to club football"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 50
+   }
+  },
+  {
+   "answer": "DEMBELE",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Taking the mickey earned him a French season's top goal prize",
+    "2": "Ousmane, whose cheeky effort made the year's best-goals list",
+    "3": "French Ballon d'Or-winning forward Ousmane, scorer of Ligue 1's best goal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MAHREZ",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "A writer imagined him flicking through records at Love Garden",
+    "2": "Riyad, a footballer whose team made Lawrence, Kansas, home",
+    "3": "Algeria's Riyad, once a Manchester City winger, at the World Cup"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 10,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CRANSTON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He ended up thrashing about coated in an alarming amount of glitter",
+    "2": "Bryan, an actor reprising an accident-prone sitcom dad",
+    "3": "Breaking Bad star back as Hal in Malcolm in the Middle"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CARRIE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Summer H Howell went from adorable to terrifying in this one",
+    "2": "Series reboot about a telekinetic teen, with a memorable prom",
+    "3": "Mike Flanagan's modern TV spin on a Stephen King classic"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "OCEAN",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He broke a long musical silence with a lo-fi surprise two days after Christmas",
+    "2": "Frank, an R&B singer with his first new song in six years",
+    "3": "The Blonde star, back with an untitled track on Instagram"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BLONDE",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A new lo-fi number is hailed as a worthy successor to it",
+    "2": "Album that passed its tenth anniversary in August",
+    "3": "Frank Ocean's last studio album"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 55
+   }
+  },
+  {
+   "answer": "GHIBLI",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Praised for heroines who are adventurous yet sensitive",
+    "2": "Japanese animation studio behind a writer's comfort rewatch",
+    "3": "Studio of Spirited Away, whose young witch still lifts a writer's spirits"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MIYAZAKI",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His tale of a 13-year-old on a broomstick is one writer's go-to when feeling lost",
+    "2": "Hayao, the director of a feelgood animated favourite",
+    "3": "Spirited Away's maker, whose Kiki's Delivery Service is a comfort rewatch"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CROSBY",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Nearly 69 years between chart-toppers gives him a new record",
+    "2": "Bing, the crooner whose festive compilation is top of the US chart",
+    "3": "The White Christmas singer, back at No 1 in America"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BUBLE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A newer, un-festive release held him off the UK top spot this year",
+    "2": "Michael, a Canadian crooner usually ruling the Christmas album chart",
+    "3": "Smooth Canadian Michael, beaten to No 1 by Olivia Rodrigo"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RODRIGO",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her album was anything but festive, yet it topped the Christmas Day chart",
+    "2": "Olivia, a pop star who kept Michael Bublé off No 1",
+    "3": "The Drivers License singer, ruling the UK Christmas album chart"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "PIANO",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Past winners return to a busy station for a big singalong",
+    "2": "Channel 4 show, or instrument, getting a festive special with Charlotte Church",
+    "3": "TV talent show of public keyboard players, hosted by Claudia Winkleman"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "RAYNER",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He could have quit while ahead, but is back to defend his crown",
+    "2": "Jay, a food writer facing a festive cook-off rematch",
+    "3": "Restaurant critic Jay, reigning champ on MasterChef Festive"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CHARLI",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Loose clothes and barely any makeup help this star wander Warsaw unnoticed",
+    "2": "Pop star, ___ xcx, starring in a micro-budget film",
+    "3": "The Brat singer, turning actor in Erupcja"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ANIME",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Four in ten UK teens are fans, one streaming service claims",
+    "2": "Japanese screen genre booming among British youngsters"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 90
+   }
+  },
+  {
+   "answer": "MANGA",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Japanese comics winning over British teenagers",
+    "3": "Japanese graphic stories such as One Piece, a hit with young Britons"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Conditions looked ideal, yet its value nearly halved",
+    "2": "Cryptocurrency that ran short of hype this year",
+    "3": "The best-known digital coin, far below its $125,000 peak"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A butcher says to give him a chance after just over 100 days",
+    "2": "Andy, the new MP for Makerfield with a very big second job"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 92
+   }
+  },
+  {
+   "answer": "WIGAN",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its borough voted nearly 64% to leave, yet its MP wants closer European ties",
+    "2": "Greater Manchester borough that includes Ashton-in-Makerfield",
+    "3": "Pie-loving borough where the prime minister has his constituency"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "STEEL",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Makers say a promised £2.5bn has sat unspent for two years",
+    "2": "Metal industry calling on ministers for promised investment"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 55
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its boss is no relation to a former executive at a firm now charged",
+    "2": "US chip giant whose hardware was allegedly smuggled",
+    "3": "Jensen Huang's AI chip company, at the centre of a Singapore case"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SINGAPORE",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "First country to bring charges against a firm also under US scrutiny",
+    "2": "Asian city-state whose police say 576 servers were illegally moved",
+    "3": "Lion City, where Megaspeed has been charged in an AI chip case"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "VIETJET",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It promises to put the fun back into a two-horse market",
+    "2": "Airline whose first plane landed in Australia on Christmas Eve",
+    "3": "Vietnamese-backed carrier taking on Qantas and Virgin"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 50
+   }
+  },
+  {
+   "answer": "QANTAS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "3": "The Flying Kangaroo, facing fresh domestic competition"
+   },
+   "quality": 2,
+   "guessable": {
+    "3": 92
+   }
+  },
+  {
+   "answer": "HEINEKEN",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A brewer says it won't be losing sleep over one extra tap at the Bonnington",
+    "2": "Dutch beer giant whose pubs must now allow a guest brew in Scotland",
+    "3": "Green-bottled lager firm that owns Star Pubs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 82
+   }
+  },
+  {
+   "answer": "DRAUGHT",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Word for beer on tap, the subject of a new choice for tied pubs",
+    "3": "Kind of beer at the heart of the 'guest' rule coming to English pubs"
+   },
+   "quality": 2,
+   "guessable": {
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A Blackburn businessman rescued it just before Christmas",
+    "2": "Budget chain saved while rival Poundstretcher struggles",
+    "3": "High street discounter named for a single coin, which recently escaped collapse"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DOLPHINS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "They led a snorkeller to four illegal fish traps",
+    "2": "Clever sea mammals starring in a spellbinding documentary",
+    "3": "Flippered friends Angela Ziltener has filmed for years in the Red Sea"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 85
+   }
+  }
+ ]
+}

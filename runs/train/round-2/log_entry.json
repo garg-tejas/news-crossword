@@ -1,0 +1,118 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.61,
+  "entertainment_fan": 5.62,
+  "current_affairs_fan": 5.73
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.716,
+  "entertainment_fan": 0.612,
+  "current_affairs_fan": 0.636
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle ran slightly easy: the sports fan was in band with 6, but the entertainment and current affairs fans each solved 7 against predictions of about 5.6 and 5.7. That is a difficulty matter for the solve model, which has already been refitted (crossings +0.03 to +0.35, directness +0.47 to +0.17). R1 held up: SLADE, DOWMAN, MARKRAM and FARAGE were all clued with the other half of the name, and all three personas solved them with no rival names entered. R2 was not really tested, since no fictional character appeared, but nothing contradicts it. The only misses were blanks on level 1 clues outside the solver's topic: SIEMENS at ___M___ (sports and entertainment fans) and OPRAH at __R_H (sports and current affairs fans). Both clues were fair to their own readers, who solved them with no crossing letters, so they worked as level 1 should. RIHANNA, also level 1, was solved off-topic at R___N_A, which reflects helpful crossings on a famous name rather than a leaking clue. With no wrong entries and no sign of an unfair clue, one puzzle does not justify changing the playbook.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.7206,
+   0.933,
+   0.5714
+  ],
+  "own_topic": [
+   1.6454,
+   2.0172,
+   0.776
+  ],
+  "headline_self": [
+   0.6795,
+   0.8283,
+   0.7728
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0738,
+   0.0577,
+   0.6841
+  ],
+  "clue_overlap": [
+   0.0379,
+   0.1132,
+   0.686
+  ],
+  "directness": [
+   0.469,
+   0.1716,
+   0.5652
+  ],
+  "off_x_directness": [
+   -0.3685,
+   -0.1859,
+   0.6778
+  ],
+  "guessable": [
+   0.965,
+   0.9302,
+   0.4122
+  ],
+  "length": [
+   -0.0126,
+   0.1152,
+   0.4641
+  ],
+  "crossings": [
+   0.0346,
+   0.3454,
+   0.4401
+  ],
+  "is_sports_fan": [
+   -0.0511,
+   -0.0703,
+   0.4465
+  ],
+  "is_entertainment_fan": [
+   -0.012,
+   0.0361,
+   0.4443
+  ],
+  "is_current_affairs_fan": [
+   0.2432,
+   0.2674,
+   0.4429
+  ]
+ },
+ "rule_changes": [],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

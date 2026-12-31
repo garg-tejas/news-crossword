@@ -1,0 +1,127 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 5,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.82,
+  "entertainment_fan": 5.85,
+  "current_affairs_fan": 5.67
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.78,
+  "entertainment_fan": 0.749,
+  "current_affairs_fan": 0.767
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas landed in the band (6, 5, 6), close to the predictions of 5.82, 5.85 and 5.67, so overall difficulty needs no comment. Two of the three level 1 clues worked as intended: SULEYMAN and CHIESA were each solved only by their own-topic reader, and both clues open with or centre on 'He'. The flaw was MADONNA, which nobody solved, and all three wrong entries were the wrong kind of answer. The sports fan put MARIMBA and the current affairs fan CELESTA, both instruments drawn from 'percussion', while the entertainment fan put EROTICA, a Madonna title. That last entry suggests the article reader may have had the right artist in mind but thought the clue wanted the work, because the answer was tucked into 'of hers'. This looks like unclear wording more than a side-detail problem, so R4 stays as it is, and nothing in this round counts against R1, R2 or R3.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.836,
+   0.8361,
+   0.5961
+  ],
+  "own_topic": [
+   2.3599,
+   2.3252,
+   0.7081
+  ],
+  "headline_self": [
+   0.5917,
+   0.6798,
+   0.8082
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0417,
+   0.0409,
+   0.6879
+  ],
+  "clue_overlap": [
+   0.0637,
+   0.1176,
+   0.6762
+  ],
+  "directness": [
+   0.2675,
+   0.3173,
+   0.5683
+  ],
+  "off_x_directness": [
+   0.5324,
+   0.6382,
+   0.659
+  ],
+  "guessable": [
+   1.0857,
+   1.156,
+   0.4477
+  ],
+  "length": [
+   0.0797,
+   -0.0016,
+   0.4561
+  ],
+  "crossings": [
+   0.1148,
+   0.1562,
+   0.4358
+  ],
+  "is_sports_fan": [
+   0.0502,
+   0.105,
+   0.4362
+  ],
+  "is_entertainment_fan": [
+   0.1764,
+   0.0472,
+   0.4337
+  ],
+  "is_current_affairs_fan": [
+   -0.0176,
+   0.0569,
+   0.4347
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R5",
+   "text": "Phrase every clue so it is plain whether a person, work, place or thing is wanted. At level 1, opening with 'She' or 'This city' is enough. Don't bury the answer in a phrase like 'of hers' while another noun looks like the target.",
+   "reason": "If the clue's most prominent noun is not the answer, solvers look for the wrong kind of thing, and even someone who read the article can miss through misreading. Showing the kind of answer keeps the clue fair without identifying it to non-readers.",
+   "evidence": "MADONNA, clued as 'A writer's new favourite of hers has percussion seemingly made of crystal', drew MARIMBA, CELESTA and EROTICA: two instruments and a song title, no performers. SULEYMAN ('He foresees...') and CHIESA ('He now boasts...') were each solved by their own-topic reader.",
+   "expectation": "Wrong entries in the next puzzle will be the same kind of thing as the answer (a person for a person, a title for a title), not a different category suggested by another noun in the clue."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

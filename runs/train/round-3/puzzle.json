@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "#M#####H#",
+  "#A#BUBLE#",
+  "#H###I#I#",
+  "CRANSTON#",
+  "#E###C#E#",
+  "#Z#R#O#K#",
+  "###ANIME#",
+  "###Y#N#N#",
+  "WIGAN####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MAHREZ",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "A writer imagined him flicking through records at Love Garden",
+   "topic": "sports",
+   "source": {
+    "title": " In the US, the 2026 World Cup already feels like little more than a moment in time",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "HEINEKEN",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Green-bottled lager firm that owns Star Pubs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BUBLE",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "A newer, un-festive release held him off the UK top spot this year",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BITCOIN",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "The best-known digital coin, far below its $125,000 peak",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Was 2026 the year that bitcoin ran out of hype?",
+    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CRANSTON",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "He ended up thrashing about coated in an alarming amount of glitter",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "RAYA",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "clue": "Arsenal's Spanish keeper David, warning that the league is getting harder",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence ",
+    "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ANIME",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Japanese screen genre booming among British youngsters",
+   "topic": "entertainment",
+   "source": {
+    "title": "Popularity of Japanese anime and manga surges among British teenagers",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "WIGAN",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Its borough voted nearly 64% to leave, yet its MP wants closer European ties",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "RAYA"
+    },
+    {
+     "word": "7A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "1D",
+     "guess": "MAHREZ"
+    },
+    {
+     "word": "2D",
+     "guess": "HEINEKEN"
+    },
+    {
+     "word": "4D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "FRIGHTEN"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "6D",
+     "guess": "RAYA"
+    },
+    {
+     "word": "5A",
+     "guess": "CRANSTON"
+    },
+    {
+     "word": "4D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "3A",
+     "guess": "BUBLE"
+    },
+    {
+     "word": "2D",
+     "guess": "HEINEKEN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "WIGAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "RAYA"
+    },
+    {
+     "word": "2D",
+     "guess": "HEINEKEN"
+    },
+    {
+     "word": "7A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "4D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "8A",
+     "guess": "WIGAN"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,669 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "DICKENS",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: the article calls it a US-UK adaptation and does not say it is a BBC drama."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ATKINSON",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "His 85-ball stay turned 128 for six into a slender lead",
+    "2": "England No 8, first name Gus, who hit 75 at Centurion",
+    "3": "Gus the England seamer whose bat rescued the second Test against South Africa"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 72,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CENTURION",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Where stumps came with the hosts 63 in front",
+    "2": "South African venue where England took a first-innings lead on day two",
+    "3": "City near Pretoria staging the second England v South Africa Test"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 82
+   }
+  },
+  {
+   "answer": "MARKRAM",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "His moment of pique ended up on a spectator's shoulder",
+    "2": "South African opener, first name Aiden, whose flung willow hit a fan",
+    "3": "Aiden, the Proteas batter whose airborne bat prompted an apology to the Barmy Army"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 5,
+    "2": 68,
+    "3": 60
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He saw \"a whole lot of commotion\" and hoped all concerned were OK",
+    "2": "South African quick, first name Kagiso, who backed his out-of-form opener",
+    "3": "Kagiso, the Proteas pace spearhead, speaking up after the flying-bat mishap"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 77,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GREAVES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Double four at 9.57pm and this player was £60,000 to the good",
+    "2": "Darts player, first name Beau, who came from 2-1 down to beat Jack Drayton",
+    "3": "Beau, the first woman to reach the last 16 of the PDC World Darts Championship"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 55,
+    "3": 50
+   }
+  },
+  {
+   "answer": "LITTLER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "He also advanced on the night history was made",
+    "2": "Darts star, first name Luke, mentioned as making history three years ago",
+    "3": "Luke 'The Nuke', also through at this year's PDC World Championship"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "His manager says a January exit is \"not on the table\"",
+    "2": "Manchester United forward, first name Marcus, wanted by Bayern Munich",
+    "3": "Marcus, back from a Barcelona loan and scoring again at Old Trafford"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TIELEMANS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He broke the deadlock four minutes before the returning hero struck",
+    "2": "Man Utd midfielder, first name Youri, who scored against Nottingham Forest",
+    "3": "Belgian Youri, on target as Manchester United climbed off the bottom"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Their reported interest had a head coach talking about January",
+    "2": "German club said to be eyeing Marcus Rashford",
+    "3": "Munich giants linked with a move for a Manchester United forward"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MIRROR",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a frustrated boss said his side needed to take a look",
+    "2": "Reflective object Mikel Arteta invoked after Arsenal's draw",
+    "3": "Arsenal must take a long look in this after being held by Crystal Palace, says Arteta"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Thigh, then left boot; later he was sent clean through and fluffed it",
+    "2": "Arsenal's German, first name Kai, whose disputed opener upset Palace",
+    "3": "Kai, whose goal at Selhurst Park sparked a handball row"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DISASI",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "He got in front of Saliba with ten minutes left",
+    "2": "Crystal Palace player, first name Axel, whose header earned a point",
+    "3": "Axel, the Frenchman whose late header denied Arsenal victory"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 35
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "His one-on-one chance went begging in the 33rd minute",
+    "2": "Arsenal teenager, first name Max, given his first league start of the season",
+    "3": "Max, the 16-year-old Gunners prodigy under the spotlight against Palace"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 72,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CARRAGHER",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Over in the canteen, he said a real A-lister was needed",
+    "2": "Pundit, first name Jamie, whose advice Mikel Arteta sought",
+    "3": "Jamie, the ex-Liverpool defender who told Arsenal they lack a top star"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SLADE",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "One effort hit the post, but the 76th-minute one made his 200th sweet",
+    "2": "Exeter centre, first name Henry, whose late penalty sank Saracens",
+    "3": "Henry, the England centre who was the Chiefs' Christmas match-winner"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 68,
+    "3": 60
+   }
+  },
+  {
+   "answer": "EXETER",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "They finished with 13 men yet clung on by a single point",
+    "2": "Devon rugby club that edged Saracens 20-19",
+    "3": "The Chiefs, who beat Saracens in a festive Prem thriller"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "He once wanted to sign the hat-trick man who has now piled on the pressure",
+    "2": "Coventry boss, first name Frank, beaten 3-1 by his old club",
+    "3": "Frank, the Chelsea great now managing the Sky Blues"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 93,
+    "3": 93
+   }
+  },
+  {
+   "answer": "VINYL",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its 19-year winning streak matches one that ended in 1975",
+    "2": "Music format on course to outsell CDs next year",
+    "3": "Record sales of this kind of disc could be up 10% in the UK this year"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SINATRA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His swingin' set topped the very first official album chart",
+    "2": "Crooner, first name Frank, cited as the UK's first No 1 album artist",
+    "3": "Ol' Blue Eyes, recalled in a story about the record sales boom"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BLEAK",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word before a building whose 20 monthly parts are rarely let into the light",
+    "2": "First word of a Dickens novel that is 175 years old",
+    "3": "'___ House', subject of a new show at the Charles Dickens Museum"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His tale got \"awful accents\" and a dark, dingy makeover",
+    "2": "Victorian novelist whose revolution story has been adapted for TV"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 92
+   }
+  },
+  {
+   "answer": "CARTON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Even this heroic Sydney couldn't drag the show out of the doldrums",
+    "2": "Lawyer, first name Sydney, played by Kit Harington",
+    "3": "Sydney who does a 'far, far better thing' in the new Dickens adaptation"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "LOWRY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A collector in a Rolls-Royce was packed off to see him instead",
+    "2": "Painter, initials LS, who rated Theodore Major above himself",
+    "3": "Matchstick-men artist who considered a little-known Wigan painter his superior"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WIGAN",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a £650-a-month billboard went hunting for paintings",
+    "2": "Lancashire town that obsessed the artist Theodore Major",
+    "3": "Northern town, famed for its pier, whose forgotten painter may finally shine"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A black leotard and high-waisted jeans are still the dream look",
+    "2": "Pop star Minogue, whose hit was Jodie Whittaker's first single",
+    "3": "The 'I Should Be So Lucky' singer, an idol to a former Doctor Who"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RIHANNA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Invited or not, a star pushes to the front to sing her hit",
+    "2": "Singer of 'We Found Love', Jodie Whittaker's karaoke choice",
+    "3": "Barbadian superstar whose banger a former Doctor Who belts out"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 82,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BOLLYWOOD",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Home of a blockbuster that lost a fight scene a week after opening",
+    "2": "Indian film industry behind the Shah Rukh Khan movie 'King'",
+    "3": "Mumbai's movie business, where protests led to a scene being cut"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 93,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DURGA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her festival pandal was swapped for a dance stage, then scrapped",
+    "2": "Hindu goddess whose depiction in 'King' drew protests",
+    "3": "Goddess celebrated in a great Kolkata Puja, at the centre of a film row"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OPRAH",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She needed a towel after a Telluride screening",
+    "2": "Chat show queen who embraced actor Andrew Scott",
+    "3": "Ms Winfrey, whose tearful praise for 'Elsinore' went viral"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 72,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PIRATE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of broadcaster whose old kit may lurk in trees and chimneys",
+    "2": "Word for unlicensed radio, part of London's musical heritage",
+    "3": "Radio Caroline was this sort of station, whose relics fans want saved"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "EUROSTAR",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its depot staff ride pink bikes around a 435-metre shed",
+    "2": "Cross-Channel train operator losing its monopoly",
+    "3": "London-to-Paris rail firm now facing competition from Richard Branson"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRANSON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His firm's new trains may be just too long for the space",
+    "2": "Sir Richard, whose Virgin group plans a return to rail",
+    "3": "Balloon-loving billionaire set to challenge Eurostar"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 94,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SIEMENS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Picking them in 2010 caused a \"thermonuclear\" diplomatic blast",
+    "2": "German manufacturer that helped expand Eurostar's fleet",
+    "3": "Munich engineering giant whose trains broke a French hold on the Chunnel fleet"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "VODAFONE",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It says fewer than 25,000 were affected on 22 December",
+    "2": "Mobile network that reported a cyber-attack on customer data",
+    "3": "Red-logoed telecoms giant, latest big UK firm hit by hackers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He once made a show of delivering signatures to No 10",
+    "2": "Politician Nigel, whose party is accused of harvesting data",
+    "3": "Reform UK leader whose party's petitions have been reported to a watchdog"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PETITIONS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Downing Street searched and found none of 39",
+    "2": "Online sign-up campaigns said to be used to gather voter data",
+    "3": "Reform UK is accused of using these to build a voter database"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "FOOTFALL",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It dropped only 2.7% where shopping came with dining and leisure",
+    "2": "Retail jargon for visitor numbers, down on Boxing Day",
+    "3": "Shops' measure of passing feet, disappointing in the post-Christmas sales"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NAIRA",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its official devaluation followed soon after a May 2023 inauguration",
+    "2": "Nigerian currency at the heart of an election-time cost-of-living squeeze",
+    "3": "Money of Africa's most populous nation, devalued under President Tinubu"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "1": "He says his rescue pet has \"an angry little man thing going on\"",
+    "2": "Prime minister Andy, who plans to bring his dog to No 10",
+    "3": "Former Greater Manchester mayor now sharing an address with a famous cat"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "1": "He usually wins the argument when the dogs finally meet him",
+    "2": "Downing Street's tabby, soon to get a new canine neighbour",
+    "3": "No 10's chief mouser, who may not welcome the PM's bichon-poo"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 25,
+    "2": 94,
+    "3": 94
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "1": "Shave them with a mandoline and they taste \"lacey and minerally\"",
+    "2": "Festive Brussels veg that a recipe suggests serving raw",
+    "3": "Much-maligned Christmas greens reborn as a crunchy salad"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 92,
+    "3": 85
+   }
+  }
+ ]
+}

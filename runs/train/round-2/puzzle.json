@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "#########",
+  "S#M###D##",
+  "I#I#O#O##",
+  "E#R#P#W#F",
+  "MARKRAM#A",
+  "E#O#A#A#R",
+  "N#RIHANNA",
+  "S#######G",
+  "####SLADE"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SIEMENS",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Picking them in 2010 caused a \"thermonuclear\" diplomatic blast",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MIRROR",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Arsenal must take a long look in this after being held by Crystal Palace, says Arteta",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+    "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "DOWMAN",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Max, the 16-year-old Gunners prodigy under the spotlight against Palace",
+   "topic": "sports",
+   "source": {
+    "title": "Dowman may solve Arteta’s problems but Carragher’s canteen warning rings true",
+    "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "OPRAH",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "She needed a towel after a Telluride screening",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+    "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FARAGE",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Politician Nigel, whose party is accused of harvesting data",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+    "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MARKRAM",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Aiden, the Proteas batter whose airborne bat prompted an apology to the Barmy Army",
+   "topic": "sports",
+   "source": {
+    "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RIHANNA",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Invited or not, a star pushes to the front to sing her hit",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SLADE",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Exeter centre, first name Henry, whose late penalty sank Saracens",
+   "topic": "sports",
+   "source": {
+    "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "8A",
+     "guess": "SLADE"
+    },
+    {
+     "word": "3D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "RIHANNA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "OPRAH"
+    },
+    {
+     "word": "7A",
+     "guess": "RIHANNA"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "2D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "8A",
+     "guess": "SLADE"
+    },
+    {
+     "word": "3D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SIEMENS"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "8A",
+     "guess": "SLADE"
+    },
+    {
+     "word": "2D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "3D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "7A",
+     "guess": "RIHANNA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

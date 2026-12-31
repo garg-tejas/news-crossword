@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "#########",
+  "R#FRANCO#",
+  "U#R#U###B",
+  "LEEDS###R",
+  "L#E#TOSCA",
+  "I#V#E###Z",
+  "##I#N###I",
+  "REED####L",
+  "##W######"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RULLI",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "He once said 'I'd lost count' after a shootout that finished 11-10",
+   "topic": "sports",
+   "source": {
+    "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "FRANCO",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Spanish strongman whose era was followed by la Transición and La Movida",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+    "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FREEVIEW",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Britain's no-subscription digital telly platform, facing a 2038 problem",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AUSTEN",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Her relatives run one of the contests caught up in the Kailum Graves row",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BRAZIL",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Kaylane became its youngest debutant at 17",
+   "topic": "sports",
+   "source": {
+    "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts ",
+    "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Daniel Farke's Whites, now in the Champions League places",
+   "topic": "sports",
+   "source": {
+    "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+    "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TOSCA",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Some southern stations refused to air this 1955 broadcast",
+   "topic": "entertainment",
+   "source": {
+    "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+    "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "REED",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Big UK job-hunting firm warning about AI; it sounds like something in a marsh",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "RULLI"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANCO"
+    },
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "7A",
+     "guess": "REED"
+    },
+    {
+     "word": "2D",
+     "guess": "FREEVIEW"
+    },
+    {
+     "word": "4D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "TOSCA"
+    },
+    {
+     "word": "7A",
+     "guess": "REED"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANCO"
+    },
+    {
+     "word": "2D",
+     "guess": "FREEVIEW"
+    },
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "REED"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANCO"
+    },
+    {
+     "word": "2D",
+     "guess": "FREEVIEW"
+    },
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

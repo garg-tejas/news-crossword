@@ -1,0 +1,658 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "TRAITORS",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the reviewer questioned what the producer's explanation about not preselecting Traitors before the 'gold chats' had to do with genius. They did not say the chats themselves added little to the science."
+  },
+  {
+   "answer": "LANDLINE",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 is muddled: it describes users and 'their backup version' without saying what kind of thing the answer is."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "His left foot had Sunderland caught slumbering after just two minutes",
+    "2": "Forward Marcus, scorer and provider as Manchester United beat Sunderland",
+    "3": "Marcus whose revival has Manchester United winning back-to-back in the league"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MBEUMO",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "He dummied, turned and won a muscular footrace before serving up the opener",
+    "2": "Bryan, the Manchester United attacker who set up the early goal against Sunderland",
+    "3": "Cameroon forward Bryan, supplier of United's second-minute goal against Sunderland"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PENALTY",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "A hop, a skip and a tame roll meant Roefs could simply collect it",
+    "2": "Spot of bother: the kind of kick Fernandes wasted against Sunderland",
+    "3": "What Bruno Fernandes missed from 12 yards in United's win over Sunderland"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "She moved to the booth only after four months of carrying on along the line",
+    "2": "Kathryn, the soccer official looking back on a history-making World Cup",
+    "3": "Kathryn, part of the first all-female referee crew at a men's World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 25
+   }
+  },
+  {
+   "answer": "CHEMIST",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "What Kathryn was, as an analytical professor, before going full-time in 2019",
+    "2": "The scientist that a trailblazing World Cup official used to be",
+    "3": "Lab scientist: the former career of World Cup assistant referee Kathryn Nesbitt"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 25,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "He spoke of 'unfinished business' as he left, taking Gunter's partnership with him",
+    "2": "Aaron, the new head coach charged with keeping Bristol City up",
+    "3": "Aaron, ex-Arsenal and Wales midfielder now in charge at Bristol City"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "'I knew he was going to score,' he said of Rogers, after netting a pair himself",
+    "2": "Moisés, the midfielder whose double helped Chelsea thrash Ipswich",
+    "3": "Chelsea's Ecuadorian Moisés, who struck twice at Portman Road"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Corberán talks drag on while Aluko minds the shop for this side",
+    "2": "Bottom club, still without a manager, hammered 4-0 by Chelsea",
+    "3": "The Tractor Boys, who end 2026 at the foot of the Premier League"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TZOLIS",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "He sealed the comeback, though for now he mostly fills space energetically",
+    "2": "Christos, the attacker who scored Arsenal's winner against Fulham",
+    "3": "Greek winger Christos, on target as Arsenal came from behind to beat Fulham"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "ARBELOA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Last seen as lively as forgotten marzipan, he was perky again this time",
+    "2": "Álvaro, the under-pressure Fulham boss who still believes in his players",
+    "3": "Former Real Madrid defender Álvaro, whose Fulham lost 2-1 to Arsenal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CHIESA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He now boasts more league goals than starts, and has a nose for second balls",
+    "2": "Federico, the Liverpool substitute who sparked joy at Villa Park",
+    "3": "Italian winger Federico, who scored first touch in Liverpool's 5-2 comeback"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MINGS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He began by putting out fires, then left his side to get burned",
+    "2": "Tyrone, the Aston Villa defender whose red card turned the Liverpool game",
+    "3": "England-capped centre-back Tyrone, sent off as Villa let a 2-0 lead slip"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "KLUIVERT",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "His late spot-kick rubbed salt into Frank's wounds",
+    "2": "Justin, who scored Bournemouth's second goal at Crystal Palace",
+    "3": "Son of Dutch great Patrick, he netted as the Cherries ended a winless run"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Their six-match unbeaten spell ended with Mateta still nursing a hamstring",
+    "2": "London club left in the relegation zone after losing to Bournemouth",
+    "3": "The Eagles, Thomas Frank's side, beaten 2-0 at Selhurst Park"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PRIEST",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Union Mulazzano's banned coach borrowed this look, cassock and ladder included",
+    "2": "Clerical disguise an Italian coach used to dodge a touchline ban",
+    "3": "Holy man an Italian football coach posed as to sneak round his ban"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He lamented that the human side of video reviews is having a bad time",
+    "2": "Frank, the Coventry manager unhappy with VAR after losing to Brentford",
+    "3": "Chelsea's record scorer, now fuming at VAR as Coventry boss"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "THIAGO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He pulled the strings, then saw his byline shot bounce in off a substitute",
+    "2": "Igor, the Brentford striker with a goal and two assists at Coventry",
+    "3": "Brazilian forward Igor, who ran the show as the Bees won 3-1"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 70,
+    "3": 55
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its rainbow version vanished from Emmeline's outfit before broadcast",
+    "2": "Plume-shaped design of a pin the BBC edited out of University Challenge",
+    "3": "A bird's plume, as worn on a badge the BBC digitally removed from a quiz"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "EFIRA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She says meeting Justine at 38 changed her life",
+    "2": "Virginie, the actor tipped for awards for All of a Sudden",
+    "3": "Belgian-born star Virginie, a best actress winner at Cannes"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 30,
+    "3": 50
+   }
+  },
+  {
+   "answer": "CANNES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where Virginie and Tao shared a prize in May",
+    "2": "French festival where All of a Sudden earned a best actress award",
+    "3": "Riviera festival where Virginie Efira was crowned best actress"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Reality game whose 'secret genius' Hannah Fry investigates",
+    "3": "Claudia Winkleman's hit show of Faithfuls and backstabbers, now under study"
+   },
+   "quality": 4,
+   "guessable": {
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His Tate show promises to go far beyond the lily pond, spanning a whole career",
+    "2": "Claude, the painter getting a big Tate Modern exhibition in 2027",
+    "3": "Water lilies master, a highlight of the 2027 art calendar"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BAUHAUS",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its renovated archive is among the coming year's unmissables",
+    "2": "German art and design movement with a revamped archive for 2027",
+    "3": "Gropius's famous school, given a fresh polish in the 2027 arts preview"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A writer's new favourite of hers has percussion seemingly made of crystal",
+    "2": "Pop queen whose 1992 album Erotica a writer discovered in 2026",
+    "3": "Her Confessions II sent one writer digging back through the Queen of Pop's past"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OATES",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She insisted 'It's called make-believe' after a mum told her off",
+    "2": "Joyce Carol, the novelist who apologised over posts about a film star",
+    "3": "Prolific author of Blonde, who said sorry to Seth Rogen's mother"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sandy leapt to his defence, saying his beautiful wife seems to like him",
+    "2": "Seth, whose looks in The Invite drew a novelist's barbs",
+    "3": "Knocked Up star whose mum took on Joyce Carol Oates online"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Along with Dune, its latest chapter is set to round out a barnstorming year",
+    "2": "Superhero franchise helping UK box office takings pass £1bn",
+    "3": "Marvel's super team, whose new film should help cinemas to a bumper year"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CINEMA",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tim Richards says you can't just push a button and make a widget in his trade",
+    "2": "Big-screen business set to take over £1bn in the UK this year",
+    "3": "Where Britons flocked for The Odyssey and Toy Story 5 in 2026"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its staff were reportedly asked for a show of hands, then blamed for its woes",
+    "2": "Italian fashion house in a PR mess over its boss's remarks",
+    "3": "Kering's biggest label, whose top clients were likened to cattle"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COWS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "What the same 20 or 30 dinner companions are treated like, said de Meo",
+    "2": "Farm animals that a fashion boss compared big spenders to, for milking",
+    "3": "A luxury boss apologised for saying customers were milked like these"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KERING",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its shares slid 4% after a town hall video surfaced on Instagram",
+    "2": "French luxury group run by Luca de Meo",
+    "3": "Pinault family company that owns Gucci and Saint Laurent"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Lifeboat services can cling on to it until 2030 at the latest",
+    "2": "Metal of the old phone network BT is switching off",
+    "3": "Reddish metal whose wires are giving way to broadband calls"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LANDLINE",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Type of home phone affected by BT's January switch-off",
+    "3": "Fixed telephone, as opposed to mobile, facing a digital upgrade"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Giles Hurley's firm sold 53% more beef wellingtons from its posher range",
+    "2": "Discount supermarket whose festive takings were flat",
+    "3": "German grocer, Britain's fourth biggest, with record Christmas transactions"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Half a million fresh items of this kind went through the tills in the run-up",
+    "2": "Festive bird, among Aldi's big December sellers",
+    "3": "Traditional Christmas roast that Aldi shoppers snapped up"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROBOT",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A software glitch cancelled a $50 makeover by one",
+    "2": "Humanoid machine a San Francisco job seeker was paid to train",
+    "3": "Mechanical worker now turning up in the AI-era Bay Area gig economy"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ALLBIRDS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It planned to swap woolly footwear for a new name ending in AI",
+    "2": "Sneaker company that made a desperate pivot to artificial intelligence",
+    "3": "Wool shoe maker, a Silicon Valley favourite, that turned to AI"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SULEYMAN",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He foresees a battle to kick agents out of a datacentre",
+    "2": "Mustafa, the Microsoft AI chief warning of loss of control",
+    "3": "DeepMind co-founder who predicts 'magical' medical advances in 2027"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 45
+   }
+  },
+  {
+   "answer": "AGENTS",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Stockwell says a whole influence pipeline could be handed to them",
+    "2": "Autonomous AI helpers that experts fear could run disinformation",
+    "3": "Software bots that act on their own, a rising worry for online propaganda"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 50
+   }
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Her firm's operating profit vanished, but her nine-figure payday did not",
+    "2": "Denise, the Bet365 boss who paid herself £276m",
+    "3": "Stoke-born gambling tycoon, Britain's richest businesswoman"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 70
+   }
+  }
+ ]
+}

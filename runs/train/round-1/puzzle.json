@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "H#Z######",
+  "EMERY#L##",
+  "I#L###U##",
+  "S#D#L#L#E",
+  "T#ARIRANG",
+  "####P#M#A",
+  "###RAYBON",
+  "######A##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HEIST",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Italian Job-style caper, this time with wine rather than gold",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+    "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ZELDA",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Game series whose 1998 Ocarina of Time has been remade",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+    "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Manager whose side are now unbeaten in 13 league games",
+   "topic": "sports",
+   "source": {
+    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+    "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "LULAMBA",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Nicky Henderson's young chaser who stormed to King George VI Chase glory",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LIPA",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Pop star whose TikTok helped make sour cucumbers trendy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "EGAN",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "John, the Hull defender whose leveller left Liverpool seething",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARIRANG",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "World tour and album by a South Korean mega-group",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+    "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "RAYBON",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Lee, the citizen journalist Ethan Hawke plays in The Lowdown",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "EGAN"
+    },
+    {
+     "word": "4D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "2D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "7A",
+     "guess": "ARIRANG"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "6D",
+     "guess": "EGAN"
+    },
+    {
+     "word": "7A",
+     "guess": "ARIRANG"
+    },
+    {
+     "word": "8A",
+     "guess": "RAYBON"
+    },
+    {
+     "word": "1D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "5D",
+     "guess": "MIKA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "6D",
+     "guess": "EGAN"
+    },
+    {
+     "word": "2D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "7A",
+     "guess": "ARIRANG"
+    },
+    {
+     "word": "5D",
+     "guess": "LIPA"
+    },
+    {
+     "word": "4D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

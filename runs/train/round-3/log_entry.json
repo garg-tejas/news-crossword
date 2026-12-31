@@ -1,0 +1,127 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.49,
+  "entertainment_fan": 5.96,
+  "current_affairs_fan": 5.86
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.652,
+  "entertainment_fan": 0.616,
+  "current_affairs_fan": 0.657
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports and current affairs fans landed in band with 5 each, while the entertainment fan got 7 against 5.96 predicted, so the puzzle was slightly too easy for that one persona. That is a calibration matter for the already refitted solve model. All four level 3 or 2 answers (HEINEKEN, BITCOIN, RAYA, ANIME) were solved by everyone, and every miss was on a level 1 clue. Those clues worked as intended: each on-topic fan solved their own (MAHREZ, CRANSTON and BUBLE, WIGAN), and only the entertainment fan solved one off topic, WIGAN from ___A_. The only wrong entry, the sports fan's FRIGHTEN at _R___T_N, was a pattern-filling guess that ignored the clue's 'He', not a fair rival answer. R1 and R2 both held: RAYA, clued with 'David', was solved by all three, and no obscure character names appeared. The one craft flaw was the BITCOIN clue, which called it a 'digital coin' and so printed the last four letters of the answer.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.933,
+   0.9424,
+   0.5662
+  ],
+  "own_topic": [
+   2.0172,
+   2.3848,
+   0.7488
+  ],
+  "headline_self": [
+   0.8283,
+   0.654,
+   0.7862
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0577,
+   0.0464,
+   0.6867
+  ],
+  "clue_overlap": [
+   0.1132,
+   0.1038,
+   0.6868
+  ],
+  "directness": [
+   0.1716,
+   0.125,
+   0.5624
+  ],
+  "off_x_directness": [
+   -0.1859,
+   0.2444,
+   0.6526
+  ],
+  "guessable": [
+   0.9302,
+   1.0333,
+   0.4115
+  ],
+  "length": [
+   0.1152,
+   0.0719,
+   0.4542
+  ],
+  "crossings": [
+   0.3454,
+   0.2625,
+   0.4369
+  ],
+  "is_sports_fan": [
+   -0.0703,
+   -0.0901,
+   0.4374
+  ],
+  "is_entertainment_fan": [
+   0.0361,
+   0.1839,
+   0.4387
+  ],
+  "is_current_affairs_fan": [
+   0.2674,
+   0.1418,
+   0.4367
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "Never use a word in a clue that appears inside the answer or shares its root, including half of a compound answer. Describe that part another way, or use a different detail from the story.",
+   "reason": "Repeating part of the answer leaks it by accident and takes away the fun of working it out.",
+   "evidence": "BITCOIN was clued as 'The best-known digital coin, far below its $125,000 peak', which prints 'coin', the last four letters of the answer. All three solvers got it, though it was also highly guessable (95/100), so the flaw is the leak itself and not the solve count.",
+   "expectation": "No clue in the next puzzle will contain a word of four or more letters that also appears within its own answer or shares its root."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 3
+}
