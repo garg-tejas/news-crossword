@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "U###F####",
+  "X#PRINTER",
+  "B###N###O",
+  "R#DICKENS",
+  "I#O#H###E",
+  "D#W#####B",
+  "GEMINI##A",
+  "E#A#####N",
+  "##N#BROOK"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "UXBRIDGE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Town where a pub's hand dryer needs moving, according to one election manifesto",
+   "topic": "entertainment",
+   "source": {
+    "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FINCH",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Bird in the codename of a test that quietly gathered data from users' computers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "PRINTER",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Machine that puts documents on paper, a rare sight in Britain's shared banking hubs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+    "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ROSEBANK",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Contested oilfield west of Shetland awaiting a government yes or no",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "DICKENS",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Author, by surname, whose nocturnal adventures are now on television",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DOWMAN",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Surname of Max, the Arsenal prodigy who became the Premier League's youngest scorer",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GEMINI",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Google's chatbot, named like a star sign, whose code has been stolen",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cyber-attackers steal code linked to Google’s Gemini AI models ",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BROOK",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Batter, by surname, whose approach sometimes makes his coach uncomfortable",
+   "topic": "sports",
+   "source": {
+    "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GEMINI"
+    },
+    {
+     "word": "7A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "3A",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "5D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "5A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "2D",
+     "guess": "FINCH"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "6A",
+     "guess": "GEMINI"
+    },
+    {
+     "word": "3A",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "1D",
+     "guess": "UXBRIDGE"
+    },
+    {
+     "word": "5D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "7A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "FINCH"
+    },
+    {
+     "word": "6A",
+     "guess": "GEMINI"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "7A",
+     "guess": "BROOK"
+    },
+    {
+     "word": "3A",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "5D",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

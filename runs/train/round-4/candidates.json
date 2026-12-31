@@ -1,0 +1,1241 @@
+{
+ "proposed": 61,
+ "rejected_by_code": [
+  {
+   "answer": "CEEFAX",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MAGPIES",
+   "why": "duplicate"
+  },
+  {
+   "answer": "RIPLEY",
+   "why": "duplicate"
+  },
+  {
+   "answer": "FREEVIEW",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "ROOT",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GARFIELD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TOSCA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "POUNDLAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ROSEBANK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CORNWALL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FREEVIEW",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition with no link to the 2038 story."
+  },
+  {
+   "answer": "RIPLEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TARKOWSKI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BALERDI",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KOSTOULAS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KINSKY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CROOKS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FROGS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ORBIT",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MINEHEAD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "KREMLYN",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 says 'Catalan-named'; the band is Catalan, but the name is not."
+  },
+  {
+   "answer": "WHYALLA",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: the state government ousted Gupta, not the city."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "GREALISH",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer, by surname, who had to sit out because the opponents still own him",
+    "2": "Winger's surname: on loan at Everton, he was barred from facing his parent club",
+    "3": "Jack, the England winger on loan at Everton who couldn't face Manchester City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 68,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager, by surname, who got respite after his players called a meeting",
+    "2": "Surname of the Scottish boss who made five changes and held Manchester City",
+    "3": "David, Everton's Scottish manager, who held Manchester City to a goalless draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROOT",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricket captain's surname: he backed his Yorkshire teammate after a heavy defeat",
+    "3": "Joe, the England Test captain who says Harry Brook is a genius"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BROOK",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter, by surname, whose approach sometimes makes his coach uncomfortable",
+    "2": "Surname of the England batter who tried to send a short ball into orbit",
+    "3": "Harry, the England batting star whom Joe Root calls 'a genius'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 18,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MAXWELL",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Broadcaster, by surname, who announced at lunch that it had been a fun innings",
+    "2": "Commentator's surname: Australia's 'voice of the summer' is stepping down",
+    "3": "Jim, the ABC cricket commentator hanging up his microphone after 53 years"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 35
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Spanish football boss, by surname, promising teenager Max Dowman more action",
+    "3": "Mikel, the Arsenal manager hinting at more minutes for a 16-year-old"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 94
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Football ground where the champions last managed an away league win",
+    "2": "Merseyside stadium where Arsenal won on 1 November, their last away league joy",
+    "3": "Liverpool's famous home ground, scene of Arsenal's last away league win"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager, by surname, who told a player to 'explain himself'",
+    "2": "Spanish coach, by surname, who urged his booed defender to own his mistake",
+    "3": "Xabi, the Chelsea manager who told Wesley Fofana to explain his interview"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose fans booed one of their own over a YouTube chat",
+    "2": "London club whose defender joked about a penalty, then said sorry to fans",
+    "3": "Stamford Bridge side whose defender Wesley Fofana has apologised to supporters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team that marched to fourth without needing to break a sweat",
+    "2": "Yorkshire club that crushed Hull 5-0 to end an unbeaten home run",
+    "3": "Daniel Farke's Elland Road side, who thrashed Hull 5-0"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MARMOUSH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward, by surname, who answered a brutal assessment within four minutes",
+    "2": "Tottenham striker, by surname, who scored early after his boss criticised him",
+    "3": "Omar, the Egyptian forward who joined Spurs on loan from Manchester City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 72
+   }
+  },
+  {
+   "answer": "CENTURION",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "South African city where a batting side got a brutal reality check",
+    "2": "South African venue where England were bowled out and the series levelled",
+    "3": "Ground near Pretoria where England lost the second Test by 191 runs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BINFACE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Candidate, by surname, who wants a pub hand dryer moved",
+    "2": "Count with a rubbish-themed surname who took on Farage in a byelection",
+    "3": "Count, a novelty 'space warrior' candidate who wears a dustbin on his head"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CEEFAX",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Old service that an intergalactic candidate promised to bring back",
+    "2": "BBC text service whose return was a Count's election pledge in Clacton",
+    "3": "The BBC's old teletext service, revived as a promise in a joke manifesto"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BELGRAVIA",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "District where a reality star boasts of having a mansion, not a mews house",
+    "2": "Posh London district flaunted in a Real Housewives reunion put-down",
+    "3": "Smart London area near Buckingham Palace, bragged about by a Real Housewife"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GARFIELD",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor's surname: once in The Social Network, now playing OpenAI's Sam Altman",
+    "3": "Andrew, a former Spider-Man, now playing a tech boss in the film Artificial"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Video game heroine whose long-awaited film is tipped to make a fortune",
+    "2": "Nintendo princess whose big-screen adventure is due next year",
+    "3": "Princess who shares her Nintendo legend with Link, soon to star in a film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MINECRAFT",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game whose kid-friendly film spin-off helped print lifetimes of extra lives",
+    "2": "Blocky video game whose movie joined Mario and Sonic as a money-spinner",
+    "3": "Block-building video game that became a hit family film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TOSCA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Puccini opera in which Leontyne Price broke a US television barrier",
+    "3": "Puccini's opera about a jealous diva, a 1955 TV first for Leontyne Price"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author, by surname, whose nocturnal adventures are now on television",
+    "2": "Victorian novelist, by surname, whose shadowy private life gets a BBC series",
+    "3": "Surname of the A Christmas Carol author whose double life is on BBC Two"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Budget chain saved at the 11th hour, weeks before a rival hit trouble",
+    "3": "High street discount chain named after a single coin, recently rescued"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Undeveloped North Sea oilfield that is dividing the Labour party",
+    "3": "Contested oilfield west of Shetland awaiting a government yes or no"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LONDON",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City that a former Goldman economist says must rediscover its mojo",
+    "2": "Capital that has lost a net 1.8 million residents to the rest of the UK",
+    "3": "Sadiq Khan's city, which an OECD report says people are leaving in droves"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CORNWALL",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "South-western county, neighbour of Devon, gaining from a big-city exodus",
+    "3": "County of pasties and Land's End, a winner as Londoners move out"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GEMINI",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "AI family whose Hydrogen and Carbon versions were copied over Christmas",
+    "2": "Google's AI model family, from which hackers stole code",
+    "3": "Google's chatbot, named like a star sign, whose code has been stolen"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FREEVIEW",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "TV service whose on-screen guide faces a bug in 2038",
+    "2": "Aerial-based British TV service threatened by a Y2K-style glitch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65
+   }
+  },
+  {
+   "answer": "GUPTA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon, by surname, who threw a champagne party with a steel Ganesh",
+    "2": "Surname of the metals magnate once hailed as the saviour of steel",
+    "3": "Sanjeev, the businessman whose global steel empire is collapsing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Author, by surname, whose relatives run a prize caught up in an AI row",
+    "2": "Novelist Jane's surname, linked to a contest a suspected AI user entered",
+    "3": "Surname of the Pride and Prejudice author, whose family runs a writing prize"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MAGPIES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that formed a union in a prize-winning short story",
+    "2": "Black-and-white birds in the title of a $15,000 story suspected to be AI",
+    "3": "Chattering black-and-white birds, unionised in a disputed Australian tale"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Derbyshire town whose new banking hub fills the gap left by closed branches",
+    "3": "Derbyshire market town, sharing its name with the heroine of Alien"
+   },
+   "quality": {
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RULLI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the stand-in goalkeeper who flicked a close-range rebound round his post",
+    "2": "Surname of Man City's Argentine goalkeeper whose double save earned a point at Everton",
+    "3": "Surname of Gerónimo, the goalkeeper who took Donnarumma's place in Man City's goal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 30
+   }
+  },
+  {
+   "answer": "TARKOWSKI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Everton captain who got the squad talking before they held Man City",
+    "3": "Surname of James, the Everton centre-back and skipper who called a squad meeting"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BALERDI",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Marseille defender who praised Rulli's midfielder-like habits",
+    "3": "Surname of Leonardo, Marseille's Argentine centre-back, quoted on keeper Rulli"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 18
+   }
+  },
+  {
+   "answer": "KOSTOULAS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of Brighton's teenage forward who pegged back Spurs with his 10th goal of the season",
+    "3": "Surname of Charalampos, Brighton's young Greek striker who scored at Tottenham"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 22
+   }
+  },
+  {
+   "answer": "KINSKY",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Spurs goalkeeper whose big kick started Marmoush's early goal",
+    "3": "Surname of Antonin, the Czech goalkeeper at Tottenham who launched a goal against Brighton"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 40
+   }
+  },
+  {
+   "answer": "CROOKS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Hull player whose handball let Calvert-Lewin score from the spot against Leeds",
+    "3": "Surname of Matt, the Hull midfielder penalised for handball in Leeds' 5-0 romp"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 5,
+    "3": 10
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the teenage winger whose first pro deal kicks in on his New Year's Eve birthday",
+    "2": "Surname of Arsenal's 16-year-old forward who Arteta says needs to feel important",
+    "3": "Surname of Max, the Arsenal prodigy who became the Premier League's youngest scorer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FOFANA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the footballer whose agents reminded him of the money left on his contract",
+    "2": "Surname of the Chelsea defender who said sorry to booing fans over a YouTube chat",
+    "3": "Surname of Wesley, the French centre-back who apologised to Chelsea supporters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CHUKWU",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the young forward who beat Christine Sinclair's youth scoring record",
+    "2": "Surname of Annabelle, a Canadian forward tipped to shine at the next Women's World Cup",
+    "3": "Surname of the Notre Dame student striker, Annabelle, who plays for Canada"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   }
+  },
+  {
+   "answer": "KAYLANE",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "First name of the teenage midfielder signed on a five-year deal for a reported $1m",
+    "2": "First name of Brazil's 18-year-old midfield sensation who has joined Kansas City Current",
+    "3": "One-name Brazilian teenager who left Flamengo's women's side for Kansas City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 4,
+    "3": 4
+   }
+  },
+  {
+   "answer": "FROGS",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "2": "Red amphibians, by name, who gave water to cricket fans roasting at the MCG",
+    "3": "Croaking creatures in the name of the Red volunteers who hydrated Melbourne's Test crowd"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ORBIT",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Space path that Harry Brook seemed to be aiming for with a Rabada bouncer",
+    "3": "Path of a satellite, and Brook's apparent target for a Rabada short ball in Centurion"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MEWS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Type of house a reality star was mocked for owning only one of",
+    "2": "Kind of small London house at the heart of a Real Housewives put-down to Amanda",
+    "3": "Converted stables street, home to Amanda in the Real Housewives of London spat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "UXBRIDGE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town where a pub's hand dryer needs moving, according to one election manifesto",
+    "2": "West London town whose pub urinal troubled Count Binface's policy team",
+    "3": "Boris Johnson's old seat, home to a pub hand dryer that Count Binface wants moved"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BEAVERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals hunted by a slapstick film hero who keeps popping into a shop for upgrades",
+    "2": "Dam-building animals that come in Hundreds in a game-like retro comedy film",
+    "3": "Flat-tailed dam builders, stars of a cult silent-style comedy by Mike Cheslik"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MINEHEAD",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Somerset town that produced Getdown Services, makers of the album Massive Champion",
+    "3": "Somerset seaside resort with a Butlin's, and home to the duo Getdown Services"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KREMLYN",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Catalan teen synth band, spelt like a Moscow fortress with a Y, on a new compilation",
+    "3": "Russian seat of power, respelt with a Y, naming an 80s Catalan synth-wave trio"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ROOSTER",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Farmyard bird that gives a brash oilman his first name in tonight's TV drama",
+    "2": "Cockerel-like first name of the Texan buying an eco village in Midsomer Murders",
+    "3": "Another word for a cockerel, lent to a Texas oilman ruffling feathers on ITV1"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FURPHY",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Name of a literary award whose $15,000 winner is now being investigated over AI",
+    "2": "Australian story prize, also slang for a rumour, caught up in an AI writing row",
+    "3": "Aussie slang for a tall tale, and the name of a prize won by The Magpies Have Unionised"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 45
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird in the codename of a test that quietly gathered data from users' computers",
+    "2": "Songbird that follows Umber in the name of Anthropic's scrapped desktop-scanning tool",
+    "3": "Small seed-eating songbird, as in the Umber tool that Anthropic switched off"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "UMBER",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Colour in the codename of a tool that stirred a privacy row on social media",
+    "2": "Earthy brown shade naming the Finch test that Anthropic has now turned off",
+    "3": "Brown pigment, raw or burnt, that named Anthropic's controversial Finch tool"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PRINTER",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Office machine that fewer than 20 new high street money centres have to themselves",
+    "2": "Machine missing from most banking hubs, frustrating customers who want hard copies",
+    "3": "Machine that puts documents on paper, a rare sight in Britain's shared banking hubs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GANESH",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hindu god sculpted in metal to bring good luck at a champagne party",
+    "2": "Elephant-headed Hindu god, in steel, at Sanjeev Gupta's Newport works launch",
+    "3": "Elephant-headed Hindu god of good fortune, who failed to save a tycoon's Welsh steel mill"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WHYALLA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Australian town whose steelworks was taken out of a tycoon's hands",
+    "2": "South Australian steel town where Sanjeev Gupta's blast furnaces have shut for good"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75
+   }
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird lending its name to a gasfield that got the green light in autumn",
+    "2": "Small crow that names the North Sea gasfield approved ahead of the Rosebank decision",
+    "3": "Grey-naped member of the crow family, also a newly approved North Sea gasfield"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HYDROGEN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chemical element naming one of two AI models whose code was copied over Christmas",
+    "2": "Lightest element, and a Gemini 4 model whose code Google says hackers took",
+    "3": "The first element in the periodic table, now also a hacked Google Gemini model"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 98,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MOJO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Magical quality an economist says a capital city needs to rediscover",
+    "2": "Four-letter spark that Jim O'Neill wants London to get back after its exodus",
+    "3": "Austin Powers' missing magic, which London is urged to rediscover"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 95,
+    "3": 98
+   }
+  }
+ ]
+}

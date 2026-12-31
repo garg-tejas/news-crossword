@@ -1,0 +1,1169 @@
+{
+ "proposed": 60,
+ "rejected_by_code": [
+  {
+   "answer": "SUNDERLAND",
+   "why": "length"
+  },
+  {
+   "answer": "FEATHER",
+   "why": "duplicate"
+  },
+  {
+   "answer": "COATES",
+   "why": "duplicate"
+  },
+  {
+   "answer": "CHIESA",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "CAICEDO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NEWCASTLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MONET",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "AVENGERS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ALDI",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a general description of Aldi; 'after Christmas' is tacked on and the checkouts are not in the article."
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a general biography, not tied to the housebuilding story."
+  },
+  {
+   "answer": "MACPHEE",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "Clue 3's move from 'Aston Villa's orbit' is not supported by the article."
+  },
+  {
+   "answer": "AKPOM",
+   "levels": [
+    "1",
+    "2",
+    "3"
+   ],
+   "why": "The article says first Premier League start, not first top-flight or first league start; Akpom has started league games elsewhere, including in other top flights."
+  },
+  {
+   "answer": "BRUSHES",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition with no tie to the story."
+  },
+  {
+   "answer": "CLOAK",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 describes the show's costume in general and is not tied to this review."
+  },
+  {
+   "answer": "LARRY",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is general knowledge about the cat, not tied to the letter."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward, by surname, who a teammate insists has 'always had the joy'",
+    "2": "Surname of the revived United forward whom Pochettino expects to keep in January",
+    "3": "Marcus, the Manchester United forward back scoring after loan spells at Villa and Barcelona"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 72,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "New head coach, by surname, who spoke of leaving behind 'unfinished business'",
+    "2": "Surname of the coach swapping Oxford for Bristol City's relegation scrap",
+    "3": "Aaron, the former Arsenal and Wales midfielder now in charge at Bristol City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 4,
+    "2": 12,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Surname of the Chelsea midfielder whose double helped rout Ipswich",
+    "3": "Moisés, Chelsea's Ecuadorian midfield enforcer, who suddenly scored twice in one night"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club still hunting for a manager while its caretaker takes things match by match",
+    "2": "Bottom-placed football club thrashed 4-0 at home by Chelsea",
+    "3": "Suffolk football club ending the year propping up the Premier League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team flying with 'only two engines functioning and a small fire in the galley'",
+    "2": "League leaders who came from behind to edge out Fulham 2-1",
+    "3": "North London champions, managed by Mikel Arteta, still six points clear"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager, by surname, who rightly called a strange night's work 'a big, big win'",
+    "2": "Surname of the Arsenal manager whose side fell behind to Fulham but still won",
+    "3": "Mikel, the Spanish manager keeping the Gunners top of the Premier League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team whose manager perked up, insisting he still believes in his players",
+    "2": "Craven Cottage football club that took an early lead but lost to the champions",
+    "3": "West London football club, the Cottagers, beaten 2-1 by Arsenal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 4,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHIESA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Substitute, by surname, praised by his boss for having a 'smell' for second balls",
+    "2": "Surname of the Liverpool sub who scored with his first touch against Aston Villa",
+    "3": "Federico, the Italian winger who has become an unlikely cult hero at Anfield"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Football team whose travelling fans ran through Christmas songs during a wild comeback",
+    "2": "Football club that trailed Aston Villa 2-0 but stormed back to win 5-2",
+    "3": "Anfield's football club, which hit five past Aston Villa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager, by surname, lamenting that 'the human side' of video reviews is struggling",
+    "2": "Surname of the Coventry manager fuming at a penalty and a red card against Brentford",
+    "3": "Frank, the Chelsea and England midfield great now managing Coventry"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club surging towards Europe with help from a spot-kick given at the monitor",
+    "2": "Football club that won 3-1 at 10-man Coventry, inspired by Igor Thiago",
+    "3": "West London football club nicknamed the Bees, now knocking on the top five's door"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Home football side pegged back to 2-2 by Nottingham Forest amid snow warnings",
+    "3": "Tyneside football club that plays its home games at St James' Park"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 97
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Official, by surname, who urged his media critics to 'reflect, meditate, pray'",
+    "2": "Surname of the football chief who posted a 15-page Instagram blast at journalists",
+    "3": "Gianni, the Fifa president who made a habit of cosying up to Trump"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV show whose science spin-off a critic found thuddingly obvious",
+    "2": "BBC reality game, set in a Highland castle, that Hannah Fry has put under the microscope",
+    "3": "Claudia Winkleman's hit TV game of Faithfuls and their secret enemies, with 'The'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TENNANT",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Quiz host, by surname, casting a jaded eye over the year's highs and lowlights",
+    "2": "Surname of the actor making his debut hosting Have I Got News for You's year-end quiz",
+    "3": "David, the Scottish former Doctor Who star, presenting a festive news quiz"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 6,
+    "2": 20,
+    "3": 96
+   }
+  },
+  {
+   "answer": "JOLIE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film star, by surname, playing a singer trying to recover her voice in Paris",
+    "2": "Surname of the actress playing opera legend Maria Callas in tonight's BBC Two film",
+    "3": "Angelina, the Hollywood star of Maleficent, on screen tonight as an opera diva"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 88,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor, by surname, whose mum leapt online to scold a famous novelist",
+    "2": "Surname of the comedy actor whose looks in The Invite drew a novelist's scorn",
+    "3": "Seth, the Knocked Up star with the famous laugh, defended online by his mother"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OATES",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Novelist, by surname, who told an actor's mother she was 'a very silly person'",
+    "2": "Surname of the author who apologised to Seth Rogen's mum after an online spat",
+    "3": "Joyce Carol, the prolific American author of Blonde, saying sorry after a tweet"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 82
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose old album won over a writer with percussion seemingly made of crystal",
+    "2": "Pop star whose album Erotica became a critic's surprise new favourite this year",
+    "3": "Queen of Pop whose Confessions sequel sent one writer digging through her back catalogue"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "French painter getting a career-spanning Tate Modern show in 2027",
+    "3": "Impressionist painter of water lilies, heading to Tate Modern"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Superhero film series tipped, with Dune, to push UK takings past £1bn",
+    "3": "Marvel's film team-up featuring Iron Man, Thor and Captain America, back in cinemas"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 98
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shape of a student's badge that mysteriously vanished between studio and screen",
+    "2": "Object on the rainbow pin the BBC edited off a University Challenge contestant",
+    "3": "Bird's plume, worn as a rainbow badge, that the BBC scrubbed from a quiz show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer that sold 47m pigs in blankets yet saw its festive takings stand still",
+    "2": "German discount supermarket whose record Christmas transactions brought no sales growth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65
+   }
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion label whose big spenders were likened to a dairy herd in a leaked video",
+    "2": "Italian luxury house whose parent company boss called top clients 'crazies'",
+    "3": "Designer brand with the double-G logo, now firefighting a PR disaster"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SNAPCHAT",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "App promising time-limit defaults for teens as part of a huge legal settlement",
+    "2": "Video messaging app whose owner will pay up to $500m to settle US states' lawsuit",
+    "3": "Social media app with the ghost logo and vanishing messages, adding teen safeguards"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal whose old network keeps 'lifeboat' services afloat, but only for a while",
+    "2": "Metal in the ageing phone wires that BT is retiring at the end of January",
+    "3": "Reddish metal that carried Britain's home phone calls for well over a century"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LANDLINE",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of phone whose stragglers may be shifted on to a costlier, bare-bones backup",
+    "2": "Old-style home phone service being forced to go digital by 31 January",
+    "3": "Home telephone, the non-mobile sort, facing BT's big switch-off"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ROBOT",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Machine whose software update left a job-hunting reporter's makeup booking cancelled",
+    "2": "Humanoid machine a San Francisco job seeker was hired to train in physical tasks",
+    "3": "Mechanical worker that AI-era Californians can now find gigs teaching on Craigslist"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "other",
+   "clues": {
+    "2": "Surname of the PM accused of lowering Labour's sights on housebuilding"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 70
+   }
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon, by surname, whose empire began life in a portable building",
+    "2": "Surname of the Bet365 boss who has just awarded herself £276m",
+    "3": "Denise, the Stoke gambling billionaire known for gigantic pay packets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MARZIPAN",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Sweet stuff of the forgotten figurine a flat football manager was likened to",
+    "2": "Almond paste behind the breadbin: how lifeless Fulham's manager once seemed",
+    "3": "Almond icing paste used to mock Arbeloa's lifeless press conference after a Brighton defeat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MACPHEE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the guru of corners and free-kicks who enjoyed a triumphant night at Portman Road"
+   },
+   "quality": {
+    "1": 4
+   },
+   "guessable": {
+    "1": 15
+   }
+  },
+  {
+   "answer": "CASSOCK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Garment a banned coach wore on a ladder, fooling everyone until his side conceded",
+    "2": "Priest's robe that disguised an Italian football coach dodging a touchline ban",
+    "3": "Long clerical robe worn by a sneaky Italian coach posing as a priest behind a fence"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "TOUPEE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Item a heavyweight boxer cheerfully tossed to the crowd, saying he felt liberated",
+    "2": "Hairpiece that flipped backwards mid-bout before boxer Big Baby Miller threw it away",
+    "3": "Small wig, such as the one boxer Jarrell Miller lost in the ring at Madison Square Garden"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 94
+   }
+  },
+  {
+   "answer": "SPICES",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Name of the curry house that dropped its star cricketer over some fake nicks",
+    "2": "Seasonings that name the Indian restaurant left 'very shocked' by its sponsored cricketer",
+    "3": "Flavourings like cumin and cloves, also the name of a Saltburn cricketer's restaurant sponsor"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the official who swapped the chemistry lab for the touchline, then the video booth",
+    "2": "Surname of Kathryn, the assistant referee in an all-female World Cup crew",
+    "3": "Surname of Kathryn, the first woman to officiate a men's World Cup knockout match"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 20
+   }
+  },
+  {
+   "answer": "GUNARATNE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Surname of the young opener whose 324 runs sparked hope for life after a legendary teammate",
+    "2": "Surname of Vishmi, Sri Lanka's 21-year-old run machine at a women's cricket tournament",
+    "3": "Surname of Vishmi, the Sri Lankan opening batter tipped to carry on after Athapaththu"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 15
+   }
+  },
+  {
+   "answer": "SANDY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First name of the mum who told a famous novelist off for mocking her son's looks",
+    "2": "First name of Mrs Rogen, who informed Joyce Carol Oates she was 'not a nice person'",
+    "3": "First name of Seth Rogen's mother, or a word for a beach-like shade"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NUNES",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the sitter an artist told to crouch and growl, starting a famous series",
+    "2": "Surname of Lila, the model who posed for Paula Rego's Dog Woman pastels",
+    "3": "Surname of Lila, Paula Rego's favourite model, sounding like several convent sisters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BRUSHES",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kit a drummer whipped out on holiday to play along with an old guitar record",
+    "2": "Soft wire drumsticks Derek grabbed to join in with Django Reinhardt"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80
+   }
+  },
+  {
+   "answer": "HAMAGUCHI",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the director whose three-hour-plus talkfest may make a former TV host go global",
+    "2": "Surname of the Japanese director who cast Virginie Efira in All of a Sudden",
+    "3": "Surname of Ryusuke, the Oscar-winning maker of Drive My Car, back with a new French-led drama"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 20,
+    "3": 45
+   }
+  },
+  {
+   "answer": "EFIRA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the actor who once felt intellectually inferior and now has the bookies' attention",
+    "2": "Surname of Virginie, a former Pop Idol host turned prize-winning film actor",
+    "3": "Surname of the Belgian-born star of Benedetta, once dubbed the French Cameron Diaz"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 6,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "WIDGET",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Gadget a cinema boss says his industry can't simply push a button and produce",
+    "2": "Imaginary factory product that, unlike a film, the boss of Vue says can be made instantly",
+    "3": "Economists' stand-in gadget, which a cinema chief contrasts with the slow business of film-making"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 50,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CLOAK",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment a comedian was allowed to don, cited by a TV critic as a terrible decision",
+    "2": "Hooded garment James Acaster wore on The Celebrity Traitors"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70
+   }
+  },
+  {
+   "answer": "COWS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Animals a chief executive invoked in a leaked video, to the horror of investors",
+    "2": "Farm animals Gucci's best customers were compared to, being 'milked' until exhaustion",
+    "3": "Farm animals that a luxury fashion boss said he milked his richest shoppers like"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 97,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ALLBIRDS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer of woolly footwear that announced it was ditching shoes for artificial intelligence",
+    "2": "Sneaker brand once loved in Silicon Valley that planned to rename itself NewBirdAI",
+    "3": "Maker of merino wool trainers that made a surprise leap from footwear to AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "LIFEBOAT",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Seafaring nickname for the stopgap that keeps stragglers' phones working after a big switch-off",
+    "2": "Rescue vessel lending its name to BT's backup fix for households still on copper lines",
+    "3": "Rescue craft whose name telecom firms borrow for emergency landline backup schemes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HOCKEY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sport whose stick a network boss uses to picture a last-minute rush of customers",
+    "2": "Stick sport describing the sharp late upturn Openreach expects in landline switching",
+    "3": "Sport whose curved stick names the shape of a graph that suddenly shoots up, as BT hopes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "GOOSE",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird whose fat helped sell 78% more of a posh supermarket side dish",
+    "2": "Honking bird whose fat coated the roast potatoes Aldi shoppers snapped up this Christmas",
+    "3": "Christmas bird whose fat makes Aldi's premium roasties extra crisp"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HURLEY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the grocery boss warning of a fresh January squeeze after a flat festive season",
+    "2": "Surname of Giles, Aldi's UK chief executive",
+    "3": "Surname shared by actress Liz and the Aldi boss reporting flat Christmas takings"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "STOCKWELL",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the researcher warning that bots could run a whole deception campaign themselves",
+    "2": "Surname of Sam, an Alan Turing Institute expert on AI-driven disinformation",
+    "3": "Surname of an AI disinformation expert, also a south London Tube stop"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SULEYMAN",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Surname of the tech chief predicting a battle to evict rogue agents from a datacentre",
+    "2": "Surname of Mustafa, Microsoft's AI boss, who feels 'deeply shaken' by what he is seeing",
+    "3": "Surname of the DeepMind co-founder now running Microsoft AI and urging a slowdown"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SIPHON",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Draining device an AI chief said his technology could become, hollowing out society",
+    "2": "Liquid-drawing tube Meta's Alexandr Wang likened AI to in a leaked private talk",
+    "3": "Tube for drawing off liquid, used by a Meta boss as an image of AI emptying society"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First name of the resident a letter writer wants spared from a PM's new pet up north",
+    "2": "First name of the Downing Street cat a reader hopes can retire in peace to No 10 North"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90
+   }
+  },
+  {
+   "answer": "MAKEUP",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Beauty job a robot was booked to do for $50, until a software glitch cancelled it",
+    "2": "Cosmetics a San Francisco reporter hoped a robot would apply, before it glitched",
+    "3": "Lipstick, mascara and the like, which a San Francisco robot offers to apply for a fee"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 94
+   }
+  }
+ ]
+}

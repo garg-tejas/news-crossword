@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "####GETXO",
+  "E###L#E##",
+  "R#TRIONDA",
+  "U###T#E#N",
+  "PILOT#O#I",
+  "C###E###M",
+  "J#ZIRKZEE",
+  "A########",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "GETXO",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Town where an out-of-work coach read the same papers over breakfast near a bridge",
+   "topic": "sports",
+   "source": {
+    "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+    "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "GLITTER",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Party sparkle Bryan Cranston gets smothered in while naked in a sitcom revival",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TENEO",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Advisory firm so far unable to find a decent offer for a bargain chain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ERUPCJA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Film title in which a pop star wanders unnoticed, dodging a marriage proposal",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best films of 2026 … you might not have seen",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "TRIONDA",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Official 2026 World Cup ball, whose mini version went to a reporter's two-year-old",
+   "topic": "sports",
+   "source": {
+    "title": " In the US, the 2026 World Cup already feels like little more than a moment in time",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ANIME",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Style of Japanese cartoon, such as One Piece, now booming among young Britons",
+   "topic": "entertainment",
+   "source": {
+    "title": "Popularity of Japanese anime and manga surges among British teenagers",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PILOT",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Brewery sharing its name with a plane's captain, a winner from the guest beer rule",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ZIRKZEE",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Surname of the Dutch forward Joshua who moved from Bologna to Manchester United",
+   "topic": "sports",
+   "source": {
+    "title": "Rashford raising United from the depths would be a fine redemption arc",
+    "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "GETXO"
+    },
+    {
+     "word": "4A",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "7A",
+     "guess": "ZIRKZEE"
+    },
+    {
+     "word": "1D",
+     "guess": "GLITTER"
+    },
+    {
+     "word": "5D",
+     "guess": "ANIME"
+    },
+    {
+     "word": "2D",
+     "guess": "TENEO"
+    },
+    {
+     "word": "6A",
+     "guess": "TRYST"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "ANIME"
+    },
+    {
+     "word": "1D",
+     "guess": "GLITTER"
+    },
+    {
+     "word": "7A",
+     "guess": "ZIRKZEE"
+    },
+    {
+     "word": "3D",
+     "guess": "ERUPCJA"
+    },
+    {
+     "word": "4A",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "6A",
+     "guess": "PILOT"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ZIRKZEE"
+    },
+    {
+     "word": "6A",
+     "guess": "PILOT"
+    },
+    {
+     "word": "4A",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "2D",
+     "guess": "TENEO"
+    },
+    {
+     "word": "5D",
+     "guess": "ANIME"
+    },
+    {
+     "word": "1D",
+     "guess": "GLITTER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

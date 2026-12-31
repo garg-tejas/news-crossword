@@ -1,0 +1,1220 @@
+{
+ "proposed": 61,
+ "rejected_by_code": [
+  {
+   "answer": "PUPPY",
+   "why": "duplicate"
+  },
+  {
+   "answer": "TOBLERONE",
+   "why": "not in article text"
+  },
+  {
+   "answer": "FORKLIFT",
+   "why": "not in article text"
+  },
+  {
+   "answer": "LUDWIG",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "PICKFORD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRIGHTON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MADDISON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SUCHET",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ZELDA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general Zelda trivia with no tie to the article's story."
+  },
+  {
+   "answer": "RUBIO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FIESTA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general Nvidia trivia, not tied to the article's story."
+  },
+  {
+   "answer": "LULAMBA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TZOLAKIS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SPARTAN",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HINCHLEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the Leicestershire town is Hinckley, which does not sound like Hinchley."
+  },
+  {
+   "answer": "NIBBIES",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is generic trivia with no tie to the romance story."
+  },
+  {
+   "answer": "XAMANEK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MURPHY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 has no tie to the match; it would work any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ISAK",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who spurned a chance laid on a platter, a near Christmas miracle for the keeper",
+    "2": "Liverpool striker who missed from mere yards and later looped a header against the bar",
+    "3": "Swedish striker whose Boxing Day misses left Liverpool stuck on a draw at Hull"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HULL",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side whose scorer of a disputed goal calls them a band of brothers",
+    "2": "Promoted team, still unbeaten at home, who held Liverpool to a Boxing Day draw",
+    "3": "Humberside club nicknamed the Tigers who frustrated the mighty Reds on Boxing Day"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 68,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PUPPY",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Young animal a trainer brought up to describe his playful star after a big win",
+    "2": "Baby pet that trainer Nicky Henderson likened his romping King George winner to",
+    "3": "Young dog that a runaway Kempton racehorse is said to behave just like"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 68,
+    "3": 75
+   }
+  },
+  {
+   "answer": "KEMPTON",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Racecourse where a youngster left eight older rivals looking thoroughly second-best",
+    "2": "Racecourse where Lulamba romped home by 13 lengths, sparking Gold Cup talk",
+    "3": "Sunbury racecourse that stages the King George VI Chase, won this time by a five-year-old"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who reached a 600-game milestone only to hear some of his own fans turn on him",
+    "2": "Everton manager serenaded with 'sacked in the morning' after a defeat by Sunderland",
+    "3": "Scottish manager, once Alex Ferguson's successor, now feeling the heat at Everton"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PICKFORD",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "Everton goalkeeper who clawed away a looping header as Sunderland ran riot",
+    "3": "England's number one keeper, beaten twice as Sunderland won at his club"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 82,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City centre-forward from Norway who surged clear to score at Newcastle",
+    "3": "Towering Norwegian goal machine who was on target in City's win on Tyneside"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who shed his coat on a cold night and prowled the line in a baggy brown jumper",
+    "2": "Manchester City manager pondering a rest for his butterfingered Italian goalkeeper",
+    "3": "Italian boss who followed Guardiola at City and is now fretting over 'silly' goals"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 78
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager whom a royal and fellow fans reckon may deserve a statue outside the ground",
+    "2": "Aston Villa manager who urged players and fans to make their home ground a fortress",
+    "3": "Spanish Europa League specialist whose Villa side are now 13 league games unbeaten"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 88,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who made a siren noise to warn that struggling opponents are no pushover",
+    "2": "Arsenal manager who says he would rather win 3-2 than grind out a 1-0",
+    "3": "Spanish boss, once Guardiola's assistant, chasing clean sheets for the champions"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Club who won 4-0 at Fulham to sit second on the morning tables after Christmas",
+    "3": "Seaside club nicknamed the Seagulls, flying high in second after a Boxing Day rout"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "2": "Tottenham playmaker whose early strike was enough to sink Bournemouth",
+    "3": "England midfielder, a darts-celebrating ex-Leicester man, who won it for Spurs"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "SUCHET",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Guest star as the mysterious Dr Caspian in the snowed-in Ludwig Christmas special",
+    "3": "Actor famed as TV's Poirot who turns up in a David Mitchell mystery this Christmas"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 15,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surname of the goggle-eyed guest asked to guess who is hiding inside Christmas costumes",
+    "2": "Mr who? Pink spotted TV character joining the panel on The Masked Singer",
+    "3": "Surname of Noel Edmonds's pink, yellow-spotted menace, now judging disguised singers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LUDWIG",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedy drama whose festive outing strands its puzzle-loving hero at a snowbound hotel",
+    "2": "David Mitchell's hit crime series, given a Cluedo-style Christmas special",
+    "3": "BBC cosy crime show sharing its name with Beethoven's first name"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAWKE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose bookshop-owning sleuth wrecks his own prize speech after taking mushrooms",
+    "2": "Star of The Lowdown who, says our reviewer, deserves to be showered with awards",
+    "3": "Dead Poets Society and Before Sunrise actor now playing a scruffy Oklahoma sleuth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game series whose sumptuous remake is billed as a nostalgia bomb for millennials",
+    "2": "Nintendo adventure series reviving Ocarina of Time for the Switch 2"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 96
+   }
+  },
+  {
+   "answer": "BOWIE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer suggested as the cure for anyone too stuffed with roast potatoes to dance",
+    "2": "Pop star who plays a goblin king among creepy puppets in a holiday binge pick",
+    "3": "Starman singer whose turn in Labyrinth is recommended for festive sofa viewing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film series whose supposedly last chapter lets one of its stars play a mum",
+    "2": "Body-swap film franchise in which the Rock and Kevin Hart return to the game",
+    "3": "Jungle board game saga, begun with Robin Williams, now back in cinemas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ELBA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter whose teenage grant helped launch his career, now repaying the favour on screen",
+    "2": "Actor called Idris who shares telegenic chemistry with King Charles in a documentary",
+    "3": "Luther star who fronts a tear-jerking film about the King's charity"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MURDOCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Mogul, aged 95, still keen to move pieces around on a political chessboard",
+    "2": "Media tycoon whose outlets are attacking JD Vance ahead of the next White House race",
+    "3": "Australian-born owner of Fox News and The Sun, now said to be cool on the vice-president"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "VANCE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician whose speech about working-class woes got him accused of flirting with socialism",
+    "2": "Vice-president booed at a Phoenix convention as his path to 2028 looks rocky",
+    "3": "Trump's deputy, author of Hillbilly Elegy, now under fire from Fox News"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RUBIO",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Secretary of state said to be Murdoch's preferred Republican for 2028",
+    "3": "Former Florida senator, now America's top diplomat, tipped as a rival to JD Vance"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Flavour whose fans, one drinks boss says, want hats declaring their loyalty",
+    "2": "Briny burger extra now starring in booze-free festive drinks",
+    "3": "Vinegary gherkin treat that Dua Lipa famously dropped into her Diet Coke"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer where sales of a spiced, booze-free tomato tipple have more than doubled",
+    "2": "Supermarket whose trend expert says grown-ups want briny, smoky soft drinks",
+    "3": "Upmarket grocer, John Lewis's sister chain, reporting a thirst for gherkin juice"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City whose mayor called a carmaker's decision to stop building there shattering",
+    "2": "German city where Ford will stop making vehicles in 2028",
+    "3": "Rhineland cathedral city, namesake of a scent, losing its car assembly line"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Model that rolled off a now-doomed assembly line for nearly half a century, until 2023",
+    "2": "Small Ford, a British bestseller, once built at the Cologne plant"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85
+   }
+  },
+  {
+   "answer": "DIOR",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion house whose creative chief was hired to dress a film about tech bosses",
+    "2": "French fashion label run creatively by Jonathan Anderson, costumier of Artificial",
+    "3": "Paris couture house of the New Look, now linked to a movie about OpenAI's boss"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a33",
+   "topic": "other",
+   "clues": {
+    "2": "Prime minister whose first instruction at No 10 was to end rough sleeping",
+    "3": "Former Greater Manchester mayor whose new job brought a festive homelessness pledge"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "STARMER",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician handed a spoof 'flounce of the year' gong for a massive sulk on leaving",
+    "2": "Ex-PM jokingly pictured sticking pins in an effigy of Andy Burnham",
+    "3": "Former Labour leader and top prosecutor who quit No 10, then quit as an MP too"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss urged Davos to get involved in a record-breaking building spree",
+    "2": "Chipmaker led by Jensen Huang, cheerleader for a vast datacentre boom"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 97
+   }
+  },
+  {
+   "answer": "LULAMBA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Nicky Henderson's five-year-old horse who romped home by 13 lengths at Kempton",
+    "3": "Horse who has just won the King George VI Chase and shot into the Gold Cup picture"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 15,
+    "3": 8
+   }
+  },
+  {
+   "answer": "EGAN",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer who struck while an opponent waited off the pitch, then hailed a band of brothers",
+    "2": "Hull player whose hotly disputed equaliser left Liverpool's manager raging at the rulebook",
+    "3": "John, the Hull City footballer who scored to hold Liverpool 1-1 on Boxing Day"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TZOLAKIS",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "2": "Hull goalkeeper who was let off by Alexander Isak's miss from point-blank range",
+    "3": "Greek goalkeeper named Konstantinos, between the posts as Hull held Liverpool"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 12
+   }
+  },
+  {
+   "answer": "SADIKI",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer whose stunning strike set home fans joining the chants against their own manager",
+    "2": "Sunderland player whose 70th-minute goal deepened the gloom for David Moyes at Everton",
+    "3": "Noah, the Sunderland midfielder who scored the second goal in a 2-0 win at Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 8,
+    "3": 20
+   }
+  },
+  {
+   "answer": "JUMPER",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Baggy brown garment a manager stripped down to on a cold night, seemingly feeling no chill",
+    "2": "Knitted top Manchester City's boss wore on the touchline after flinging off his coat",
+    "3": "Woolly garment Enzo Maresca sported while City edged out Newcastle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 72,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GRUEV",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfield player who scored from 30 metres, only to sink to his knees as rival fans laughed",
+    "2": "Leeds player whose long back-pass sailed into his own net at Aston Villa",
+    "3": "Ilia, the Bulgarian footballer whose own goal helped Villa beat Leeds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 12,
+    "3": 40
+   }
+  },
+  {
+   "answer": "STATUE",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium monument that some fans, a future king included, think their manager has earned",
+    "2": "Bronze-style tribute that Prince William and others suggest Unai Emery might deserve",
+    "3": "Sculpted likeness that Aston Villa's admirers say their manager may merit outside the ground"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 88,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ALARM",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Warning noise a manager imitated himself to show how risky struggling opponents can be",
+    "2": "Warning sound Mikel Arteta mimicked when asked about facing the Premier League's strugglers",
+    "3": "Siren-like signal Arsenal's boss impersonated before the trip to Crystal Palace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SPARTAN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Ancient warrior way of life a new manager vowed his team would embody, before a thrashing",
+    "3": "Ancient Greek type whose tough habits Fulham were told to copy, then lost 4-0 to Brighton"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CHIMNEY",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Spout on a food joint that sent a meaty fog drifting across the cricket ground all day",
+    "2": "Smoking stack on a burger restaurant beside the boundary as England bowled at Centurion",
+    "3": "Smoke outlet whose beefy fumes wafted over England's Test in South Africa"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter who served up another slow-cooked innings while his side were in a pickle",
+    "2": "South Africa's captain whose stubborn knock held up England at Centurion",
+    "3": "Temba, the South African cricket captain who defied England's bowlers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HOODIE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Casual top that once announced \"I'm here to disrupt you\", now being traded for posher stuff"
+   },
+   "quality": {
+    "1": 4
+   },
+   "guessable": {
+    "1": 82
+   }
+  },
+  {
+   "answer": "CASHMERE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Luxury wool that a stylist says announces \"I'm the establishment now, and I intend to stay\"",
+    "2": "Soft, pricey fabric that Silicon Valley moguls are upgrading to from their fleeces",
+    "3": "Fine goat wool that tech billionaires now favour as they try to look fashionable"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DEREK",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Man's name paired with server farms in attack ads to mock a tech-friendly candidate",
+    "2": "First name in the midterm jibe \"Datacenter ...\", aimed at a candidate tied to tech",
+    "3": "Boy's name, as in Trotter of Peckham, that US attack ads stuck onto the word \"Datacenter\""
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 12,
+    "3": 90
+   }
+  },
+  {
+   "answer": "YEW",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Drinks brand that tripled in size after bottling a flavour only some people can stomach",
+    "2": "London sparkling water maker, named like a tree, that launched a pickle flavour",
+    "3": "Churchyard tree that shares its name with a London fizzy water firm riding the pickle craze"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HINCHLEY",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Drinks boss who says some find his briny creation too much, others not nearly enough",
+    "2": "Neil, co-founder of the sparkling water firm cashing in on Britain's pickle mania"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 1,
+    "2": 3
+   }
+  },
+  {
+   "answer": "CASPIAN",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brusque doctor, a festive regular at one hotel for decades, who keeps winning arguments",
+    "2": "Mysterious doctor played by David Suchet in the Ludwig Christmas special",
+    "3": "Inland sea lending its name to a fictional doctor played by TV's Poirot"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RAYBON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bookshop-owning snoop who wrecks his own award speech by ranting after taking mushrooms",
+    "2": "Ethan Hawke's citizen journalist hero in the detective series The Lowdown",
+    "3": "Lee, the self-styled \"truthstorian\" Ethan Hawke plays on television"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 10
+   }
+  },
+  {
+   "answer": "CAPYBARA",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal that joins a cat, a dog and a lemur on an adventure without a word of dialogue",
+    "2": "Giant rodent among the travellers in the Oscar-winning animated film Flow",
+    "3": "World's largest rodent, a famously chilled star of the cartoon hit Flow"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NIBBIES",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cute nickname of the book prizes that have just added a category for love stories",
+    "2": "Pet name for the British Book Awards, which now honour romance fiction"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 70
+   }
+  },
+  {
+   "answer": "KEMBER",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Young bookseller surprised that shoppers travel miles to her stable-yard love nest of novels",
+    "2": "Em, owner of Fully Booked, one of two new romance bookshops in Cirencester",
+    "3": "Surname of a Cotswolds romance bookseller, just one letter off a glowing coal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 1,
+    "2": 2,
+    "3": 30
+   }
+  },
+  {
+   "answer": "TOTNES",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town named as the far end of a spread of New Year screenings of a classic romcom",
+    "2": "Devon town where you might catch When Harry Met Sally on the big screen",
+    "3": "Devon market town with a Norman castle, joining the New Year's Eve cinema fun"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 6,
+    "2": 50,
+    "3": 70
+   }
+  },
+  {
+   "answer": "XAMANEK",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Copenhagen-based artist Xenia, whose track Busito Rojo evokes a journey in Honduras",
+    "3": "Surname of the Xenia who made Busito Rojo, beginning and ending with rare Scrabble letters"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 1,
+    "3": 2
+   }
+  },
+  {
+   "answer": "BIRD",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Winged creature a shy music student says he now wants to be, so he can fly everywhere",
+    "2": "Feathered animal that Christian dreams of being in Idris Elba's royal documentary",
+    "3": "Feathered flyer a young man longs to be in a TV film about the King's Trust"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MURPHY",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who was thrown the ball by the rival keeper and promptly lofted it over him",
+    "2": "Newcastle winger Jacob, who punished Gianluigi Donnarumma's latest blunder"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ANGULO",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who was let in after 70 seconds by a slip, then scored in a fans' night of fury",
+    "2": "Sunderland forward Nilson, on target in the 2-0 win over Everton",
+    "3": "Ecuador winger who joined Sunderland and helped sink David Moyes's side"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 18
+   }
+  }
+ ]
+}

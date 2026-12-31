@@ -1,0 +1,135 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 8
+ },
+ "predicted": {
+  "sports_fan": 4.82,
+  "entertainment_fan": 4.52,
+  "current_affairs_fan": 4.55
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.495,
+  "entertainment_fan": 0.44,
+  "current_affairs_fan": 0.445
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy for everyone: all three personas solved 8/8, against predictions of 4.5 to 4.8. Outsiders often answered with no crossing letters: the current affairs fan got MOYES and ELBA blind, and the entertainment fan got HAWKE, COLOGNE and MOYES blind. All eight clues were level 2 or 3, and the model has already responded by raising its intercept and guessable weights, so difficulty is left to it. The only miss was the entertainment fan's IDRI for ELBA: they had identified the right person, but the clue never said which part of the name was wanted. On fun, all eight answers were proper names, and three were football managers clued by a similar club-and-boss formula, which made the solve repetitive. One puzzle is a small sample, so I am adding only two modest rules.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.0,
+   0.8343,
+   0.8818
+  ],
+  "own_topic": [
+   1.0,
+   1.1255,
+   0.9508
+  ],
+  "headline_self": [
+   0.0,
+   0.5494,
+   0.8802
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.0393,
+   0.6887
+  ],
+  "clue_overlap": [
+   0.0,
+   0.0812,
+   0.697
+  ],
+  "directness": [
+   0.5,
+   0.6234,
+   0.6728
+  ],
+  "off_x_directness": [
+   0.0,
+   0.2097,
+   0.9312
+  ],
+  "guessable": [
+   0.0,
+   1.0785,
+   0.785
+  ],
+  "length": [
+   0.0,
+   -0.0147,
+   0.4933
+  ],
+  "crossings": [
+   0.0,
+   0.0199,
+   0.4935
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.056,
+   0.4899
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.0819,
+   0.4866
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   0.0707,
+   0.4879
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "When the answer is only part of a person's name, make clear which part is wanted, e.g. by giving the other part in the clue if the level allows it, or by adding 'surname' or 'first name'. Never leave solvers to guess which half fits.",
+   "reason": "A solver who has identified the right person should not miss because the clue hides which part of the name goes in the grid.",
+   "evidence": "The entertainment fan answered IDRI for 2D ELBA with no crossings. They knew the actor, but 'Luther star who fronts a tear-jerking film' did not say a surname was wanted.",
+   "expectation": "No wrong guess in the transcripts will be the other half, or a clipped form, of the correct person's name."
+  },
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "When several candidates are the same kind of person or thing, do not clue them with one repeated formula such as job plus employer. Build each clue on a different vivid detail from its own story: a quote, a mishap, an odd image.",
+   "reason": "Repeated clue shapes make the solve feel like filling in a staff list. A distinctive story detail is more fun and ties each clue firmly to the day's news.",
+   "evidence": "MARESCA, EMERY and MOYES were all football managers introduced by club and role. The livelier part of each clue, such as the 'sacked in the morning' chant, came second to the job title.",
+   "expectation": "Clues for same-kind answers in one puzzle will each rest on a different story detail, and no solver will enter one such answer in another's slot."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

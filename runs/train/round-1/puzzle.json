@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "MARESCA##",
+  "U##L#####",
+  "R##B#####",
+  "D#HAWKE##",
+  "O#U###M##",
+  "COLOGNE##",
+  "H#L###R##",
+  "####MOYES",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MARESCA",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Italian boss who followed Guardiola at City and is now fretting over 'silly' goals",
+   "topic": "sports",
+   "source": {
+    "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MURDOCH",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Media tycoon whose outlets are attacking JD Vance ahead of the next White House race",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ELBA",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Luther star who fronts a tear-jerking film about the King's charity",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HAWKE",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Dead Poets Society and Before Sunrise actor now playing a scruffy Oklahoma sleuth",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HULL",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Humberside club nicknamed the Tigers who frustrated the mighty Reds on Boxing Day",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "EMERY",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "Aston Villa manager who urged players and fans to make their home ground a fortress",
+   "topic": "sports",
+   "source": {
+    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+    "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "COLOGNE",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "German city where Ford will stop making vehicles in 2028",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MOYES",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "clue": "Everton manager serenaded with 'sacked in the morning' after a defeat by Sunderland",
+   "topic": "sports",
+   "source": {
+    "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+    "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MARESCA"
+    },
+    {
+     "word": "4D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "6A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "3D",
+     "guess": "HULL"
+    },
+    {
+     "word": "5A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "3A",
+     "guess": "HAWKE"
+    },
+    {
+     "word": "2D",
+     "guess": "ELBA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IDRI"
+    },
+    {
+     "word": "3A",
+     "guess": "HAWKE"
+    },
+    {
+     "word": "5A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "1D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "6A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "3D",
+     "guess": "HULL"
+    },
+    {
+     "word": "2D",
+     "guess": "ELBA"
+    },
+    {
+     "word": "1A",
+     "guess": "MARESCA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "5A",
+     "guess": "COLOGNE"
+    },
+    {
+     "word": "6A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "3D",
+     "guess": "HULL"
+    },
+    {
+     "word": "4D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "2D",
+     "guess": "ELBA"
+    },
+    {
+     "word": "3A",
+     "guess": "HAWKE"
+    },
+    {
+     "word": "1A",
+     "guess": "MARESCA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

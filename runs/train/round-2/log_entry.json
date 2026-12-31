@@ -1,0 +1,128 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.64,
+  "entertainment_fan": 5.61,
+  "current_affairs_fan": 5.6
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.744,
+  "entertainment_fan": 0.734,
+  "current_affairs_fan": 0.734
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas solved 6 of 8, inside the band and close to the predicted 5.6 or so, so difficulty needs no comment beyond leaving it to the model. The level 1 clues worked as intended: the sports fan got TORP, the entertainment fan got HEAPS and the current affairs fan got SUMPTER, while nobody solved one outside their own topic. Five of the six misses were blanks, which suggests those clues were closed to outsiders rather than misleading. The exception was the entertainment fan's CHIP at ___P for TORP. 'Passer whose flipped ball over the top...' never said a surname was wanted, and a chip is a kind of flipped pass, so an ordinary word looked plausible. The other two level 1 clues said 'by surname' and drew no wrong guesses. R2 held up: HAVERTZ, MARKRAM and TORP each rested on a different incident, and none was entered in another's slot.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.8343,
+   0.9944,
+   0.6801
+  ],
+  "own_topic": [
+   1.1255,
+   1.9561,
+   0.8471
+  ],
+  "headline_self": [
+   0.5494,
+   0.5527,
+   0.8783
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0393,
+   0.0237,
+   0.6926
+  ],
+  "clue_overlap": [
+   0.0812,
+   0.1074,
+   0.6937
+  ],
+  "directness": [
+   0.6234,
+   0.5473,
+   0.6538
+  ],
+  "off_x_directness": [
+   0.2097,
+   0.9332,
+   0.8324
+  ],
+  "guessable": [
+   1.0785,
+   0.8426,
+   0.5072
+  ],
+  "length": [
+   -0.0147,
+   -0.0243,
+   0.4801
+  ],
+  "crossings": [
+   0.0199,
+   -0.0006,
+   0.4879
+  ],
+  "is_sports_fan": [
+   0.056,
+   0.0645,
+   0.474
+  ],
+  "is_entertainment_fan": [
+   0.0819,
+   0.099,
+   0.4695
+  ],
+  "is_current_affairs_fan": [
+   0.0707,
+   0.0851,
+   0.4707
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "When the answer is only part of a person's name, make clear which part is wanted, e.g. by giving the other part in the clue if the level allows it, or by adding 'surname' or 'first name'. Never leave solvers to guess which half fits.",
+   "text": "If the answer is a person's name or part of one, the clue must say so: give the other part if the level allows, or add 'surname' or 'first name'. A bare role noun can be misread as asking for an ordinary word.",
+   "reason": "The old rule covered confusion between the two halves of a name. This round showed a related fault: a clue that does not signal a name at all, so a solver reasonably enters a common word. Saying that a surname is wanted names the kind of answer without giving away who it is.",
+   "evidence": "5D TORP was clued as 'Passer whose flipped ball over the top...' with no surname signal, and the entertainment fan entered CHIP at ___P. HEAPS and SUMPTER, both marked 'by surname', drew only blanks from solvers who did not know them.",
+   "expectation": "No wrong guess in the transcripts will be an ordinary word entered where a person's name was wanted, or the other half or a clipped form of the correct person's name."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "SPICES###",
+  "U#######M",
+  "L###L#C#A",
+  "EFIRA#O#R",
+  "Y###M#A#Z",
+  "M###P#T#I",
+  "A##MAKEUP",
+  "N###R#S#A",
+  "#SANDY##N"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SPICES",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Name of the curry house that dropped its star cricketer over some fake nicks",
+   "topic": "sports",
+   "source": {
+    "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "SULEYMAN",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Surname of the DeepMind co-founder now running Microsoft AI and urging a slowdown",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MARZIPAN",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Sweet stuff of the forgotten figurine a flat football manager was likened to",
+   "topic": "sports",
+   "source": {
+    "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+    "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LAMPARD",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Frank, the Chelsea and England midfield great now managing Coventry",
+   "topic": "sports",
+   "source": {
+    "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "COATES",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Tycoon, by surname, whose empire began life in a portable building",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "EFIRA",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Surname of Virginie, a former Pop Idol host turned prize-winning film actor",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+    "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MAKEUP",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Cosmetics a San Francisco reporter hoped a robot would apply, before it glitched",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco ",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SANDY",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "First name of the mum who told a famous novelist off for mocking her son's looks",
+   "topic": "entertainment",
+   "source": {
+    "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+    "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "SPICES"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "1D",
+     "guess": "SULEYMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "2D",
+     "guess": "MARZIPAN"
+    },
+    {
+     "word": "6A",
+     "guess": "MAKEUP"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SANDY"
+    },
+    {
+     "word": "5A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "1D",
+     "guess": "SULEYMAN"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "6A",
+     "guess": "MAKEUP"
+    },
+    {
+     "word": "4D",
+     "guess": "RATNER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "LOLLIPOP"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SULEYMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "4D",
+     "guess": "COATES"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "6A",
+     "guess": "MAKEUP"
+    },
+    {
+     "word": "2D",
+     "guess": "MARZIPAN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "DORIS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

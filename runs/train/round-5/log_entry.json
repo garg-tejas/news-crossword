@@ -1,0 +1,128 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 5,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.97,
+  "entertainment_fan": 5.56,
+  "current_affairs_fan": 5.65
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.6,
+  "entertainment_fan": 0.665,
+  "current_affairs_fan": 0.662
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas landed in the band (6, 5 and 6 solved), close to predictions of 5.97, 5.56 and 5.65, so nothing here calls for a difficulty change. Each fan solved the level 1 clues on their own topic (SPICES and MARZIPAN, SANDY, COATES), and most of the misses were off-topic level 1 clues, as intended. Two of the wrong guesses say little about the clues: RATNER was a sensible rival tycoon for COATES at ____E_, and DORIS did not even fit the crossing letters ___D_. The third shows a small wording fault: 'Sweet stuff of the forgotten figurine' was meant to ask for a material, but the entertainment fan entered an object, LOLLIPOP, which fitted _____P__. The MAKEUP clue opened with 'Cosmetics', a straight synonym, so all three could solve it with the robot story as decoration, which is the fault R4 was meant to stop. R1 held, since no ordinary word was entered for a name, and R3 was barely tested, so I am only tightening R4.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.2254,
+   1.2711,
+   0.5456
+  ],
+  "own_topic": [
+   2.0807,
+   2.2321,
+   0.768
+  ],
+  "headline_self": [
+   0.6443,
+   0.7255,
+   0.8138
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0246,
+   0.0254,
+   0.692
+  ],
+  "clue_overlap": [
+   0.0324,
+   0.0589,
+   0.6909
+  ],
+  "directness": [
+   0.3207,
+   0.3764,
+   0.6204
+  ],
+  "off_x_directness": [
+   0.4997,
+   0.7878,
+   0.7039
+  ],
+  "guessable": [
+   0.6065,
+   0.6019,
+   0.4778
+  ],
+  "length": [
+   -0.0274,
+   0.0572,
+   0.4435
+  ],
+  "crossings": [
+   0.213,
+   0.2761,
+   0.4573
+  ],
+  "is_sports_fan": [
+   0.11,
+   0.1191,
+   0.4289
+  ],
+  "is_entertainment_fan": [
+   0.0601,
+   -0.0162,
+   0.429
+  ],
+  "is_current_affairs_fan": [
+   0.1362,
+   0.215,
+   0.4299
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R4",
+   "before": "Do not write a dictionary definition and tack the story on after it. Let the story detail carry the clue, with just a short category word (machine, bird, town) to say what is wanted. If an everyday noun has no lively story detail, do not propose it.",
+   "text": "Let the story detail carry the clue, with a short category word for what is wanted: broader than the answer, never a synonym or definition, and exact in kind (a material is not an object). Skip everyday nouns with no lively story detail.",
+   "reason": "The old wording banned definitions but let a one-word synonym pass as the category word, which leaves the story as decoration. It also did not ask for the category to be precise, so a solver could reasonably enter the wrong kind of thing.",
+   "evidence": "6A MAKEUP was clued 'Cosmetics a San Francisco reporter hoped a robot would apply', where the first word is a synonym of the answer, and all three personas solved it. 2D MARZIPAN was clued 'Sweet stuff of the forgotten figurine', and the entertainment fan entered LOLLIPOP, an object rather than a material, at _____P__.",
+   "expectation": "No clue will contain a synonym or definition of its answer, and no wrong guess for an ordinary noun will be a different kind of thing from the answer, such as an object where a material was wanted."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

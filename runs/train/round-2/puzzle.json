@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "#####KHAN",
+  "######A##",
+  "###H##V#S",
+  "T##E##E#U",
+  "O#MARKRAM",
+  "R##P##T#P",
+  "PIGS##Z#T",
+  "########E",
+  "###MIRROR"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KHAN",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Surname of Shah Rukh, Indian cinema's megastar",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+    "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "HAVERTZ",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Kai, the Arsenal forward whose opener left Crystal Palace fuming",
+   "topic": "sports",
+   "source": {
+    "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+    "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HEAPS",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Collector, by surname, who paid £650 a month for a giant 'WANTED' sign",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SUMPTER",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Analyst, by surname, who saw shop footfall 'drag its heels' through the golden quarter",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+    "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TORP",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Passer whose flipped ball over the top set up a video-checked consolation goal",
+   "topic": "sports",
+   "source": {
+    "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MARKRAM",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Aiden, the South Africa opener whose angry bat toss led to an apology",
+   "topic": "sports",
+   "source": {
+    "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PIGS",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Curly-tailed farm animals set for roomier lives under Brussels plans",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+    "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MIRROR",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Looking glass Mikel Arteta invoked after Arsenal's draw with Palace",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+    "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "HAVERTZ"
+    },
+    {
+     "word": "8A",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "1A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "5D",
+     "guess": "TORP"
+    },
+    {
+     "word": "7A",
+     "guess": "PIGS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "2D",
+     "guess": "HAVERTZ"
+    },
+    {
+     "word": "1A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "3D",
+     "guess": "HEAPS"
+    },
+    {
+     "word": "7A",
+     "guess": "PIGS"
+    },
+    {
+     "word": "5D",
+     "guess": "CHIP"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "6A",
+     "guess": "MARKRAM"
+    },
+    {
+     "word": "4D",
+     "guess": "SUMPTER"
+    },
+    {
+     "word": "1A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "2D",
+     "guess": "HAVERTZ"
+    },
+    {
+     "word": "7A",
+     "guess": "PIGS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

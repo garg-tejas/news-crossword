@@ -1,0 +1,127 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.38,
+  "entertainment_fan": 5.92,
+  "current_affairs_fan": 5.46
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.716,
+  "entertainment_fan": 0.679,
+  "current_affairs_fan": 0.758
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy for everyone: all three personas solved 7 of 8, against predictions of 5.4 to 5.9. The solve model has already been refitted on this, so I leave difficulty to it. There were no wrong guesses. The only misses were blanks: UXBRIDGE at ______G_ (sports and current affairs fans) and FINCH at _I_C_ (entertainment fan). Both clues named the kind of thing wanted and withheld the identifying fact, so these look like fair level 1 misses. The three surname clues (DICKENS, BROOK, DOWMAN) all signalled a surname and drew no misreadings, which fits R1, while R3 was not tested because no answer was foreign or a surprising foreign place name. The one craft fault was PRINTER: 'Machine that puts documents on paper' is a dictionary definition that gives the answer alone, with the banking hub story only tacked on.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.8524,
+   1.2254,
+   0.536
+  ],
+  "own_topic": [
+   2.2123,
+   2.0807,
+   0.7784
+  ],
+  "headline_self": [
+   0.6499,
+   0.6443,
+   0.8437
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0224,
+   0.0246,
+   0.6923
+  ],
+  "clue_overlap": [
+   0.0035,
+   0.0324,
+   0.6884
+  ],
+  "directness": [
+   0.3682,
+   0.3207,
+   0.6189
+  ],
+  "off_x_directness": [
+   0.7122,
+   0.4997,
+   0.7033
+  ],
+  "guessable": [
+   0.7238,
+   0.6065,
+   0.4803
+  ],
+  "length": [
+   0.0347,
+   -0.0274,
+   0.4461
+  ],
+  "crossings": [
+   0.1188,
+   0.213,
+   0.4575
+  ],
+  "is_sports_fan": [
+   0.0476,
+   0.11,
+   0.4352
+  ],
+  "is_entertainment_fan": [
+   0.0812,
+   0.0601,
+   0.435
+  ],
+  "is_current_affairs_fan": [
+   0.0843,
+   0.1362,
+   0.4344
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R4",
+   "text": "Do not write a dictionary definition and tack the story on after it. Let the story detail carry the clue, with just a short category word (machine, bird, town) to say what is wanted. If an everyday noun has no lively story detail, do not propose it.",
+   "reason": "When a definition already gives the answer, the story becomes decoration and the clue is dull. It also breaks the spirit of the requirement that every clue be about the day's story. A short category word keeps the clue fair without replacing the story.",
+   "evidence": "3A PRINTER was clued 'Machine that puts documents on paper, a rare sight in Britain's shared banking hubs'. The first half is a plain definition, and the sports and entertainment fans both solved it with no crossing letters. By contrast, 2D FINCH used only 'Bird' plus a story detail about a codename.",
+   "expectation": "No clue will contain a phrase that would serve as a dictionary definition of its answer with the story removed, and every clue will still name the kind of thing wanted."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}
