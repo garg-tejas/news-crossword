@@ -22,6 +22,7 @@ MAX_RULES = 8
 
 LAYOUT_SECONDS = 6.0
 MAX_LAYOUTS = 2500
+EVAL_WORKERS = 3             # puzzles evaluated at once; grid searches still take turns
 UNATTEMPTED_WEIGHT = 0.3     # evidence weight of a word the persona never tried
 # selection bonuses, small next to the sum of three P(in band) terms (0..3)
 W_QUALITY, W_CROSSINGS, W_SAME_ARTICLE = 0.15, 0.05, 0.10

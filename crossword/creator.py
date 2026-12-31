@@ -3,9 +3,12 @@ import hashlib
 import itertools
 import random
 import re
+import threading
 import unicodedata
 
 from . import config, grid, model
+
+SEARCH_LOCK = threading.Lock()
 
 WRITER = """You set the clues for a small daily news crossword. Readers are three different people: a sports fan, an entertainment fan and a current affairs fan. Each reads full articles only on their own topic and just headlines for the rest.
 
@@ -275,7 +278,8 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
     candidates, dropped = verify(llm, edition, valid)
     seed = hashlib.sha256(f"{edition['date']}|{state['version']}|{puzzle_id}".encode()).hexdigest()
     weights = [state["model"]["mean"][n] for n in model.NAMES]
-    chosen = select(edition, candidates, weights, state["model"]["cov"], random.Random(seed), seconds)
+    with SEARCH_LOCK:  # one timed search at a time, so each gets its full CPU budget
+        chosen = select(edition, candidates, weights, state["model"]["cov"], random.Random(seed), seconds)
     by_answer = {c["answer"]: c for c in candidates}
     articles = {a["id"]: a for a in edition["articles"]}
     rows, entries = grid.number(chosen["layout"])

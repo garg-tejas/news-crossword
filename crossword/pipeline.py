@@ -5,6 +5,7 @@ import json
 import random
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -232,26 +233,30 @@ def evaluate(ctx, dates, state_names, replays=3, run_name=None, resume=False):
     llm = ctx.llm(run)
     results = {label: {} for label in labels}    # label -> day -> [(persona, solved)]
     predicted = {label: {} for label in labels}  # label -> day -> {persona: expected solved}
-    for day in dates:
-        for label, state in states.items():
-            out = run / day / label
-            rounds = read(out / "replays.json") if (out / "replays.json").exists() else []
-            if len(rounds) < replays:
-                edition = ctx.edition(day)
-                if (out / "puzzle.json").exists():  # already played: never re-roll it
-                    puzzle = read(out / "puzzle.json")
-                    rounds = rounds or [read(out / "plays.json")]
-                else:
-                    puzzle, _, plays = one_puzzle(ctx, llm, state, edition, f"eval-{label}", out)
-                    rounds = [plays]
+    editions = {day: ctx.edition(day) for day in dates}
+
+    def one(job):
+        day, label = job
+        out = run / day / label
+        rounds = read(out / "replays.json") if (out / "replays.json").exists() else []
+        if len(rounds) < replays:
+            if (out / "puzzle.json").exists():  # already played: never re-roll it
+                puzzle = read(out / "puzzle.json")
+                rounds = rounds or [read(out / "plays.json")]
+            else:
+                puzzle, _, plays = one_puzzle(ctx, llm, states[label], editions[day], f"eval-{label}", out)
+                rounds = [plays]
+            write(out / "replays.json", rounds)
+            while len(rounds) < replays:
+                rounds.append(player.play_all(puzzle, editions[day], llm))
                 write(out / "replays.json", rounds)
-                while len(rounds) < replays:
-                    rounds.append(player.play_all(puzzle, edition, llm))
-                    write(out / "replays.json", rounds)
-            results[label][day] = [(p["persona"], p["words_solved"]) for r in rounds for p in r]
-            predicted[label][day] = {k: v["expected_solved"]
-                                     for k, v in read(out / "prediction.json")["prediction"].items()}
-            print(f"eval {day} {label}: {[s for _, s in results[label][day]]}", flush=True)
+        results[label][day] = [(p["persona"], p["words_solved"]) for r in rounds for p in r]
+        predicted[label][day] = {k: v["expected_solved"]
+                                 for k, v in read(out / "prediction.json")["prediction"].items()}
+        print(f"eval {day} {label}: {[s for _, s in results[label][day]]}", flush=True)
+
+    with ThreadPoolExecutor(config.EVAL_WORKERS) as pool:  # jobs share nothing but the call log
+        list(pool.map(one, [(day, label) for day in dates for label in labels]))
     report = evaluation_report(results, predicted, dates, labels, replays, bool(ctx.fixture),
                                {h["date"] for s in states.values() for h in s["history"]},
                                [s["ablation"] for s in states.values() if s.get("ablation")])
