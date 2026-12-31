@@ -1,0 +1,127 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 4,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.7,
+  "entertainment_fan": 6.03,
+  "current_affairs_fan": 5.51
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.631,
+  "entertainment_fan": 0.554,
+  "current_affairs_fan": 0.66
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports fan fell one short of the band (4, predicted 5.7), while the entertainment fan (6) and current affairs fan (5) landed in it. The puzzle split sharply by clue level. The level 2 and 3 words YIPS, RUBBLE and NESO were solved by all three personas, often with no letters, while the level 1 names KAYLANE, EISENBERG and BINFACE were solved only by their own-topic fan and left blank in all five off-topic attempts. Crossings did not rescue those names: the current affairs fan left BINFACE blank even at B___A_E, and the crossings weight fell from +0.19 to +0.02. The sports fan's three straight blanks (GUPTA at __P__, MAGPIES with no letters, BINFACE at B_____E) ended the game before EISENBERG was tried, so part of the shortfall is the give-up rule. The only wrong guess was PIGEONS for MAGPIES at __G___S, another same-length member of the class the clue named. R1, R4 and R5 are left alone: R1's level 3 claim about names was not tested, and MAGPIES (R4) and KAYLANE and EISENBERG (R5) behaved as those rules expect.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.7355,
+   0.5036,
+   0.4665
+  ],
+  "own_topic": [
+   2.0492,
+   2.5511,
+   0.6889
+  ],
+  "headline_self": [
+   0.5409,
+   0.7793,
+   0.4938
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.2752,
+   0.2296,
+   0.6479
+  ],
+  "clue_overlap": [
+   0.5159,
+   0.4508,
+   0.6571
+  ],
+  "directness": [
+   0.8614,
+   1.1215,
+   0.3374
+  ],
+  "length": [
+   -0.702,
+   -0.8132,
+   0.386
+  ],
+  "crossings": [
+   0.1903,
+   0.0221,
+   0.4056
+  ],
+  "is_sports_fan": [
+   0.1372,
+   0.0337,
+   0.4003
+  ],
+  "is_entertainment_fan": [
+   0.2235,
+   0.2798,
+   0.4029
+  ],
+  "is_current_affairs_fan": [
+   -0.1768,
+   -0.1876,
+   0.4014
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "Check each clue for same-length rivals, including any that fit a pun's surface reading or a broad category label. If one fits, narrow the label or add a story detail that rules it out, so misses reflect knowledge gaps.",
+   "text": "If a clue names a class (animals, drinks, jobs) or its pun suggests one, list other members of the same length. If any fits, add a story detail true only of the answer. Wordplay alone does not rule out a rival.",
+   "reason": "The expectation of fewer than one rival guess per puzzle was not met: there was one again. The recurring failure is specific, a clue naming a class with several members of the same length, so the check should target that directly.",
+   "evidence": "MAGPIES ('Birds that joined a union and landed a writer in a flap') drew PIGEONS from the entertainment fan at __G___S. Earlier, DOLPHINS drew PIPEFISH and PILOT drew CIDER in the same way.",
+   "expectation": "Over the next three puzzles, at most one wrong guess in total will be a same-length member of the class the clue names or suggests; other misses will be mostly blanks."
+  },
+  {
+   "op": "revise",
+   "id": "R3",
+   "before": "For a name known mainly to followers of one topic, make the level 2 and 3 clues say plainly what it is (horse, player, band, minister) and its role in the story. Leave that category unstated only at level 1.",
+   "text": "For a name known mainly to followers of one topic, make level 2 and 3 clues say plainly what it is (horse, player, band, minister) and its role in the story. At level 1 stay oblique, but hint at the field so crossing letters can help.",
+   "reason": "The level 2 and 3 part looks sound, but allowing level 1 to hide the category altogether can make these names automatic misses for outsiders, whatever letters they have. A hint at the field keeps the clue oblique while giving crossings something to work with.",
+   "evidence": "All five off-topic attempts at level 1 names were blank, including BINFACE at B___A_E, whose clue never signalled an election candidate or a TV moment. GUPTA at level 2, labelled 'Metals tycoon', was solved off-topic at __P_A. KAYLANE's clue did hint at football and was still blank at ______E, so the evidence is suggestive rather than firm.",
+   "expectation": "Off-topic personas will solve some level 1 specialist names when at least half the letters are in place, instead of leaving all of them blank, while on-topic personas will still solve most of them."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

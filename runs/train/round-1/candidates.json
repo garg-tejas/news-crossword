@@ -1,0 +1,484 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "VANCE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'family newspaper' is unsupported and suggests Vance's own family; the article describes Murdoch's outlets."
+  },
+  {
+   "answer": "BAVUMA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article text never gives Bavuma's score of 84."
+  },
+  {
+   "answer": "ALCARAZ",
+   "levels": [
+    "3"
+   ],
+   "why": "3: he was spotted drinking pickle juice, not drinking from a gherkin jar."
+  },
+  {
+   "answer": "TWIXMAS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare dictionary definition of Twixmas, not tied to the story."
+  },
+  {
+   "answer": "TUSCANY",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not say all 30,000 stolen bottles were reds."
+  },
+  {
+   "answer": "COTSWOLDS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a plain geography definition that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "IRAOLA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Rulebook rager who saw two points slip away on Humberside",
+    "2": "Liverpool boss left fuming by a disputed Boxing Day leveller",
+    "3": "Andoni, the Liverpool manager upset by Hull's equaliser"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HULL",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Tigers who keep mauling the so-called elite",
+    "2": "Jakirovic's side, still unbeaten at home in the league",
+    "3": "The team that held Liverpool 1-1 on Boxing Day"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LULAMBA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Playful 'puppy' who left his elders trailing at Kempton",
+    "2": "Five-year-old now being talked up for Cheltenham in March",
+    "3": "Henderson's horse that won the King George by 13 lengths"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HENDERSON",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "He reckons the sky could be the limit for his young 'puppy'",
+    "2": "Trainer who may now keep his star at home until Cheltenham",
+    "3": "Nicky, trainer of the King George VI Chase winner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOYES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His 600th match in charge was no cause for a party",
+    "2": "Scot who heard even his own fans join the 'sacked' chants",
+    "3": "David, the Everton manager under fire after losing to Sunderland"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SADIKI",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His stunning strike turned up the volume on an under-fire Scot",
+    "2": "Sunderland scorer on 70 minutes against Everton",
+    "3": "Noah, who netted Sunderland's second in the 2-0 win"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "VANCE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Vice-president heckled at a convention in Phoenix",
+    "3": "JD, whose 2028 hopes face attacks from Fox News"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MURDOCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 95-year-old still moving pieces on the Republican chessboard",
+    "2": "Media mogul said to prefer Rubio for the White House",
+    "3": "Rupert, whose outlets are targeting the vice-president"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Slow-cooking captain who turned up the heat at Centurion",
+    "3": "Temba, South Africa's defiant skipper in the second Test"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAWKE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bird of a star who deserves a shower of silverware",
+    "2": "He plays bookshop-owning 'truthstorian' Lee Raybon",
+    "3": "Ethan, lead actor of The Lowdown"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LOWDOWN",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The inside story on a show that loves to hang out and vibe",
+    "2": "Sterlin Harjo's Oklahoma detective series, back for more",
+    "3": "Ethan Hawke's show, reviewed in its second season"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It's left the side of the plate and jumped into the glass",
+    "2": "Its juice is this Christmas's surprise grown-up tipple",
+    "3": "Flavour of the Yew sparkling water, popular with its own 'people'"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BRINE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Salty bath that gave London's big festival its name",
+    "2": "'Pass the ___!' say fans of this year's sharpest soft drinks",
+    "3": "The Big ___, London's first major fermentation festival"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Aisles where a Bloody Mary without the booze is flying off shelves",
+    "2": "Grocer reporting a 130% leap for a spiced tomato drink",
+    "3": "Supermarket where Lizzie Haywood tracks drink trends"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALCARAZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Court star with an unusually sour courtside sip",
+    "2": "Wimbledon champion spotted fighting cramp with a tangy juice"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DOKU",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He made sure a goalkeeper's blushes didn't last long",
+    "2": "Jérémy, who struck back instantly on Tyneside",
+    "3": "Scorer of Manchester City's winner at Newcastle"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Norse force who held off all comers on a cold night",
+    "2": "Norway forward who raced on to Gvardiol's pass",
+    "3": "Erling, Manchester City's centre-forward at Newcastle"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GRUEV",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "His long-range effort was superb, apart from the direction",
+    "2": "Leeds man whose back-pass flew in from 30.8 metres",
+    "3": "Ilia, scorer of a comical own goal against Aston Villa"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VILLA",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Side whose manager may be in line for a statue",
+    "2": "Emery's men, now 13 league games without defeat",
+    "3": "Aston ___, 2-0 winners over Leeds"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Spaniard who'd take a five-goal thriller, if victory's promised",
+    "2": "Manager sounding a 'big alarm' before a trip to Palace",
+    "3": "Mikel, the Arsenal boss seeking 'total control'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Seasiders sitting higher than ever after Christmas",
+    "2": "Hürzeler's side, 4-0 winners for the second game running",
+    "3": "Team that thrashed Fulham at Craven Cottage"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "His early scrappy effort was all that north London needed",
+    "2": "Spurs' top scorer, who saw off Bournemouth",
+    "3": "James, whose sixth-minute goal won it 1-0 for Tottenham"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FORD",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A century of German assembly is reaching the end of its road",
+    "2": "US carmaker to halt production in Cologne in 2028",
+    "3": "Company that built the Fiesta at its Niehl plant"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where an 'electric future' banner now rings hollow",
+    "2": "German city whose lord mayor called the news 'shattering'",
+    "3": "Home of the Ford plant due to stop making cars"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A British favourite whose party on the line ended in 2023",
+    "2": "Small car built in Germany from 1976",
+    "3": "Ford model once made at the Cologne plant"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ELBA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen star repaying an early leg-up with a royal double act",
+    "2": "Presenter whose teenage grant helped launch his career",
+    "3": "Idris, who fronts The Trust alongside King Charles"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LUDWIG",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Puzzle man whose festive outing left a critic wanting more",
+    "2": "David Mitchell's cosy sleuth, snowbound at a hotel",
+    "3": "BBC comedy drama with a Christmas special"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SUCHET",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Poirot veteran who barely needs second gear as a brusque guest",
+    "2": "He plays the mysterious Dr Caspian",
+    "3": "David, guest star of the Ludwig Christmas special"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Goggle-eyed pink pundit trying to see through disguises",
+    "2": "Spotty-suited chaos joins ITV1's singing contest panel",
+    "3": "Mr ___, guest judge on The Masked Singer"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game where a comic becomes a little boy and a wrestler a mum",
+    "2": "Body-swap franchise reaching its allegedly final level",
+    "3": "Open World is the fifth film in this series"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DIOR",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion house lending its taste-maker to a tech tale",
+    "2": "Jonathan Anderson's label, as he dresses a film about OpenAI",
+    "3": "Luxury brand whose creative director designed for Artificial"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "VOGUE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Glossy jamboree heading for the land of hoodies",
+    "2": "Its travelling World event lands in San Francisco next autumn",
+    "3": "Fashion magazine behind the roving show Jony Ive backed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TWIXMAS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sandwich season when wallets are feeling the pinch",
+    "2": "Retail nickname for the lull when household spending dips"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TUSCANY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Italian region hit by a slick, €5m cellar-stock raid",
+    "3": "Home of the Antinori estate and its Cortona warehouse"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ANTINORI",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Family firm since the 1300s, now missing a lot of bottles",
+    "2": "Maker of Tignanello, left wondering where its 2023 vintage went",
+    "3": "Marchesi ___, the estate targeted in Italy's big wine heist"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COTSWOLDS",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rolling hills where love stories now come in two shops",
+    "2": "Picture-postcard country that's home to Hollyhocks"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROMANCE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cirencester is now claiming to be its UK capital",
+    "2": "Genre with two new specialist bookshops in one market town",
+    "3": "Type of fiction sold at Hollyhocks and Fully Booked"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TOTORO",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Neighbour worth visiting by catbus from your sofa",
+    "2": "Studio Ghibli favourite picked for holiday family viewing",
+    "3": "My Neighbour ___, streaming on Netflix"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Legendary name giving millennials a nostalgia bomb",
+    "2": "Series whose Ocarina of Time has been lavishly rebuilt",
+    "3": "The Legend of ___, remade for Switch 2"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NANDY",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "She wants unlicensed bookies shown the red card",
+    "2": "Minister who says everyone must play by the rules",
+    "3": "Lisa, the culture secretary behind the sponsor ban"
+   },
+   "quality": 3
+  }
+ ]
+}

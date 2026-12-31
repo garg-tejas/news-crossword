@@ -1,0 +1,118 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 6.32,
+  "entertainment_fan": 6.68,
+  "current_affairs_fan": 5.85
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.469,
+  "entertainment_fan": 0.365,
+  "current_affairs_fan": 0.552
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "2"
+ ],
+ "diagnosis": "All three personas landed in the band (5, 6 and 5), each a little below prediction (6.32, 6.68 and 5.85), so the playbook needs only a small change. Both wrong guesses were same-length rivals that the clue allowed. The entertainment fan put CIDER for PILOT because 'local brew' reads as a drink, and the sports fan put PIPEFISH for DOLPHINS because 'Red Sea creatures' is a very broad label. The other six misses were blanks, mostly on names clued at level 1: both off-topic fans missed CRANSTON, and both missed INFANTINO, even with I___N_I_O in place. That fits R3, which leaves the category unstated only at level 1. PEREIRA, clued at level 2 with a clear football role, was solved by both off-topic fans from just the final A. R4 had mixed results: PILOT at level 1 beat two personas, but ANIME at level 1 was solved by all three, two of them with no letters, which is too little evidence to change the rule.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.2701,
+   0.7355,
+   0.5103
+  ],
+  "own_topic": [
+   1.6164,
+   2.0492,
+   0.7504
+  ],
+  "headline_self": [
+   -0.0005,
+   0.5409,
+   0.5576
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.1934,
+   0.2752,
+   0.6447
+  ],
+  "clue_overlap": [
+   0.508,
+   0.5159,
+   0.6614
+  ],
+  "directness": [
+   0.417,
+   0.8614,
+   0.3746
+  ],
+  "length": [
+   -0.214,
+   -0.702,
+   0.4073
+  ],
+  "crossings": [
+   0.2095,
+   0.1903,
+   0.4217
+  ],
+  "is_sports_fan": [
+   0.2277,
+   0.1372,
+   0.4147
+  ],
+  "is_entertainment_fan": [
+   0.2392,
+   0.2235,
+   0.4182
+  ],
+  "is_current_affairs_fan": [
+   -0.1493,
+   -0.1768,
+   0.4129
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "Check each clue for rival answers of the same length, such as other models, teams or people in the same category. If one fits, add a story detail that rules it out, so a wrong guess reflects a gap in knowledge and not a vague clue.",
+   "text": "Check each clue for same-length rivals, including any that fit a pun's surface reading or a broad category label. If one fits, narrow the label or add a story detail that rules it out, so misses reflect knowledge gaps.",
+   "reason": "The rule was active, but both wrong guesses this round were still rivals the clue allowed. It did not name the two sources seen here: a pun whose surface reading points to another answer, and a category label too broad to narrow the field.",
+   "evidence": "PILOT ('Local brew that was grounded until a rule change let it onto the bar') drew CIDER from the entertainment fan at _I___. DOLPHINS ('Red Sea creatures filmed for over a decade...') drew PIPEFISH from the sports fan at _____I__.",
+   "expectation": "Fewer than one wrong guess per puzzle, across all three personas combined, will be a same-length answer that fits the clue's surface reading or category label; remaining misses will be mostly blanks."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

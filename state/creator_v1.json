@@ -1,0 +1,713 @@
+{
+ "version": 1,
+ "model": {
+  "mean": {
+   "intercept": 0.619,
+   "own_topic": 1.5027,
+   "headline_self": -0.0216,
+   "headline_other": 0.0,
+   "own_x_headline": 0.1564,
+   "clue_overlap": 0.3632,
+   "directness": 0.8139,
+   "length": 0.0131,
+   "crossings": 0.2477,
+   "is_sports_fan": 0.2814,
+   "is_entertainment_fan": 0.1141,
+   "is_current_affairs_fan": -0.2407
+  },
+  "sd": {
+   "intercept": 0.6644,
+   "own_topic": 0.8499,
+   "headline_self": 0.7243,
+   "headline_other": 0.7,
+   "own_x_headline": 0.6661,
+   "clue_overlap": 0.6738,
+   "directness": 0.602,
+   "length": 0.4911,
+   "crossings": 0.475,
+   "is_sports_fan": 0.4625,
+   "is_entertainment_fan": 0.4592,
+   "is_current_affairs_fan": 0.4532
+  },
+  "cov": [
+   [
+    0.441468,
+    -0.05283,
+    -0.251352,
+    0.0,
+    -0.010283,
+    -0.045224,
+    -0.150518,
+    -0.013972,
+    0.003797,
+    -0.040145,
+    -0.04364,
+    -0.055848
+   ],
+   [
+    -0.05283,
+    0.722365,
+    -0.023514,
+    0.0,
+    -0.080303,
+    -0.003922,
+    -0.014365,
+    -0.00133,
+    -0.001444,
+    -0.009973,
+    -0.004211,
+    0.000976
+   ],
+   [
+    -0.251352,
+    -0.023514,
+    0.524576,
+    0.0,
+    -0.027591,
+    -0.009859,
+    0.109795,
+    -0.028393,
+    -0.017381,
+    -0.013473,
+    -0.026285,
+    -0.02308
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.49,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.010283,
+    -0.080303,
+    -0.027591,
+    0.0,
+    0.443662,
+    -8e-06,
+    0.008481,
+    -0.001998,
+    -0.001533,
+    -0.005791,
+    0.002608,
+    0.000612
+   ],
+   [
+    -0.045224,
+    -0.003922,
+    -0.009859,
+    0.0,
+    -8e-06,
+    0.45396,
+    -0.017329,
+    -0.00994,
+    -0.00638,
+    -0.004497,
+    -0.002878,
+    -0.003931
+   ],
+   [
+    -0.150518,
+    -0.014365,
+    0.109795,
+    0.0,
+    0.008481,
+    -0.017329,
+    0.362446,
+    0.007067,
+    0.010377,
+    -0.013069,
+    -0.008504,
+    -0.016057
+   ],
+   [
+    -0.013972,
+    -0.00133,
+    -0.028393,
+    0.0,
+    -0.001998,
+    -0.00994,
+    0.007067,
+    0.241173,
+    0.001288,
+    -0.000306,
+    -0.00248,
+    -0.000707
+   ],
+   [
+    0.003797,
+    -0.001444,
+    -0.017381,
+    0.0,
+    -0.001533,
+    -0.00638,
+    0.010377,
+    0.001288,
+    0.225612,
+    -0.005438,
+    0.003409,
+    0.002978
+   ],
+   [
+    -0.040145,
+    -0.009973,
+    -0.013473,
+    0.0,
+    -0.005791,
+    -0.004497,
+    -0.013069,
+    -0.000306,
+    -0.005438,
+    0.213895,
+    0.011799,
+    0.01427
+   ],
+   [
+    -0.04364,
+    -0.004211,
+    -0.026285,
+    0.0,
+    0.002608,
+    -0.002878,
+    -0.008504,
+    -0.00248,
+    0.003409,
+    0.011799,
+    0.210908,
+    0.016383
+   ],
+   [
+    -0.055848,
+    0.000976,
+    -0.02308,
+    0.0,
+    0.000612,
+    -0.003931,
+    -0.016057,
+    -0.000707,
+    0.002978,
+    0.01427,
+    0.016383,
+    0.205385
+   ]
+  ]
+ },
+ "playbook": [
+  {
+   "id": "R1",
+   "added_round": 1,
+   "text": "At levels 1 and 2, never give the other half of a famous name, title or fixed phrase (a first name, or a title with a blank). Point to the person or work through what happened in the story. Save name completion for level 3.",
+   "reason": "Name completion tests general recall, so off-topic solvers get the answer without crossings or any knowledge of the story. Keeping it at level 3 makes the levels differ in real difficulty.",
+   "evidence": "HAALAND ('Erling, Manchester City's centre-forward') was solved by the entertainment fan with no letters and by the current affairs fan with one. ZELDA ('The Legend of ___') was solved by all three, twice from only the final A. Both were level 3, which shows how strong this device is.",
+   "expectation": "Off-topic personas will solve famous-name answers clued at level 1 or 2 clearly less often than those clued at level 3 by name completion, and will rarely get them with no crossing letters."
+  },
+  {
+   "id": "R2",
+   "added_round": 1,
+   "text": "Check each clue for rival answers of the same length, such as other models, teams or people in the same category. If one fits, add a story detail that rules it out, so a wrong guess reflects a gap in knowledge and not a vague clue.",
+   "reason": "Ambiguous clues draw reasonable wrong guesses, which use up the limited run of misses and feel unfair.",
+   "evidence": "FIESTA ('Ford model once made at the Cologne plant') drew ESCORT from the current affairs fan and SIERRA from the entertainment fan, both six-letter Ford models. The current affairs fan missed it even though it was their own topic.",
+   "expectation": "Wrong guesses that are same-length members of the clued category will become rare, and most remaining misses will be blanks."
+  },
+  {
+   "id": "R3",
+   "added_round": 1,
+   "text": "For a name known mainly to followers of one topic, make the level 2 and 3 clues say plainly what it is (horse, player, band, minister) and its role in the story. Leave that category unstated only at level 1.",
+   "reason": "Without the category, an outsider cannot use crossing letters to narrow down a specialist name, so the word becomes an automatic miss.",
+   "evidence": "LULAMBA's level 2 clue ('Five-year-old now being talked up for Cheltenham in March') never said it was a horse. The sports fan solved it with no letters, while the entertainment fan (_____B_) and current affairs fan (no letters) both left it blank.",
+   "expectation": "Off-topic personas will attempt specialist names at levels 2 and 3 more often instead of leaving them blank, and will solve some of them once several crossings are in place."
+  },
+  {
+   "id": "R4",
+   "added_round": 1,
+   "text": "Propose ordinary words central to a story as well as names, but do not let the clue define the word or name its category so narrowly that only one common answer fits. Clue it through the story's events or people.",
+   "reason": "A common word with a category-style clue can be solved without the story, which makes it free for every persona.",
+   "evidence": "ROMANCE ('Genre with two new specialist bookshops in one market town') was solved by all three personas. The entertainment fan had no letters, and the other two had one letter each.",
+   "expectation": "Ordinary-word answers will no longer be solved by all three personas with one letter or fewer, and off-topic solvers will usually need crossings."
+  }
+ ],
+ "next_rule_id": 5,
+ "observations": [
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  }
+ ],
+ "history": [
+  {
+   "round": 1,
+   "date": "2026-12-26",
+   "solved": {
+    "sports_fan": 8,
+    "entertainment_fan": 7,
+    "current_affairs_fan": 5
+   },
+   "predicted": {
+    "sports_fan": 4.83,
+    "entertainment_fan": 4.82,
+    "current_affairs_fan": 4.67
+   }
+  }
+ ],
+ "player_hash": "b651e0bffaf2eed1"
+}

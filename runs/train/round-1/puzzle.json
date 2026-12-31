@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#####Z###",
+  "L##FIESTA",
+  "U#M##L##R",
+  "L#U##D##T",
+  "A#ROMANCE",
+  "M#D#####T",
+  "BLOBBY##A",
+  "A#C######",
+  "##HAALAND"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ZELDA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "The Legend of ___, remade for Switch 2",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+    "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LULAMBA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Five-year-old now being talked up for Cheltenham in March",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "FIESTA",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Ford model once made at the Cologne plant",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Manager sounding a 'big alarm' before a trip to Palace",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+    "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MURDOCH",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Media mogul said to prefer Rubio for the White House",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ROMANCE",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Genre with two new specialist bookshops in one market town",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
+    "url": "https://www.theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BLOBBY",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Mr ___, guest judge on The Masked Singer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "HAALAND",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Erling, Manchester City's centre-forward at Newcastle",
+   "topic": "sports",
+   "source": {
+    "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "3A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "4D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "2D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "5D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "7A",
+     "guess": "BLOBBY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "5D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "3A",
+     "guess": "SIERRA"
+    },
+    {
+     "word": "4D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "3A",
+     "guess": "ESCORT"
+    },
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "3A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

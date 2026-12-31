@@ -1,0 +1,135 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 8
+ },
+ "predicted": {
+  "sports_fan": 5.76,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.61
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.587,
+  "entertainment_fan": 0.597,
+  "current_affairs_fan": 0.605
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was far too easy: the personas solved 7, 8 and 8 against predictions of about 5.6 to 5.8, and the only miss was the sports fan's blank on REFORM. The clue levels barely differed, with level 1 clues solved in 11 of 12 plays and level 3 in 12 of 12, and the directness weight fell from +0.81 to +0.42. Level 1 clues for ordinary words gave the answer away: CRATES was solved by both off-topic fans with no letters, and VINYL by the current affairs fan with no letters. Name completion at level 3 was free again: 'Henry, Exeter's match-winner' gave SLADE to both off-topic fans with no letters. Most answers were also widely known without reading the article, so topic knowledge counted for little. There were no wrong guesses, which is consistent with R2, and R3 was hardly tested, so I left both alone.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.619,
+   1.2701,
+   0.5816
+  ],
+  "own_topic": [
+   1.5027,
+   1.6164,
+   0.8216
+  ],
+  "headline_self": [
+   -0.0216,
+   -0.0005,
+   0.6659
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.1564,
+   0.1934,
+   0.6588
+  ],
+  "clue_overlap": [
+   0.3632,
+   0.508,
+   0.6676
+  ],
+  "directness": [
+   0.8139,
+   0.417,
+   0.4472
+  ],
+  "length": [
+   0.0131,
+   -0.214,
+   0.4618
+  ],
+  "crossings": [
+   0.2477,
+   0.2095,
+   0.4615
+  ],
+  "is_sports_fan": [
+   0.2814,
+   0.2277,
+   0.4444
+  ],
+  "is_entertainment_fan": [
+   0.1141,
+   0.2392,
+   0.4442
+  ],
+  "is_current_affairs_fan": [
+   -0.2407,
+   -0.1493,
+   0.44
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "At levels 1 and 2, never give the other half of a famous name, title or fixed phrase (a first name, or a title with a blank). Point to the person or work through what happened in the story. Save name completion for level 3.",
+   "text": "Never give the other half of a famous name, title or fixed phrase (first name, initials, title with a blank) at any level. At level 3, be direct by stating the person's or work's role and what happened in the story.",
+   "reason": "Allowing name completion at level 3 produced words that nearly everyone solves without crossings, so the solve model gains no useful control from them. A plain role plus the story event is still direct but leaves some work for crossings.",
+   "evidence": "SLADE ('Henry, Exeter's match-winner against Saracens') was solved by the entertainment and current affairs fans with no letters. LOWRY ('LS, the painter...') was solved by all three, with no letters by the entertainment fan and from only ___R_ by the sports fan. HAALAND and ZELDA showed the same pattern in round 1.",
+   "expectation": "Off-topic personas will rarely solve person or title answers with no crossing letters, even at level 3, and will miss some of them."
+  },
+  {
+   "op": "revise",
+   "id": "R4",
+   "before": "Propose ordinary words central to a story as well as names, but do not let the clue define the word or name its category so narrowly that only one common answer fits. Clue it through the story's events or people.",
+   "text": "Clue ordinary words through the story's events or people. At levels 1 and 2, leave out the thing's use, its replacement, its well-known history and any pun on it, since these give it away without the story. Save them for level 3.",
+   "reason": "The earlier version's expectation was not borne out: ordinary words were still solved by all three personas with few or no letters, even at level 1. The clues avoided definitions but leaked the answer through associations and wordplay.",
+   "evidence": "CRATES at level 1 ('swap these for pens, and not the writing kind') was solved by the sports and entertainment fans with no letters. VINYL at level 1 ('Once nearly obsolete, it is now spinning...') was solved by the current affairs fan with no letters and by the other two from only the final L.",
+   "expectation": "Ordinary-word answers clued at level 1 will be missed by at least one off-topic persona more often than not, and will rarely be solved with no letters by off-topic personas."
+  },
+  {
+   "op": "add",
+   "id": "R5",
+   "text": "Also propose names a reader of the full article would learn but others would not already know, such as a lesser-known person, place or company central to the story. Skip names mentioned only in passing.",
+   "reason": "When every candidate is widely known, general knowledge is enough and the solve model has no harder words to choose. Names learned from the article reward topic readers and give it a real source of difficulty.",
+   "evidence": "EUROSTAR, LOWRY, VINYL and EZE are all familiar without the day's articles, and every persona solved all four. In round 1 the specialist name LULAMBA was solved by the on-topic sports fan with no letters and left blank by the other two.",
+   "expectation": "Answers of this kind will be solved clearly more often by the on-topic persona than by the off-topic personas, and puzzles that include them will have fewer 7s and 8s."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

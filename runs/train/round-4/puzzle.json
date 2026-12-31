@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "##KAYLANE",
+  "########I",
+  "##MAGPIES",
+  "R###U###E",
+  "U#YIPS##N",
+  "B###T#N#B",
+  "BINFACE#E",
+  "L#####S#R",
+  "E#####O#G"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KAYLANE",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Kansas City paid a reported fortune for this home-World-Cup hopeful",
+   "topic": "sports",
+   "source": {
+    "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts ",
+    "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EISENBERG",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "After A Real Pain, he's making a song and dance of it",
+   "topic": "entertainment",
+   "source": {
+    "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+    "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "MAGPIES",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Birds that joined a union and landed a writer in a flap",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "GUPTA",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Metals tycoon fighting in court to hold on to his crumbling empire",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+    "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "RUBBLE",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Debris-like state of England's batting, according to the match report headline",
+   "topic": "sports",
+   "source": {
+    "title": "England reduced to rubble as South Africa win second Test to level series",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/south-africa-england-second-test-day-four-match-report-cricket",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "YIPS",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Sporting term for the error-strewn nerves afflicting City's keeper",
+   "topic": "sports",
+   "source": {
+    "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "NESO",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "clue": "Operator that paid windfarms to switch off as balancing costs soared",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+    "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BINFACE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "A space warrior with rubbish features and designs on Clacton",
+   "topic": "entertainment",
+   "source": {
+    "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "YIPS"
+    },
+    {
+     "word": "1A",
+     "guess": "KAYLANE"
+    },
+    {
+     "word": "7D",
+     "guess": "NESO"
+    },
+    {
+     "word": "5D",
+     "guess": "RUBBLE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BINFACE"
+    },
+    {
+     "word": "6A",
+     "guess": "YIPS"
+    },
+    {
+     "word": "5D",
+     "guess": "RUBBLE"
+    },
+    {
+     "word": "2D",
+     "guess": "EISENBERG"
+    },
+    {
+     "word": "7D",
+     "guess": "NESO"
+    },
+    {
+     "word": "4D",
+     "guess": "GUPTA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "PIGEONS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "GUPTA"
+    },
+    {
+     "word": "6A",
+     "guess": "YIPS"
+    },
+    {
+     "word": "7D",
+     "guess": "NESO"
+    },
+    {
+     "word": "5D",
+     "guess": "RUBBLE"
+    },
+    {
+     "word": "3A",
+     "guess": "MAGPIES"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

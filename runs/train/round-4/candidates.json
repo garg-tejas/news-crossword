@@ -1,0 +1,501 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "ROSEBANK",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: the article says the Conservatives support the field, not that they are impatient for a ruling."
+  },
+  {
+   "answer": "DEVON",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: Devon's gain came from the rest of the UK, not specifically from London."
+  },
+  {
+   "answer": "FREEVIEW",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 doesn't indicate that a TV service name is wanted, so the answer isn't pinned down."
+  },
+  {
+   "answer": "GAFFE",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 defines a short-lived secret, not a gaffe."
+  },
+  {
+   "answer": "ZELDA",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: 'Nintendo-style title' is muddled and unsupported by the article, and the wording about Elden Ring's timing is unclear."
+  },
+  {
+   "answer": "KOSTOULAS",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: he scored in three of his past four appearances, which is not the same as scoring three goals."
+  },
+  {
+   "answer": "RABADA",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2 also fits Nortje, a South African fast bowler who took four wickets."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ROSEBANK",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A looming yes or no that has Labour MPs digging in on both sides",
+    "3": "UK's biggest undeveloped oilfield, awaiting a government decision on drilling"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHANKS",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He sees a line in the sand and won't say which way the drill goes",
+    "2": "Energy minister who accuses the Conservatives of short-termism",
+    "3": "Minister and Rutherglen MP who vows to break the UK's link with fossil fuels"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "This bird got its nod in October, while a bigger one waits in the wings",
+    "2": "North Sea gasfield whose approval came before the big oil decision",
+    "3": "Gasfield approved in October, ahead of the Rosebank verdict"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EXODUS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The capital's moving vans have mostly been heading one way",
+    "2": "What London has seen on a bigger scale than rival capitals, says the OECD",
+    "3": "Mass departure of residents, with a net 1.8 million leaving London for elsewhere in the UK"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DEVON",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "County that netted 144,000 residents from the rest of the UK",
+    "3": "South-western county that gained even more movers than Cornwall, the OECD found"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NESO",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its bill for keeping Britain's lights on has people blinking",
+    "2": "Operator that paid windfarms to switch off as balancing costs soared",
+    "3": "National Energy System Operator, the grid body set to spend almost £5bn this year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GEMINI",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Christmas visitors helped themselves to the twins' secrets",
+    "2": "Google AI whose Hydrogen and Carbon code was copied by a hacker",
+    "3": "Name of Google's AI models targeted in a Christmas cyber-attack"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "ARTEX",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Likened to a mech suit that lets a novice slam-dunk",
+    "2": "AI system the FBI warned was helping unskilled hackers",
+    "3": "Hacking AI flagged by the FBI last month for hitting many targets at once"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It peeked at desktops, then promised to be more open",
+    "2": "AI firm that switched off its Umber Finch test after an outcry",
+    "3": "Company behind Claude that admitted its fraud-prevention test was flawed"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FINCH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Umber creature caught pecking around where it shouldn't",
+    "2": "Bird in the codename of the Claude Desktop test that scanned users' data",
+    "3": "Second word of Umber ___, the tool Anthropic turned off"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KURTZ",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He reckons a big bucket has just been spilt",
+    "2": "CrowdStrike boss who criticised Anthropic's data-scanning test",
+    "3": "Cybersecurity chief who posted that trust is earned in drips and lost in buckets"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FREEVIEW",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "TV service, received by aerial, that a date-handling fault could disrupt",
+    "3": "Digital terrestrial service named as at risk from the 2038 TV problem"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GUPTA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A champagne start in Newport has ended in an empty shed",
+    "2": "Metals tycoon fighting in court to hold on to his crumbling empire",
+    "3": "GFG boss once hailed as steel's saviour, now losing control of his businesses"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WHYALLA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where the furnaces went cold and the government took the keys",
+    "2": "South Australian steelworks seized from GFG's control in 2025",
+    "3": "Steel plant in South Australia whose blast furnaces have shut for good"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "REED",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A boss who says the robots have a big appetite for work",
+    "2": "Recruitment firm that saw graduate job adverts fall by nearly 80%",
+    "3": "Company whose chief James says AI is devouring UK jobs"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where a banker of 28 years now sees old faces under a new roof",
+    "2": "Derbyshire town where Marie Strickland helps out at a shared bank hub",
+    "3": "Town with a banking hub on Oxford Street after its local branches closed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TENEO",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Matchmakers who couldn't find a budget chain a suitor in time",
+    "2": "Advisers hired in November to find a buyer for Poundstretcher",
+    "3": "Restructuring firm appointed to seek new owners for the discount retailer"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "BINFACE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A space warrior with rubbish features and designs on Clacton",
+    "2": "Joke election candidate grilled by BBC Breakfast",
+    "3": "Count who stood against Farage and pledged to bring back Ceefax"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "GAFFE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Richard E Grant's slip on The Celebrity Traitors, for instance",
+    "3": "Blunder, like Grant telling everyone he had just been made a traitor"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALTMAN",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fired, rehired and now headed for the big screen",
+    "2": "OpenAI boss played by Andrew Garfield in the film Artificial",
+    "3": "Tech chief whose ousting and return inspired Luca Guadagnino's new movie"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EISENBERG",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "After A Real Pain, he's making a song and dance of it",
+    "2": "Director of The Debut, an original musical starring Julianne Moore",
+    "3": "Jesse who follows his award-winner with a community theatre musical"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A princely sum is expected when this legend reaches cinemas",
+    "2": "Video game series whose film is tipped to match Mario's success"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BEAVERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Toothy crowd that taught a slapstick film to play like a game",
+    "2": "Animals by the hundreds in Mike Cheslik's gaming-flavoured comedy",
+    "3": "Creatures hunted by the hero of a 2022 retro-cult comedy: Hundreds of ___"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SOPRANO",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A cloud filled with silver, nearly a century in the making",
+    "2": "Voice type of Leontyne Price, celebrated as she nears 100",
+    "3": "Kind of opera singer Price is, hailed for breaking barriers"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TOSCA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Some southern stations pulled the plug on this 1955 night in",
+    "2": "Puccini opera in which Leontyne Price made television history",
+    "3": "Opera broadcast by NBC with Price as its first Black leading star on US TV"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MAXWELL",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Summer will sound different after Sydney",
+    "2": "Veteran ABC cricket commentator who is stepping down",
+    "3": "The 'voice of the summer', retiring from lead commentary after 53 years"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Visitors who tamed the Tigers without breaking sweat",
+    "2": "Football side that went fourth after thrashing Hull",
+    "3": "Daniel Farke's team, 5-0 winners to end Hull's unbeaten home run"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FARKE",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "He called it the perfect ending to the year",
+    "2": "Leeds head coach who praised one of the club's best away displays",
+    "3": "Manager whose Leeds side won 5-0 at Hull"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "A players' meeting seemed to do the trick against the big spenders",
+    "2": "Side managed by David Moyes that held Manchester City",
+    "3": "Club that drew 0-0 with City at Hill Dickinson Stadium"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RULLI",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "The understudy who may now keep the gloves",
+    "2": "Argentinian backup goalkeeper stepping in for Donnarumma",
+    "3": "Manchester City keeper promoted after his Italian rival's run of errors"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "YIPS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "A case of the jitters that has cost an Italian his place",
+    "2": "What Donnarumma is said to be suffering from in goal",
+    "3": "Sporting term for the error-strewn nerves afflicting City's keeper"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "MARMOUSH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Told he had to improve, he replied within four minutes",
+    "2": "Tottenham forward who scored early after De Zerbi's public criticism",
+    "3": "Spurs striker Omar, scorer against Brighton in the 1-1 draw"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KOSTOULAS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "A teenager who spoiled a fast start in north London",
+    "2": "Brighton forward, 19, whose goal earned a point at Spurs"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RABADA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Not at his best, he claims, yet England found him plenty",
+    "3": "Proteas paceman who shared the second-innings damage with Nortje"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RUBBLE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "What was left of England's ambitions at Centurion",
+    "2": "What England were reduced to in losing the second Test by 191 runs",
+    "3": "Debris-like state of England's batting, according to the match report headline"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Turning 17, and his manager wants him to feel wanted",
+    "2": "Arsenal teenager whom Arteta plans to give more game time",
+    "3": "Gunners forward Max, the Premier League's youngest ever goalscorer"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FOFANA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "A joke about a spot-kick left him with some explaining to do",
+    "2": "Chelsea defender who has said sorry after being booed",
+    "3": "Blues player Wesley, apologising for his unapproved YouTube interview"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KAYLANE",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Kansas City paid a reported fortune for this home-World-Cup hopeful",
+    "2": "Brazilian teenage footballer tipped to debut at the 2027 Women's World Cup",
+    "3": "Attacking midfielder, 18, who was Brazil's youngest debutant at 17"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "YOHANNES",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Three countries could have had her, but one won the scramble",
+    "2": "Teenage USA midfielder tipped for a first Women's World Cup",
+    "3": "Lyon's Lily, 19, who chose the US over the Netherlands and Eritrea"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MAGPIES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that joined a union and landed a writer in a flap",
+    "2": "Creatures that 'Have Unionised' in a prize story suspected to be AI-written",
+    "3": "Birds in the title of Kailum Graves's $15,000 Furphy award winner"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "PUZZLE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Turns out it's not what keeps the pages turning",
+    "2": "What crime fiction fans care about less than the people, a study suggests",
+    "3": "The whodunnit element that Bradford researchers found readers rank below characters"
+   },
+   "quality": 4
+  }
+ ]
+}

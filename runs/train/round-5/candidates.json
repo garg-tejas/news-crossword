@@ -1,0 +1,484 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "GUNTER",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Will Hutton, and Ramsey himself, also fit a move from Oxford to Bristol City. The answer is also obscure."
+  },
+  {
+   "answer": "MACPHEE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: garbled text ('Austin ___ is not needed: name him'). The answer is also fairly obscure."
+  },
+  {
+   "answer": "KLUIVERT",
+   "levels": [
+    "2"
+   ],
+   "why": "2: 'Selhurst-bound Crystal Palace' is nonsensical. The article also gives the first name as both Patrick and Justin."
+  },
+  {
+   "answer": "NESBITT",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Penso and Mayo were also in the all-female crew."
+  },
+  {
+   "answer": "POPPIES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general fact about BBC presenters that would work any day, not tied to this story."
+  },
+  {
+   "answer": "ODYSSEY",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2 and 3: Spider-Man, Wuthering Heights, Toy Story 5 and the Michael Jackson biopic are listed alongside it, so neither clue singles out Odyssey."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Turned it on at United, and Sunderland couldn't find the off switch",
+    "2": "Manchester United forward with the second-minute opener against Sunderland",
+    "3": "United star who scored early and then set up Fernandes in the 2-0 win"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MBEUMO",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "He dummied, Mandava swivelled, and United's footballing feast was served",
+    "2": "Manchester United player who won a footrace down the right against Sunderland",
+    "3": "United man whose delivery set up Rashford's goal after two minutes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JOY",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "The secret ingredient a captain sees in his revived team-mate",
+    "2": "Quality Fernandes says people miss when they misunderstand Rashford",
+    "3": "What Fernandes says Rashford always plays with"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BARCELONA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "A Spanish spell came before this Old Trafford revival",
+    "2": "Giant football club that borrowed Rashford for a whole season",
+    "3": "Spanish club where Rashford spent last season on loan"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Swapped one dugout for another, with a relegation scrap thrown in",
+    "2": "Football manager leaving Oxford United on a contract to 2030",
+    "3": "Former Arsenal midfielder confirmed as Bristol City's new head coach"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GUNTER",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "An old Welsh comrade follows his boss down to the West Country",
+    "3": "Former Wales team-mate who will be on Bristol City's new coaching staff"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Seeing double at Portman Road: he got the Blues rolling",
+    "2": "Chelsea player who had a forceful hand in ending Ipswich's resistance",
+    "3": "Scorer of two goals in Chelsea's 4-0 win at Ipswich"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "A rudderless ship that will see out the year at the very bottom",
+    "2": "Football club still waiting for a new manager, with Aluko as caretaker",
+    "3": "Team thrashed 4-0 at home by Chelsea"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MACPHEE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "A dead-ball guru had another night to savour at Portman Road",
+    "2": "Chelsea coach celebrated for his work on corners and free-kicks"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "TZOLIS",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "He sealed it for the champions, though their engines were spluttering",
+    "2": "Arsenal attacker whose goal helped turn things round against Fulham",
+    "3": "Player who scored the goal that sealed Arsenal's 2-1 comeback"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "He'll take a big, big win, however strangely his side got it",
+    "2": "Football manager whose table-toppers came from behind against Fulham",
+    "3": "Arsenal boss after the 2-1 victory over Fulham"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHIESA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A super-sub with a smell for second balls",
+    "2": "Liverpool forward who came off the bench to cap the comeback at Villa",
+    "3": "Liverpool substitute who scored with his first touch in the 5-2 win"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MINGS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "His early exit turned a claret-and-blue dream upside down",
+    "2": "Aston Villa defender whose first-half dismissal sparked Liverpool's revival",
+    "3": "Villa player shown a red card for a tackle on Mac Allister"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "THIAGO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Puppet master who had a hand or foot in all the Bees' night",
+    "2": "Brentford striker who scored from the spot at Coventry",
+    "3": "Brentford man who scored one and set up two in the 3-1 win"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KLUIVERT",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "He rubbed salt into Palace wounds from twelve yards",
+    "3": "Scorer of the Cherries' late penalty against Crystal Palace"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Trailblazer with a flag who has swapped the touchline for a screen",
+    "3": "Assistant referee reflecting on making World Cup history"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHEMIST",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A lab coat was traded for a referee's kit",
+    "2": "Nesbitt's scientific line of work before officiating took over",
+    "3": "What World Cup official Kathryn Nesbitt was before going full-time"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EFIRA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A talent-show host who could well be in line for an Oscar",
+    "2": "Belgian-born actor tipped for awards for the film All of a Sudden",
+    "3": "Star who shared best actress at Cannes with Tao Okamoto"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CANNES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a three-hour drama gave two women one prize in May",
+    "2": "French festival town that rewarded All of a Sudden's leading ladies",
+    "3": "Festival where Efira won best actress"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Why do the loyal keep turning on their own? A professor investigates",
+    "2": "Hit BBC reality show whose 'secret genius' is being explored",
+    "3": "Show of Faithfuls whose knotty science Hannah Fry reveals"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ACASTER",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His turn in a cloak is rated a very bad call for a TV franchise",
+    "2": "Comedian James whose Traitors stint gets a dig in the review: surname",
+    "3": "Comic whom a reviewer says should not have been let into the Traitors cloak"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OATES",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A novelist who sowed a few wild words on X, then said sorry",
+    "2": "Author who apologised after criticising a film star's looks",
+    "3": "Writer who said sorry to Seth Rogen's mother"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His mum leapt to his defence when a novelist got personal",
+    "2": "Actor from The Invite whose appearance started a row on X",
+    "3": "Star whom Joyce Carol Oates called 'thoroughly unattractive'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A colourful bit of plumage that never made it to air",
+    "2": "Shape of the rainbow pin edited out of University Challenge",
+    "3": "Item on Hague-Wright's badge, which the BBC digitally removed"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "POPPIES",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Blooms that stay in shot while other pins get blurred",
+    "2": "Lapel flowers one BBC employee contrasted with a blurred slogan"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Much more than lily pads will surface at a London gallery",
+    "2": "French painter whose whole career gets a Tate Modern show in 2027",
+    "3": "Artist featured in the exhibition 'Painting Time'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CASSATT",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An American in Paris, heading to the National Portrait Gallery",
+    "2": "Painter billed as a 'Radical Impressionist' in a 2027 show",
+    "3": "American artist, a friend of Degas, with a London exhibition from March"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An epic journey that helped carry UK takings past a billion"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A house in a fashion pickle after some very loose talk",
+    "2": "Luxury label whose top spenders were called 'crazies'",
+    "3": "Brand whose owner's boss is battling a PR disaster over leaked remarks"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "COWS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An udderly unfortunate comparison for big spenders",
+    "2": "Farm animals that got a luxury boss into hot water",
+    "3": "Creatures that Gucci's top clients were said to be milked like"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "KERING",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its shares slid after the boss's private words went public",
+    "2": "French luxury group run by Luca de Meo",
+    "3": "Owner of Gucci, whose share price dropped 4% after a leaked video"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An old network is nearly out of time, and it isn't silver or gold",
+    "2": "Metal in the lines BT is retiring on 31 January",
+    "3": "Type of old phone network being replaced by broadband-based calls"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OPENREACH",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It's chasing the last stragglers before the January cut-off",
+    "2": "BT company moving millions of phone lines to digital",
+    "3": "BT subsidiary that maintains most of the UK's telephone network"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LIFEBOAT",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Something to cling to for those who haven't made the switch",
+    "2": "Nautical nickname for the stopgap offered to landline laggards",
+    "3": "Term for telecoms firms' temporary backup solutions on the old network"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Record trips to the till, but the takings stood still",
+    "2": "Discount supermarket with flat Christmas sales of £1.65bn",
+    "3": "German chain that sold 47m pigs in blankets this festive season"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LIDL",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A fellow discounter is nibbling up more of the grocery pie",
+    "2": "Supermarket rival of Aldi whose market share has risen",
+    "3": "Discount chain now on 8.5% of the market, says Worldpanel"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SNAPCHAT",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its maker will pay up to $500m and put new limits in place for teens",
+    "2": "Video messaging app at the centre of a child privacy settlement",
+    "3": "App owned by Snap that is adding safety features after a lawsuit"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She hit the jackpot again, to the tune of £276m",
+    "2": "Bet365 boss whose lifetime earnings have passed £3bn",
+    "3": "Britain's richest businesswoman, a gambling tycoon from Stoke"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PRIEST",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "A cassock proved a cunning cover for a banned man",
+    "2": "Holy disguise used by an Italian football coach to dodge a ban",
+    "3": "What coach Matteo Ciceri dressed up as to get near the pitch"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A new club record sent one writer digging back to Erotica",
+    "2": "Pop star whose Confessions II prompted a look at her older work",
+    "3": "Singer whose 1992 album Erotica was a writer's late discovery"
+   },
+   "quality": 4
+  }
+ ]
+}

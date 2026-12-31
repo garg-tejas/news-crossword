@@ -1,0 +1,1664 @@
+{
+ "version": 3,
+ "model": {
+  "mean": {
+   "intercept": 0.7355,
+   "own_topic": 2.0492,
+   "headline_self": 0.5409,
+   "headline_other": 0.0,
+   "own_x_headline": 0.2752,
+   "clue_overlap": 0.5159,
+   "directness": 0.8614,
+   "length": -0.702,
+   "crossings": 0.1903,
+   "is_sports_fan": 0.1372,
+   "is_entertainment_fan": 0.2235,
+   "is_current_affairs_fan": -0.1768
+  },
+  "sd": {
+   "intercept": 0.5103,
+   "own_topic": 0.7504,
+   "headline_self": 0.5576,
+   "headline_other": 0.7,
+   "own_x_headline": 0.6447,
+   "clue_overlap": 0.6614,
+   "directness": 0.3746,
+   "length": 0.4073,
+   "crossings": 0.4217,
+   "is_sports_fan": 0.4147,
+   "is_entertainment_fan": 0.4182,
+   "is_current_affairs_fan": 0.4129
+  },
+  "cov": [
+   [
+    0.260385,
+    -0.048913,
+    -0.160697,
+    0.0,
+    0.003526,
+    -0.058589,
+    0.009617,
+    -0.003028,
+    0.025621,
+    -0.06266,
+    -0.058597,
+    -0.063647
+   ],
+   [
+    -0.048913,
+    0.563169,
+    0.017253,
+    0.0,
+    -0.107126,
+    -0.002483,
+    0.016829,
+    -0.007069,
+    0.002396,
+    0.001982,
+    -0.007282,
+    -0.006929
+   ],
+   [
+    -0.160697,
+    0.017253,
+    0.310919,
+    0.0,
+    -0.025843,
+    0.019847,
+    0.040493,
+    -0.026569,
+    -0.032892,
+    -0.012563,
+    -0.010815,
+    -0.016796
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.49,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.003526,
+    -0.107126,
+    -0.025843,
+    0.0,
+    0.415641,
+    0.002014,
+    0.00212,
+    -0.00135,
+    -0.004094,
+    -0.000257,
+    0.00199,
+    -0.000852
+   ],
+   [
+    -0.058589,
+    -0.002483,
+    0.019847,
+    0.0,
+    0.002014,
+    0.437476,
+    -0.033386,
+    0.001163,
+    -0.008402,
+    -0.005418,
+    -0.005084,
+    -0.004145
+   ],
+   [
+    0.009617,
+    0.016829,
+    0.040493,
+    0.0,
+    0.00212,
+    -0.033386,
+    0.140343,
+    -0.012361,
+    -0.021963,
+    0.001525,
+    0.003922,
+    -0.003043
+   ],
+   [
+    -0.003028,
+    -0.007069,
+    -0.026569,
+    0.0,
+    -0.00135,
+    0.001163,
+    -0.012361,
+    0.165911,
+    -0.023247,
+    0.000121,
+    -0.003244,
+    0.002366
+   ],
+   [
+    0.025621,
+    0.002396,
+    -0.032892,
+    0.0,
+    -0.004094,
+    -0.008402,
+    -0.021963,
+    -0.023247,
+    0.177837,
+    0.00227,
+    -0.002778,
+    0.006914
+   ],
+   [
+    -0.06266,
+    0.001982,
+    -0.012563,
+    0.0,
+    -0.000257,
+    -0.005418,
+    0.001525,
+    0.000121,
+    0.00227,
+    0.171962,
+    0.029609,
+    0.032764
+   ],
+   [
+    -0.058597,
+    -0.007282,
+    -0.010815,
+    0.0,
+    0.00199,
+    -0.005084,
+    0.003922,
+    -0.003244,
+    -0.002778,
+    0.029609,
+    0.174904,
+    0.030837
+   ],
+   [
+    -0.063647,
+    -0.006929,
+    -0.016796,
+    0.0,
+    -0.000852,
+    -0.004145,
+    -0.003043,
+    0.002366,
+    0.006914,
+    0.032764,
+    0.030837,
+    0.170487
+   ]
+  ]
+ },
+ "playbook": [
+  {
+   "id": "R1",
+   "added_round": 1,
+   "text": "Never give the other half of a famous name, title or fixed phrase (first name, initials, title with a blank) at any level. At level 3, be direct by stating the person's or work's role and what happened in the story.",
+   "reason": "Allowing name completion at level 3 produced words that nearly everyone solves without crossings, so the solve model gains no useful control from them. A plain role plus the story event is still direct but leaves some work for crossings.",
+   "evidence": "SLADE ('Henry, Exeter's match-winner against Saracens') was solved by the entertainment and current affairs fans with no letters. LOWRY ('LS, the painter...') was solved by all three, with no letters by the entertainment fan and from only ___R_ by the sports fan. HAALAND and ZELDA showed the same pattern in round 1.",
+   "expectation": "Off-topic personas will rarely solve person or title answers with no crossing letters, even at level 3, and will miss some of them.",
+   "revised_round": 2
+  },
+  {
+   "id": "R2",
+   "added_round": 1,
+   "text": "Check each clue for same-length rivals, including any that fit a pun's surface reading or a broad category label. If one fits, narrow the label or add a story detail that rules it out, so misses reflect knowledge gaps.",
+   "reason": "The rule was active, but both wrong guesses this round were still rivals the clue allowed. It did not name the two sources seen here: a pun whose surface reading points to another answer, and a category label too broad to narrow the field.",
+   "evidence": "PILOT ('Local brew that was grounded until a rule change let it onto the bar') drew CIDER from the entertainment fan at _I___. DOLPHINS ('Red Sea creatures filmed for over a decade...') drew PIPEFISH from the sports fan at _____I__.",
+   "expectation": "Fewer than one wrong guess per puzzle, across all three personas combined, will be a same-length answer that fits the clue's surface reading or category label; remaining misses will be mostly blanks.",
+   "revised_round": 3
+  },
+  {
+   "id": "R3",
+   "added_round": 1,
+   "text": "For a name known mainly to followers of one topic, make the level 2 and 3 clues say plainly what it is (horse, player, band, minister) and its role in the story. Leave that category unstated only at level 1.",
+   "reason": "Without the category, an outsider cannot use crossing letters to narrow down a specialist name, so the word becomes an automatic miss.",
+   "evidence": "LULAMBA's level 2 clue ('Five-year-old now being talked up for Cheltenham in March') never said it was a horse. The sports fan solved it with no letters, while the entertainment fan (_____B_) and current affairs fan (no letters) both left it blank.",
+   "expectation": "Off-topic personas will attempt specialist names at levels 2 and 3 more often instead of leaving them blank, and will solve some of them once several crossings are in place."
+  },
+  {
+   "id": "R4",
+   "added_round": 1,
+   "text": "Clue ordinary words through the story's events or people. At levels 1 and 2, leave out the thing's use, its replacement, its well-known history and any pun on it, since these give it away without the story. Save them for level 3.",
+   "reason": "The earlier version's expectation was not borne out: ordinary words were still solved by all three personas with few or no letters, even at level 1. The clues avoided definitions but leaked the answer through associations and wordplay.",
+   "evidence": "CRATES at level 1 ('swap these for pens, and not the writing kind') was solved by the sports and entertainment fans with no letters. VINYL at level 1 ('Once nearly obsolete, it is now spinning...') was solved by the current affairs fan with no letters and by the other two from only the final L.",
+   "expectation": "Ordinary-word answers clued at level 1 will be missed by at least one off-topic persona more often than not, and will rarely be solved with no letters by off-topic personas.",
+   "revised_round": 2
+  },
+  {
+   "id": "R5",
+   "added_round": 2,
+   "text": "Also propose names a reader of the full article would learn but others would not already know, such as a lesser-known person, place or company central to the story. Skip names mentioned only in passing.",
+   "reason": "When every candidate is widely known, general knowledge is enough and the solve model has no harder words to choose. Names learned from the article reward topic readers and give it a real source of difficulty.",
+   "evidence": "EUROSTAR, LOWRY, VINYL and EZE are all familiar without the day's articles, and every persona solved all four. In round 1 the specialist name LULAMBA was solved by the on-topic sports fan with no letters and left blank by the other two.",
+   "expectation": "Answers of this kind will be solved clearly more often by the on-topic persona than by the off-topic personas, and puzzles that include them will have fewer 7s and 8s."
+  }
+ ],
+ "next_rule_id": 6,
+ "observations": [
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.14285714285714285,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.625,
+    1.0,
+    0.6666666666666666,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    1.0,
+    0.6666666666666666,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.125,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    1.0,
+    -0.3333333333333333,
+    0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    -1.0,
+    -1.0,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.42857142857142855,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.625,
+    1.0,
+    0.6666666666666666,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.16666666666666666,
+    1.0,
+    0.6666666666666666,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.125,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    -0.3333333333333333,
+    0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    -1.0,
+    -1.0,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.42857142857142855,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.625,
+    1.0,
+    0.6666666666666666,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.16666666666666666,
+    1.0,
+    0.6666666666666666,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.125,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    -0.3333333333333333,
+    0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    -1.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.42857142857142855,
+    1.0,
+    -0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.6666666666666666,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.6666666666666666,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.6666666666666666,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "sports_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.6666666666666666,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.6666666666666666,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.6666666666666666,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "entertainment_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1111111111111111,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.6666666666666666,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.6666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.6666666666666666,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 0,
+   "w": 1.0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "x": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    -0.3333333333333333,
+    -0.5,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "y": 1,
+   "w": 1.0
+  }
+ ],
+ "history": [
+  {
+   "round": 1,
+   "date": "2026-12-26",
+   "solved": {
+    "sports_fan": 8,
+    "entertainment_fan": 7,
+    "current_affairs_fan": 5
+   },
+   "predicted": {
+    "sports_fan": 4.83,
+    "entertainment_fan": 4.82,
+    "current_affairs_fan": 4.67
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-27",
+   "solved": {
+    "sports_fan": 7,
+    "entertainment_fan": 8,
+    "current_affairs_fan": 8
+   },
+   "predicted": {
+    "sports_fan": 5.76,
+    "entertainment_fan": 5.6,
+    "current_affairs_fan": 5.61
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-28",
+   "solved": {
+    "sports_fan": 5,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   "predicted": {
+    "sports_fan": 6.32,
+    "entertainment_fan": 6.68,
+    "current_affairs_fan": 5.85
+   }
+  }
+ ],
+ "player_hash": "b651e0bffaf2eed1"
+}

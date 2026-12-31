@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "##P#B###C",
+  "#KIKI#D#R",
+  "P#L#T#O#A",
+  "E#O#C#L#N",
+  "R#T#O#P#S",
+  "E###I#H#T",
+  "INFANTINO",
+  "R#####N#N",
+  "ANIME#S##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "PILOT",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Local brew that was grounded until a rule change let it onto the bar",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BITCOIN",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Digital asset that sank from a peak above $125,000 to about $48,000",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Was 2026 the year that bitcoin ran out of hype?",
+    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CRANSTON",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "He got coated in an alarming amount of glitter for his art",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "KIKI",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "Young witch in Miyazaki's film who turns broomstick skills into a business",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+    "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DOLPHINS",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Red Sea creatures filmed for over a decade by a maverick Swiss scientist",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "PEREIRA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Coach who kept Forest up and is now a leading candidate for the Craven Cottage job",
+   "topic": "sports",
+   "source": {
+    "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+    "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "INFANTINO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "He's promised to show the bill for a scheme that never got off the ground",
+   "topic": "sports",
+   "source": {
+    "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ANIME",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Once a niche passion, now 41% of UK teens are hooked, says one streamer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Popularity of Japanese anime and manga surges among British teenagers",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "PEREIRA"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "2D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "4A",
+     "guess": "KIKI"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "PIPEFISH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "KIKI"
+    },
+    {
+     "word": "2D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "3D",
+     "guess": "CRANSTON"
+    },
+    {
+     "word": "6D",
+     "guess": "PEREIRA"
+    },
+    {
+     "word": "5D",
+     "guess": "DOLPHINS"
+    },
+    {
+     "word": "1D",
+     "guess": "CIDER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "1D",
+     "guess": "PILOT"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "4A",
+     "guess": "KIKI"
+    },
+    {
+     "word": "6D",
+     "guess": "PEREIRA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 4.83,
+  "entertainment_fan": 4.82,
+  "current_affairs_fan": 4.67
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.496,
+  "entertainment_fan": 0.497,
+  "current_affairs_fan": 0.47
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy for two of three personas: sports solved 8/8 and entertainment 7/8, against about 4.8 predicted, while current affairs landed in band at 5/8. Much of the excess came from famous names whose clues gave away the other half of a fixed phrase or full name. The entertainment fan got HAALAND from a blank grid via 'Erling', and all three got ZELDA from 'The Legend of ___' with at most two letters showing. FIESTA's clue fitted several Ford models of the same length, so ESCORT and SIERRA were reasonable wrong guesses that cost misses without testing the story. LULAMBA was the opposite extreme: the sports fan got it with no letters, but both other fans left it blank, and its clue never said it was a horse. The solve model has already raised its intercept and directness weights, so these edits cover only clue craft and answer type, and one puzzle is thin evidence.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.0,
+   0.619,
+   0.6644
+  ],
+  "own_topic": [
+   1.0,
+   1.5027,
+   0.8499
+  ],
+  "headline_self": [
+   0.0,
+   -0.0216,
+   0.7243
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.1564,
+   0.6661
+  ],
+  "clue_overlap": [
+   0.0,
+   0.3632,
+   0.6738
+  ],
+  "directness": [
+   0.5,
+   0.8139,
+   0.602
+  ],
+  "length": [
+   0.0,
+   0.0131,
+   0.4911
+  ],
+  "crossings": [
+   0.0,
+   0.2477,
+   0.475
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.2814,
+   0.4625
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.1141,
+   0.4592
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   -0.2407,
+   0.4532
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "At levels 1 and 2, never give the other half of a famous name, title or fixed phrase (a first name, or a title with a blank). Point to the person or work through what happened in the story. Save name completion for level 3.",
+   "reason": "Name completion tests general recall, so off-topic solvers get the answer without crossings or any knowledge of the story. Keeping it at level 3 makes the levels differ in real difficulty.",
+   "evidence": "HAALAND ('Erling, Manchester City's centre-forward') was solved by the entertainment fan with no letters and by the current affairs fan with one. ZELDA ('The Legend of ___') was solved by all three, twice from only the final A. Both were level 3, which shows how strong this device is.",
+   "expectation": "Off-topic personas will solve famous-name answers clued at level 1 or 2 clearly less often than those clued at level 3 by name completion, and will rarely get them with no crossing letters."
+  },
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "Check each clue for rival answers of the same length, such as other models, teams or people in the same category. If one fits, add a story detail that rules it out, so a wrong guess reflects a gap in knowledge and not a vague clue.",
+   "reason": "Ambiguous clues draw reasonable wrong guesses, which use up the limited run of misses and feel unfair.",
+   "evidence": "FIESTA ('Ford model once made at the Cologne plant') drew ESCORT from the current affairs fan and SIERRA from the entertainment fan, both six-letter Ford models. The current affairs fan missed it even though it was their own topic.",
+   "expectation": "Wrong guesses that are same-length members of the clued category will become rare, and most remaining misses will be blanks."
+  },
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "For a name known mainly to followers of one topic, make the level 2 and 3 clues say plainly what it is (horse, player, band, minister) and its role in the story. Leave that category unstated only at level 1.",
+   "reason": "Without the category, an outsider cannot use crossing letters to narrow down a specialist name, so the word becomes an automatic miss.",
+   "evidence": "LULAMBA's level 2 clue ('Five-year-old now being talked up for Cheltenham in March') never said it was a horse. The sports fan solved it with no letters, while the entertainment fan (_____B_) and current affairs fan (no letters) both left it blank.",
+   "expectation": "Off-topic personas will attempt specialist names at levels 2 and 3 more often instead of leaving them blank, and will solve some of them once several crossings are in place."
+  },
+  {
+   "op": "add",
+   "id": "R4",
+   "text": "Propose ordinary words central to a story as well as names, but do not let the clue define the word or name its category so narrowly that only one common answer fits. Clue it through the story's events or people.",
+   "reason": "A common word with a category-style clue can be solved without the story, which makes it free for every persona.",
+   "evidence": "ROMANCE ('Genre with two new specialist bookshops in one market town') was solved by all three personas. The entertainment fan had no letters, and the other two had one letter each.",
+   "expectation": "Ordinary-word answers will no longer be solved by all three personas with one letter or fewer, and off-topic solvers will usually need crossings."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}
