@@ -13,6 +13,7 @@ PRIOR = {
     "own_x_headline": (0.0, 0.7),
     "clue_overlap": (0.0, 0.7),
     "directness": (0.5, 0.7),
+    "off_x_directness": (0.0, 0.5),  # clue level may matter more to readers off their topic
     "length": (0.0, 0.5),
     "crossings": (0.0, 0.5),
     "is_sports_fan": (0.0, 0.5),
@@ -27,7 +28,8 @@ def vector(persona, own_topic, headline_self, headline_other, clue_overlap, dire
     values = {
         "intercept": 1.0, "own_topic": float(own_topic), "headline_self": float(headline_self),
         "headline_other": float(headline_other), "own_x_headline": float(own_topic and headline_self),
-        "clue_overlap": clue_overlap, "directness": directness - 2.0, "length": (length - 6) / 3,
+        "clue_overlap": clue_overlap, "directness": directness - 2.0,
+        "off_x_directness": 0.0 if own_topic else directness - 2.0, "length": (length - 6) / 3,
         "crossings": (crossings - 2) / 2,
         **{f"is_{p}": float(p == persona) for p in config.PERSONAS},
     }

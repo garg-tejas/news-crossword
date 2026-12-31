@@ -19,13 +19,14 @@ Rules for every candidate:
 - answer: {lo}-{hi} letters A-Z, one word or a name that is naturally written closed up. It must literally appear in the text of the article you cite.
 - three clues at different directness: "1" oblique (wordplay, inference or a sideways angle), "2" medium, "3" direct (a plain reader of the story gets it at once).
 - every clue, at every level, must be about this story: say what the answer is or does in the news. A dictionary definition that would work on any day is not allowed.
+- a clue must give a fair way in: even an oblique one says or hints what sort of thing the answer is and carries a concrete detail of the story, so that someone who read the article can be sure of the answer.
 - every clue must be answerable from that article, have one clear answer, be at most {cap} characters, and never contain the answer or part of its stem. Clues should be good fun.
 {playbook}
 Reply with JSON only:
 {{"candidates": [{{"answer": "...", "article": "a01", "clues": {{"1": "...", "2": "...", "3": "..."}}}}]}}"""
 
 VERIFIER = """You fact-check crossword clues against their source articles. You are not solving the puzzle.
-For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? List the levels of clues that fail. Then score quality 1-5: how enjoyable and satisfying the answer and its clues are.
+For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? Also fail a clue that is unfair: imagine a reader who read the whole article this morning and sees only the clue and the answer length; if it is too vague for them to settle on this answer over other people or things in the story, it fails. Being hard for people who did not read the article is fine. List the levels of clues that fail. Then score quality 1-5: how enjoyable and satisfying the answer and its clues are.
 Reply with JSON only:
 {"results": [{"i": 0, "bad_clues": ["1"], "quality": 4, "reason": "short, only if something is bad"}]}"""
 

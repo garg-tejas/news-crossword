@@ -6,6 +6,16 @@ from crossword import model
 
 
 class ModelTests(unittest.TestCase):
+    def test_recent_rounds_outweigh_old_ones(self):
+        from crossword import learner
+        x = model.vector("sports_fan", False, False, False, 0.0, 1, 6, 2)
+        state = learner.initial_state()
+        learner.refit(state, [{"x": x, "y": 1, "w": 1.0}] * 8, 1)
+        learner.refit(state, [{"x": x, "y": 0, "w": 1.0}] * 8, 2)
+        mean = [state["model"]["mean"][n] for n in model.NAMES]
+        mixed, _ = model.fit([(x, 1, 1.0)] * 8 + [(x, 0, 1.0)] * 8)
+        self.assertLess(model.predict(mean, x), model.predict(mixed, x))
+
     def test_recovers_known_weights_from_simulated_plays(self):
         rng = random.Random(1)
         truth = {"intercept": -0.5, "own_topic": 1.5, "headline_self": 1.0, "directness": 0.9,

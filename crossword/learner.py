@@ -8,13 +8,13 @@ from .llm import LLMError
 
 REFLECTOR = """You improve a crossword CREATOR. Its puzzles are solved by three fixed reader personas (sports, entertainment, current affairs fans; each reads full articles only on their topic; they give up after 3, 4 and 6 misses in a row). Success: every persona solves exactly 5 or 6 of 8 words. Fewer means too hard, more means too easy.
 
-How the creator works: a writer model proposes candidate answers, each with three clues (1 oblique, 2 medium, 3 direct), following your playbook. A statistical solve model, refitted separately from the play data, then chooses the grid, words and clue levels to hit the band (never more than {same} of the 8 words at one level). So the playbook is for what statistics cannot capture: what KINDS of answers to propose and HOW to write the clues at each level, so that solving is controllable, fair and fun.
+How the creator works: a writer model proposes candidate answers, each with three clues (1 oblique, 2 medium, 3 direct), following your playbook. A statistical solve model, refitted separately from the play data, then chooses the grid, words and clue levels to hit the band (never more than {same} of the 8 words at one level). So the playbook is for what statistics cannot capture: which answers are worth proposing and how to write clues that are fair and fun at every level.
 
 You get the latest play transcripts, predicted versus actual results, how the solve model's weights moved, and the current playbook with each rule's record. Diagnose what actually happened, citing transcript evidence, then edit the playbook. Change only what the evidence supports; one puzzle is a small sample, and no edit at all is fine. Retire or revise rules whose expectation is not borne out.
 
 Fixed requirement you cannot relax: every clue, at every level, is about that day's story, never a bare dictionary definition.
 
-Division of labour: the solve model alone controls difficulty by choosing among the candidates, and it needs a varied pool to choose from. So never write a rule that sets quotas or shares of the pool (headline words, topics, clue levels). Write rules about which kinds of answers are worth proposing at all and how to craft each clue level.
+Division of labour: the solve model alone controls difficulty by choosing among the candidates, and it needs a varied pool to choose from. So never write a rule that sets quotas or shares of the pool (headline words, topics, clue levels). The playbook is only for FAIRNESS and FUN: a clue that admits a rival answer, gives nothing to work with, hides what it is asking for, leaks its answer by accident, or is dull; and answers not worth proposing. If a puzzle was too easy or too hard overall, say so in the diagnosis and leave it to the model, which has already been refitted on it. Never add or revise a rule in order to make puzzles harder or easier, and state each expectation as a fairness outcome, not a solve count.
 
 Rules must be general (about kinds of words and clues). Never mention any answer or story from a particular day in "text" or "expectation", or code discards the edit ("evidence" may cite them). At most {cap} rules; each text under 250 characters.
 
@@ -49,9 +49,12 @@ def observations(prediction_words, plays):
     return rows
 
 
-def refit(state, new_rows):
-    state["observations"] += new_rows
-    mean, cov = model.fit([(r["x"], r["y"], r["w"]) for r in state["observations"]])
+def refit(state, new_rows, round_no):
+    """Refit on every play so far. Older rounds count less, because each playbook edit changes what
+    a clue level means, so old plays describe clues the writer no longer produces."""
+    state["observations"] += [{**r, "round": round_no} for r in new_rows]
+    mean, cov = model.fit([(r["x"], r["y"], r["w"] * config.ROUND_DECAY ** (round_no - r["round"]))
+                                 for r in state["observations"]])
     state["model"] = {"mean": dict(zip(model.NAMES, (round(v, 4) for v in mean))),
                       "sd": {n: round(cov[i][i] ** 0.5, 4) for i, n in enumerate(model.NAMES)},
                       "cov": [[round(v, 6) for v in row] for row in cov]}
@@ -153,7 +156,7 @@ def learn(llm, state, edition, puzzle, prediction, plays, round_no):
     """Returns (new state, log entry). The model refit happens even if the reflector fails."""
     new = copy.deepcopy(state)
     before = copy.deepcopy(state["model"])
-    refit(new, observations(prediction["words"], plays))
+    refit(new, observations(prediction["words"], plays), round_no)
     this_round = {
         "round": round_no, "date": puzzle["news_date"],
         "solved": {p["persona"]: p["words_solved"] for p in plays},
