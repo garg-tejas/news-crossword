@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#####A###",
+  "##EMERY##",
+  "#B#O#S##T",
+  "#O#Y#E##U",
+  "#W#E#N##S",
+  "FIESTA##C",
+  "#E###LIPA",
+  "########N",
+  "###BLOBBY"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ARSENAL",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Champions heading to Crystal Palace short of clean sheets",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+    "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Aston Villa's Spanish boss Unai",
+   "topic": "sports",
+   "source": {
+    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+    "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MOYES",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Manager facing a fan revolt after a 2-0 home defeat by Sunderland",
+   "topic": "sports",
+   "source": {
+    "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+    "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BOWIE",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Singer David, goblin king of a film picked for holiday viewing",
+   "topic": "entertainment",
+   "source": {
+    "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+    "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TUSCANY",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Home of Chianti, where the Antinori winery has been robbed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+    "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "FIESTA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Popular hatchback, formerly made in Cologne, whose name means a party",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LIPA",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "'Levitating' singer mentioned in the craze for gherkins in cola",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BLOBBY",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Mr who is a pink guest judge on The Masked Singer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "6A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "3D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "5D",
+     "guess": "TUSCANY"
+    },
+    {
+     "word": "7A",
+     "guess": "LIPA"
+    },
+    {
+     "word": "8A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "4D",
+     "guess": "BOWIE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "6A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "2A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "3D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4D",
+     "guess": "BOWIE"
+    },
+    {
+     "word": "7A",
+     "guess": "LIPA"
+    },
+    {
+     "word": "5D",
+     "guess": "TUSCANY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "7A",
+     "guess": "LIPA"
+    },
+    {
+     "word": "5D",
+     "guess": "TUSCANY"
+    },
+    {
+     "word": "2A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "8A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "3D",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4D",
+     "guess": "BOWIE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

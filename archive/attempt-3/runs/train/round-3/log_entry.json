@@ -1,0 +1,123 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 8
+ },
+ "predicted": {
+  "sports_fan": 5.72,
+  "entertainment_fan": 5.5,
+  "current_affairs_fan": 5.58
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.635,
+  "entertainment_fan": 0.674,
+  "current_affairs_fan": 0.654
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas solved 8/8 against predictions of about 5.5 to 5.7, so the puzzle was far too easy overall. That is for the solve model, which has already been refitted (intercept +0.58 to +1.00). There were no wrong entries or lasting blanks, so the transcripts show no rival-answer or unclear-category fault. Even the level 1 answers fell to non-readers with few letters: the current affairs fan got INFANTINO from ________O and the sports fan got DOLPHINS from _______S. Their clues name only a type and a story event, so this looks like inference from crossings and general knowledge, not a wording leak. The one clear craft fault is KIKI, clued as 'Studio Ghibli's broomstick courier', which contains nothing from that day's article and could run on any day. WHAM is a milder case: it came from a story headlined on Bing Crosby's album record, with the news added as a short tag.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.5823,
+   1.0029,
+   0.6117
+  ],
+  "own_topic": [
+   1.3222,
+   1.2075,
+   0.7944
+  ],
+  "headline_self": [
+   0.0896,
+   0.7009,
+   0.7262
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.3624,
+   0.2408,
+   0.6538
+  ],
+  "clue_overlap": [
+   0.2628,
+   0.1993,
+   0.69
+  ],
+  "directness": [
+   0.3896,
+   0.4736,
+   0.5588
+  ],
+  "off_x_directness": [
+   0.9065,
+   0.5671,
+   0.6606
+  ],
+  "length": [
+   -0.4706,
+   -0.1156,
+   0.4445
+  ],
+  "crossings": [
+   -0.2305,
+   -0.0221,
+   0.4374
+  ],
+  "is_sports_fan": [
+   0.245,
+   0.215,
+   0.4442
+  ],
+  "is_entertainment_fan": [
+   -0.0333,
+   0.0186,
+   0.4451
+  ],
+  "is_current_affairs_fan": [
+   -0.0661,
+   0.0171,
+   0.4432
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "Build each clue on something that happened in the story: an action, result, dispute or odd detail involving the answer. Avoid a bare job title or biography that would fit any day, and skip answers the article only mentions in passing.",
+   "text": "Every clue, level 3 included, needs a detail of what happened in the story: an action, result, dispute or oddity involving the answer. Fame or biography alone fits any day. Skip answers the article only mentions in passing.",
+   "reason": "The rule's expectation that no clue could be reused on another day was not met. The lapse came in a level 3 clue, where a famous description can seem enough by itself, so the rule now says it covers that level too. This is about keeping clues tied to the news, not about difficulty.",
+   "evidence": "KIKI (level 3) was clued as 'Studio Ghibli's broomstick courier', with no trace of the feelgood-movie article. By contrast, POPOVIC (level 3), 'Tony, who is quitting as Australia's football coach for a club job', is just as accessible but built on the day's news.",
+   "expectation": "Every published clue, including each level 3 clue, will contain at least one detail specific to that day's article, and none could be reused unchanged on another day."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

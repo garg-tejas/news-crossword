@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "AUSTEN###",
+  "N#####C##",
+  "TOSCA#O##",
+  "H##E##R##",
+  "ROSEBANK#",
+  "O##F##W##",
+  "P#KAYLANE",
+  "I##X##L##",
+  "C###RULLI"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "AUSTEN",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Novelist Jane, whose family's contest is linked to a suspected AI winner",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "ANTHROPIC",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "AI firm that scrapped a test after it scanned users' desktops",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CORNWALL",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "County that netted 101,000 movers from the rest of the UK",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TOSCA",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Title role that some southern US TV stations refused to broadcast",
+   "topic": "entertainment",
+   "source": {
+    "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+    "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CEEFAX",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Old service that a self-styled space warrior pledged to revive",
+   "topic": "entertainment",
+   "source": {
+    "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ROSEBANK",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "North Sea oilfield whose fate has split the Labour party",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "KAYLANE",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Player signed by Kansas City for a reported $1m after a breakthrough season",
+   "topic": "sports",
+   "source": {
+    "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts ",
+    "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RULLI",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Argentine goalkeeper who came in for Donnarumma at Everton",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City drop Donnarumma then two points at improved Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RULLI"
+    },
+    {
+     "word": "6A",
+     "guess": "KAYLANE"
+    },
+    {
+     "word": "1D",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "2D",
+     "guess": "CORNWALL"
+    },
+    {
+     "word": "5A",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "1A",
+     "guess": "AUSTEN"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "TOSCA"
+    },
+    {
+     "word": "4D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "5A",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "1D",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "1A",
+     "guess": "AUSTEN"
+    },
+    {
+     "word": "7A",
+     "guess": "RULLI"
+    },
+    {
+     "word": "2D",
+     "guess": "CORNWALL"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "ROSEBANK"
+    },
+    {
+     "word": "1D",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "1A",
+     "guess": "AUSTEN"
+    },
+    {
+     "word": "2D",
+     "guess": "CORNWALL"
+    },
+    {
+     "word": "7A",
+     "guess": "RULLI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

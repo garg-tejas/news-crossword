@@ -1,0 +1,130 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 4.8,
+  "entertainment_fan": 4.69,
+  "current_affairs_fan": 4.8
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.491,
+  "entertainment_fan": 0.471,
+  "current_affairs_fan": 0.495
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy for everyone: 8/8, 7/8 and 7/8 against about 4.7 to 4.8 predicted. That is a calibration miss, and the refit has already responded (intercept +0.00 to +1.12, directness +0.50 to +0.83), so I leave difficulty to the model. The only failure was ARSENAL, left blank by both non-sports fans even with _R___AL in place. Its clue, 'Champions heading to Crystal Palace short of clean sheets', never says it wants a football club, and Crystal Palace can be read as a place. Separately, some clues barely touch the news: EMERY's is a standing job description with no event from the match, and LIPA's attaches a song credit to a passing mention in a drinks story. Those were solved easily, so the concern there is dullness and weak story links, not solvability.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.0,
+   1.1244,
+   0.6491
+  ],
+  "own_topic": [
+   1.0,
+   1.4224,
+   0.8662
+  ],
+  "headline_self": [
+   0.0,
+   -0.4555,
+   0.7752
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.0883,
+   0.6789
+  ],
+  "clue_overlap": [
+   0.0,
+   0.1006,
+   0.6956
+  ],
+  "directness": [
+   0.5,
+   0.8272,
+   0.6443
+  ],
+  "off_x_directness": [
+   0.0,
+   0.5484,
+   0.8622
+  ],
+  "length": [
+   0.0,
+   -0.2141,
+   0.486
+  ],
+  "crossings": [
+   0.0,
+   -0.2351,
+   0.4819
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.1928,
+   0.4713
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.0262,
+   0.4679
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   0.0622,
+   0.4644
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "Make plain what kind of thing the answer is (person, club, place, product, title) through a noun or unmistakable phrasing. Don't rely on a loose label or a name with two meanings. Signal the type only; at level 1 don't add identifying facts.",
+   "reason": "A solver who cannot tell what category is wanted has nothing to work with, even with crossing letters. That is a fairness fault, not a matter of difficulty.",
+   "evidence": "ARSENAL, clued as 'Champions heading to Crystal Palace short of clean sheets', was left blank by the entertainment and current affairs fans at _R___AL. The clue never says club or team, and Crystal Palace can read as a venue.",
+   "expectation": "When a solver leaves a word blank with several crossing letters in place, the clue will already have stated the kind of answer wanted, so blanks reflect not knowing the story rather than not knowing what is being asked."
+  },
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "Build each clue on something that happened in the story: an action, result, dispute or odd detail involving the answer. Avoid a bare job title or biography that would fit any day, and skip answers the article only mentions in passing.",
+   "reason": "Clues must be about the day's story. A standing description, or a trivia fact with the news attached, is dull and makes the story link feel token.",
+   "evidence": "EMERY's clue, 'Aston Villa's Spanish boss Unai', contains nothing from the match report. LIPA's clue says only that the singer is 'mentioned in' the gherkin craze. By contrast, TUSCANY's clue uses the winery robbery and ties the answer to the news.",
+   "expectation": "Every published clue will contain at least one detail specific to that day's article, and none could be reused unchanged on another day."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

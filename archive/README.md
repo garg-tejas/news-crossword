@@ -8,3 +8,6 @@ between the rounds of a run; each attempt restarted from its untrained v0.
 - **attempt-2**: stopped by hand during round 4. New fairness instructions made the writer put an
   identifying fact in every clue, even oblique ones. Rounds 1-3 were solved almost completely, and the
   solve model could not correct it because no hard clues were on offer.
+- **attempt-3**: complete training, not compared on unseen days. Clue levels were redefined by who can
+  solve them, which made better clues, but puzzles stayed a little easy (8/7/7, 6/5/5, 8/8/8, 7/7/6,
+  7/6/6). Oblique clues to famous answers were solved by everyone, and the solve model could not see fame.

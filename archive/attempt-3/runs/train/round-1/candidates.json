@@ -1,0 +1,541 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "MOYES",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'his own side' implies his players, but it was Everton fans who joined the chants."
+  },
+  {
+   "answer": "BAVUMA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the score of 84 does not appear in the article."
+  },
+  {
+   "answer": "VANCE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare definition that would work on any day."
+  },
+  {
+   "answer": "RUBIO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare definition that would work on any day."
+  },
+  {
+   "answer": "WAITROSE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: nothing in the article about John Lewis or a Boxing Day closure."
+  },
+  {
+   "answer": "ZELDA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general knowledge not tied to the article."
+  },
+  {
+   "answer": "JUMANJI",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic franchise definition that would work on any day."
+  },
+  {
+   "answer": "TRAITORS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic show definition, not tied to the story."
+  },
+  {
+   "answer": "COOPER",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare author definition that would work on any day."
+  },
+  {
+   "answer": "HOODIE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: 'zip-up' is not supported by the article."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "IRAOLA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "\"Until the goal, we were playing so well,\" he said, raging at the rulebook",
+    "2": "Liverpool boss upset by a goal scored while his defender was off the pitch",
+    "3": "Liverpool's head coach, left cross by a Boxing Day draw at Hull"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HULL",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Their assistant coach wants feet kept on the ground after staying unbeaten past Christmas",
+    "2": "City side whose John Egan earned a point against Liverpool",
+    "3": "The Tigers, surprise package of this Premier League season"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOYES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "Manager facing a fan revolt after a 2-0 home defeat by Sunderland",
+    "3": "Scottish manager under fire at Everton"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SADIKI",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His stunning 70th-minute effort set off a chorus aimed at the home dugout",
+    "2": "Sunderland scorer of the second goal against Everton",
+    "3": "Noah on the scoresheet as the Black Cats won on Merseyside"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Their owners are warned: spend in January or be left with a depreciated asset",
+    "2": "Club now without a league win in seven after losing to Sunderland",
+    "3": "The Toffees, whose own fans have turned on David Moyes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LULAMBA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Likened to a puppy who just wants to play around",
+    "2": "Five-year-old horse who romped home by 13 lengths on Boxing Day",
+    "3": "New King George VI Chase winner, now fancied for the Cheltenham Gold Cup"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "HENDERSON",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "He hopes the question about the jumping has now been put to bed",
+    "2": "Trainer Nicky, celebrating a 13-length King George triumph",
+    "3": "Veteran Lambourn trainer who won this year's King George with Lulamba"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KEMPTON",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Scene of a feat that nobody so young had managed since 1950",
+    "2": "Racecourse where Lulamba stormed to victory",
+    "3": "Sunbury track that stages the King George VI Chase"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "His four-and-a-quarter-hour slow cook turned up the heat",
+    "3": "South Africa's skipper, holding firm in the second Test"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CENTURION",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a burger chimney drifted beefy fog over the boundary",
+    "2": "Venue of the second Test between South Africa and England",
+    "3": "Town near Pretoria where England's cricketers are playing this week"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "He did an alarm noise to show that nothing ahead is straightforward",
+    "2": "Manager who says he'd rather win 3-2 than 1-0",
+    "3": "Arsenal's Spanish boss, seeking a tighter defence"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Their manager wants 'total control' after eight games without a shut-out",
+    "2": "Champions heading to Crystal Palace short of clean sheets",
+    "3": "Mikel Arteta's title holders"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DOKU",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "His instant reply stopped a goalkeeper's gift from proving costly",
+    "2": "Manchester City player who earned the win at Newcastle",
+    "3": "City's Belgian winger Jérémy, a Boxing Day match-winner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He held off all comers and shot left-footed past Hornicek",
+    "2": "Centre-forward who scored for Manchester City at Newcastle",
+    "3": "City's prolific Norwegian, on target again in the Gulf derby"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GRUEV",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He picked out the bottom corner from 30.8 metres, to the other fans' delight",
+    "2": "Leeds player whose long back-pass became an own goal",
+    "3": "Bulgarian midfielder Ilia, unlucky star of Villa v Leeds"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EMERY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "A future king is among those who think he may deserve a statue",
+    "2": "Manager whose side are now 13 league games unbeaten",
+    "3": "Aston Villa's Spanish boss Unai"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "His scrappy sixth-minute effort ended a five-match wait",
+    "2": "Spurs scorer in the 1-0 win over Bournemouth",
+    "3": "Tottenham's James, rewarded for his tenacity on Boxing Day"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SPARTA",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A manager vowed to copy its way of life, but it outlasted six months",
+    "2": "Ancient Greek city invoked by Fulham's struggling boss",
+    "3": "Old rival of Athens, cited in Fulham's miserable season"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MURDOCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Not a day passes without his opinion pages having a go, says a ProPublica reporter",
+    "2": "Media mogul said to prefer Marco Rubio for 2028",
+    "3": "Fox News owner whose outlets are turning on the vice-president"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VANCE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His Birmingham, Alabama speech got him accused of flirting with socialism",
+    "2": "Politician booed in Phoenix as his 2028 hopes wobble"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RUBIO",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Reportedly the preferred standard-bearer of a 95-year-old with doubts",
+    "2": "Secretary of state seen as a rival for the 2028 Republican nomination"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Yew's boss says its devotees want to buy hats announcing it",
+    "2": "Briny flavour turning up in festive soft drinks",
+    "3": "This Christmas's unlikely booze-free tipple is made with its juice"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LIPA",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Her jalapeño-loaded Diet Coke went viral",
+    "2": "Pop star Dua, who helped make briny drinks trendy",
+    "3": "'Levitating' singer mentioned in the craze for gherkins in cola"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A spiced tomato drink is up 130% on its shelves",
+    "2": "Supermarket reporting a thirst for grown-up soft drinks"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Workers at its 2pm shift change say they're heading into the unknown",
+    "2": "German city where Ford will stop building vehicles",
+    "3": "Cathedral city on the Rhine facing the loss of its car production"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It rolled off a riverside production line from 1976 until 2023",
+    "2": "Small Ford once among Britain's bestselling cars",
+    "3": "Popular hatchback, formerly made in Cologne, whose name means a party"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TUSCANY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where raiders used a firm's own forklifts to load two lorries",
+    "2": "Italian region hit by a 30,000-bottle wine heist",
+    "3": "Home of Chianti, where the Antinori winery has been robbed"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHIANTI",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A brown tag marks a barrel of this classico, still maturing",
+    "2": "Italian red ageing in the cellar of a robbed winemaker",
+    "3": "Tuscan tipple from the estate country hit by the great bottle heist"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAWKE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A critic wants awards showered on him for a rangy, off-the-cuff turn",
+    "2": "Star of detective series The Lowdown",
+    "3": "Ethan of 'Training Day', back on TV as a sleuthing bookseller"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LUDWIG",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its festive outing swaps the usual gang for a snowed-in hotel",
+    "2": "David Mitchell's puzzle-solving drama with a Christmas special",
+    "3": "BBC cosy crime hit about a puzzle-setter posing as his twin"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SUCHET",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "As a brusque doctor, he keeps winning arguments against a man who rarely loses one",
+    "2": "Guest star David in the Ludwig Christmas special",
+    "3": "TV's long-serving Poirot, now in another festive whodunnit"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ELBA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A grant got him into the National Youth Music Theatre as a teenager",
+    "2": "Actor Idris, presenting a documentary with the King",
+    "3": "'Luther' star whose chemistry with King Charles is being praised"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GROMIT",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A reviewer hopes you've dried your eyes after the show praising his 'Cracking Job'",
+    "2": "Animated dog in an Aardman at 50 programme",
+    "3": "Wallace's silent sidekick, part of this festive season's TV"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He joins a panel trying to guess who is inside Little Donkey",
+    "2": "Mr who is a pink guest judge on The Masked Singer",
+    "3": "Spotty 1990s TV menace making a festive ITV comeback"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BOWIE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Prescribed for roast-potato sloth: his louche best among creepy puppets",
+    "2": "Singer David, goblin king of a film picked for holiday viewing",
+    "3": "Ziggy Stardust himself, star of 'Labyrinth' on the binge list"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her legend's 1998 chapter returns as a sumptuous fairytale of light and shadow",
+    "2": "Nintendo series with a remade Ocarina of Time"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "In its latest and allegedly last outing, a very big star gets to be a mum",
+    "2": "Body-swap film franchise with a new instalment, Open World"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its civilian edition is back in the week-ahead guide",
+    "2": "TV parlour game series returning alongside a new Jumanji"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROMANCE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "By sheer coincidence, two new Cotswolds shops are devoted to it",
+    "2": "Fiction genre that now has its own British Book Award",
+    "3": "Booming kind of love story that has BookTok swooning"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COOPER",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A jolly window display at Hollyhocks centres on her work",
+    "2": "Author Jilly, honoured at the British Book Awards"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GODZILLA",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "1": "Nickname for what has lured whale sharks up to Californians",
+    "2": "Film monster lending its name to this huge El Niño",
+    "3": "Giant movie lizard now being used to describe a record climate event"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "STARMER",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Winner of Flounce of the Year for a massive sulk on the way out",
+    "2": "Former PM mocked in a satirical awards column",
+    "3": "Sir Keir, who was succeeded in Downing Street by Andy Burnham"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOODIE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A stylist says it announced: I'm here to disrupt you",
+    "2": "Casual top that tech bros are swapping for cashmere"
+   },
+   "quality": 4
+  }
+ ]
+}

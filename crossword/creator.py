@@ -32,6 +32,9 @@ For each numbered candidate, judge each of its clues: is it accurate, supported 
 Reply with JSON only:
 {"results": [{"i": 0, "bad_clues": ["1"], "quality": 4, "reason": "short, only if something is bad"}]}"""
 
+RATER = """You estimate how guessable crossword clues are for the general public. For each numbered item you see an answer and one clue. Imagine 100 well-informed adults who have NOT read the news story behind it. They see only the clue and the number of letters. How many would write this exact answer? Think about how well known the answer is, how strongly the clue points to it, and which other answers fit equally well. Use the whole range from 0 to 100.
+Reply with JSON only: {"ratings": [{"i": 0, "guessable": 40}]}"""
+
 STOPWORDS = set("the a an of to in on at for and or with from by is was are be as that this its his her "
                 "their it he she they who what which after before over under new one".split())
 
@@ -150,6 +153,21 @@ def verify(llm, edition, candidates):
     return kept, dropped
 
 
+def rate(llm, candidates):
+    """How guessable is each clue without the article? A judgement by a separate model that sees the
+    answer, not a trial solve by the player. The solve model learns how far to trust it."""
+    items = [(c, level) for c in candidates for level in c["clues"]]
+    user = "\n".join(f"{i}. {c['answer']} ({len(c['answer'])}): {c['clues'][level]}"
+                     for i, (c, level) in enumerate(items))
+    ratings = {r.get("i"): r.get("guessable") for r in
+               llm.call_json("rater", RATER, user, "ratings")["ratings"] if isinstance(r, dict)}
+    for i, (c, level) in enumerate(items):
+        value = ratings.get(i)
+        value = min(100, max(0, value)) if isinstance(value, (int, float)) else 50
+        c.setdefault("guessable", {})[level] = value
+    return candidates
+
+
 def features(edition, cand, level, persona, crossings):
     """Feature vector for one (candidate, clue variant, persona)."""
     from .player import PERSONAS
@@ -163,7 +181,8 @@ def features(edition, cand, level, persona, crossings):
         headline_self=appears(cand["answer"], head),
         headline_other=any(appears(cand["answer"], a["headline"]) for a in edition["articles"]
                            if a["id"] != cand["article"]),
-        clue_overlap=overlap, directness=int(level), length=len(cand["answer"]), crossings=crossings)
+        clue_overlap=overlap, directness=int(level), length=len(cand["answer"]), crossings=crossings,
+        guessable=cand.get("guessable", {}).get(level, 50))
 
 
 def spread_ok(cands):
@@ -279,6 +298,7 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
     proposed = write_candidates(llm, edition, state["playbook"])
     valid, rejected = validate(proposed, edition)
     candidates, dropped = verify(llm, edition, valid)
+    rate(llm, candidates)
     seed = hashlib.sha256(f"{edition['date']}|{state['version']}|{puzzle_id}".encode()).hexdigest()
     weights = [state["model"]["mean"][n] for n in model.NAMES]
     with SEARCH_LOCK:  # one timed search at a time, so each gets its full CPU budget
@@ -294,7 +314,7 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
                       "clue": cand["clues"][level], "topic": cand["topic"],
                       "source": {"title": article["headline"], "url": article["url"],
                                  "published_date": article["published_date"]}})
-        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"],
+        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"], "guessable": cand["guessable"][level],
                        "crossings": chosen["crossings"][answer], "p": chosen["word_probs"][answer],
                        "x": {p: features(edition, cand, level, p, chosen["crossings"][answer])
                              for p in config.PERSONAS}})

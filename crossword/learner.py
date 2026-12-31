@@ -124,7 +124,7 @@ def track_record(rule, history, this_round):
 
 def reflection_input(state, edition, puzzle, prediction, plays, before, this_round):
     by_url = {a["url"]: a for a in edition["articles"]}
-    levels = {w["id"]: w["level"] for w in prediction["words"]}
+    levels = {w["id"]: f"{w['level']}, guessable {w['guessable']}/100" for w in prediction["words"]}
     lines = [f"ROUND {this_round['round']}", "", "WORDS"]
     for w in puzzle["words"]:
         lines.append(f"{w['id']} {w['answer']} [{w['topic']}, clue level {levels[w['id']]}] "
@@ -202,7 +202,7 @@ def render_log(entries, synthetic=False):
         for p in config.PERSONAS:
             out.append(f"| {p} | {e['solved'][p]} | {e['predicted'][p]} | {e['p_in_band_predicted'][p]} "
                        f"| {'yes' if e['in_band'][p] else 'no'} | {'yes' if e['gave_up'][p] else 'no'} |")
-        out += ["", f"Clue levels used (1 oblique, 3 direct): {' '.join(e['clue_levels_used'])}", "",
+        out += ["", f"Clue levels used (1 readers only, 3 open to all): {' '.join(e['clue_levels_used'])}", "",
                 f"**Diagnosis:** {e['diagnosis'] or '(none)'}"]
         if e["reflector_error"]:
             out += ["", f"**Reflector failed; only the solve model was updated:** {e['reflector_error']}"]

@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "##LOWRY##",
+  "###U###C#",
+  "#EUROSTAR",
+  "###A###R#",
+  "##S#K##T#",
+  "BOLLYWOOD",
+  "##A#L##N#",
+  "##D#I####",
+  "TIELEMANS"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "LOWRY",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "L.S., of matchstick figures, who thought a forgotten Wigan painter his superior",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OURA",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Brand whose latest gadget is 40% smaller and no longer catches on pockets",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+    "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CARTON",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Lawyer who does a far, far better thing in A Tale of Two Cities, back on TV",
+   "topic": "entertainment",
+   "source": {
+    "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "EUROSTAR",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Company whose depot staff ride pink bikes around a 435-metre shed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SLADE",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Henry, the England centre who delivered another Christmas hit for the Chiefs",
+   "topic": "sports",
+   "source": {
+    "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KYLIE",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Ms Minogue, whose I Should Be So Lucky started a Doctor's collection",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BOLLYWOOD",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Industry whose new blockbuster lost a whole sequence after a legal notice",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+    "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TIELEMANS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Player who broke the deadlock four minutes before the homecoming hero struck",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+    "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "8A",
+     "guess": "TIELEMANS"
+    },
+    {
+     "word": "6D",
+     "guess": "KYLIE"
+    },
+    {
+     "word": "3D",
+     "guess": "CARTON"
+    },
+    {
+     "word": "7A",
+     "guess": "HOLLYWOOD"
+    },
+    {
+     "word": "1A",
+     "guess": "LOWRY"
+    },
+    {
+     "word": "2D",
+     "guess": "OURA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "LOWRY"
+    },
+    {
+     "word": "3D",
+     "guess": "CARTON"
+    },
+    {
+     "word": "2D",
+     "guess": "OURA"
+    },
+    {
+     "word": "5D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "7A",
+     "guess": "BOLLYWOOD"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "OURA"
+    },
+    {
+     "word": "5D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "4A",
+     "guess": "EUROSTAR"
+    },
+    {
+     "word": "7A",
+     "guess": "CELLULOID"
+    },
+    {
+     "word": "3D",
+     "guess": "CARTON"
+    },
+    {
+     "word": "7A",
+     "guess": "HOLLYWOOD"
+    },
+    {
+     "word": "1A",
+     "guess": "LOWRY"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

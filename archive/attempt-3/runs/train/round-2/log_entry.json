@@ -1,0 +1,130 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 5,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.54,
+  "entertainment_fan": 5.45,
+  "current_affairs_fan": 5.7
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.643,
+  "entertainment_fan": 0.65,
+  "current_affairs_fan": 0.63
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas landed in band (6, 5, 5), close to the predictions, so overall difficulty needs no playbook change. The clearest fairness fault was BOLLYWOOD. Its level 1 clue, 'Industry whose new blockbuster lost a whole sequence after a legal notice', fits HOLLYWOOD equally well, with the same length and nearly the same letters. The sports fan entered HOLLYWOOD at __L_Y__O_, and the current affairs fan tried CELLULOID and then HOLLYWOOD. KYLIE is a second, weaker signal: at level 3 it was left blank by the entertainment fan at _Y___ and by the current affairs fan. The clue gives the surname without saying a first name is wanted, and 'a Doctor's collection' is a cryptic pointer to the story. The blanks on TIELEMANS and EUROSTAR look fair under R1, since the clues say 'Player' and 'Company' and the solvers simply had not read those stories. R1 and R2 therefore stay as they are.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.1244,
+   0.5823,
+   0.5778
+  ],
+  "own_topic": [
+   1.4224,
+   1.3222,
+   0.7394
+  ],
+  "headline_self": [
+   -0.4555,
+   0.0896,
+   0.7306
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0883,
+   0.3624,
+   0.6472
+  ],
+  "clue_overlap": [
+   0.1006,
+   0.2628,
+   0.6876
+  ],
+  "directness": [
+   0.8272,
+   0.3896,
+   0.546
+  ],
+  "off_x_directness": [
+   0.5484,
+   0.9065,
+   0.6561
+  ],
+  "length": [
+   -0.2141,
+   -0.4706,
+   0.431
+  ],
+  "crossings": [
+   -0.2351,
+   -0.2305,
+   0.4766
+  ],
+  "is_sports_fan": [
+   0.1928,
+   0.245,
+   0.4438
+  ],
+  "is_entertainment_fan": [
+   0.0262,
+   -0.0333,
+   0.443
+  ],
+  "is_current_affairs_fan": [
+   0.0622,
+   -0.0661,
+   0.4421
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "Before proposing an answer, look for a rival of the same kind and length that also fits the clue, above all one sharing most of its letters. Word the clue so the rival is wrong on the story's facts; if you can't without giving it away, skip the answer.",
+   "reason": "A clue with two defensible answers punishes sound reasoning. When the rival shares nearly all its letters, crossings may not expose the mistake either.",
+   "evidence": "BOLLYWOOD was clued as 'Industry whose new blockbuster lost a whole sequence after a legal notice'. The sports fan answered HOLLYWOOD at __L_Y__O_ and the current affairs fan answered HOLLYWOOD at __L____O_. Nothing in the clue rules that out.",
+   "expectation": "When a solver enters a wrong word, it will conflict with something stated in the clue. No wrong entry will be an equally valid answer of the same kind and length, and no two solvers will converge on the same rival."
+  },
+  {
+   "op": "add",
+   "id": "R4",
+   "text": "If the answer is only part of a name, make clear which part is wanted, such as 'first name of' or 'singer Ms X, familiarly'. Refer to the story in plain words, not a coy allusion that only makes sense once the article is known.",
+   "reason": "A solver given half a name may not realise the other half is the answer, and a cryptic story reference adds confusion rather than help. This rests on one clue, so it should be checked against the next rounds.",
+   "evidence": "KYLIE was clued as 'Ms Minogue, whose I Should Be So Lucky started a Doctor's collection'. The entertainment fan left it blank at _Y___ and the current affairs fan also left it blank, although the clue gives the surname and a famous song.",
+   "expectation": "When a clue supplies part of a name, solvers who leave it blank or miss it will not do so because the wanted part was unstated or the story reference was unreadable; wrong entries will be names of the right type."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#########",
+  "###C#####",
+  "##CANNES#",
+  "###S#####",
+  "COWS##R##",
+  "###O##O#W",
+  "#F#CHIESA",
+  "GROK##F#N",
+  "#Y####S#G"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CASSOCK",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Priest's robe worn as a disguise by a banned football coach",
+   "topic": "sports",
+   "source": {
+    "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "CANNES",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Festival where a three-hour-plus philosophical drama earned a shared acting prize",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+    "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "COWS",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Farm animals Gucci's top clients were said to be milked like",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ROEFS",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Footballer who gratefully collected a tame spot-kick after its taker hopped and skipped",
+   "topic": "sports",
+   "source": {
+    "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+    "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WANG",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "clue": "Surname of tech boss who warned AI could be a 'siphon' hollowing out society",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "FRY",
+   "direction": "down",
+   "row": 7,
+   "col": 2,
+   "clue": "Surname of the maths professor exploring the science of a BBC reality hit",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CHIESA",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Italian substitute who sparked joy in Liverpool's 5-2 comeback at Aston Villa",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+    "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "GROK",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Chatbot said to have predicted that a leader's capture would probably be celebrated",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CHIESA"
+    },
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "3A",
+     "guess": "COWS"
+    },
+    {
+     "word": "4D",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "6D",
+     "guess": "FRY"
+    },
+    {
+     "word": "8A",
+     "guess": "GROK"
+    },
+    {
+     "word": "5D",
+     "guess": "KARP"
+    },
+    {
+     "word": "2A",
+     "guess": "CANNES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CANNES"
+    },
+    {
+     "word": "3A",
+     "guess": "COWS"
+    },
+    {
+     "word": "6D",
+     "guess": "FRY"
+    },
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "7A",
+     "guess": "CHIESA"
+    },
+    {
+     "word": "5D",
+     "guess": "GATE"
+    },
+    {
+     "word": "8A",
+     "guess": "GROK"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "GROK"
+    },
+    {
+     "word": "6D",
+     "guess": "FRY"
+    },
+    {
+     "word": "3A",
+     "guess": "COWS"
+    },
+    {
+     "word": "5D",
+     "guess": "WANG"
+    },
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "7A",
+     "guess": "CHIESA"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

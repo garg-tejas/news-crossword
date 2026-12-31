@@ -10,6 +10,16 @@ def cand(answer, article="a01", clues=None):
     return {"answer": answer, "article": article, "clues": clues or {"2": "A fine clue"}}
 
 
+class RaterTests(unittest.TestCase):
+    def test_ratings_are_clamped_and_missing_ones_are_neutral(self):
+        class Rater:
+            def call_json(self, *args):
+                return {"ratings": [{"i": 0, "guessable": 140}, {"i": 1, "guessable": "high"}]}
+        c = [cand("WICKET", clues={"1": "a", "2": "b", "3": "c"})]
+        creator.rate(Rater(), c)
+        self.assertEqual({"1": 100, "2": 50, "3": 50}, c[0]["guessable"])
+
+
 class ValidatorTests(unittest.TestCase):
     def setUp(self):
         self.edition = news.load_edition("2026-01-01", None, FIXTURE)

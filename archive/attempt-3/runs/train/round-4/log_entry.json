@@ -1,0 +1,123 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.77,
+  "entertainment_fan": 5.68,
+  "current_affairs_fan": 5.75
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.576,
+  "entertainment_fan": 0.574,
+  "current_affairs_fan": 0.594
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "2"
+ ],
+ "diagnosis": "The puzzle ran a little easy: the sports and entertainment fans solved 7 against predictions of about 5.7, while the current affairs fan landed in band with 6. That overall lean is for the refitted solve model, not the playbook. There were no wrong entries, only blanks, so this round shows no rival-answer problem. The blanks fell on two level 1 clues. TOSCA was left blank twice at T__C_ by both the sports and current affairs fans: its clue says 'Title role' without mentioning opera, and stations refuse to broadcast a performance, not a role. KAYLANE was left blank at _A__A__ by the entertainment and current affairs fans: its clue says only 'Player', and Kansas City has teams in several sports. Not knowing the story is expected at level 1, but both clues also left the field unstated, which R1 does not clearly forbid.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.0029,
+   1.2933,
+   0.5429
+  ],
+  "own_topic": [
+   1.2075,
+   1.463,
+   0.7837
+  ],
+  "headline_self": [
+   0.7009,
+   0.524,
+   0.6457
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.2408,
+   0.1291,
+   0.6679
+  ],
+  "clue_overlap": [
+   0.1993,
+   0.1795,
+   0.6765
+  ],
+  "directness": [
+   0.4736,
+   0.5109,
+   0.5613
+  ],
+  "off_x_directness": [
+   0.5671,
+   0.7318,
+   0.6617
+  ],
+  "length": [
+   -0.1156,
+   0.0808,
+   0.4406
+  ],
+  "crossings": [
+   -0.0221,
+   0.1268,
+   0.4453
+  ],
+  "is_sports_fan": [
+   0.215,
+   0.2609,
+   0.4359
+  ],
+  "is_entertainment_fan": [
+   0.0186,
+   0.1106,
+   0.4361
+  ],
+  "is_current_affairs_fan": [
+   0.0171,
+   -0.0481,
+   0.435
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "Make plain what kind of thing the answer is (person, club, place, product, title) through a noun or unmistakable phrasing. Don't rely on a loose label or a name with two meanings. Signal the type only; at level 1 don't add identifying facts.",
+   "text": "Make plain what kind of thing the answer is, and its field: which sport, art form or trade. A bare 'player', 'role' or 'service' is too loose. The noun must fit the verb literally. At level 1 add no identifying facts beyond that.",
+   "reason": "R1 asked for a type noun, and both blanked clues technically had one, yet solvers still could not tell which field to search. Naming the field, and using a noun that makes literal sense in the sentence, tells solvers what is being asked without revealing who or what it is.",
+   "evidence": "TOSCA, clued as 'Title role that some southern US TV stations refused to broadcast', never mentions opera and was blank at T__C_ for the sports and current affairs fans. KAYLANE, clued as 'Player signed by Kansas City', names no sport and was blank at _A__A__ for the entertainment and current affairs fans.",
+   "expectation": "Every clue will let a reader who has not seen the article name both the type of answer and its field. Any word left blank with several crossing letters in place will have a clue that stated both, so the blank reflects not knowing the story."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

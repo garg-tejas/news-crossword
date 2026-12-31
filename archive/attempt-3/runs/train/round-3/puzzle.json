@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "#DOLPHINS",
+  "P#######I",
+  "O#BITCOIN",
+  "P#######G",
+  "O##W####A",
+  "V##H##K#P",
+  "INFANTINO",
+  "C##M##K#R",
+  "####ANIME"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DOLPHINS",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Animals that led a diver from one illegal fish trap to the next",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SINGAPORE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Country first to bring charges against a firm that US officials are also probing",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "POPOVIC",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Tony, who is quitting as Australia's football coach for a club job",
+   "topic": "sports",
+   "source": {
+    "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for Football Australia",
+    "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BITCOIN",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Cryptocurrency that lost almost half its dollar value this year",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Was 2026 the year that bitcoin ran out of hype?",
+    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WHAM",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "George Michael and Andrew Ridgeley's duo, top again with Last Christmas",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KIKI",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "clue": "Studio Ghibli's broomstick courier",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+    "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "INFANTINO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Official who has promised to reveal what a scrapped plan cost, lawyers and all",
+   "topic": "sports",
+   "source": {
+    "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ANIME",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Style of cartoon behind Naruto and Demon Slayer, booming in the UK",
+   "topic": "entertainment",
+   "source": {
+    "title": "Popularity of Japanese anime and manga surges among British teenagers",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "3D",
+     "guess": "POPOVIC"
+    },
+    {
+     "word": "5D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "6D",
+     "guess": "KIKI"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "4A",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "2D",
+     "guess": "SINGAPORE"
+    },
+    {
+     "word": "1A",
+     "guess": "DOLPHINS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "1A",
+     "guess": "DOLPHINS"
+    },
+    {
+     "word": "3D",
+     "guess": "POPOVIC"
+    },
+    {
+     "word": "6D",
+     "guess": "KIKI"
+    },
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "4A",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "2D",
+     "guess": "SINGAPORE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "8A",
+     "guess": "ANIME"
+    },
+    {
+     "word": "2D",
+     "guess": "SINGAPORE"
+    },
+    {
+     "word": "7A",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "5D",
+     "guess": "WHAM"
+    },
+    {
+     "word": "6D",
+     "guess": "KIKI"
+    },
+    {
+     "word": "1A",
+     "guess": "DOLPHINS"
+    },
+    {
+     "word": "3D",
+     "guess": "POPOVIC"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

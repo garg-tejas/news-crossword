@@ -1,0 +1,131 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 6.1,
+  "entertainment_fan": 5.79,
+  "current_affairs_fan": 5.95
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.546,
+  "entertainment_fan": 0.582,
+  "current_affairs_fan": 0.562
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "2"
+ ],
+ "diagnosis": "The entertainment and current affairs fans landed in band with 6 each. The sports fan was one over with 7, which I leave to the refitted solve model. Two of the three blanks came from clues that were loose about what was wanted. ROEFS was clued only as 'Footballer' although the story is about a goalkeeper saving a penalty, and two fans left it blank at __E__. CANNES was clued as 'Festival' without saying film, and the current affairs fan left it blank at _A____. WANG drew KARP from the sports fan and GATE from the entertainment fan, but the current affairs fan, who had read the article, got it with no letters. That is how a level 1 clue should behave, so R3 stays as it is, though KARP is a same-length tech boss worth watching for. COWS had the opposite problem: 'Farm animals' plus 'milked' gives the answer without the story, and the entertainment fan got it with no letters. The 'Surname of' wording in FRY and WANG made the wanted part clear, so R4 is holding up.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.2933,
+   1.3901,
+   0.5584
+  ],
+  "own_topic": [
+   1.463,
+   1.6219,
+   0.7853
+  ],
+  "headline_self": [
+   0.524,
+   0.652,
+   0.6665
+  ],
+  "headline_other": [
+   0.0,
+   0.1177,
+   0.6707
+  ],
+  "own_x_headline": [
+   0.1291,
+   0.0815,
+   0.6774
+  ],
+  "clue_overlap": [
+   0.1795,
+   0.2035,
+   0.6784
+  ],
+  "directness": [
+   0.5109,
+   0.5921,
+   0.5707
+  ],
+  "off_x_directness": [
+   0.7318,
+   0.9267,
+   0.6697
+  ],
+  "length": [
+   0.0808,
+   0.0125,
+   0.4192
+  ],
+  "crossings": [
+   0.1268,
+   0.3193,
+   0.4283
+  ],
+  "is_sports_fan": [
+   0.2609,
+   0.322,
+   0.4337
+  ],
+  "is_entertainment_fan": [
+   0.1106,
+   0.091,
+   0.4296
+  ],
+  "is_current_affairs_fan": [
+   -0.0481,
+   -0.0655,
+   0.4309
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "Make plain what kind of thing the answer is, and its field: which sport, art form or trade. A bare 'player', 'role' or 'service' is too loose. The noun must fit the verb literally. At level 1 add no identifying facts beyond that.",
+   "text": "Name the answer's exact kind and field, in the role it has in the story: 'defender', not 'footballer'; 'jazz festival', not 'festival'. The noun must fit the verb literally. At level 1 add no other identifying facts.",
+   "reason": "The expectation that every clue names both type and field was not fully met. Clues now give a type noun, but it can still be broader than the story supports, leaving solvers unsure what they are looking for. Asking for the exact role is a clearer instruction than asking for a type and field.",
+   "evidence": "ROEFS was clued as 'Footballer who gratefully collected a tame spot-kick', which never says goalkeeper, and the entertainment and current affairs fans left it blank at __E__. CANNES was clued as 'Festival where a three-hour-plus philosophical drama earned a shared acting prize', which never says film, and the current affairs fan left it blank at _A____.",
+   "expectation": "Every clue will use the most specific accurate noun for the answer's role in the story, so a reader who has not seen the article can say exactly what kind of person, place or thing is wanted. No blank will trace back to a broader noun than the story allowed."
+  },
+  {
+   "op": "add",
+   "id": "R5",
+   "text": "Don't let the clue's own wording hand over the answer: avoid pairing a category with a verb or quoted phrase that only one common word completes. Point to who said or did it and why it mattered, so the story does the work.",
+   "reason": "A clue that can be finished from everyday word association makes the news detail decorative and gives the solver no satisfaction. This rests on one clue, so it should be checked against the next rounds.",
+   "evidence": "COWS was clued as 'Farm animals Gucci's top clients were said to be milked like'. 'Farm animals' and 'milked' settle the answer without the Gucci story, and the entertainment fan, whose topic it was not, entered it at ____ with no crossing letters.",
+   "expectation": "No published clue will still point to its answer once the story details are removed and only the category and verb or quoted phrase are left."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

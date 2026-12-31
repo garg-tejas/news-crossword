@@ -9,6 +9,7 @@ ROLES = {
     "player":    {"model": "claude-haiku-5-5",  "effort": "low",    "max_tokens": 4000,  "timeout": 180},
     "writer":    {"model": "claude-sonnet-5-6", "effort": "medium", "max_tokens": 20000, "timeout": 900},
     "verifier":  {"model": "claude-sonnet-5-6", "effort": "low",    "max_tokens": 16000, "timeout": 600},
+    "rater":     {"model": "claude-sonnet-5-6", "effort": "low",    "max_tokens": 16000, "timeout": 600},
     "reflector": {"model": "claude-opus-5-6",   "effort": "high",   "max_tokens": 16000, "timeout": 600},
 }
 
@@ -23,7 +24,7 @@ MAX_RULES = 8
 LAYOUT_SECONDS = 6.0
 MAX_LAYOUTS = 2500
 EVAL_WORKERS = 3             # puzzles evaluated at once; grid searches still take turns
-ROUND_DECAY = 0.6            # evidence weight halves in ~1.4 rounds: the playbook changes the clues
+ROUND_DECAY = 0.8            # evidence weight per round of age: the playbook changes the clues
 UNATTEMPTED_WEIGHT = 0.3     # evidence weight of a word the persona never tried
 # selection bonuses, small next to the sum of three P(in band) terms (0..3)
 W_QUALITY, W_CROSSINGS, W_SAME_ARTICLE = 0.15, 0.05, 0.10
