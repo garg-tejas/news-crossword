@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-21",
+ "grid": [
+  "##C##R#A#",
+  "#GARFIELD",
+  "##S##Z#Y#",
+  "M#H##L#S#",
+  "O####A#S#",
+  "R##K###O#",
+  "PANETTONE",
+  "H##R#####",
+  "#MARLBORO"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CASH",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Singer who battled a snowstorm with Ramblin' Jack",
+   "topic": "entertainment",
+   "source": {
+    "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day? ",
+    "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RIZLA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "A thin slice of the empire that bidders are trying to roll up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ALYSSON",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Scorer of both goals in Aston Villa's win at Chelsea",
+   "topic": "sports",
+   "source": {
+    "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "GARFIELD",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "Blue contacts help him play a tech boss with a trust problem",
+   "topic": "entertainment",
+   "source": {
+    "title": "Why would I deceive you? How the techlash took over screens in 2026",
+    "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MORPH",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Early Aardman character seen on Take Hart",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KERR",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "clue": "Sam, the striker Chelsea want back",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PANETTONE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Festive slice Amorim's doubters said he'd never taste in Italy",
+   "topic": "sports",
+   "source": {
+    "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+    "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MARLBORO",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Famous brand from the US half of the £29bn suitors",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+    "published_date": "2026-12-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "6D",
+     "guess": "KERR"
+    },
+    {
+     "word": "7A",
+     "guess": "PANETTONE"
+    },
+    {
+     "word": "1D",
+     "guess": "CASH"
+    },
+    {
+     "word": "8A",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "2D",
+     "guess": "LEAF"
+    },
+    {
+     "word": "5D",
+     "guess": "MORPH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CASH"
+    },
+    {
+     "word": "4A",
+     "guess": "GARFIELD"
+    },
+    {
+     "word": "8A",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "6D",
+     "guess": "KERR"
+    },
+    {
+     "word": "3D",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "5D",
+     "guess": "MORPH"
+    },
+    {
+     "word": "7A",
+     "guess": "PANETTONE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MARLBORO"
+    },
+    {
+     "word": "3D",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "7A",
+     "guess": "PANETTONE"
+    },
+    {
+     "word": "6D",
+     "guess": "KERR"
+    },
+    {
+     "word": "1D",
+     "guess": "CASH"
+    },
+    {
+     "word": "2D",
+     "guess": "PAPER"
+    },
+    {
+     "word": "5D",
+     "guess": "MORPH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

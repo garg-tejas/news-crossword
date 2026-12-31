@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-22",
+ "grid": [
+  "#########",
+  "##J###K#U",
+  "##A##BOND",
+  "##N#X#N#O",
+  "##SPIES#G",
+  "##E#A#T#I",
+  "PANDORA#E",
+  "####M#S##",
+  "#KYLIE###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "JANSEN",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "South Africa's left-arm all-rounder who had a quiet Test at the Wanderers",
+   "topic": "sports",
+   "source": {
+    "title": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+    "url": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "KONSTAS",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Shield runscorer drafted in after Australia's Adelaide flop",
+   "topic": "sports",
+   "source": {
+    "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+    "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "UDOGIE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Destiny, whom Bradley Barcola caught in the box",
+   "topic": "sports",
+   "source": {
+    "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+    "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BOND",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "James, whose casting race is sent up in Bait",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "XIAOMI",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Maker of the electric SU7 that impressed Jim Farley",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+    "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SPIES",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Suspected agents who fell for a Hyde Park dead drop",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chinese spies thought to have targeted US news site reporting on national security",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PANDORA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "The girl Adrian Mole is infatuated with in the new adaptation",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KYLIE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Singer behind last year's Christmas No 1",
+   "topic": "entertainment",
+   "source": {
+    "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+    "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+    "published_date": "2026-12-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "JANSEN"
+    },
+    {
+     "word": "2D",
+     "guess": "KONSTAS"
+    },
+    {
+     "word": "3D",
+     "guess": "UDOGIE"
+    },
+    {
+     "word": "6A",
+     "guess": "SPIES"
+    },
+    {
+     "word": "7A",
+     "guess": "PANDORA"
+    },
+    {
+     "word": "4A",
+     "guess": "BOND"
+    },
+    {
+     "word": "5D",
+     "guess": "XIAOMI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KYLIE"
+    },
+    {
+     "word": "4A",
+     "guess": "BOND"
+    },
+    {
+     "word": "7A",
+     "guess": "PANDORA"
+    },
+    {
+     "word": "6A",
+     "guess": "SPIES"
+    },
+    {
+     "word": "1D",
+     "guess": "JANSEN"
+    },
+    {
+     "word": "5D",
+     "guess": "XIAOMI"
+    },
+    {
+     "word": "2D",
+     "guess": "KONSTAS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "SPIES"
+    },
+    {
+     "word": "5D",
+     "guess": "XIAOMI"
+    },
+    {
+     "word": "1D",
+     "guess": "JANSEN"
+    },
+    {
+     "word": "7A",
+     "guess": "PANDORA"
+    },
+    {
+     "word": "2D",
+     "guess": "KONSTAS"
+    },
+    {
+     "word": "4A",
+     "guess": "BOND"
+    },
+    {
+     "word": "3D",
+     "guess": "UDOGIE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

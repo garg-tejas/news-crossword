@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-19",
+ "grid": [
+  "######S##",
+  "####SHAUN",
+  "#V##T#N#A",
+  "#A##R#T#N",
+  "#N#WIZARD",
+  "#C##C###Y",
+  "SENATE###",
+  "####L####",
+  "#BICYCLE#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SANTA",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Haaland went incognito as this festive figure",
+   "topic": "sports",
+   "source": {
+    "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SHAUN",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "___ the Sheep, a festive film pick",
+   "topic": "entertainment",
+   "source": {
+    "title": "This is the greatest show! Your ultimate festive movie guide 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/this-is-the-greatest-show-your-ultimate-festive-movie-guide-2026",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "STRICTLY",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "BBC One show whose winner is announced on tonight's big night",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: can Michael Sheen pull off his big theatre project?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "NANDY",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Culture secretary Lisa",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
+    "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "VANCE",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "He dismissed hecklers as a few ankle biters",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention ",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "WIZARD",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Shout now aimed at Hammed Animashaun in the street",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SENATE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Elected body Burnham wants instead of the House of Lords",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BICYCLE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "It sometimes gets a Forest midfielder to training faster",
+   "topic": "sports",
+   "source": {
+    "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+    "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+    "published_date": "2026-12-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "7A",
+     "guess": "BICYCLE"
+    },
+    {
+     "word": "6A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "2A",
+     "guess": "SHAUN"
+    },
+    {
+     "word": "5A",
+     "guess": "WIZARD"
+    },
+    {
+     "word": "3D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "2D",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SHAUN"
+    },
+    {
+     "word": "1D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "5A",
+     "guess": "WIZARD"
+    },
+    {
+     "word": "3D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "6A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "2D",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "7A",
+     "guess": "BICYCLE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "5A",
+     "guess": "WIZARD"
+    },
+    {
+     "word": "4D",
+     "guess": "VANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "2A",
+     "guess": "SHAUN"
+    },
+    {
+     "word": "3D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "BICYCLE"
+    },
+    {
+     "word": "2D",
+     "guess": "STRICTLY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

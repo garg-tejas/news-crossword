@@ -1,0 +1,519 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CHATGPT",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: could equally be Claude or Gemini. 3: 'OpenAI-style' is muddled, and the article doesn't list these chatbots among Mind's concerns."
+  },
+  {
+   "answer": "TRIBE",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: he missed training and was isolated, so he wasn't 'training alone'. 3: the article never says he bats at No 3."
+  },
+  {
+   "answer": "MOEEN",
+   "levels": [
+    "2"
+   ],
+   "why": "2: also fits Hales, which is the same length."
+  },
+  {
+   "answer": "RENSHAW",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says nothing of a 'tight' hamstring, and Konstas has played Tests before, so he isn't a new face."
+  },
+  {
+   "answer": "CUMMINS",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1 and 2 apply equally to Hazlewood."
+  },
+  {
+   "answer": "PADUKONE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: describes a spark and a film, and doesn't point to Padukone as the answer."
+  },
+  {
+   "answer": "MIRANDA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: says the sitcom gave her its name, which is backwards, and the article doesn't name the sitcom."
+  },
+  {
+   "answer": "ROCKSTAR",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare definition not tied to the story."
+  },
+  {
+   "answer": "MARLBORO",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the suitor, not the brand, is targeting Imperial, and the cowboys aren't in the article."
+  },
+  {
+   "answer": "OXFAM",
+   "levels": [
+    "1"
+   ],
+   "why": "1: also fits Shelter and other listed charities."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BAYEUX",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A long yarn from France has Londoners lining up to follow the thread",
+    "2": "Source of the linen marvel that critics say justifies the British Museum queues",
+    "3": "French town whose famous embroidered strip is now on show at the British Museum"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EMIN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her second life left Tate visitors speaking in whispers",
+    "2": "Artist from Margate who filled a paint-shy gallery with her canvases",
+    "3": "Artist whose show 'A Second Life' at Tate Modern is hailed as a triumph of 2026"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOCKNEY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His Normandy year made a fond goodbye at the Serpentine",
+    "2": "Painter a critic ranks with Warhol and Picasso after this year's London show",
+    "3": "British artist behind 'A Year in Normandie' at the Serpentine"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOKUSAI",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He gets 36 goes at one peak in a south London gallery",
+    "2": "Japanese master whose great wave is rolling into Dulwich",
+    "3": "Artist of 'Thirty-Six Views of Mount Fuji', on show at Dulwich Picture Gallery"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CUSTARD",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sixty litres of yellow surplus had one shopper stumped",
+    "2": "Vanilla stuff marked down to $2 after a supermarket's delivery muddle",
+    "3": "Sweet sauce Woolworths was selling off cheap by the bottle on Christmas Eve"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BROCCOLI",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fourteen crates of little green trees: not what the store had in mind",
+    "2": "Vegetable that turned up by the 14-crate load at one Woolworths",
+    "3": "Green veg one Woolworths worker reported receiving in 14 crates after the cyber-attack"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CORIANDER",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A herb lover's lifetime supply landed in one cool room",
+    "2": "A Woolworths worker said '40 years' worth' of this herb paste arrived",
+    "3": "Herb whose paste swamped a Woolworths store after its delivery system went wrong"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHATGPT",
+   "article": "a03",
+   "topic": "other",
+   "clues": {
+    "2": "AI program named with Claude and Gemini as soaring in popularity"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "A Scot glaring at the home end as the clouds gather on Merseyside",
+    "2": "Football manager under fire from fans after six league games without a win",
+    "3": "Everton manager whose substitutions against Fulham were booed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "A thin squad and jeering fans: trouble on the blue side of a city",
+    "2": "Football club with the Premier League's smallest squad and owners seeking investors",
+    "3": "Club managed by David Moyes, facing Sunderland on Boxing Day"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Suffolk suitors who have given up chasing Tuchel's right-hand man",
+    "2": "Football club without a manager for its Boxing Day game with Brentford",
+    "3": "Club that dropped its move to hire Anthony Barry as manager"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "His trusted lieutenant looks like staying put rather than heading to Suffolk",
+    "2": "England football boss whose assistant was wanted at Portman Road",
+    "3": "England men's manager, whose No 2 Anthony Barry was an Ipswich target"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Sitting pretty at Christmas, yet somehow leaving fans underwhelmed",
+    "2": "Football champions six points clear despite only two wins in six",
+    "3": "The Gunners, Premier League leaders under Mikel Arteta"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SALIBA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "His bad back left a north London back line with less pace",
+    "2": "French footballer just returned to Arsenal's defence, still short of sharpness",
+    "3": "Arsenal defender whose injury absence has been blamed for leakier displays"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KANE",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "His Bavarian gamble has taken him to the top of the pile",
+    "2": "England footballer ranked the world's best male player of 2026",
+    "3": "Bayern Munich striker who tops the Guardian's top 100 footballers"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TRIBE",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Young cricketer put in isolation days after his Test debut"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "MOEEN",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "All-round cricketer whose Afghan adventure has been stumped",
+    "3": "Cricketer who, with Alex Hales, lost an appeal against the ECB"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HALES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "A freelance batter who may take his case from the crease to the courts",
+    "2": "Ex-England cricketer weighing legal action over an Afghan T20 block",
+    "3": "Cricketer who, with Moeen Ali, lost an appeal against the ECB"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RENSHAW",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Australian cricketer out of the Boxing Day Test, with Konstas called up",
+    "3": "Australia opener ruled out of the third Test against New Zealand"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "3": "Australian quick, nicknamed Cummo, set to return alongside Hazlewood"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AMEX",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Seagulls' perch that is about to get a next-door neighbour",
+    "2": "Football stadium beside which an £85m women's ground is planned",
+    "3": "Brighton's main stadium, finally opened after the club lost the Goldstone"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TOMASSON",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "A Dane steps in to steer the Canaries' season",
+    "2": "Former Sweden football boss now in charge at Norwich until the season ends",
+    "3": "Norwich's new interim head coach, previously manager of Blackburn"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EMILY",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An American abroad finally says adieu after six frothy seasons",
+    "2": "Netflix marketing whiz whose final run includes a trip to Greece",
+    "3": "Lily Collins's character in the Paris-set show now ending"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Studio that left fans waiting for a treat until the cleaners arrived",
+    "2": "Film-maker that backtracked over who could see its Red Hulks scene",
+    "3": "Studio behind Avengers: Doomsday and its restricted post-credits scene"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Super team whose fans sat through the credits, some for nothing",
+    "2": "Heroes whose new film kept its extra scene for premium screens",
+    "3": "Marvel team starring in the new film subtitled 'Doomsday'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KING",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A royally titled comeback after three years away",
+    "2": "Christmas action film pairing a star with his daughter Suhana",
+    "3": "Shah Rukh Khan's new blockbuster, in which he plays a hitman"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PADUKONE",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actress who plays forensics expert Ginny in Shah Rukh Khan's new film",
+    "3": "Deepika, Khan's co-star and love interest in 'King'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Once she played the fraud on TV; now she dines with the partner",
+    "2": "Actress at the jaw-dropping dinner in 'You Can See Everything'",
+    "3": "Amanda, who won an Emmy for portraying Elizabeth Holmes"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FIELDER",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A deadpan inquisitor at the year's most awkward supper",
+    "2": "Comedian-film-maker at the dinner table in 'You Can See Everything'",
+    "3": "Nathan, the maker of the Elizabeth Holmes documentary"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MIRANDA",
+   "article": "a36",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Such fun to have her back hosting Victorian antics",
+    "3": "First name of the host of BBC One's Celebrity Parlour Games"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MELBOURNE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A second version of this city lets you fly past its trams as a balloon",
+    "2": "Australian city that Bryce Adams has rebuilt as a free explorable game",
+    "3": "Home city recreated in a GTA-style 3D map with live trains and radio"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game makers who might one day head Down Under",
+    "2": "Developer that reportedly toured Miami to build its latest open world"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IMPERIAL",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its board finally looks ready to say yes at the fifth time of asking",
+    "2": "FTSE 100 tobacco firm courted by Altria and Japan Tobacco",
+    "3": "Maker of Davidoff cigarettes facing a £30.2bn takeover"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MARLBORO",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Altria's famous cigarette brand, as the US firm bids for a British rival",
+    "3": "Best-known smoke of Altria, joint bidder for Imperial Brands"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHELL",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Europe's profit pearl comes out of this as oil prices soar",
+    "2": "Oil giant forecast to nearly double its annual profit to $36.5bn",
+    "3": "Company expected to lead Europe's listed oil firms on 2026 profits"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JARROLDS",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A family firm in Norfolk that keeps the tills ringing as rivals shut",
+    "2": "Norwich department store thriving by teaming up with local businesses",
+    "3": "Family-controlled Norwich store whose sales are set to top £40m"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SANTA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He lends his name to a year-end lift in share prices",
+    "2": "Festive figure credited as the FTSE 100 neared a record on Christmas Eve",
+    "3": "'___ rally': the late-December rise in stock markets"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SHELTER",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Housing voice that finds itself left out in the cold by a party",
+    "2": "Charity on Reform's blocklist after criticising a social housing plan",
+    "3": "Homelessness charity listed with Oxfam as 'anti-Reform'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OXFAM",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Charity that condemned 'hateful language' and landed on a party blocklist",
+    "3": "Charity whose Welsh head, Bethan Sayed, defended open debate with Reform"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He says the taxman is all over him",
+    "2": "Party leader facing questions over tax on a £5m gift",
+    "3": "Reform UK leader who spoke to a US podcast about tax officials"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HARBORNE",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His very generous present is still causing a political headache",
+    "2": "Crypto billionaire whose £5m to a party leader is under investigation",
+    "3": "Christopher, who gave Nigel Farage £5m"
+   },
+   "quality": 3
+  }
+ ]
+}

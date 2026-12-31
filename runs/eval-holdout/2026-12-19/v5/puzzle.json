@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-19",
+ "grid": [
+  "#########",
+  "###S####S",
+  "#LEEDS##A",
+  "#A#N#C##N",
+  "#M#A#ROOT",
+  "#P#T#O##A",
+  "BADENOCH#",
+  "#R###G###",
+  "#D#SHEEN#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SENATE",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "A half-sized successor that voters would fill from party lists",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SANTA",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Festive character Erling Haaland dressed up as to surprise children",
+   "topic": "sports",
+   "source": {
+    "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Daniel Farke's team, now 12 home league games without defeat",
+   "topic": "sports",
+   "source": {
+    "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+    "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LAMPARD",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "He kept faith with his under-fire keeper and got a first draw for it",
+   "topic": "sports",
+   "source": {
+    "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+    "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SCROOGE",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "He only gets to speak while those around him burst into song",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+    "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ROOT",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "clue": "England captain who made an unbeaten 148 against South Africa",
+   "topic": "sports",
+   "source": {
+    "title": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
+    "url": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BADENOCH",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "She says any of her team behaving like that would be out the door",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SHEEN",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Actor setting up a new theatre company in Wales and starring as Owain Glyndwr",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: can Michael Sheen pull off his big theatre project?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
+    "published_date": "2026-12-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "3A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "3D",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "7A",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "1D",
+     "guess": "DEPUTY"
+    },
+    {
+     "word": "6A",
+     "guess": "SACKABLE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "3A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "4D",
+     "guess": "SCROOGE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "DEPUTY"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "3A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1D",
+     "guess": "SENATE"
+    },
+    {
+     "word": "7A",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "3D",
+     "guess": "LOYALTY"
+    },
+    {
+     "word": "6A",
+     "guess": "EXPELLED"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

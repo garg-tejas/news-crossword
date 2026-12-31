@@ -1,0 +1,513 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "PEERS",
+   "levels": [
+    "1"
+   ],
+   "why": "1 is too vague: nothing ties it to the Lords or clearly points to PEERS."
+  },
+  {
+   "answer": "BACKFLIP",
+   "levels": [
+    "1"
+   ],
+   "why": "1 is a bare definition with no tie to the story."
+  },
+  {
+   "answer": "STOKES",
+   "levels": [
+    "1"
+   ],
+   "why": "1 names neither Stokes, his role nor a clear link, so it doesn't point unambiguously to him."
+  },
+  {
+   "answer": "SAKA",
+   "levels": [
+    "1"
+   ],
+   "why": "1 is generic and could apply to any injured player or absentee."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "1"
+   ],
+   "why": "1 names no club or player and could fit any manager."
+  },
+  {
+   "answer": "RAHUL",
+   "levels": [
+    "1"
+   ],
+   "why": "1 doesn't identify the country or player, so it isn't unambiguous."
+  },
+  {
+   "answer": "PONCHO",
+   "levels": [
+    "1"
+   ],
+   "why": "1 is obscure and doesn't tie to Eastwood or point clearly to PONCHO."
+  },
+  {
+   "answer": "GARFIELD",
+   "levels": [
+    "1"
+   ],
+   "why": "1 names no actor, film or subject, and relies on outside knowledge of an earlier role."
+  },
+  {
+   "answer": "PRADA",
+   "levels": [
+    "2"
+   ],
+   "why": "2 also fits Ralph Lauren, which the article lists alongside Chanel."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PETBARN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cyber intruders got into this kennel of customer details",
+    "2": "Greencross retailer that told shoppers a database had been accessed",
+    "3": "Pet supply chain that disclosed a cyber-attack"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PEERS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "83 of these turned up on fewer than 10% of possible sitting days",
+    "3": "Members of the upper house whose patchy attendance is in the spotlight"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Scored a duck for attendance, but did bowl two written questions",
+    "2": "Ex-cricketer who missed all 163 sitting days of the year",
+    "3": "Cricketing Ian put in the Lords by Boris Johnson"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BACKFLIP",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "2": "Sam Kerr's sudden return to her old club is her most memorable one yet",
+    "3": "Headline word for Kerr's somersaulting change of mind about leaving Chelsea"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Where goodbye turned out to mean see you in six months",
+    "2": "WSL leaders who solved a striker shortage with a familiar face",
+    "3": "London club that has just re-signed Sam Kerr"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAZIO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Cup flops in August, unbeaten pace-setters by Christmas",
+    "2": "Biancocelesti who sit five points clear in Serie A",
+    "3": "Gattuso's Roman side that faced Inter in the Supercoppa"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GATTUSO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "He told everyone to pipe down and get on their bikes",
+    "2": "Coach who insisted his table-toppers were still underdogs",
+    "3": "Lazio's head coach, unbeaten since a cup shock"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MANTOVA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Second-tier spoilers who started a remarkable wake-up call",
+    "2": "Serie B side that dumped Lazio out of the Coppa Italia",
+    "3": "Team that beat Gattuso's side in his first official game"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STOKES",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "2": "All-rounder whose absence allows four specialist quicks",
+    "3": "Ben who Ollie Robinson says England are stronger without"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARCHER",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "One of a fresh foursome taking aim at South Africa",
+    "2": "Jofra in England's perfectly balanced seam quartet",
+    "3": "Quick bowler named with Atkinson, Baker and Robinson"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COSMOS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "A star-studded name whose universe has shrunk again",
+    "2": "Club bowing out after just one season in USL League One",
+    "3": "New York soccer team suspending operations"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ROSSI",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He walked when his vision and the owner's no longer matched",
+    "2": "Ex-Italy forward who quit as sporting director in New York",
+    "3": "Giuseppe, the Cosmos minority investor who left the role"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SAKA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "2": "Forward whose thigh has Arsenal practising patience",
+    "3": "Bukayo, whose return Arteta says will not be rushed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "2": "Boss who admits Arsenal have felt an England star's absence",
+    "3": "Arsenal manager wary of rushing Saka back"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RAHUL",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "India batter whose 458 runs came at an average of 76",
+    "3": "KL who earned nine votes for the Test team of the year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ACKERMAN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Told he'd never make it, he didn't listen",
+    "2": "South African opener who waited 11 domestic years for his chance",
+    "3": "Marques, with 596 Test runs in the team of the year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MURPHY",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Could finally wear the baggy green in his own backyard",
+    "2": "Victorian off-spinner waiting to learn if he'll play on Boxing Day",
+    "3": "Todd, in line for a home Test debut against New Zealand"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LYON",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "For years he was 'set and forget'; this summer he's left out",
+    "2": "Veteran off-spinner omitted as selectors press 'transition'",
+    "3": "Nathan, dropped from the squad to face New Zealand"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOPP",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "A German who leapt back into the last 32 after seven years",
+    "2": "He averaged over 100 to send the No 11 seed packing",
+    "3": "Max, who beat Wessel Nijman 3-0 at the darts"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VAR",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Ten years of second looks, and still arguments",
+    "2": "Tech that made its World Cup bow in Russia with 36 cameras watching",
+    "3": "Video referee system marking its first decade"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "The new broom who hurried screens into football",
+    "2": "He called a 2016 video trial a 'very pleasant experience'",
+    "3": "Fifa president who accelerated the move to video refereeing"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RULLI",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "The understudy City say keeps their No 1 on his toes",
+    "2": "Argentinian keeper with three Carabao Cup outings this season",
+    "3": "Gerónimo, Manchester City's back-up to Donnarumma"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "PONCHO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Garment Arnold Schwarzenegger recalled before the cigar and squint",
+    "3": "Clint Eastwood's western cape-like trademark, hailed in tributes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "INVICTUS",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An unconquered title that Morgan Freeman looks back on fondly",
+    "2": "Film that Freeman's tribute recalls making with Eastwood",
+    "3": "Eastwood-Freeman movie named in the joint Instagram statement"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAWHIDE",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A tough 'training ground' for a future Hollywood giant",
+    "2": "TV series where Clint Eastwood played Rowdy Yates",
+    "3": "Western serial that gave Eastwood his big break"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PEANUT",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its butter gave away a hidden proposal plan",
+    "2": "Justine Lupe's bedtime snack that ended up all over a ring box",
+    "3": "___ butter, which Lupe was scarfing when she found the ring"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MORGAN",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sharp-tongued sister who says you're not hot enough to talk like that",
+    "2": "Joanne's acerbic co-host in a hit romcom series",
+    "3": "Justine Lupe's character in Nobody Wants This"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARIA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A solo number? No, a trophy for Boy Soda's shelf",
+    "2": "Award that helped turn a shop worker's year around",
+    "3": "Boy Soda won this Australian music gong for his album"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FUTON",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Boy Soda's budget hotel, courtesy of a mate",
+    "2": "Where a hard-up singer crashed in Sydney after gigs",
+    "3": "Friend's fold-out bed Luafalealo slept on before his breakthrough"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALTMAN",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Softly spoken boss now getting the big-screen treatment",
+    "2": "Tech chief fired and rehired in a 2023 boardroom coup",
+    "3": "OpenAI co-founder Sam, subject of the film Artificial"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GARFIELD",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Andrew who brings an AI mogul to cinemas",
+    "3": "Actor playing Sam Altman in Artificial"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "How shoppers feel as they splash out like St Nick",
+    "2": "Dickensian mood of Americans despite strong holiday spending",
+    "3": "Americans are spending like Santa but feeling like this miser"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "PRADA",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A devilishly smart label on a street where bags glitter",
+    "3": "Italian luxury brand named among New York's flagship stores"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its cancelled orders have left a pile of spare brains",
+    "2": "Jensen Huang's company, whose unwanted GPUs are flooding resale",
+    "3": "Chipmaker behind the secondhand AI processor glut"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Got a stern diplomatic telling-off on X from Tirana",
+    "2": "Clacton MP accused of scapegoating to revive his fortunes",
+    "3": "Reform UK leader in a row with Albania's prime minister"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "POLANSKI",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He fancies a breather and letting others take the limelight",
+    "2": "Party leader who says he'll likely sit out upcoming byelections",
+    "3": "Green leader Zack"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIDELITY",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Faithful name asking customers to be on guard",
+    "2": "Pension firm whose email platform was hacked",
+    "3": "Provider that says customers' names and birth dates were stolen"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CORDUROYS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ribbed legwear that caught the eye in a festive political film",
+    "2": "Yellow trousers name-checked alongside a snowy churchyard",
+    "3": "Yellow ___, part of the look of Reform UK's Christmas advert"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTHUR",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "No round table, but he does get a seat at Christmas dinner",
+    "2": "Lonely churchgoer invited home in a party political film",
+    "3": "Older man at the centre of Reform UK's festive advert"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZOOPLA",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its figures show the house price gap closing from both ends",
+    "2": "Website forecasting a small 0.5% rise in UK home prices",
+    "3": "Property site that found the north-south divide at a 15-year low"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ORKNEY",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Islands where home values are sailing while London's sink",
+    "2": "Kirkwall, top of the house price risers, is its largest town",
+    "3": "Scottish isles named as racing ahead on property prices"
+   },
+   "quality": 3
+  }
+ ]
+}

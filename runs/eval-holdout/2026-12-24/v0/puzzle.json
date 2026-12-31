@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-24",
+ "grid": [
+  "MOYES#G##",
+  "A###H#O##",
+  "CUSTARD#G",
+  "R###W#F#R",
+  "O##FARAGE",
+  "N###R#T#E",
+  "####M#H#C",
+  "###KANE#E",
+  "######R##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MOYES",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Manager who glared at the home end after boos at Hill Dickinson Stadium",
+   "topic": "sports",
+   "source": {
+    "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MACRON",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "French leader whose wife Brigitte appeared in Emily in Paris",
+   "topic": "entertainment",
+   "source": {
+    "title": "Emily in Paris final season review – watching this is an absolute chore",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SHAWARMA",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Middle Eastern food the Avengers ate after the credits",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+    "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GODFATHER",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "The movie, with a famous sequel, that Fery binged at Wimbledon",
+   "topic": "sports",
+   "source": {
+    "title": "The 2026 sports time capsule: 20 stories we want to remember",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CUSTARD",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Vanilla treat marked down to $2 after a supermarket delivery muddle",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+    "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "GREECE",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Mediterranean country where Emily in Paris's last season begins",
+   "topic": "entertainment",
+   "source": {
+    "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Party leader facing questions over tax on a £5m gift",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Striker who tops the Guardian's list of the world's best male footballers",
+   "topic": "sports",
+   "source": {
+    "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+    "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "6A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAWARMA"
+    },
+    {
+     "word": "1D",
+     "guess": "MACRON"
+    },
+    {
+     "word": "3D",
+     "guess": "GODFATHER"
+    },
+    {
+     "word": "4A",
+     "guess": "CUSTARD"
+    },
+    {
+     "word": "5D",
+     "guess": "GREECE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MACRON"
+    },
+    {
+     "word": "1A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "6A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "5D",
+     "guess": "GREECE"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAWARMA"
+    },
+    {
+     "word": "4A",
+     "guess": "CUSTARD"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "4A",
+     "guess": "CUSTARD"
+    },
+    {
+     "word": "1D",
+     "guess": "MACRON"
+    },
+    {
+     "word": "1A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAWARMA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -17,12 +17,19 @@ input.ok{{background:#cfc}} input.bad{{background:#fcc}} li{{margin:.3rem 0}}
 <p><button onclick="check()">Check</button> <button onclick="reveal()">Reveal</button></p>
 <h2>Across</h2><ul>{across}</ul><h2>Down</h2><ul>{down}</ul>
 <script>
-const rows={rows}, numbers={numbers}, inputs=[];
+const rows={rows}, numbers={numbers}, inputs=[], at={{}};
+let down=false;  // typing direction; click a cell again to switch
+const step=(i,n)=>at[(i.r+(down?n:0))+','+(i.c+(down?0:n))];
 rows.forEach((row,r)=>{{const tr=document.getElementById('grid').insertRow();[...row].forEach((ch,c)=>{{
  const td=tr.insertCell(); if(ch==='#'){{td.className='block';return}}
  if(numbers[r+','+c]){{const s=document.createElement('span');s.textContent=numbers[r+','+c];td.appendChild(s)}}
  const i=document.createElement('input');i.maxLength=1;i.dataset.a=ch;i.setAttribute('aria-label','row '+(r+1)+' column '+(c+1));
- i.oninput=()=>i.className='';td.appendChild(i);inputs.push(i)}})}});
+ i.r=r;i.c=c;at[r+','+c]=i;
+ i.oninput=()=>{{i.className='';if(i.value&&step(i,1))step(i,1).focus()}};
+ i.onfocus=()=>{{if(!step(i,1)&&!step(i,-1))down=!down;i.select()}};
+ i.onmousedown=()=>{{if(document.activeElement===i)down=!down}};
+ i.onkeydown=e=>{{if(e.key==='Backspace'&&!i.value&&step(i,-1))step(i,-1).focus()}};
+ td.appendChild(i);inputs.push(i)}})}});
 function check(){{inputs.forEach(i=>i.className=i.value?(i.value.toUpperCase()===i.dataset.a?'ok':'bad'):'')}}
 function reveal(){{inputs.forEach(i=>{{i.value=i.dataset.a;i.className=''}})}}
 </script></body></html>

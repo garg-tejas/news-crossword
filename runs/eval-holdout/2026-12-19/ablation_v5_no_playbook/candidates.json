@@ -1,0 +1,459 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [
+  {
+   "answer": "BLINDFOLD",
+   "why": "not in article text"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "WHITECAPS",
+   "levels": [
+    "2"
+   ],
+   "why": "The article says it was their first MLS Cup, not their first title."
+  },
+  {
+   "answer": "LABORDA",
+   "levels": [
+    "1"
+   ],
+   "why": "Nothing in the article supports 'toast of the front page'."
+  },
+  {
+   "answer": "TROLL",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "Clue 1 gives no definition pointing to a troll. Clue 2 could also mean WITCH or GHOST, which are like-minded and also five letters."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "SHEEN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A star with plenty of polish is trying to give his homeland a new stage",
+    "2": "Hollywood's Michael, who plays Owain Glyndwr in his new theatre venture",
+    "3": "Actor Michael who is setting up a new theatre company in Wales"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "STRICTLY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where sequins go to settle things over three routines apiece",
+    "2": "Delta and Kai are among the finalists on this BBC One show tonight",
+    "3": "___ Come Dancing, which crowns its winner in tonight's final"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WHITECAPS",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Vancouver's wave-toppers, riding high despite talk of drifting elsewhere",
+    "3": "Vancouver team that beat the New England Revolution to win the MLS Cup"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LABORDA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "Uruguayan whose 65th-minute finish settled things at BC Place",
+    "3": "Mathías, scorer of the MLS Cup final winner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TURNER",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "New England's Matt, who made six first-half saves in the MLS Cup final",
+    "3": "Revolution goalkeeper praised as 'amazing' by coach Marko Mitrović"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SCHLAGER",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Glasner's pedal-powered first pick",
+    "2": "Forest's Austrian, who has won more tackles than anyone in the division",
+    "3": "Xaver, the Nottingham Forest midfielder who cycles to training"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SCHNITZEL",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "A breaded speciality on offer at a footballing Austrian's other business",
+    "2": "Wiener dish served at the guesthouse Xaver Schlager owns",
+    "3": "Wiener ___, on the menu at Schlager's place in Saint Valentin"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants the whispering against the palace to cease at once",
+    "2": "Andy, whose plan to abolish the Lords has stirred a royal row",
+    "3": "Prime minister who says anonymous briefings against the King must stop"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SENATE",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Elected newcomer proposed to take over some very grand red benches",
+    "2": "Roughly 400-strong body that would represent the nations and regions",
+    "3": "Elected chamber Burnham wants in place of the House of Lords"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LORDS",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Their House is up for a radical makeover",
+    "2": "Upper chamber whose future has drawn a rare palace statement",
+    "3": "House of ___, which the prime minister plans to abolish"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WIZARD",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Once an insult, now what fans affectionately yell at Hammed Animashaun",
+    "2": "The distinctly unmagical host of LagOz in a hit SNL UK sketch",
+    "3": "Animashaun's character in Nigerian Wicked: the ___ of LagOz"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "TROLL",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Hammed Animashaun's role in the BBC's The Baddies"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ERIVO",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guest host who went looking for magic and found lurking cousins",
+    "2": "Cynthia, who shares a much-watched sketch with Hammed Animashaun",
+    "3": "Wicked star who hosted SNL UK and appeared in Nigerian Wicked"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BBC",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Auntie's funding has the front pages in a right old state",
+    "2": "Broadcaster whose £180 fee may give way to a £150 charge on households",
+    "3": "Corporation at the centre of the licence fee row"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LEVY",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Everyone chips in: the proposed new deal for funding Auntie",
+    "2": "Universal £150 charge floated by the prime minister",
+    "3": "Household ___ proposed to replace the TV licence fee"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Elland Road hosts who gratefully unwrapped some early presents",
+    "2": "Daniel Farke's side, now 12 league games unbeaten at home",
+    "3": "Team that beat 10-man Fulham 3-0"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Secret Santa at the Trafford Centre who delivered twice on the pitch too",
+    "2": "City's Norwegian, who scored with a header and a poke against Hull",
+    "3": "Erling, whose double gave Manchester City a 2-1 win"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SANTA",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Incognito role a Norwegian striker reckons he played well again",
+    "2": "Guise in which Erling Haaland surprised children this week",
+    "3": "Haaland dressed up as him at the Trafford Centre"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An old softie in the making, played by a retired chorister",
+    "2": "Jeremy Peaker snarls as him before turning into a giggling nitwit",
+    "3": "Miser at the heart of Opera North's musical Christmas Carol"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ACCORDION",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It gets squeezed into Deck the halls, rather unruly",
+    "2": "Instrument joining piano, double bass and bells in Will Todd's score",
+    "3": "Squeezebox played in Opera North's Christmas Carol"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LAPLANDUK",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A festive world that Father Christmas apparently never advertises",
+    "2": "The Battles' attraction, drawing 400,000 visitors to Ascot and Manchester",
+    "3": "Immersive Christmas experience whose founders won't sell up"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SLEIGH",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Festive transport now figuratively pointed towards America",
+    "2": "What the Battles are 'aiming further afield' as they plan to expand",
+    "3": "Santa's vehicle, used to describe LaplandUK's plans for growth"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "PARLOUR",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The room where Miranda Hart is on firm ground explaining Poor Pussy",
+    "2": "Victorian kind of games revived by comedians this Christmas Eve",
+    "3": "Celebrity ___ Games, on BBC One"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GAKPO",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "The one that got away from Spurs, then came back to bite them twice",
+    "2": "Dutch winger whose 83rd-minute header won it at Anfield",
+    "3": "Cody, scorer of both Liverpool goals against Tottenham"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Where Tottenham's latest punishment felt all too familiar",
+    "2": "Ground where James Maddison's cheeky leveller wasn't enough",
+    "3": "Liverpool's home, scene of the 2-1 win over Spurs"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PENALTY",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "A spot of bother: De Zerbi says it was clear, the referee says no contact",
+    "2": "What Spurs wanted when Udogie went down in the area",
+    "3": "Spot kick that Tottenham claim they were denied at Liverpool"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VANCE",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He heard a few 'ankle biters' out there",
+    "2": "His speech in Phoenix met boos, partly drowned by recorded cheers",
+    "3": "US vice-president heckled at the Turning Point convention"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SAKAMOTO",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "An unlikely head for heights rescued a point for the Sky Blues' visit south",
+    "2": "Japanese winger who nodded in a late corner at Bournemouth",
+    "3": "Tatsuhiro, scorer of Coventry's equaliser"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ACKERMAN",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "He hit a full house and gave the home crowd something to sing about",
+    "2": "South African who raced to a century off just 87 balls",
+    "3": "Marques, whose blazing ton lifted South Africa's chase of 551"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Road warriors who made the most of an early red card",
+    "2": "Matthias Jaissle's side, with more away points than anyone this season",
+    "3": "Team that hit four to crush Brentford"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KELLEHER",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "His trip outside the box proved very costly",
+    "2": "Brentford's Caoimhín, dismissed after 31 minutes",
+    "3": "Keeper sent off for fouling Joelinton against Newcastle"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ASOS",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Some of its clothes horses, it turns out, never existed",
+    "2": "Online retailer that told staff it aims to become an 'AI studio'",
+    "3": "Fashion firm using AI-generated models without telling shoppers"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HEARTS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Men in maroon out to show last season's title race was no fluke",
+    "2": "Tony Bloom-backed underdogs heading to Ibrox",
+    "3": "Edinburgh club from Tynecastle challenging Rangers for the title"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IBROX",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Where the underdogs in maroon get a free hit on Sunday",
+    "2": "Ground that Derek McInnes moved to in June, leaving Tynecastle",
+    "3": "Rangers' home, where Hearts visit on Sunday"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SWEDEN",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where a house and a wife wait while Charles worries in Britain",
+    "2": "Country whose post-Brexit removals of Britons worry the Foreign Office",
+    "3": "Nation that deported Charles after nearly a decade there"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AARDMAN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The studio whose latest flock of sight gags includes a mad-science mix-up",
+    "2": "Makers of The Beast of Mossy Bottom",
+    "3": "Animation studio behind the new Shaun the Sheep film"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Marvel's team, looking backwards in order to move forwards",
+    "2": "Their latest outing sets things up for Secret Wars next year",
+    "3": "___: Doomsday, the superhero blockbuster now ripe for discussion"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TASMANIA",
+   "article": "a30",
+   "topic": "other",
+   "clues": {
+    "1": "Island where very old timber is telling tales about summers past",
+    "2": "Home of the Huon pines used to rebuild 2,000 years of temperatures",
+    "3": "Australian state whose ancient trees are being studied for climate clues"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ASTRONAUT",
+   "article": "a14",
+   "topic": "other",
+   "clues": {
+    "1": "Job title whose high hopes have been grounded by a funding gap",
+    "2": "What Katherine Bennell-Pegg is, though her 2028 trip is now in doubt",
+    "3": "Space traveller Australia failed to strike a deal to send to the ISS"
+   },
+   "quality": 4
+  }
+ ]
+}

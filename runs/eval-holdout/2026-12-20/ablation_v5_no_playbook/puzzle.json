@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-20",
+ "grid": [
+  "######F##",
+  "##BATTERY",
+  "C##L##R##",
+  "U#ADVENT#",
+  "M##E##A#C",
+  "B##R##N#A",
+  "ROOT##D#P",
+  "I##O##E#R",
+  "A##N#ASDA"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "FERNANDES",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "A captain who simply won't hear of going down",
+   "topic": "sports",
+   "source": {
+    "title": "‘It won’t happen to Manchester United’: Fernandes confident drop can be avoided",
+    "url": "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BATTERY",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Power pack in an electric Jaguar that is now limited",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+    "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ALDERTON",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "She stirred up Longbourn and split the viewers",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/fun-to-abysmal-viewers-verdicts-on-the-new-pride-and-prejudice",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CUMBRIA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Home of a clean-up now stretching to 2145",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+    "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ADVENT",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Calendar type where every door hides another hacked retailer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse",
+    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "CAPRA",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Frank who handpicked everyone, right down to the extras",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+    "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROOT",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "He says the big win over South Africa is only a start",
+   "topic": "sports",
+   "source": {
+    "title": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ASDA",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Supermarket chain the Issa brothers backed a deal for in 2020",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+    "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+    "published_date": "2026-12-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "2A",
+     "guess": "BATTERY"
+    },
+    {
+     "word": "5A",
+     "guess": "ADVENT"
+    },
+    {
+     "word": "8A",
+     "guess": "ASDA"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "6D",
+     "guess": "CAPRA"
+    },
+    {
+     "word": "2A",
+     "guess": "BATTERY"
+    },
+    {
+     "word": "4D",
+     "guess": "CUMBRIA"
+    },
+    {
+     "word": "8A",
+     "guess": "ASDA"
+    },
+    {
+     "word": "5A",
+     "guess": "ADVENT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASDA"
+    },
+    {
+     "word": "7A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "2A",
+     "guess": "BATTERY"
+    },
+    {
+     "word": "5A",
+     "guess": "ADVENT"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "CUMBRIA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-19",
+ "grid": [
+  "S###SANTA",
+  "C####C##S",
+  "H#VANCE#O",
+  "N####O##S",
+  "I##IBROX#",
+  "T####D###",
+  "Z##ERIVO#",
+  "E####O###",
+  "LAPLANDUK"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SCHNITZEL",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "A breaded speciality on offer at a footballing Austrian's other business",
+   "topic": "sports",
+   "source": {
+    "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+    "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SANTA",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Haaland dressed up as him at the Trafford Centre",
+   "topic": "sports",
+   "source": {
+    "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ACCORDION",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "It gets squeezed into Deck the halls, rather unruly",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+    "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ASOS",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Some of its clothes horses, it turns out, never existed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+    "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "VANCE",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "US vice-president heckled at the Turning Point convention",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention ",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "IBROX",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Rangers' home, where Hearts visit on Sunday",
+   "topic": "sports",
+   "source": {
+    "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm ",
+    "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ERIVO",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Wicked star who hosted SNL UK and appeared in Nigerian Wicked",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "LAPLANDUK",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "A festive world that Father Christmas apparently never advertises",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
+    "url": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
+    "published_date": "2026-12-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SANTA"
+    },
+    {
+     "word": "1D",
+     "guess": "SCHNITZEL"
+    },
+    {
+     "word": "5A",
+     "guess": "VANCE"
+    },
+    {
+     "word": "6A",
+     "guess": "IBROX"
+    },
+    {
+     "word": "8A",
+     "guess": "LAPLANDUK"
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "ASCERTAIN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "VANCE"
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "6A",
+     "guess": "IBROX"
+    },
+    {
+     "word": "8A",
+     "guess": "SANTALAND"
+    },
+    {
+     "word": "1D",
+     "guess": "SCHNITZEL"
+    },
+    {
+     "word": "8A",
+     "guess": "LAPLANDUK"
+    },
+    {
+     "word": "3D",
+     "guess": "ACCORDION"
+    },
+    {
+     "word": "2A",
+     "guess": "SANTA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "VANCE"
+    },
+    {
+     "word": "6A",
+     "guess": "IBROX"
+    },
+    {
+     "word": "8A",
+     "guess": "LAPLANDUK"
+    },
+    {
+     "word": "1D",
+     "guess": "SCHNITZEL"
+    },
+    {
+     "word": "2A",
+     "guess": "SANTA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ASOS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

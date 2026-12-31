@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-20",
+ "grid": [
+  "#########",
+  "##J#T#G##",
+  "#BAVUMA##",
+  "##G#R#R#B",
+  "#CULKIN#E",
+  "##A#E#A#N",
+  "DARCY#C#N",
+  "####S#H#E",
+  "#####ROOT"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "JAGUAR",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Carmaker capping how full some I-Pace batteries can get",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+    "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TURKEYS",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Festive birds used to describe unhappy Labour peers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+    "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GARNACHO",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Winger left out even when Villa named one substitute short",
+   "topic": "sports",
+   "source": {
+    "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+    "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BAVUMA",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "South Africa batter and captain who scored 81 against England",
+   "topic": "sports",
+   "source": {
+    "title": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/england-beat-south-africa-first-test-day-four-match-report-cricket",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BENNET",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Mary of this family gets a three-part Christmas special",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Other Bennet Sister: Becoming Mrs Hayward review – forget Pride and Prejudice … this is belting TV",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CULKIN",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "clue": "Home Alone star turning DJ for the festive radio schedule",
+   "topic": "entertainment",
+   "source": {
+    "title": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/macaulay-culkin-on-the-decks-bob-mortimers-shipping-forecast-your-guide-to-the-greatest-christmas-radio",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DARCY",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Mr who is Lizzy's love interest in the new adaptation",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/fun-to-abysmal-viewers-verdicts-on-the-new-pride-and-prejudice",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ROOT",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Joe who told his players not to get carried away",
+   "topic": "sports",
+   "source": {
+    "title": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+    "published_date": "2026-12-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "6A",
+     "guess": "CULKIN"
+    },
+    {
+     "word": "7A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "1D",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "4A",
+     "guess": "BAVUMA"
+    },
+    {
+     "word": "2D",
+     "guess": "TURKEYS"
+    },
+    {
+     "word": "3D",
+     "guess": "GARNACHO"
+    },
+    {
+     "word": "5D",
+     "guess": "BENNET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CULKIN"
+    },
+    {
+     "word": "7A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "5D",
+     "guess": "BENNET"
+    },
+    {
+     "word": "8A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "4A",
+     "guess": "BAVUMA"
+    },
+    {
+     "word": "1D",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "3D",
+     "guess": "GARNACHO"
+    },
+    {
+     "word": "2D",
+     "guess": "TURKEYS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CULKIN"
+    },
+    {
+     "word": "7A",
+     "guess": "DARCY"
+    },
+    {
+     "word": "1D",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "2D",
+     "guess": "TURKEYS"
+    },
+    {
+     "word": "4A",
+     "guess": "BAVUMA"
+    },
+    {
+     "word": "3D",
+     "guess": "GARNACHO"
+    },
+    {
+     "word": "5D",
+     "guess": "BENNET"
+    },
+    {
+     "word": "8A",
+     "guess": "ROOT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

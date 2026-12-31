@@ -1,0 +1,478 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "GLYNDWR",
+   "levels": [
+    "1"
+   ],
+   "why": "'From the valleys' is not in the article and is misleading, as Glyndwr is not associated with the South Wales valleys."
+  },
+  {
+   "answer": "WHITECAPS",
+   "levels": [
+    "2"
+   ],
+   "why": "The article says it was their first MLS Cup, not their first title."
+  },
+  {
+   "answer": "SANTA",
+   "levels": [
+    "1"
+   ],
+   "why": "Haaland says he was 'at least as good' this year, not that he has improved."
+  },
+  {
+   "answer": "KELLEHER",
+   "levels": [
+    "3"
+   ],
+   "why": "'4-1 or thereabouts' is vague, unfinished wording."
+  },
+  {
+   "answer": "CAROL",
+   "levels": [
+    "1"
+   ],
+   "why": "The article never mentions Leeds."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "SHEEN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A Hollywood gloss on a brand-new Welsh stage venture",
+    "2": "Star followed by cameras for two years as he tries to launch a theatre company",
+    "3": "Actor setting up a new theatre company in Wales and starring as Owain Glyndwr"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GLYNDWR",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Welsh freedom fighter at the centre of a Hollywood star's first production",
+    "3": "Historical Owain played by Michael Sheen in his new company's opening drama"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STRICTLY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where three pairs must triple their efforts before the night is out",
+    "2": "TV contest whose finalists include Tabby and Mark, and John and Katya",
+    "3": "BBC One dance show holding its final, with three routines per couple"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WHITECAPS",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Their fans' banners plead for a future, even as the silverware arrives",
+    "3": "Football team that beat New England Revolution 1-0 to win the MLS Cup"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LABORDA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Sent on early to fill a gap, he ended up filling the net",
+    "2": "Uruguayan defender who was an unlikely hero of the MLS Cup final",
+    "3": "Substitute who scored Vancouver's 65th-minute winner against New England"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SCHLAGER",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "A midfield thinker who often gets to work under his own pedal power",
+    "2": "Austrian footballer who says players should train their minds as well as bodies",
+    "3": "Nottingham Forest midfielder who was Oliver Glasner's first signing as head coach"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "A secret gift-giver at the shops who handed out two more against the Tigers",
+    "2": "Striker whose header and close-range poke sank Hull",
+    "3": "Manchester City's Norwegian who scored twice in the 2-1 win over Hull"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SANTA",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Role Manchester City's goal machine played incognito at the Trafford Centre",
+    "3": "Festive character Erling Haaland dressed up as to surprise children"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GAKPO",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "He turned down the Londoners in summer, then turned them over",
+    "2": "Dutch winger who stayed on Merseyside and struck twice against Spurs",
+    "3": "Liverpool forward who headed the 83rd-minute winner against Tottenham"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SPURS",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Their coach says anyone who has played the game could see they were wronged",
+    "2": "Side that claims it was denied a spot-kick for contact on Udogie",
+    "3": "Roberto De Zerbi's team, beaten 2-1 at Liverpool"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Gratefully unwrapped a visitor's gifts to stay unbeaten on their own patch",
+    "2": "Side that missed a penalty yet still put three past ten-man Fulham",
+    "3": "Daniel Farke's team, now 12 home league games without defeat"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HEARTS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Last May's near-miss was no one-off, say those watching this maroon revolution",
+    "2": "Edinburgh football side backed by Tony Bloom, visiting leaders Rangers",
+    "3": "Tynecastle club that reached the Conference League playoff round by beating Pafos"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IBROX",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Where the maroon underdogs get a free hit on Sunday",
+    "2": "Glasgow ground hosting a clash between the leaders and Tony Bloom's risers",
+    "3": "Rangers' home stadium, where Hearts are the visitors this Sunday"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SAKAMOTO",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "An unlikely head for heights rescued the Sky Blues' point from a corner",
+    "2": "Japanese winger whose late effort frustrated Bournemouth",
+    "3": "Coventry player who headed the equaliser in the 1-1 draw with Bournemouth"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "He kept faith with his under-fire keeper and got a first draw for it",
+    "2": "Boss who praised Rushworth after his side hit back on the south coast",
+    "3": "Coventry's manager, pleased with the 1-1 draw at Bournemouth"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ACKERMAN",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "A batter who found the rope with every ball of one over and lifted a gloomy crowd",
+    "2": "South African who raced to a century off 87 balls against England",
+    "3": "Marques who hit a hundred as South Africa began chasing 551"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROOT",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "A captain's masterclass that left the hosts with a mountain to climb",
+    "2": "Batter who declared at tea once his side led by 550",
+    "3": "England captain who made an unbeaten 148 against South Africa"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KELLEHER",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "His early exit turned a comfortable lead into a second-half flood",
+    "2": "Brentford goalkeeper who tripped Joelinton just outside the area"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants the whispering from his own side silenced, sharpish",
+    "2": "Leader whose plan to scrap the upper chamber has ruffled the Palace",
+    "3": "Prime minister who says anonymous briefings against the King must stop"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALDERTON",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A royal aide whom unnamed officials suspect of taking reform personally",
+    "2": "Sir Clive, blamed by a government source for the Palace's intervention",
+    "3": "King's private secretary, due to step down next year, caught up in the Lords row"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She says any of her team behaving like that would be out the door",
+    "2": "Opposition leader calling for a leak inquiry over briefings about the King",
+    "3": "Conservative leader who accused ministers of trying to intimidate the Palace"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LORDS",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Their seats may give way to about 400 elected ones",
+    "2": "Upper chamber whose proposed abolition prompted a rare Palace statement",
+    "3": "Parliament's House that Andy Burnham plans to replace with a senate"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SENATE",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A half-sized successor that voters would fill from party lists",
+    "2": "Proposed new body 'of the nations and regions'",
+    "3": "Elected upper chamber Burnham wants in place of the House of Lords"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NANDY",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She warned MPs that an envied national institution could perish without change",
+    "2": "Cabinet minister who told parliament the BBC funding situation was 'that stark'",
+    "3": "Culture secretary defending the plan for a new way to fund the BBC"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LEVY",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Every household chips in, and the tabloids hit the roof",
+    "2": "The £150 charge that one front page feared might not leave the BBC better off",
+    "3": "Universal payment proposed to replace the BBC licence fee"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VANCE",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cheers were reportedly piped in to help him over the heckling",
+    "2": "Likely presidential hopeful who dismissed critics as 'ankle biters'",
+    "3": "US vice-president booed at Turning Point USA's convention in Phoenix"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ASOS",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where some of those showing off the outfits may never have drawn breath",
+    "2": "Online retailer found using computer-made models without telling shoppers",
+    "3": "Fashion firm whose AI-generated images were uncovered by a Guardian investigation"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STORM",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An agency boss's outfit is kicking up a fuss about digital rivals",
+    "2": "Simon Chambers's agency, warning that its human talent is extremely nervous",
+    "3": "Model management firm that scouted Kate Moss and now worries about AI"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LAPLANDUK",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its founders say their bearded host never advertises, and they won't sell up",
+    "2": "Family-run festive attraction drawing 400,000 visitors to Ascot and Manchester",
+    "3": "Alison and Mike Battle's Father Christmas experience, with US expansion planned"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ASCOT",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One of two British homes for a family's seasonal make-believe",
+    "2": "Town that, along with Manchester, hosts the Battles' festive business",
+    "3": "One of LaplandUK's two UK sites; the other is in Manchester"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WIZARD",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A shout in the street that an actor now takes as a compliment",
+    "2": "Penniless, powerless figure sought by Glinda and Elphaba in a hit sketch",
+    "3": "Hammed Animashaun's role in SNL UK's Nigerian Wicked: the ___ of LagOz"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "TROLL",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A comic's Christmas Day turn called for lots of strange noises",
+    "2": "Mischief-maker in The Baddies who keeps company with a witch and a ghost",
+    "3": "Creature voiced by Hammed Animashaun in the BBC's Julia Donaldson adaptation"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ERIVO",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A guest host whose quest for LagOz drew millions of views",
+    "2": "Star who played opposite Ayoade Bamgboye in a Nollywood spoof",
+    "3": "Cynthia who hosted SNL UK and appeared in Nigerian Wicked"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A hit documentary put her back in the spotlight, and her lawyers back in court",
+    "2": "Theranos founder seeking to overturn a fraud conviction",
+    "3": "Jailed tech boss who is the subject of You Can See Everything"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HARINGTON",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A thrones veteran who wigged up for the best of times and the worst",
+    "2": "Star who adapted a Dickens classic for Christmas and plays a boozy lawyer",
+    "3": "Game of Thrones actor playing Sydney Carton in A Tale of Two Cities"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CAROL",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Dickens title word in Opera North's new musical show",
+    "3": "Will Todd's score sets A Christmas ___ for Opera North Chorus"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He only gets to speak while those around him burst into song",
+    "2": "Old grump played by retired chorus member Jeremy Peaker",
+    "3": "Miser who reforms in Opera North's version of Dickens's festive tale"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PARLOUR",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The room where comedians revive blindfolded Victorian silliness",
+    "2": "Type of pastime, such as Poor Pussy, tried out by Katherine Ryan and Tom Allen",
+    "3": "Miranda Hart hosts Celebrity ___ Games on Christmas Eve"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WALTERS",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A star ambassador wants the evidence before the branches go",
+    "2": "Harry Potter film actor urging a charity board to pause and listen",
+    "3": "Julie who criticised the Samaritans' plan to close 100 branches"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AARDMAN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Studio that let a woolly boffin loose on the farm with a growth potion",
+    "2": "Animation house behind The Beast of Mossy Bottom",
+    "3": "Makers of the new Shaun the Sheep film in the festive movie guide"
+   },
+   "quality": 4
+  }
+ ]
+}

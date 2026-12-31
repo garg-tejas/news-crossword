@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-23",
+ "grid": [
+  "#####LYON",
+  "#G######V",
+  "#O#G####I",
+  "#TRAFFORD",
+  "#H#T####I",
+  "#ALTMAN#A",
+  "#M#U##A##",
+  "###S##P##",
+  "##BOTHAM#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "LYON",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Veteran off-spinner dropped from the New Zealand series squad",
+   "topic": "sports",
+   "source": {
+    "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+    "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Jensen Huang's firm, whose GPUs are suddenly in surplus",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GOTHAM",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "American club Sam Kerr has just left to return to Chelsea",
+   "topic": "sports",
+   "source": {
+    "title": "Sam Kerr’s Chelsea backflip puts her back in global spotlight in time for a last hurrah",
+    "url": "https://www.theguardian.com/football/blog/2026/dec/23/sam-kerr-chelsea-gotham-backflip-football-matildas",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "GATTUSO",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Coach whose side haven't lost since an August cup exit to Mantova",
+   "topic": "sports",
+   "source": {
+    "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+    "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "TRAFFORD",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Keeper whom City sold to Leeds for £45m",
+   "topic": "sports",
+   "source": {
+    "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+    "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ALTMAN",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "OpenAI co-founder played by Andrew Garfield",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+    "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "NAPA",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "clue": "Californian setting of the proposal in Nobody Wants This",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BOTHAM",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Ian, the former all-rounder with 0% Lords attendance this year",
+   "topic": "current_affairs",
+   "source": {
+    "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "LYON"
+    },
+    {
+     "word": "5A",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "4D",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "2D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "8A",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "GOTHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "7D",
+     "guess": "NAPA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "7D",
+     "guess": "NAPA"
+    },
+    {
+     "word": "8A",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "3D",
+     "guess": "GOTHAM"
+    },
+    {
+     "word": "5A",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "4D",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "2D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "3D",
+     "guess": "SUMMIT"
+    },
+    {
+     "word": "6A",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "7D",
+     "guess": "NAPA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-20",
+ "grid": [
+  "#CUMBRIA#",
+  "H####A##K",
+  "A#ROOT##Y",
+  "V####C##L",
+  "E#A##L##I",
+  "RADCLIFFE",
+  "T#H##F###",
+  "Z#A##F###",
+  "##N#TESCO"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CUMBRIA",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Where a clean-up job now stretches to 2145",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+    "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RATCLIFFE",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "A worried knight watched from the stands",
+   "topic": "sports",
+   "source": {
+    "title": "‘It won’t happen to Manchester United’: Fernandes confident drop can be avoided",
+    "url": "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HAVERTZ",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "His strike left United's defence smarting and stuck at the bottom",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+    "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "KYLIE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Minogue, who says another festive No 1 would be a miracle",
+   "topic": "entertainment",
+   "source": {
+    "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+    "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ROOT",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Joe, England's Test skipper after the win over South Africa",
+   "topic": "sports",
+   "source": {
+    "title": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ADHAN",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Property group, run by the Patel family, behind the Poundland rescue",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+    "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RADCLIFFE",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "He expects a 12-year-old to out-wizard him",
+   "topic": "entertainment",
+   "source": {
+    "title": "The magical - and gruelling - journey to find the next Daniel Radcliffe: ‘I think we stopped counting at 40,000’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TESCO",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Supermarket saying it keeps payment data for up to seven years after a transaction",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How long can organisations keep your data, and should you be concerned? ",
+    "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+    "published_date": "2026-12-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "4D",
+     "guess": "KYLIE"
+    },
+    {
+     "word": "3D",
+     "guess": "HAVERTZ"
+    },
+    {
+     "word": "8A",
+     "guess": "TESCO"
+    },
+    {
+     "word": "7A",
+     "guess": "RADCLIFFE"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "7A",
+     "guess": "RADCLIFFE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "TESCO"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "CUMBRIA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "TESCO"
+    },
+    {
+     "word": "5A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "6D",
+     "guess": "ADHAN"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

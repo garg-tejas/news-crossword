@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-22",
+ "grid": [
+  "#########",
+  "ZERBI####",
+  "#A####P#P",
+  "#S#G#KERR",
+  "#Y#O##N#I",
+  "#J#L##N#N",
+  "ZENDAYA#T",
+  "#T####N#E",
+  "###BAIT#R"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "ZERBI",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Italian coach fuming that Udogie got no spot-kick at Liverpool",
+   "topic": "sports",
+   "source": {
+    "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+    "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EASYJET",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "An orange flyer heading for new American ownership",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PENNANT",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "A founder with a flag-like name who flies the colours for football fashion",
+   "topic": "sports",
+   "source": {
+    "title": "Ten years of SEASON: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+    "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "PRINTER",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "AI may take over the world, but it can't unjam this",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI changed work in 2026 – just not how most predicted",
+    "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "GOLD",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Precious metal heading for its worst year since 2013",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+    "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "KERR",
+   "direction": "across",
+   "row": 4,
+   "col": 6,
+   "clue": "Sam who has rejoined Chelsea in a shock transfer",
+   "topic": "sports",
+   "source": {
+    "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+    "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ZENDAYA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "One name is all she needs, even when her on-screen lover picks another bride",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+    "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BAIT",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Riz Ahmed's show with two Golden Globe nominations",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+    "published_date": "2026-12-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "KERR"
+    },
+    {
+     "word": "1A",
+     "guess": "ZERBI"
+    },
+    {
+     "word": "5D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "2D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "3D",
+     "guess": "PENNANT"
+    },
+    {
+     "word": "4D",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BAIT"
+    },
+    {
+     "word": "6A",
+     "guess": "KERR"
+    },
+    {
+     "word": "5D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "1A",
+     "guess": "ZERBI"
+    },
+    {
+     "word": "2D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "4D",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "3D",
+     "guess": "PENNANT"
+    },
+    {
+     "word": "7A",
+     "guess": "ZENDAYA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "KERR"
+    },
+    {
+     "word": "5D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "1A",
+     "guess": "ZERBI"
+    },
+    {
+     "word": "2D",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "4D",
+     "guess": "PRINTER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

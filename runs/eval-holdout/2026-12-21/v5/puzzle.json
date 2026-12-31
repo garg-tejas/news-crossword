@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-21",
+ "grid": [
+  "###W##M##",
+  "MATILDAS#",
+  "A##G##P##",
+  "R#MAHMOOD",
+  "V##N##C##",
+  "E###C#H##",
+  "L##NAPOLI",
+  "####S####",
+  "DAUGHTER#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "WIGAN",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Athletic club where Roberto Martínez won the FA Cup, as he recalled on taking the US job",
+   "topic": "sports",
+   "source": {
+    "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+    "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MAPOCHO",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Its crabs and catfish came back; now there's fresh worry",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+    "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "MATILDAS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "They waltzed past North Korea towards next year's finals",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MARVEL",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Superhero studio behind Avengers: Doomsday",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+    "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MAHMOOD",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Scientists say she moved the goalposts from five years to ten",
+   "topic": "other",
+   "source": {
+    "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+    "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CASH",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Johnny, who drove through a snowstorm with Elliott",
+   "topic": "entertainment",
+   "source": {
+    "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day? ",
+    "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "NAPOLI",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Italian club owned by De Laurentiis, held by Atalanta",
+   "topic": "sports",
+   "source": {
+    "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+    "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DAUGHTER",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "A family addition that had OpenAI reaching for the off switch",
+   "topic": "current_affairs",
+   "source": {
+    "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+    "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+    "published_date": "2026-12-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "CASH"
+    },
+    {
+     "word": "1D",
+     "guess": "WIGAN"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "6A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "3A",
+     "guess": "MATILDAS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "DAUGHTER"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "CASH"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "1D",
+     "guess": "WIGAN"
+    },
+    {
+     "word": "7A",
+     "guess": "DAUGHTER"
+    },
+    {
+     "word": "6A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "DAUGHTER"
+    },
+    {
+     "word": "5D",
+     "guess": "CASH"
+    },
+    {
+     "word": "6A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "1D",
+     "guess": "WIGAN"
+    },
+    {
+     "word": "2D",
+     "guess": "MAPOCHO"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

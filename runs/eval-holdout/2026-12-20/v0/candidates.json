@@ -1,0 +1,536 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "NDOYE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Liam Delap also scored, so 'his strike' could mean either player."
+  },
+  {
+   "answer": "MOYES",
+   "levels": [
+    "1"
+   ],
+   "why": "1: It was his 500th Premier League match in charge of Everton, not simply his 500th in the Everton dugout."
+  },
+  {
+   "answer": "EMERY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A bare job title with no link to the story."
+  },
+  {
+   "answer": "IBROX",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A bare fact that would work on any day."
+  },
+  {
+   "answer": "IPSWICH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: 'Suffolk-named' is wrong, since Ipswich is in Suffolk but not named after it."
+  },
+  {
+   "answer": "ZUZU",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'Her' has no referent and nothing ties it to the film or to Grimes, so it is too vague."
+  },
+  {
+   "answer": "HOGWARTS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A general definition not tied to the story."
+  },
+  {
+   "answer": "SENATE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A generic definition that would work on any day."
+  },
+  {
+   "answer": "CUMBRIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A bare geographical fact."
+  },
+  {
+   "answer": "WOOLIES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A bare definition not tied to the hack."
+  },
+  {
+   "answer": "COACH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: A general definition that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "NDOYE",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Dan who got one of the goals as Everton were beaten 2-1",
+    "3": "Forest scorer alongside Liam Delap against Everton"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FOREST",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "They clung on, and climbed to 13th for their trouble",
+    "2": "Side that spoiled David Moyes's 500th league game as Everton boss",
+    "3": "Nottingham club that beat Everton 2-1"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Manager who lamented conceding two 'non-league goals'",
+    "3": "Everton boss, first name David, beaten at Nottingham"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "For him, a winger's January rescue is off the menu",
+    "2": "Xabi who says Garnacho's future is not something for now",
+    "3": "Chelsea manager with no plans to take back Garnacho"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GARNACHO",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "95 minutes of action and no way home before summer",
+    "2": "Winger left out even when Villa named one substitute short",
+    "3": "Chelsea loanee Alejandro, miserable at Aston Villa"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EMERY",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "He seems to have gone cold on his borrowed winger",
+    "2": "Unai who has left Garnacho out of eight squads running"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RANGERS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Their hunger is 'screaming out', says McInnes",
+    "2": "Glasgow side now unbeaten in 19 after a 4-1 win",
+    "3": "Derek McInnes's team, top of the Scottish Premiership at Christmas"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IBROX",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Where the two-horse race gets its next big showdown",
+    "2": "Celtic's destination on 3 January"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROOT",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He says the dream is lofty and still miles off",
+    "2": "Joe who told his players not to get carried away",
+    "3": "England captain after the 218-run win over South Africa"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BROOK",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Nine runs from the top man, yet England still strolled it",
+    "2": "Harry, the top-ranked batter, who had a quiet Test",
+    "3": "England star who scored only nine across two innings"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Patient resistance, with the odd flash of aggression, in a lost cause",
+    "2": "Temba who made 81 as South Africa fought back",
+    "3": "South Africa batter and captain who scored 81 against England"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Their six-point cushion was restored after a barrage",
+    "2": "Side that left Manchester United bottom at Christmas",
+    "3": "Mikel Arteta's league leaders, 3-2 winners over United"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "He made it three and restored a two-goal cushion",
+    "2": "Kai who exposed United's frail defence yet again",
+    "3": "Scorer of Arsenal's third goal against Manchester United"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "They'll soon be on to their third boss of the year",
+    "2": "Club without a win in ten that parted with Gary O'Neil"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CULKIN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Left home alone once, now let loose on the turntables",
+    "2": "Macaulay who has a Christmas Eve guest slot on Radio 2",
+    "3": "Home Alone star turning DJ for the festive radio schedule"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "GATWA",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Forever young and hook-handed in the same Boxing Day play",
+    "2": "Ncuti who takes two roles in a Radio 4 Barrie adaptation",
+    "3": "Actor playing both Peter Pan and Captain Hook"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "TINTIN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A flea-market galleon sets his quiff twitching",
+    "2": "Young reporter sailing into a Christmas Day mystery on Radio 4",
+    "3": "Hergé's hero, voiced by Jasper Talbot"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MINOGUE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She says topping the chart again would be a 'Christmas miracle'",
+    "2": "Singer who re-recorded Xmas with a children's choir",
+    "3": "Kylie, with a new charity version of her hit"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "After eight years, she has left the island",
+    "2": "Lauren who bowed out after more than 300 castaways",
+    "3": "Desert Island Discs host succeeded by Clare Balding"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WEAVER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She got the very last trip to the island on this host's watch",
+    "2": "Sigourney who revealed she impersonated a dog at an audition",
+    "3": "Alien star who was Lauren Laverne's final castaway"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DYNAMO",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His tricks are so unbelievable that the spell breaks",
+    "2": "Stage name of Steven Frayne in a new American magic tour",
+    "3": "Magician taking on Houdini's greatest feats"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOUDINI",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His straitjacket escape gets a modern copycat",
+    "2": "Idol whose stunts Steven Frayne tries to re-create",
+    "3": "Harry the escapologist pitted against Dynamo"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZUZU",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Karolyn Grimes's character, who knows what a ringing bell means",
+    "3": "Little girl in It's a Wonderful Life, hoisted on James Stewart"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BENNET",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The overlooked sister's surname, before she became Mrs Hayward",
+    "2": "Mary of this family gets a three-part Christmas special",
+    "3": "Surname in the title 'The Other ___ Sister'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DARCY",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Newly anxious rather than merely haughty, says one viewer",
+    "2": "Jack Lowden's role in Netflix's latest Austen",
+    "3": "Mr who is Lizzy's love interest in the new adaptation"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOGWARTS",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a 12-year-old Scot is due to arrive with polish",
+    "2": "School awaiting Dominic McLaughlin in HBO's new series"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CREPES",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Flat French fare on the menu as a comedy show opens",
+    "2": "Snack in the headline alongside crying rappers on SNL France",
+    "3": "Thin French pancakes named in the SNL France verdict"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PAYET",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His cold open served up a dad with sudden political passion",
+    "2": "Manu who was brave enough to host first",
+    "3": "Guest host of the opening SNL France"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "DECKS",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A mammoth mystery under the tree that changed student life",
+    "2": "DJ kit unwrapped as a joint Christmas and 21st present",
+    "3": "Turntable set the writer's parents gave as a gift"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants to succeed where Starmer watered things down",
+    "2": "Andy whose plan has upset many on the red benches",
+    "3": "Prime minister who wants to scrap the House of Lords"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LORDS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Red benches facing the chop",
+    "2": "Chamber criticised for patronage, privilege and sheer size",
+    "3": "House that Andy Burnham wants to abolish"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TURKEYS",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Peers likened to birds with no love for this festive surprise",
+    "2": "They 'did not enjoy their surprise Christmas present', said one peer",
+    "3": "Festive birds used to describe unhappy Labour peers"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "SENATE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "400 seats for the nations and regions, if the plan flies",
+    "2": "Burnham's proposed replacement for the unelected chamber"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A bargain chain lands a Blackburn owner",
+    "2": "Retailer that is Salim Patel's first shop business",
+    "3": "Budget chain being rescued by the Adhan Group"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ASDA",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The Issas' big supermarket basket",
+    "2": "Grocer bought in a 2020 deal backed by Patel's neighbours",
+    "3": "Supermarket the billionaire Issa brothers are best known for buying"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JAGUAR",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Big cat owners told to stop at 90%",
+    "2": "Carmaker capping how full some I-Pace batteries can get",
+    "3": "British maker of the I-Pace, part of JLR"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CUMBRIA",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Home of a clean-up now not due to finish until 2145",
+    "2": "County where the bill for a nuclear site has jumped £40bn"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "WOOLIES",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its staff took night shifts to keep an eye on the freezers",
+    "2": "Nickname of the grocer whose hack left shelves empty"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TESCO",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Every little bit of your data may stay for seven years",
+    "2": "Grocer that cites fraud checks for keeping purchase records",
+    "3": "Supermarket named alongside Sainsbury's on data retention"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MAHMOOD",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Her £10bn sum has been picked apart",
+    "2": "Shabana who is defending a 10-year wait for settlement",
+    "3": "Home secretary behind the new settlement rules"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COACH",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "Cinderella of transport, ready for the ball when trains stop",
+    "2": "Booming way to travel over Christmas, with seats guaranteed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ELEPHANTS",
+   "article": "a35",
+   "topic": "other",
+   "clues": {
+    "1": "Big patients at the heart of a row over who knows what",
+    "2": "Animals a study says use dozens of plants as remedies",
+    "3": "Trunked creatures of Mount Elgon studied by scientists"
+   },
+   "quality": 4
+  }
+ ]
+}

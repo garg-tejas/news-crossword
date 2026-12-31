@@ -1,0 +1,494 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [
+  {
+   "answer": "SELLAFIELD",
+   "why": "length"
+  },
+  {
+   "answer": "ELEPHANT",
+   "why": "not in article text"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "CUMBRIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a plain geography fact that would work on any day."
+  },
+  {
+   "answer": "TESCO",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says Sainsbury's and HSBC also keep data for up to seven years, so the clue doesn't single out Tesco."
+  },
+  {
+   "answer": "DYNAMO",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the review doesn't single out card tricks as too implausible. Its complaint is mainly about mind-reading, prediction and other tricks."
+  },
+  {
+   "answer": "RADCLIFFE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the remark about finding it hard to watch dates from 2009, and the article says he is more forgiving now."
+  },
+  {
+   "answer": "CHALAMET",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article text supplied says nothing about a Paris comedy."
+  },
+  {
+   "answer": "RATCLIFFE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a standing biographical fact not tied to this story."
+  },
+  {
+   "answer": "ALONSO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare identification that would work on any day."
+  },
+  {
+   "answer": "BAVUMA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article doesn't say Bavuma made 81."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BURNHAM",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His Christmas present to peers went down badly with the turkeys",
+    "2": "Leader whose 10-year plan has set ermine feathers flying",
+    "3": "Prime minister who wants to replace the upper house with an elected chamber"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LORDS",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 700-year-old club facing a last orders call before 2030",
+    "2": "Chamber at the centre of a row between No 10 and the Palace",
+    "3": "House that the prime minister plans to scrap, to the king's apparent concern"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SENATE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 400-seat makeover that would give the nations and regions a louder voice",
+    "2": "What the PM wants in place of unelected peers",
+    "3": "Elected body of the nations and regions proposed to replace the House of Lords"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JAGUAR",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "This big cat's owners can no longer fill it to the brim",
+    "2": "Carmaker putting a 90% ceiling on thousands of its I-Pace models",
+    "3": "British car firm limiting I-Pace battery charging with a software update"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A Blackburn buyer has taken quite a lot of small change into his care",
+    "2": "Budget chain whose rescue pits a property tycoon against his Asda-owning neighbours",
+    "3": "Discount retailer bought by Salim Patel, along with its Irish sister chain Dealz"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PATEL",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Quiet Blackburn dealmaker now making noise on the high street",
+    "2": "Property tycoon who co-founded the Adhan Group with his brother",
+    "3": "Blackburn businessman whose takeover rescues Poundland"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ADHAN",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A call that became a property empire, now going shopping",
+    "2": "Low-key Blackburn group that owns malls from Rochdale to Carlisle",
+    "3": "Property group, run by the Patel family, behind the Poundland rescue"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "CUMBRIA",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where a clean-up job now stretches to 2145",
+    "2": "North-west county hosting a £190.7bn nuclear headache"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "TESCO",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Grocer holding purchase records to investigate fraud and handle legal claims",
+    "3": "Supermarket saying it keeps payment data for up to seven years after a transaction"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GREGGS",
+   "article": "a02",
+   "topic": "other",
+   "clues": {
+    "1": "Its sausage-roll counter may escape a Whitehall health target, for now",
+    "2": "High street baker named among firms due to report on healthier sales",
+    "3": "Bakery chain that ministers promised to hold to healthy food targets, alongside Starbucks"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "COACH",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "Cinderella gets to go to the ball while the trains stay home",
+    "2": "Festive backup plan for travellers hit by rail engineering works",
+    "3": "Only long-distance public transport running across Britain on Christmas Day"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OGIEK",
+   "article": "a35",
+   "topic": "other",
+   "clues": {
+    "1": "Forest people who say their know-how walked off without permission",
+    "2": "Kenyan community accusing scientists of taking its knowledge",
+    "3": "Indigenous minority condemning a study on self-medicating elephants"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CULKIN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Once left at home, now let loose on the decks",
+    "2": "Actor swapping booby traps for Run-DMC and Lady Gaga on Radio 2",
+    "3": "Home Alone star hosting a Christmas Eve music show"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "MORTIMER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A comic voice set to send you drifting off past Dogger",
+    "2": "Comedian reciting maritime poetry to ambient music on 6 Music",
+    "3": "Bob who reads the Shipping Forecast for Christmas Eve sleepers"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GATWA",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He gets to fight himself in Neverland this Boxing Day",
+    "2": "Actor doubling as hero and hook-handed villain on Radio 4",
+    "3": "Ncuti who plays both Peter Pan and Captain Hook"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WEAVER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A tall tale-teller was the last to wash ashore on Lauren's watch",
+    "2": "Star of Alien who shared gorilla stories on Radio 4",
+    "3": "Actor Sigourney, final castaway of Laverne's Desert Island Discs"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "After 300-odd castaways, she has sailed off the island",
+    "2": "Radio 4 presenter handing her famous chair to Clare Balding",
+    "3": "Host who has just bowed out of Desert Island Discs after eight years"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOUDINI",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A century on, his great escapes are getting a rematch",
+    "2": "Magician whose straitjacket and prison stunts are re-created on a US tour",
+    "3": "Idol whose feats Dynamo tries to repeat in a new TV series"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DYNAMO",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A spark of street magic that our reviewer felt fizzled",
+    "3": "Stage name of Steven Frayne, the magician taking on Houdini"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her Sunday roasts came with a side of stardom",
+    "2": "Wicker co-star who had Ella Bruccoleri round to her flat",
+    "3": "Olivia who cooked lunch for the lead of The Other Bennet Sister"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CAPRA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He knelt to the children's level and made a film that still stands tall",
+    "2": "Director who handpicked every extra for a 1946 Christmas classic",
+    "3": "Frank who produced and directed It's a Wonderful Life"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ZUZU",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A little voice that still rings a bell 80 years on",
+    "2": "Name Karolyn Grimes still uses on her voicemail",
+    "3": "Child role in It's a Wonderful Life, who says an angel gets his wings"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A pop princess is letting the children lead this time",
+    "2": "Singer re-recording her hit Xmas with a young choir for charity",
+    "3": "Minogue, who says another festive No 1 would be a miracle"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RADCLIFFE",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He expects a 12-year-old to out-wizard him",
+    "3": "Daniel, the original film Harry Potter"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHALAMET",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor whose Paul Atreides returns to cinemas in a trilogy finale",
+    "3": "Timothée, star of Dune: Part 3"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "They fired three past United, then had to hang on",
+    "2": "League leaders who survived a second-half barrage",
+    "3": "Arteta's side, who beat Manchester United 3-2 before Christmas"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "His strike left United's defence smarting and stuck at the bottom",
+    "2": "Arsenal forward whose third goal proved the difference",
+    "3": "Kai, scorer of Arsenal's third against Manchester United"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FERNANDES",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "He insists the Christmas history books don't apply to his lot",
+    "2": "Captain who scored twice and vowed his team will beat the drop",
+    "3": "Bruno, the Manchester United skipper confident of avoiding relegation"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RATCLIFFE",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "A worried knight watched from the stands",
+    "2": "United part-owner who saw the defeat that left them bottom"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Big summer spenders now shopping for a new boss",
+    "2": "Football club that sacked Gary O'Neil after ten games without a win",
+    "3": "Suffolk side in the relegation zone after a 4-0 loss at Brighton"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GOMEZ",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "His double helped push a visiting manager out of the door",
+    "2": "Brighton's Diego, who struck twice against Ipswich",
+    "3": "Scorer of two goals in Brighton's 4-0 win"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DANSO",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "From fractured confidence to last-gasp hero",
+    "2": "Sunderland defender, on loan from Spurs, who headed a late leveller",
+    "3": "Kevin, whose stoppage-time goal made it 2-2 against Crystal Palace"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RANGERS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Ibrox side turning a title chase into a local affair",
+    "2": "McInnes's men, now unbeaten in 19",
+    "3": "Glasgow club that thumped Hearts 4-1 to go top"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IBROX",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Where two Glasgow horses meet on 3 January",
+    "2": "Ground where Celtic's visit cannot come soon enough for McInnes's side",
+    "3": "Rangers' stadium, venue for the next Old Firm clash"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GARNACHO",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "95 minutes of football and no ticket home in January",
+    "2": "Winger frozen out on loan, with Chelsea offering no way back",
+    "3": "Alejandro, the Chelsea player stuck in misery at Aston Villa"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "For him, a winger's January plight can wait until summer",
+    "2": "Manager who says Garnacho's return is not on the agenda now"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MBAPPE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A Frenchman's double kept the Spanish chase alive",
+    "2": "Real forward now on 25 club goals for the season",
+    "3": "Kylian, who scored twice for Real Madrid at Deportivo"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "His side was slow to start and now has its back to the wall",
+    "3": "Temba, skipper of the team beaten by 218 runs in the first Test"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROOT",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He won't let a big win go to anyone's head",
+    "2": "Captain who says England's lofty dream is still miles off",
+    "3": "Joe, England's Test skipper after the win over South Africa"
+   },
+   "quality": 3
+  }
+ ]
+}

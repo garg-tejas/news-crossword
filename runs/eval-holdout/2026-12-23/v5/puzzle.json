@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-23",
+ "grid": [
+  "TORBITT#I",
+  "U#######N",
+  "GATTUSO#V",
+  "E#####I#I",
+  "NAPA##L#C",
+  "D##S####T",
+  "H##I####U",
+  "A##COSMOS",
+  "T########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "TORBITT",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "A TV pundit whose free train rides came at a price",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "TUGENDHAT",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "A shadow figure with no shortage of side gigs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "INVICTUS",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "An unbeaten title in Morgan Freeman's memories of a film set",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood ",
+    "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "GATTUSO",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "He told everyone to pedal, and his team hasn't lost since",
+   "topic": "sports",
+   "source": {
+    "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+    "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "OIL",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Brent crude is this, and it slipped about 3% to $91.01 a barrel",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+    "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "NAPA",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Town to which Joanne is invited for a fake wedding and a real proposal",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ASIC",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Australia's corporate regulator, taking its online portals offline until 4 January",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ATO among key government bodies to shut down online services over Christmas as Petbarn reveals cyber-attack",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "COSMOS",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Club that lasted one season in USL League One before halting operations",
+   "topic": "sports",
+   "source": {
+    "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+    "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "7A",
+     "guess": "COSMOS"
+    },
+    {
+     "word": "6D",
+     "guess": "ASIC"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "7A",
+     "guess": "TORONTO"
+    },
+    {
+     "word": "5A",
+     "guess": "NAPA"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "6D",
+     "guess": "ASIC"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "CHAMPION"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "GATTUSO"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "6D",
+     "guess": "ASIC"
+    },
+    {
+     "word": "1D",
+     "guess": "TUGENDHAT"
+    },
+    {
+     "word": "1A",
+     "guess": "TORBITT"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "INVICTUS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

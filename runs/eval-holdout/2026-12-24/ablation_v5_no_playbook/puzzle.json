@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-24",
+ "grid": [
+  "###G#####",
+  "##MOYES##",
+  "###D##E#F",
+  "###F##Y#A",
+  "#S#A##F#R",
+  "HART##R#A",
+  "#N#H#KING",
+  "#T#E##E#E",
+  "JARROLDS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "GODFATHER",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "A box set offer Arthur Fery couldn't refuse at Wimbledon",
+   "topic": "sports",
+   "source": {
+    "title": "The 2026 sports time capsule: 20 stories we want to remember",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "MOYES",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Boss who glared at the home end after the Fulham draw",
+   "topic": "sports",
+   "source": {
+    "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SEYFRIED",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "She played Holmes on TV, then ended up at her dinner table",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+    "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "FARAGE",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "He says the taxman is 'all over' him",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SANTA",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "clue": "The '___ rally' that lifted the FTSE 100 on Christmas Eve",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What is a Santa rally and why does it happen?",
+    "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HART",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Miranda, host of Celebrity Parlour Games",
+   "topic": "entertainment",
+   "source": {
+    "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "KING",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "New Shah Rukh Khan movie running three hours 20 minutes",
+   "topic": "entertainment",
+   "source": {
+    "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+    "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JARROLDS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Five floors of proof that the high street can still buzz",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+    "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "6A",
+     "guess": "HART"
+    },
+    {
+     "word": "7A",
+     "guess": "KING"
+    },
+    {
+     "word": "4D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "1D",
+     "guess": "GODFATHER"
+    },
+    {
+     "word": "5D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "HART"
+    },
+    {
+     "word": "3D",
+     "guess": "SEYFRIED"
+    },
+    {
+     "word": "7A",
+     "guess": "KING"
+    },
+    {
+     "word": "2A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "5D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "4D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "1D",
+     "guess": "GODFATHER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "7A",
+     "guess": "KING"
+    },
+    {
+     "word": "6A",
+     "guess": "HART"
+    },
+    {
+     "word": "8A",
+     "guess": "JARROLDS"
+    },
+    {
+     "word": "2A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "4D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

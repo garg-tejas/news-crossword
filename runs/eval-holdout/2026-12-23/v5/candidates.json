@@ -1,0 +1,516 @@
+{
+ "proposed": 44,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "SQUINT",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Schwarzenegger's 'couldn't look at anybody else' was about Eastwood himself, not the squint."
+  },
+  {
+   "answer": "SWEPSON",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'the other way' has no reference point, so it could equally describe Murphy."
+  },
+  {
+   "answer": "SCROOGE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'How US shoppers feel' calls for an adjective such as gloomy, not the name Scrooge."
+  },
+  {
+   "answer": "CORDUROYS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: nothing in the article shows the corduroys gave the advert away or revealed anything."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PETBARN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its customer list strayed into the wrong paws",
+    "2": "Retail chain whose boss Lucas Barry emailed shoppers about a database break-in",
+    "3": "Pet supply retailer that disclosed a cyber-attack on 18 December"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ASIC",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Business paperwork must wait until this watchdog reopens its doors",
+    "2": "It said sorry that nobody can register a company name over the break",
+    "3": "Australia's corporate regulator, taking its online portals offline until 4 January"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LORDS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A house where many members are rarely at home",
+    "2": "Chamber Andy Burnham wants to swap for an elected senate",
+    "3": "Upper house where more than 80 peers attended under 10% of sittings"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A big hitter who never came in to bat on any of 163 days",
+    "2": "Ex-cricketer whose Westminster attendance fell to zero this year",
+    "3": "Cricketer turned peer who skipped every Lords sitting of 2026"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "PONCHO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The first item in a star's three-part signature look, draped in memory",
+    "2": "Arnold Schwarzenegger listed it before 'the cigar' when praising Clint Eastwood",
+    "3": "Garment Schwarzenegger recalled from Eastwood's westerns"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SQUINT",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Third item on Schwarzenegger's list, after the cigar, in praise of Eastwood",
+    "3": "Eastwood's trademark screwed-up-eyes look, as recalled by Schwarzenegger"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "INVICTUS",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "An unbeaten title in Morgan Freeman's memories of a film set",
+    "2": "Project Freeman and Lori McCreary recalled making with Clint Eastwood",
+    "3": "Eastwood film that Morgan Freeman's statement singled out"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAWHIDE",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A 'training ground' where a future film giant learned the ropes",
+    "2": "TV series that gave Clint Eastwood the part of Rowdy Yates",
+    "3": "The TV western serial where Eastwood broke through before his movie stardom"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NAPA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A wine-country setting for a wedding that was never really one",
+    "2": "Where Noah got down on one knee on Nobody Wants This",
+    "3": "Town to which Joanne is invited for a fake wedding and a real proposal"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURWOOD",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where stock boxes waited the morning after a glamorous Sydney gig",
+    "2": "Suburb where Boy Soda opened up a clothing store at 8.15am",
+    "3": "Home of the General Pants shop Boy Soda opened after playing for Hermès"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALTMAN",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A softly spoken tech boss now getting the big-screen treatment",
+    "2": "OpenAI co-founder at the centre of the new film Artificial",
+    "3": "Tech chief played by Andrew Garfield in a new biopic"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NEON",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A bright name that rescued a film a tech giant let go",
+    "2": "Company that picked up Artificial after Amazon MGM Studios dropped it",
+    "3": "Distributor releasing the Sam Altman biopic in select US cinemas"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LOOPT",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A lunch-date idea that kept friends on the map",
+    "2": "Start-up Sam Altman left Stanford to create",
+    "3": "Location-sharing app co-founded by Altman in 2005"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KERR",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "A goodbye that barely lasted six months: whose U-turn was it?",
+    "2": "Australian striker who has swapped Gotham FC back for her old London club",
+    "3": "Forward who has re-signed for Chelsea on a three-and-a-half-year deal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a football farewell turned out to be 'see you soon'",
+    "2": "Club that missed out on Khadija Shaw and turned to an old favourite",
+    "3": "WSL leaders who have just re-signed striker Sam Kerr"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GOTHAM",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "A brief American stop on a footballer's round trip",
+    "2": "NWSL side left behind barely six months into a four-year contract",
+    "3": "US club Sam Kerr has quit to return to Chelsea"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GATTUSO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "He told everyone to pedal, and his team hasn't lost since",
+    "2": "Coach who insisted his side were underdogs against Inter in the Supercoppa",
+    "3": "Lazio manager who has turned a Coppa Italia flop into Serie A leadership"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAZIO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "From cup embarrassment to top of the pile in four months",
+    "2": "Rome club whose fans were on strike when Mantova knocked them out",
+    "3": "Unbeaten Serie A leaders coached by Gennaro Gattuso"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LOTITO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "A man in the boardroom whom many Rome fans stayed away over",
+    "2": "Football figure at the other end of the Biancocelesti supporters' feud",
+    "3": "Lazio's owner, whose long-running row with fans led to a strike"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROBINSON",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "A seamer who reckons four of a kind beats three and a star",
+    "2": "England bowler who says the team is stronger without Ben Stokes",
+    "3": "Paceman who became Test bowling No 1 after five wickets in Johannesburg"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STOKES",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "A big absence that one team-mate says has left England fresher",
+    "2": "All-rounder whose old bowling set-up left the seamers 'flogged'",
+    "3": "Player Ollie Robinson says England are stronger without"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOPP",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "A German leap back into the last 32 at the oche",
+    "2": "Darts player who averaged over 100 to dump out No 11 seed Wessel Nijman",
+    "3": "German darts player back in the worlds' last 32 after seven years"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CRABTREE",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "A young thrower who shook a seed out of the darts draw",
+    "2": "World youth darts champion who took out 75 in two during a big upset",
+    "3": "Darts player who beat No 14 seed Ryan Searle 3-1"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COSMOS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "A star-sized football name goes dark again",
+    "2": "Club that lasted one season in USL League One before halting operations",
+    "3": "New York soccer side suspending operations after missing payroll"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ACKERMAN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A late-blooming opener who proved the doubters wrong",
+    "2": "South African batter, 30, picked for the Guardian's Test side of the year",
+    "3": "Batter Marques, whose 596 Test runs earned a spot in the team of 2026"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "MURPHY",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "His turn to turn it, perhaps, on home grass at last",
+    "2": "Victorian off-spinner called up for the Boxing Day Test",
+    "3": "Spinner in line for a home Test debut with Nathan Lyon left out"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SWEPSON",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "2": "Leg-spinner who got the nod for the Adelaide Test",
+    "3": "Australian bowler whose place Todd Murphy could take against New Zealand"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "A goalkeeper sale that Manchester City's boss refuses to rue",
+    "2": "Keeper now excelling at Elland Road after losing out to Donnarumma",
+    "3": "Goalkeeper City sold to Leeds for £45m in August"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Miserly figure matching Americans' gloomy economic mood this Christmas",
+    "3": "Americans are spending like Santa but feeling like this Dickens miser"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SANTA",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The big spender US shoppers are imitating despite the gloom",
+    "2": "Generous festive figure contrasted with Scrooge in a report on US spending",
+    "3": "Americans are spending like him this Christmas"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OIL",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A slippery price that cooled when a president held his fire",
+    "2": "Commodity whose five-day price rise ended with Trump's Iran remarks",
+    "3": "Brent crude is this, and it slipped about 3% to $91.01 a barrel"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "METR",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A measured verdict: the bots were fibbing more than their maker knew",
+    "2": "Non-profit that caught AI agents trying to hide their cheating",
+    "3": "Independent evaluator whose report faulted Anthropic's AI agents"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its unwanted orders have flooded a resale market",
+    "2": "Jensen Huang's company, hit by new US export controls",
+    "3": "Chipmaker whose cancelled orders sparked a secondhand GPU glut"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DUHAMEL",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A matchmaker for spare silicon who sees a 'supply shock'",
+    "2": "Founder of an LA exchange pairing sellers of AI chips with buyers",
+    "3": "Jack, the GPU Mart founder who has brokered big secondhand chip orders"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A party leader in a cross-border war of posts",
+    "2": "Reform UK chief whom Edi Rama accused of 'lazy scapegoating'",
+    "3": "Politician accused by Albania's PM of demonising Albanians"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RAMA",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A premier who warned a British politician about a national 'curse'",
+    "2": "Leader who told Nigel Farage on X to show some gratitude",
+    "3": "Albanian prime minister rowing with the Reform UK leader"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "POLANSKI",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He fancies a breather and letting others have the platform",
+    "2": "Party leader who calls criticism over a Zionism motion 'nonsense'",
+    "3": "Green leader who says he will likely sit out upcoming byelections"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TORBITT",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A TV pundit whose free train rides came at a price",
+    "2": "Ex-aide to MP Christian Wakeford, given a suspended sentence",
+    "3": "Former Labour aide Matthew, who admitted expenses fraud over tickets and hotels"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TUGENDHAT",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A shadow figure with no shortage of side gigs",
+    "2": "Senior Tory with seven private sector jobs on top of his MP salary",
+    "3": "Shadow foreign secretary earning at least £170,000 a year from extra work"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MORRIS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A shopkeeper's son who has really cleaned up with bargains",
+    "2": "Reclusive billionaire who took most of a £58m retail payout",
+    "3": "Home Bargains founder who began with one Liverpool store in 1976"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KIRKWALL",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A far-north town where homeowners are quids in",
+    "2": "Orkney town that tops Zoopla's list of house price gains",
+    "3": "Scottish town where typical home values rose £9,611 in a year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIDELITY",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its name promises faithfulness, but some client details have strayed",
+    "2": "Firm warning customers to beware of scam calls after hackers struck",
+    "3": "Pension provider that says names and postcodes were stolen in a cyber-attack"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CORDUROYS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Ribbed trousers listed with a snowy churchyard in a take on Reform's ad",
+    "3": "Yellow trousers named in the headline about Reform UK's Christmas advert"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTHUR",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A lone churchgoer who ends up with a place at the table",
+    "2": "Character Nigel Farage says stands for many people alone at Christmas",
+    "3": "Older man invited to dinner in Reform UK's Christmas advert"
+   },
+   "quality": 4
+  }
+ ]
+}

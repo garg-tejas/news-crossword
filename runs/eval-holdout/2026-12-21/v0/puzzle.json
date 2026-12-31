@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-21",
+ "grid": [
+  "GUTHRIE##",
+  "O#####U##",
+  "T##EMERY#",
+  "H#M###O##",
+  "A#A#C#S##",
+  "MORPH#T##",
+  "##V#I#A##",
+  "##E#L#R##",
+  "BALLET###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "GUTHRIE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Woody, the folk singer who was Ramblin' Jack's close friend",
+   "topic": "entertainment",
+   "source": {
+    "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day? ",
+    "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "GOTHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "US club Sam Kerr helped to the NWSL Shield",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EUROSTAR",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Cross-Channel operator warning of suspicious emails",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+    "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Manager who was angry at Gomes, then defended him",
+   "topic": "sports",
+   "source": {
+    "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MARVEL",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Studio behind Avengers: Doomsday",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+    "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CHILE",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Country where Anglo American's mine has been ordered to pause",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+    "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MORPH",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Terracotta figure from Take Hart",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BALLET",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Dance style behind Chalamet's Oscar-season controversy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/saturday-night-live-timothee-chalamet-snl-host-episode",
+    "published_date": "2026-12-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "GUTHRIE"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1D",
+     "guess": "GOTHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "BALLET"
+    },
+    {
+     "word": "4D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "2D",
+     "guess": "EUROSTAR"
+    },
+    {
+     "word": "5D",
+     "guess": "CHILE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "GUTHRIE"
+    },
+    {
+     "word": "6A",
+     "guess": "MORPH"
+    },
+    {
+     "word": "7A",
+     "guess": "BALLET"
+    },
+    {
+     "word": "1D",
+     "guess": "GOTHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "5D",
+     "guess": "CHILE"
+    },
+    {
+     "word": "2D",
+     "guess": "EUROSTAR"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "1A",
+     "guess": "GUTHRIE"
+    },
+    {
+     "word": "5D",
+     "guess": "CHILE"
+    },
+    {
+     "word": "1D",
+     "guess": "GOTHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "BALLET"
+    },
+    {
+     "word": "2D",
+     "guess": "EUROSTAR"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "EMILY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a generic show definition that nearly gives the title and isn't tied to the story."
+  },
+  {
+   "answer": "MARVEL",
+   "levels": [
+    "1"
+   ],
+   "why": "1 is muddled: fans who stayed found the film over and the cleaners arriving, not a surprise from the cleaners."
+  },
+  {
+   "answer": "EVERTON",
+   "levels": [
+    "1"
+   ],
+   "why": "1 describes a squad vaguely and doesn't point clearly to Everton."
+  },
+  {
+   "answer": "TUCHEL",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "KANE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare identification with the awkward phrase 'captain-class'."
+  },
+  {
+   "answer": "BAYERN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "BRIGHTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "SEAGULLS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare definition that would work any day."
+  },
+  {
+   "answer": "CLACTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare fact not tied to the story, and the article doesn't mention Essex."
+  },
+  {
+   "answer": "MARLBORO",
+   "levels": [
+    "3"
+   ],
+   "why": "The article doesn't support 'best-known brand'."
+  },
+  {
+   "answer": "OXFAM",
+   "levels": [
+    "1"
+   ],
+   "why": "1 could fit several listed bodies, such as Shelter, and Oxfam wasn't 'told'."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BAYEUX",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town lending its name to a very long strip of linen now causing very long queues",
+    "2": "Its tapestry is worth the hype, and the hassle of getting in, say critics",
+    "3": "The famous tapestry at the British Museum is named after this French town"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOCKNEY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His year in Normandie doubled as a fond farewell at the Serpentine",
+    "2": "Painter whose joyous response to nature made him a hero of a gloomy age, says a critic",
+    "3": "David, whose show A Year in Normandie made the critics' best of 2026"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MARGATE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seaside starting point for a life laid bare at Tate Modern",
+    "2": "Town of Tracey Emin's early memories, as seen in her big show",
+    "3": "Kent resort recalled in Emin's exhibition A Second Life"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EMILY",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She arrived with bottomless pep and a beret, and now it's au revoir",
+    "2": "Marketing exec whose frothy adventures end after six seasons"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GREECE",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where the bride's party goes full Mamma Mia",
+    "2": "Sunny destination for the bachelorette trip that opens a final season",
+    "3": "Mediterranean country where Emily in Paris's last season begins"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MACRON",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He fought to stop a fictional marketer relocating to Rome for good",
+    "2": "President who said Emily in Paris in Rome didn't make sense",
+    "3": "French leader whose wife Brigitte appeared in Emily in Paris"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KING",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A royal title for a film with a hitman at its heart and a family on screen",
+    "2": "Festive action epic running to three hours 20 minutes",
+    "3": "Shah Rukh Khan's comeback film"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SUHANA",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Junior Khan who kicks butt and outshines Dad",
+    "2": "She plays journalist Mahek opposite her famous father",
+    "3": "Shah Rukh Khan's daughter, who co-stars in King"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MANIA",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dawn screenings, flashmobs and a 40ft paper likeness are all symptoms of this craze",
+    "2": "Frenzy hitting Indian streets as Bollywood's idol returns",
+    "3": "Shah Rukh Khan ___: fans go wild for King"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MUMBAI",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One end of a fan frenzy that stretches to the Malabar Coast",
+    "2": "First city named as Indian film fans turn out in droves for King",
+    "3": "Indian city once called Bombay, where Khan fans are flocking to cinemas"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Studio that backtracked over who could see its Red Hulks scene",
+    "3": "Makers of Avengers: Doomsday"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHAWARMA",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A wrap that once rewarded those who sat through the credits",
+    "2": "Snack the superheroes munched quietly in a past bonus scene",
+    "3": "Middle Eastern food the Avengers ate after the credits"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "MIRANDA",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sitcom name of the hostess presiding over Hartington Hall",
+    "2": "Ms Hart, back with half an hour of Victorian nonsense",
+    "3": "First name of the Celebrity Parlour Games host"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MELBOURNE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City you can now roam as an animal or a balloon, tram dings included",
+    "2": "Bryce Adams rebuilt his home city as a GTA-style virtual world",
+    "3": "Australian city recreated in a new open-world game"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "He saw dark clouds coming, and now they're over his own dugout",
+    "2": "Manager who glared at the home end after boos at Hill Dickinson Stadium",
+    "3": "Everton boss David, under fire from critics"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Club where jeers followed a 2-2 draw with Fulham",
+    "3": "David Moyes's struggling Premier League side"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TRIBE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "His fearless first outing made a selection headache for England",
+    "2": "Glamorgan batter who impressed at No 3 on his Test debut",
+    "3": "Asa, the newcomer a columnist says England must keep if fit"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HALES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Turned down on appeal, he may now take his case to the civil courts",
+    "2": "Alex, who lost his bid to play in the Afghanistan T20 league",
+    "3": "Batter who, with Moeen Ali, lost an appeal against the ECB"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "They'll face Brentford on Boxing Day with nobody in the manager's seat",
+    "2": "Club that pulled the plug on a move for Anthony Barry",
+    "3": "Portman Road side searching for a new boss"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "His right-hand man looks set to stay right where he is",
+    "2": "Boss who has made little secret of admiring Anthony Barry"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Sitting pretty at Christmas, yet somehow leaving people a bit flat",
+    "2": "Champions six points clear despite only two wins in six league games",
+    "3": "The Gunners, Premier League leaders"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SALIBA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Without his recovery speed, the leaders' back line can't push up so boldly",
+    "2": "French defender back from a back injury but still short of sharpness",
+    "3": "Arsenal's William, whose absence hurt the defence"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KANE",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "His move to Bavaria put him on the road from respect to immortality",
+    "2": "Striker who tops the Guardian's list of the world's best male footballers"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Their big gamble on a striker nearing 30 has paid off handsomely",
+    "2": "German giants who spent over 100m euros on England's star forward"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Its women's side may soon stop travelling 20 miles for 'home' games",
+    "2": "Club planning an £85m ground for its women beside the Amex"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SEAGULLS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Once forced to flock to Gillingham, they now plan a second nest",
+    "2": "Nickname of the club plotting a landmark women's stadium"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Cummo to his team-mate, he's bowling at full pace again",
+    "2": "Fast bowler Pat, in line to return for Australia",
+    "3": "Australian quick expected back alongside Hazlewood"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GODFATHER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "A box set that fuelled a wildcard's run, until Zverev cut it short before part three",
+    "2": "Film saga Arthur Fery was watching during his run to the semis",
+    "3": "The movie, with a famous sequel, that Fery binged at Wimbledon"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "CUSTARD",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sixty litres of it left one shopper wondering what on earth to do",
+    "2": "Vanilla treat marked down to $2 after a supermarket delivery muddle",
+    "3": "Yellow dessert sauce Woolworths is selling off cheaply"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BROCCOLI",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fourteen crates of greens nobody seems to have ordered",
+    "2": "Vegetable that swamped one Woolworths cool room",
+    "3": "Green florets delivered by the crate after a cyber-attack"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SANTA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He gives his name to a jolly year-end lift for share prices",
+    "2": "Whose 'rally' drove the FTSE 100 towards a record on Christmas Eve?",
+    "3": "___ rally: the festive rise in stock markets"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RALLY",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thin trading can help put this seasonal spring in the market's step",
+    "2": "Year-end climb in shares that traders name after Father Christmas",
+    "3": "A Santa ___ pushed the FTSE 100 towards a record"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He told a US podcast that the taxman is 'all over' him",
+    "2": "Party leader facing questions over tax on a £5m gift",
+    "3": "Reform UK's Nigel"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CLACTON",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Seat that might have to vote again if a watchdog comes down hard",
+    "2": "Constituency where Nigel Farage won a byelection this year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IMPERIAL",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "After saying no four times, this firm is warming to number five",
+    "2": "FTSE 100 tobacco group facing a £30.2bn takeover",
+    "3": "___ Brands, target of Altria and Japan Tobacco"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MARLBORO",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brand whose 'men' finally got the boardroom to say maybe",
+    "2": "Famous cigarette name belonging to bidder Altria"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NORWICH",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a family-run store is buzzing while Debenhams stays shuttered",
+    "2": "Home of Jarrolds, the department store bucking the trend",
+    "3": "Norfolk city whose local firms team up with Jarrolds"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JARROLDS",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Five floors of proof that the high street can still buzz",
+    "2": "Family-controlled store expecting sales to top £40m",
+    "3": "Norwich department store thriving through local collaborations"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHELL",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Europe's profit leader among listed oil firms, with no sign of cracking",
+    "2": "Oil company expected to report $36.5bn for 2026"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OXFAM",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Anti-poverty group whose Welsh head defended open dialogue",
+    "3": "Charity on Reform's blocklist alongside Shelter"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WELLCOME",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "London collection where one crawler was anything but, with 2.5m requests in four days",
+    "2": "Collection whose digital chief reports organised fleets of bots",
+    "3": "London's ___ Collection, hit by AI data harvesters"
+   },
+   "quality": 4
+  }
+ ]
+}

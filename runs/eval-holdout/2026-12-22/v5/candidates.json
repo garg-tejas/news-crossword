@@ -1,0 +1,444 @@
+{
+ "proposed": 38,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CHALAMET",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 describes the character, so it could equally give ATREIDES, which is also 8 letters."
+  },
+  {
+   "answer": "SAVELL",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the article doesn't call Savell unknown, and 'puts his name to a famous diary' misdescribes an acting role."
+  },
+  {
+   "answer": "PANDORA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the source article (a18) doesn't say Pandora is a new girl or mention yearning. That detail appears only in a35."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KERR",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A shock homecoming puts this goal-getter back in blue",
+    "2": "Australian striker leaving the NWSL to return to the Women's Super League leaders",
+    "3": "Matildas forward who has re-signed for Chelsea from Gotham FC"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GOTHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A star's American stopover lasted just six months here",
+    "2": "US club that lifted the NWSL Shield before losing its Australian striker",
+    "3": "The NWSL side Chelsea have just bought their returning forward from"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOMPASTOR",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "She gets a festive football present for her table-topping squad",
+    "2": "Football boss named Sonia whose league leaders are getting a prolific striker back",
+    "3": "Chelsea manager who will be reunited with a record-equalling Australian forward"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DUDLEY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A midfielder now has the run of this whole Black Country patch",
+    "2": "West Midlands borough that gave an England footballer its highest civic honour",
+    "3": "Jude Bellingham has just received the freedom of this borough"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAGLEY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A Real Madrid star's old teachers there got a mention",
+    "2": "Primary school whose pupils met an England midfielder at a museum ceremony",
+    "3": "Jude Bellingham's former primary school"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "CURATOR",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "He's hoping a grass act lasts all five days",
+    "2": "Matthew Page's job: preparing the pitch after last year's two-day Test",
+    "3": "MCG groundsman's title, as he uses new tech to get the Boxing Day wicket right"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JANSEN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "A very tall twin who keeps being asked about the wrong sport",
+    "2": "South African cricketer, 6ft 9in, who reflects on a tough upbringing",
+    "3": "South Africa's towering left-arm all-rounder, first name Marco, interviewed here"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PROTEAS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "They look a bit thinner when their tall talisman isn't firing",
+    "2": "Cricket side, nicknamed after a flower, beaten by 218 runs at the Wanderers",
+    "3": "Nickname of the South African team that relies on Marco Jansen"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Tractor territory where an England No 2 may become top dog",
+    "2": "Premier League strugglers, 19th in the table, seeking a new manager",
+    "3": "The club in talks to appoint Anthony Barry after sacking Gary O'Neil"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "He may be about to lose his trusted right-hand man to Suffolk",
+    "2": "German football coach whose assistant is wanted by a Premier League club",
+    "3": "England men's head coach, set to lose Anthony Barry"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SPURS",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Nineteen months on, they're still waiting for the referee to point to the spot",
+    "2": "Side whose boss would rather lose than have players dive",
+    "3": "Roberto De Zerbi's team, aggrieved after a 2-1 defeat at Liverpool"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "UDOGIE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He was clipped, but no whistle blew at Anfield",
+    "2": "Tottenham footballer at the centre of a penalty row with Liverpool",
+    "3": "Spurs player fouled, says De Zerbi, by Bradley Barcola"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KONSTAS",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A young bolter is back at the top of the order for Boxing Day, perhaps",
+    "2": "Cricketer, 21, recalled after scoring heavily for New South Wales",
+    "3": "Young Australian opening batter called up for the MCG Test against New Zealand"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LYON",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "With 577 to his name, he's still left waiting in the wings",
+    "2": "Veteran Australian spin bowler passed over again for Todd Murphy",
+    "3": "Nathan who has been overlooked for the Boxing Day Test"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PENNANT",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "She found a way to make football and fashion a perfect match",
+    "2": "Chelsea fan named Felicia, marking ten years of her own publication",
+    "3": "Founder and editor-in-chief of SEASON zine"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SANDWORM",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A giant wriggler is the target of an audacious sci-fi caper",
+    "2": "Desert creature at the centre of a heist in Denis Villeneuve's latest",
+    "3": "The huge beast stolen in a plot strand of Dune: Part Three"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARRAKIS",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Villeneuve couldn't resist one more trip to this sandy spot",
+    "2": "Fictional planet revisited in the final film of a space epic",
+    "3": "The desert world of Dune, where Part Three takes audiences back"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHALAMET",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Film star Timothée, back as a ruler who has broken bad",
+    "3": "Actor playing Paul Atreides in Dune: Part Three"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AHMED",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He turned a spy-role audition into his own very personal comedy",
+    "2": "Oscar-winning actor-rapper whose show sends up the James Bond casting race",
+    "3": "Riz, creator and star of Bait"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A family home here was rebuilt brick by brick, only bigger, for TV",
+    "2": "North-west London area where the star of Bait and his character grew up",
+    "3": "Riz Ahmed's home patch, where his character Shah Latif was also raised"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SAVELL",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor Oliver, praised as perfectly cast in a BBC One adaptation",
+    "3": "The young star playing Adrian Mole in David Nicholls' new series"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "PANDORA",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Netball-playing character who captures a young intellectual's heart on TV",
+    "3": "The girl Adrian Mole falls in love with in the new adaptation"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A big river of festive marketing money is flooding the charts",
+    "2": "Company whose exclusive streaming helped Kylie Minogue top the Christmas chart",
+    "3": "Online retail giant now battling for the Christmas No 1"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FOYLES",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A shrinking corner upstairs keeps a December ritual alive",
+    "2": "Charing Cross Road bookshop that now houses a few boxes of jazz records",
+    "3": "Famous London bookstore that is home to Ray's Jazz Shop"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Roll the dice one last time: the heating engineer has been meddling",
+    "2": "Body-swapping adventure franchise bowing out, reportedly for good",
+    "3": "Dwayne Johnson's game-world film series, reviewed with the subtitle Open World"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CORENSWET",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A man of steel swaps his cape for shoulder pads",
+    "2": "Actor David, playing the last pick in an NFL draft",
+    "3": "Star of the sports drama Mr Irrelevant"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TUGGLE",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Last to be picked, but he won over the locker room",
+    "2": "1980s American footballer whose draft story is now a film",
+    "3": "John, the New York Giants player portrayed in Mr Irrelevant"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He thinks a phone in a child's pocket is like a packet of 20",
+    "2": "Labour leader who aired his views on a parenting podcast",
+    "3": "The PM who compared giving children mobiles to giving them cigarettes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GOLD",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "This year's safe haven turned out to be rather leaky",
+    "2": "Precious metal heading for its first annual fall in four years",
+    "3": "Metal down almost 17% since January, its worst year since 2013"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EXODUS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The City fears a great departure could leave its market hollow",
+    "2": "What analysts call the rush of big firms leaving London's stock market",
+    "3": "Mass departure of companies that threatens a 'meaningful' UK stock market"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SEGRO",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its sheds are set to get American owners for £14bn",
+    "2": "FTSE 100 property firm that agreed to be bought by Prologis",
+    "3": "Warehouse landlord agreeing to a £14bn takeover by a US rival"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "BYRNE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants postal chiefs to deliver some answers",
+    "2": "MP named Liam who calls very late post a 'national scandal'",
+    "3": "Chair of the business committee summoning Royal Mail's boss"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MUSEUM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hartlepool's history could be shut away to save money",
+    "2": "Attraction facing closure along with a town's art gallery",
+    "3": "Hartlepool institution a Reform council plans to close, sparking protest"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "XIAOMI",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ford's boss didn't want to give this Shanghai import back",
+    "2": "Chinese maker of the electric SU7 that impressed a US car chief",
+    "3": "Brand of the Chinese EV that Jim Farley drove for six months"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SEMLEY",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A quiet spot by a dairy farm site is making a noise over a factory",
+    "2": "Wiltshire village divided over plans to expand a drone maker",
+    "3": "Village where Rotron Aerospace wants to build a new factory"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "KINGUIN",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its gift cards could turn a gamer's present into a casino stake",
+    "2": "Video game marketplace that suspended sales of gambling vouchers",
+    "3": "Hong Kong-based site that sold Rainbet gift cards without age checks"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His festive film got a church booking despite advice from on high",
+    "2": "Reform UK leader starring with a labrador in a Christmas ad",
+    "3": "Nigel who appears with Laure Ferrari in his party's Christmas advert"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SIGNAL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A secret line to journalists got its wires crossed",
+    "2": "Encrypted app on which a news site's tip account was hijacked",
+    "3": "Messaging service used by The Intercept's compromised tip line"
+   },
+   "quality": 3
+  }
+ ]
+}

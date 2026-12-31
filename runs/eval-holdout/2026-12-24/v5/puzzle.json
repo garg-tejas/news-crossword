@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-24",
+ "grid": [
+  "CORIANDER",
+  "#X#######",
+  "#FIELDER#",
+  "#A####M##",
+  "#M#T##I##",
+  "##ARSENAL",
+  "###I###M#",
+  "HARBORNE#",
+  "###E###X#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CORIANDER",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "A herb lover's lifetime supply landed in one cool room",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+    "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OXFAM",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Charity whose Welsh head, Bethan Sayed, defended open debate with Reform",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+    "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "FIELDER",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "A deadpan inquisitor at the year's most awkward supper",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+    "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "EMIN",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Artist whose show 'A Second Life' at Tate Modern is hailed as a triumph of 2026",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TRIBE",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Young cricketer put in isolation days after his Test debut",
+   "topic": "sports",
+   "source": {
+    "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ARSENAL",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Sitting pretty at Christmas, yet somehow leaving fans underwhelmed",
+   "topic": "sports",
+   "source": {
+    "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+    "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "AMEX",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "clue": "Brighton's main stadium, finally opened after the club lost the Goldstone",
+   "topic": "sports",
+   "source": {
+    "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+    "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "HARBORNE",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "His very generous present is still causing a political headache",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "AMEX"
+    },
+    {
+     "word": "5D",
+     "guess": "TRIBE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "EMIN"
+    },
+    {
+     "word": "6A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2D",
+     "guess": "INDEX"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "EMIN"
+    },
+    {
+     "word": "3A",
+     "guess": "FIELDER"
+    },
+    {
+     "word": "2D",
+     "guess": "OXFAM"
+    },
+    {
+     "word": "5D",
+     "guess": "TRIBE"
+    },
+    {
+     "word": "1A",
+     "guess": "CORIANDER"
+    },
+    {
+     "word": "7D",
+     "guess": "AMEX"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "HARBORNE"
+    },
+    {
+     "word": "1A",
+     "guess": "CORIANDER"
+    },
+    {
+     "word": "2D",
+     "guess": "OXFAM"
+    },
+    {
+     "word": "6A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "7D",
+     "guess": "AMEX"
+    },
+    {
+     "word": "4D",
+     "guess": "EMIN"
+    },
+    {
+     "word": "5D",
+     "guess": "TRIBE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

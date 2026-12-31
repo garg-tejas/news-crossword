@@ -1,0 +1,529 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "GOTHAM",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Kerr captains the Matildas, not Gotham, so 'short-lived captain' misleads."
+  },
+  {
+   "answer": "MATILDAS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a standing definition that would work on any day."
+  },
+  {
+   "answer": "CHIZZY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare nickname definition that would work on any day."
+  },
+  {
+   "answer": "IRAOLA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare job title that isn't tied to this story."
+  },
+  {
+   "answer": "MARESCA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare job title that isn't tied to this story."
+  },
+  {
+   "answer": "WIZZARD",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article doesn't say readers want a break from Wizzard and Wham!. That framing is the writer's."
+  },
+  {
+   "answer": "SCROOGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: 'him' refers back to Santa, so the clue doesn't point to Scrooge."
+  },
+  {
+   "answer": "POLANSKI",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare description that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KERR",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Her best feint yet: waving goodbye, then doubling back",
+    "2": "Striker who is Chelsea's answer to the problem of replacing herself",
+    "3": "Australian Sam who has re-signed for Chelsea after six months away"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Old flame that needed a poacher and phoned its ex",
+    "2": "WSL leaders who have brought back their Australian forward",
+    "3": "London club that Sam Kerr has rejoined from Gotham"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GOTHAM",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "2": "NWSL side whose four-year plan for a star lasted about six months",
+    "3": "American club Sam Kerr has just left to return to Chelsea"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Waltzing side whose skipper has done another about-turn",
+    "2": "National team that Chelsea's returning striker captains"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GATTUSO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "He told everyone to zip it and get on their bikes",
+    "2": "Coach whose side haven't lost since an August cup exit to Mantova",
+    "3": "Lazio's head coach, unbeaten in the league at Christmas"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAZIO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "From cup flops to pace-setters without missing a pedal",
+    "2": "Rome club sitting five points clear despite fans striking in August",
+    "3": "Gennaro Gattuso's team, leaders of Serie A"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FRATTESI",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "One club's casual discard, another's instant must-have",
+    "2": "Italy midfielder who swapped an impact-sub role for a starting spot",
+    "3": "Player on loan to Lazio from Inter this summer"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROBINSON",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who reckons four's company and three's a slog",
+    "2": "England seamer newly ranked No 1 in Test bowling",
+    "3": "Ollie who says England are stronger without Ben Stokes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STOKES",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Take him out and the seam attack stays fresher, says a team-mate",
+    "2": "All-rounder whose absence Ollie Robinson counts as a plus",
+    "3": "Ben whom Robinson says England are stronger without"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARCHER",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "One quarter of a quartet taking aim at South Africa",
+    "2": "Jofra who joined Atkinson and Baker in England's seam attack",
+    "3": "Fast bowler Jofra, praised as part of England's balanced quartet"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MURPHY",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "For once, his law says something might go right at home",
+    "2": "Victorian spinner waiting to bowl off with Swepson",
+    "3": "Todd in line for a home Test debut for Australia"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LYON",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "'Set and forget' man who has now been left out of the picture",
+    "2": "Nathan whose omission has opened up Australia's spin spot",
+    "3": "Veteran off-spinner dropped from the New Zealand series squad"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A duck at Westminster: 163 chances and not one appearance",
+    "2": "Cricketing peer who asked questions but never showed up",
+    "3": "Ian, the former all-rounder with 0% Lords attendance this year"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "LORDS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where showing up appears to be optional for some",
+    "2": "Chamber Andy Burnham wants to swap for an elected senate",
+    "3": "Upper house where 83 members attended under 10% of sittings"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PEERS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Eight of them didn't even take a peek inside",
+    "2": "Ermine-clad crowd whose patchy attendance is under scrutiny",
+    "3": "Members of the upper house, 796 of whom were listed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COSMOS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "A football universe that has stopped expanding, for now",
+    "2": "Famous New York name folding after a single USL League One season",
+    "3": "New York club that is suspending operations"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOPP",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "He made a big leap back into the last 32",
+    "2": "German who averaged over 100 to dump out the No 11 seed",
+    "3": "Max who beat Wessel Nijman 3-0 at the darts"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHIZZY",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "A telling-off from his manager seems to have perked him up",
+    "2": "Nickname of the veteran who saw off Damon Heta"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PITANA",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "A long look at a screen made him change his mind in Russia",
+    "2": "Néstor whose penalty call Alan Shearer branded ridiculous",
+    "3": "Referee of the 2018 World Cup final who consulted VAR"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SAKA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Arsenal are in no hurry, however much they miss him",
+    "2": "Bukayo whose comeback Arteta refuses to hurry",
+    "3": "England forward Arsenal say they will not rush back"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IRAOLA",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "He hasn't heard a single grumble from his young winger",
+    "2": "Boss insisting Ngumoha is happy despite Bayern chatter"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "No seller's remorse here, even as his keeper gifts goals",
+    "2": "Boss sticking by Donnarumma after letting Trafford go"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "The one who got away, and is now thriving at Elland Road",
+    "2": "Keeper whom City sold to Leeds for £45m",
+    "3": "James, the goalkeeper Maresca has no regrets about selling"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LUPE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Peanut butter gave away that she'd found the ring",
+    "2": "Justine who plays the sharp-tongued Morgan",
+    "3": "Nobody Wants This star expecting her second baby"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NAPA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wine country where a fake wedding led to a real question",
+    "2": "Where Noah got down on one knee for Joanne",
+    "3": "Californian setting of the proposal in Nobody Wants This"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALTMAN",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Softly spoken boss who is getting the big-screen treatment",
+    "2": "OpenAI co-founder played by Andrew Garfield",
+    "3": "Sam whose boardroom drama is told in the film Artificial"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GARFIELD",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "No lasagne-loving cat: he's playing a tech boss",
+    "2": "Andrew who stars in Luca Guadagnino's new biopic",
+    "3": "Actor playing Sam Altman in Artificial"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TERRIGAL",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Small coastal start for a singer with big-city dreams",
+    "2": "Town with no R&B scene that still produced Boy Soda",
+    "3": "Central Coast town where Brae Luafalealo learned music production"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "WIZZARD",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festive spell-casters stuck on repeat every December",
+    "2": "Band paired with Wham! in the endless Christmas playlist loop"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "XYLOPHONE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wooden stand-in for bells on a 1949 festive favourite",
+    "2": "It plays the high notes on a reader's beloved Ray Smith song",
+    "3": "Percussion instrument heard on Ray Smith's Jolly Old Saint Nicholas"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "How shoppers feel, even as their wallets say ho ho ho",
+    "2": "Dickens miser whose mood matches gloomy US consumers"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PRADA",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The devil's label, doing nicely on Madison Avenue",
+    "2": "Italian name with a flagship store beside Chanel in New York",
+    "3": "Luxury brand listed with Chanel and Ralph Lauren on Madison Avenue"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIDELITY",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Faithful name asking customers to stay on their guard",
+    "2": "Firm that says savings are safe though details were taken",
+    "3": "Pension provider whose customer data was stolen by hackers"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PETBARN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hackers went sniffing around this animal supplier",
+    "2": "Greencross retailer that emailed customers about a database breach",
+    "3": "Pet supply chain that revealed a cyber-attack"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHRISTMAS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A holiday when some government websites will take a break too",
+    "2": "The break over which Asic will shore up its defences",
+    "3": "Festive season when the ATO will take some services offline"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ORKNEY",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Far-flung isles where home values are sailing upwards",
+    "2": "Kirkwall's island group, racing ahead while London slumps",
+    "3": "Scottish islands whose largest town led UK house price gains"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ZOOPLA",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It has mapped a shrinking gap between north and south",
+    "2": "Website predicting a 0.5% rise in UK house prices next year",
+    "3": "Property site reporting the narrowest price divide in 15 years"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BARGAINS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Selling lots of these has made one family very rich",
+    "2": "Second word of the chain founded by Tom Morris",
+    "3": "Home ___, the Liverpool retailer paying a near £60m dividend"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its unwanted orders are flooding the second-hand shelves",
+    "2": "Jensen Huang's firm, whose GPUs are suddenly in surplus",
+    "3": "Chipmaker whose cancelled orders sparked a secondhand glut"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "POLANSKI",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He fancies a breather and letting others have the limelight",
+    "2": "Party boss who rejects 'nonsense' criticism over a motion"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CORDUROYS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ribbed legwear that caught the eye amid the fake snow",
+    "2": "Yellow trousers in a party political festive film",
+    "3": "Yellow cords, in full, in the headline on Reform's Christmas advert"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He skips the pews but turns up with his dogs",
+    "2": "Narrator urging viewers to invite a lonely neighbour round",
+    "3": "Reform UK leader heard in the party's Christmas advert"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BRENT",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Crude character that has ended a five-day climb",
+    "2": "Benchmark that slipped about 3% to $91.01",
+    "3": "Type of crude oil Goldman expects to average $88 next year"
+   },
+   "quality": 3
+  }
+ ]
+}

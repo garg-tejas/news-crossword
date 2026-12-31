@@ -1,0 +1,564 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "BROCCOLI",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article doesn't say broccoli swamped a cool room; the cool-room post and the 14 crates are separate accounts."
+  },
+  {
+   "answer": "EVERTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a generic identification that would work on any day."
+  },
+  {
+   "answer": "FULHAM",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1 and 3: the article never gives a 2-2 final score, only that substitutions were made at 2-2. 3 also adds 'London', which isn't in the article."
+  },
+  {
+   "answer": "MINDY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a generic cast fact with no link to this story."
+  },
+  {
+   "answer": "MOEEN",
+   "levels": [
+    "1"
+   ],
+   "why": "1: fits any of the players denied NOCs, including HALES, which is also five letters."
+  },
+  {
+   "answer": "ROCKSTAR",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare definition that would work on any day."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare identification that would work on any day."
+  },
+  {
+   "answer": "SALIBA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare identification that would work on any day."
+  },
+  {
+   "answer": "BAYERN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare identification that would work on any day."
+  },
+  {
+   "answer": "BRIGHTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare identification that would work on any day."
+  },
+  {
+   "answer": "SEAGULLS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare nickname definition with no link to this story."
+  },
+  {
+   "answer": "HART",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article says BBC, not BBC One."
+  },
+  {
+   "answer": "MARVEL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare definition that would work on any day."
+  },
+  {
+   "answer": "FARAGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare identification that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "TAPESTRY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One strip of linen that's worth all the hype and all the queues",
+    "2": "Bayeux treasure drawing crowds to the British Museum",
+    "3": "The Bayeux ___, on show in London until July 2027"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EMIN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She filled a paint-phobic gallery with her canvases",
+    "2": "Margate memories featured in her show A Second Life",
+    "3": "Tracey whose Tate Modern exhibition left visitors in hushed awe"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HOCKNEY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His year in Normandie gave Londoners a fond farewell",
+    "2": "Artist a critic says history will rate alongside Warhol and Picasso",
+    "3": "David behind the Serpentine show of late paintings"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOKUSAI",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He gets to curate himself in Dulwich, wave and all",
+    "2": "Japanese master whose 36 views are reunited in one show",
+    "3": "Artist of Thirty-Six Views of Mount Fuji, on show at Dulwich"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CUSTARD",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sixty litres of it left one shopper rather stumped",
+    "2": "Vanilla treat marked down to $2 after Woolworths' delivery muddle",
+    "3": "'Sixty litres of ___': a weird Christmas Eve bargain at Woolworths"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "BROCCOLI",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fourteen crates of greens nobody ordered",
+    "3": "Green vegetable one Woolworths worker received 14 crates of"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MOYES",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "The Scot who says only one person tends to get called out",
+    "2": "Boss who glared at the home end after the Fulham draw",
+    "3": "David, under-fire manager of Everton"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Dark clouds are gathering over this Hill Dickinson Stadium side",
+    "2": "Club with the Premier League's smallest squad"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Side Everton failed to beat, prompting boos for Moyes"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "PARIS",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A city of endless parties that unfolded before impractical shoes",
+    "2": "Where a marketing exec from Chicago found high glamour",
+    "3": "Emily in ___, bidding adieu after six seasons"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MINDY",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She sang Espresso from a supersize martini glass",
+    "2": "Musical pal played by Broadway's Ashley Park"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MACRON",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He petitioned to stop a TV heroine decamping to Rome",
+    "2": "'Emily in Paris in Rome doesn't make sense', said this president",
+    "3": "French president Emmanuel, a defender of Emily in Paris"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HALES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He may take his case from the board to the civil courts",
+    "2": "Batter who calls the ECB's league block a restraint of trade",
+    "3": "Alex who lost his appeal alongside Moeen Ali"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOEEN",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Former England man who, like Hales, saw his appeal fail",
+    "3": "First name of Ali, blocked from the Afghanistan Premier League"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "KING",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A crowning return for SRK after three years away",
+    "2": "Christmas action film in which Suhana Khan joins her dad",
+    "3": "New Shah Rukh Khan movie running three hours 20 minutes"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PADUKONE",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her chemistry with SRK gets happily rekindled",
+    "2": "Star who plays forensics expert Ginny",
+    "3": "Deepika who stars opposite Shah Rukh Khan in King"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOLLYWOOD",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its badshah has sent fans to dawn screenings",
+    "2": "Slang for the Hindi film world that hails SRK as its monarch",
+    "3": "Shah Rukh Khan is the 'king of ___'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MELBOURNE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "You can tour it as an animal or a balloon, trams dinging",
+    "2": "City recreated in Bryce Adams' free explorable map",
+    "3": "'Second ___', a GTA-style tribute to an Australian city"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Will these makers ever take their open world down under?",
+    "2": "Studio whose developers soaked up Miami for their new game"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Portman Road's managerial seat is still empty",
+    "2": "Club that ended talks with Tuchel's assistant",
+    "3": "Team that pulled the plug on hiring Anthony Barry"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SANTA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He seemingly delivers gains to share traders",
+    "2": "Jolly name for the market's year-end climb",
+    "3": "The '___ rally' that lifted the FTSE 100 on Christmas Eve"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RALLY",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thin festive trading can put this spring in shares' step",
+    "2": "What pushed the FTSE 100 towards a record high",
+    "3": "A Santa ___: stocks drifting higher at year's end"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Top of the tree at Christmas, yet oddly underwhelming",
+    "2": "Champions who haven't had a clean sheet in eight games",
+    "3": "The Premier League leaders managed by Mikel Arteta"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "With Pep and Klopp gone, he's the force to be reckoned with",
+    "2": "Boss seemingly strolling towards a second straight title"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SALIBA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Without his recovery speed, the Gunners can't push up",
+    "2": "Frenchman back from a back problem but not yet sharp"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TRIBE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "His fearless start brought back memories of Alastair Cook",
+    "2": "Glamorgan batter who took on the tricky No 3 spot",
+    "3": "Asa who impressed on his England Test debut"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STOKES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "His next ball after the news broke was 'the most Ben thing ever'",
+    "2": "All-rounder who bowed out at Trent Bridge with a wicket",
+    "3": "Ben who dismissed Zak Foulkes as his retirement was announced"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GODFATHER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "A box set offer Arthur Fery couldn't refuse at Wimbledon",
+    "2": "Film saga that inspired a wildcard's run to the semi-finals",
+    "3": "Movie Arthur Fery was watching, with part two to follow"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "KANE",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "A move to Bavaria took him from respect to immortality",
+    "2": "England forward who scored 61 club goals in 2025-26",
+    "3": "Harry, named the world's best male footballer by the Guardian"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Their gamble of over €100m has paid off handsomely",
+    "2": "German giants who prised a striker from the Premier League"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "After a long fight for a home, they're building another",
+    "2": "Club planning an £85m ground for its women's team"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SEAGULLS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "They once flocked to Gillingham for want of a home",
+    "2": "Nickname of the side forced out of the Goldstone Ground"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HART",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Miranda, host of Celebrity Parlour Games"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It taught fans to sit tight, then left some facing the cleaners",
+    "2": "Studio that U-turned over its Red Hulks bonus scene"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DOOMSDAY",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its extra dinosaur scene was at first only for premium tickets",
+    "2": "Superhero epic up against Dune: Part Three",
+    "3": "Avengers: ___, the new Marvel film"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHAWARMA",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Quiet munching once rewarded those who sat through the credits",
+    "2": "Snack the Avengers enjoyed in a bonus scene",
+    "3": "Middle Eastern dish seen in an earlier Marvel post-credits treat"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She played Holmes on TV, then ended up at her dinner table",
+    "2": "Star whose eyes narrow with contempt in You Can See Everything",
+    "3": "Amanda, Emmy winner for portraying Elizabeth Holmes"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIELDER",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The cool-headed questioner at an unbelievable last supper",
+    "2": "Nathan who features in You Can See Everything",
+    "3": "Surname of the Nathan at the dinner with Seyfried"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He says the taxman is 'all over' him",
+    "2": "Leader facing questions over a £5m gift"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IMPERIAL",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fifth time lucky for the suitors of this cigarette maker",
+    "2": "FTSE 100 firm ready to back a £30.2bn offer",
+    "3": "___ Brands, target of Altria and Japan Tobacco"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHELL",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Europe's oil profit leader is set to come out of this well",
+    "2": "Firm expected to report about $36.5bn for 2026",
+    "3": "Oil giant whose annual profit is tipped to almost double"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHEVRON",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An American oil rival with a stripe of good fortune",
+    "2": "US firm forecast to report a $36.2bn profit",
+    "3": "Oil company mentioned alongside ConocoPhillips as Exxon's US rival"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "JARROLDS",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Five floors of proof that the high street can still buzz",
+    "2": "Family-controlled store thriving as big chains close",
+    "3": "Norwich department store banking on 'collective independence'"
+   },
+   "quality": 3
+  }
+ ]
+}

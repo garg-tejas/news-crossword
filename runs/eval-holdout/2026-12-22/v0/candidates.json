@@ -1,0 +1,472 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "TUCHEL",
+   "levels": [
+    "1"
+   ],
+   "why": "Level 1 names no story detail (no club, England or assistant), so it could be anyone."
+  },
+  {
+   "answer": "MOLE",
+   "levels": [
+    "1"
+   ],
+   "why": "The article never mentions Leicester."
+  },
+  {
+   "answer": "DEVITO",
+   "levels": [
+    "1"
+   ],
+   "why": "Level 1 names no film or character, so it does not point clearly to DeVito. The article also does not clearly say the older generation is drawn into the game."
+  },
+  {
+   "answer": "THAMES",
+   "levels": [
+    "3"
+   ],
+   "why": "Level 3 is a standing fact about Thames Water that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KERR",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A homecoming striker who can't wait to be back at the Bridge after Christmas",
+    "2": "Australian forward making a shock switch from Gotham back to the Blues",
+    "3": "Sam who has re-signed for Chelsea on a three-and-a-half-year deal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GOTHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Six months in this side's colours, then a star flew back to London",
+    "2": "NWSL Shield winners losing their Australian striker",
+    "3": "US club that Sam Kerr is leaving to rejoin Chelsea"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A returning Blue is expected to waltz into this squad for Brazil",
+    "2": "National squad in which Sam Kerr is expected to be key next summer",
+    "3": "Nickname of the Australian women's team heading to the World Cup"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DUDLEY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A Real Madrid star now has the run of this Black Country patch",
+    "2": "Borough that rolled out its highest civic honour for an England midfielder",
+    "3": "Jude Bellingham has been given the freedom of this West Midlands borough"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "JANSEN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Strangers keep asking this towering twin if he shoots hoops",
+    "2": "South Africa's left-arm all-rounder who had a quiet Test at the Wanderers",
+    "3": "Marco, the 6ft 9in South African cricketer"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PROTEAS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "They look less blooming marvellous when their tall talisman isn't firing",
+    "2": "Side beaten by 218 runs by England in Johannesburg",
+    "3": "Nickname of Marco Jansen's South Africa cricket team"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A Portman Road rescue mission is on the cards here",
+    "2": "Strugglers ready to take a gamble on an England assistant",
+    "3": "Suffolk club close to appointing Anthony Barry as manager"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BARRY",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Tuchel's right-hand man may soon be calling the shots in Suffolk",
+    "2": "Coach set for his first senior managerial job, replacing Gary O'Neil",
+    "3": "Anthony, the England assistant in talks with Ipswich"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "2": "Boss who has made little secret of his admiration for his assistant",
+    "3": "England head coach Thomas, who could lose Anthony Barry to Ipswich"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KONSTAS",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A young bolter back at the top of the order, perhaps, after 18 months away",
+    "2": "Shield runscorer drafted in after Australia's Adelaide flop",
+    "3": "Sam, the opener called up for the Boxing Day Test"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LYON",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A veteran with 577 reasons to feel hard done by",
+    "2": "Spinner left waiting as the selectors prefer Todd Murphy",
+    "3": "Australia's Nathan, overlooked again for the Boxing Day Test"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SPURS",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Nineteen months and counting without a league kick from 12 yards",
+    "2": "Side whose head coach says honesty beats play-acting",
+    "3": "Roberto De Zerbi's club, aggrieved after losing 2-1 at Liverpool"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "UDOGIE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He was clipped, but the whistle stayed silent",
+    "2": "Tottenham player at the centre of the Anfield spot-kick row",
+    "3": "Destiny, whom Bradley Barcola caught in the box"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SANDWORM",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A very large wriggler is the target of a daring caper",
+    "2": "Desert beast at the centre of a heist plot in the new space epic",
+    "3": "Giant creature in the heist in Dune: Part Three"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARRAKIS",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Denis Villeneuve felt the pull to go back and stick the landing here",
+    "2": "Desert world revisited for the final part of the space epic",
+    "3": "Planet to which Dune: Part Three takes us back"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AHMED",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He spent a decade dodging a project that hit too close to home",
+    "2": "Oscar winner who put his own Wembley memories on screen in Bait",
+    "3": "Riz, star of the hit show about the James Bond casting race"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOND",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A fluffed audition for this gig leaves Shah shaken, and stirred",
+    "2": "Role that Riz Ahmed's desperate actor is clinging to by his fingertips",
+    "3": "James, whose casting race is sent up in Bait"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shah's parents' house was copied brick by brick from one here",
+    "2": "Corner of north-west London where Riz Ahmed and Shah grew up",
+    "3": "London area, famous for a stadium, that was Ahmed's childhood home"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A retail giant with Alexa is muscling in on a festive scrap",
+    "2": "Company whose exclusive singles are shaking up the December charts",
+    "3": "Firm whose music service pushed Kylie's Xmas to the top"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A zoetrope record helped spin her to the festive summit",
+    "2": "Minogue whose Xmas won last year's chart battle",
+    "3": "Singer behind last year's Christmas No 1"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MOLE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Sue Townsend's diarist, now played by Oliver Savell",
+    "3": "Adrian, whose Secret Diary is on TV tonight"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PANDORA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A new girl at school opens up a world of yearning",
+    "2": "Newcomer who has young Adrian smitten",
+    "3": "The girl Adrian Mole is infatuated with in the new adaptation"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAYE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A Tooting talent gives her second album the full orchestral works",
+    "2": "Mercury prize winner filmed in concert at the Royal Albert Hall",
+    "3": "Singer of This Music May Contain Hope"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A dodgy boiler puts the players back in the game",
+    "2": "Franchise reportedly taking its last roll of the dice",
+    "3": "Dwayne Johnson's jungle adventure series, ending with Open World"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DEVITO",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Danny who returns as Spencer's grandfather Eddie",
+    "3": "Actor playing Eddie in Jumanji: Open World"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FOYLES",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ray's has shrunk to five boxes in a corner of this place",
+    "2": "Charing Cross Road home of an annual record-buying ritual",
+    "3": "Famous London bookshop that now houses Ray's Jazz"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SPIES",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Uninvited listeners on a line meant for whistleblowers",
+    "2": "Suspected agents who fell for a Hyde Park dead drop",
+    "3": "Chinese agents thought to have hijacked the Intercept's tip line"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SIGNAL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Messages on this may not have reached the intended receivers",
+    "2": "Encrypted app on which a news site's account was taken over",
+    "3": "Messaging service used for the Intercept's tip line"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GOLD",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A safe haven that sprang a leak this year",
+    "2": "Down almost 17%, it is heading for its worst year since 2013",
+    "3": "Precious metal set for its first annual fall in four years"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MUSEUM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hartlepool's past may find itself with nowhere to be displayed",
+    "2": "Attraction whose closure, with the gallery's, would save £540,000 a year",
+    "3": "Where Neal Simmonds took his children, now threatened by council cuts"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He told a podcast his 10-year plan is double time next to China's",
+    "2": "Labour leader who likens handing children phones to handing them cigarettes",
+    "3": "Prime minister who appeared on the Parenting Hell podcast"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHURCH",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A party political broadcast finds its way into the pews",
+    "2": "Deanshanger setting that the diocese advised against hiring out",
+    "3": "Where Reform UK filmed its Christmas advert"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He walks a black labrador through a festive party pitch",
+    "2": "Politician who says big advertisers have 'gone woke'",
+    "3": "Nigel, star of Reform UK's Christmas advert"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its repeated penalties seem to have gone astray, for all the effect",
+    "2": "Watchdog whose fines have had little visible impact on late post",
+    "3": "Regulator that has repeatedly fined Royal Mail"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HACK",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An uninvited login that left 30,000 people exposed",
+    "2": "Data breach hitting Queensland Health's licensing platform",
+    "3": "Cyber-attack of the kind now surging in Australia"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MAPLE",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A leafy name for a system that sprang a leak",
+    "2": "Licensing platform breached between 7 and 10 December",
+    "3": "Queensland Health's third-party system that was accessed"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "THAMES",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its lenders are paddling hard to keep it out of temporary state hands",
+    "2": "Debt-troubled utility seeking a deal to avoid nationalisation"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EASYJET",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A £5.7bn deal puts this orange flyer on a new flight path",
+    "2": "Budget carrier that agreed to a private equity buyout",
+    "3": "Airline being bought by the US firm Apollo"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "XIAOMI",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ford's boss didn't want to give this imported ride back",
+    "2": "Maker of the electric SU7 that impressed Jim Farley",
+    "3": "Chinese brand of the car Ford's chief drove for six months"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KINGUIN",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its gift cards could turn a stocking filler into a casino stake",
+    "2": "Hong Kong-based gaming marketplace that has suspended Rainbet vouchers",
+    "3": "Video game voucher site that sold gambling gift cards without age checks"
+   },
+   "quality": 3
+  }
+ ]
+}

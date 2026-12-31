@@ -1,0 +1,494 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "KERR",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: 'Home for Christmas' is wrong, as Kerr says she will be back in London after Christmas."
+  },
+  {
+   "answer": "CURATOR",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 is a generic groundskeeper definition with nothing tying it to this story."
+  },
+  {
+   "answer": "JAZZ",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 calls the writer a nephew, but the article never states the writer's gender."
+  },
+  {
+   "answer": "BULLION",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 says nobody has been rushing to buy bars, but central banks bought 675 tonnes."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KERR",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Australian striker leaving Gotham on a three-and-a-half-year deal",
+    "3": "Sam who has rejoined Chelsea in a shock transfer"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GOTHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Batman's city, but it's lost a goalscorer rather than a caped crusader",
+    "2": "US side left behind after a brief spell that brought the NWSL Shield",
+    "3": "Club Sam Kerr has quit to return to Chelsea"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Waltzing off to Brazil next summer with their star striker, no doubt",
+    "2": "National squad expected to lean on Chelsea's new-old signing at the World Cup",
+    "3": "Nickname of Australia's women's team, for whom Sam Kerr has 76 goals"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DUDLEY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A Black Country borough hands its keys, so to speak, to a Madrid man",
+    "2": "Borough where an England midfielder was honoured at an open-air museum",
+    "3": "Place that granted Jude Bellingham the freedom of the borough"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MADRID",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Spanish base of a lad who misses hearing the accents back home",
+    "2": "Capital club where the guest of honour at Dudley's ceremony now plays",
+    "3": "Jude Bellingham plays in midfield for Real ___"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JANSEN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Strangers think he shoots hoops, but his towering talent is for wickets",
+    "2": "South African all-rounder with an identical twin called Duan",
+    "3": "Marco, the 6ft 9in Proteas cricketer"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PROTEAS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Flowery side that looks formidable when its tallest man is firing",
+    "2": "Team beaten by 218 runs by England at the Wanderers",
+    "3": "Nickname of Marco Jansen's South African side"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CURATOR",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "2": "MCG man using drones to make sure the Test lasts longer than two days",
+    "3": "Matthew Page's job title at the Melbourne Cricket Ground"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DRONE",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "A buzzing new assistant keeping an eye on the wear and tear in Melbourne",
+    "2": "Flying gadget used to monitor how the MCG pitch is behaving",
+    "3": "___ tech is helping the MCG avoid another short Boxing Day Test"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KONSTAS",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A young bolter is back to open up possibilities for wounded Australia",
+    "2": "Third-highest Shield runscorer, recalled for the Boxing Day Test",
+    "3": "Sam, the young opener called up by Australia"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LYON",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "577 Test wickets, yet this veteran is still left out in the cold",
+    "2": "39-year-old spinner passed over in favour of Todd Murphy",
+    "3": "Nathan, overlooked again for Australia's Test side"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A Suffolk club hoping a new man in the dugout can tractor them out of trouble",
+    "2": "Strugglers 19th in the table who have sacked Gary O'Neil",
+    "3": "Club where Anthony Barry is close to becoming manager"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "He may soon need a new right-hand man",
+    "2": "England boss who has worked with Anthony Barry at three different teams",
+    "3": "Thomas, the England head coach whose assistant is wanted by Ipswich"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SPURS",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "They've been waiting 19 months for someone to point to the spot",
+    "2": "Side whose head coach refuses to ask players to play-act",
+    "3": "Nickname of Roberto De Zerbi's Tottenham"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZERBI",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Honesty is his policy, even if it costs him points",
+    "2": "Italian coach fuming that Udogie got no spot-kick at Liverpool",
+    "3": "Tottenham head coach Roberto De ___"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DUNE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A sandy saga reaches its final ridge",
+    "2": "Villeneuve's epic that shared a record opening weekend with Avengers: Doomsday",
+    "3": "___: Part Three, the last of the Arrakis trilogy"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HEIST",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A job where the loot comes from a very big wriggler",
+    "2": "Sandworm caper that's part of the plot of Villeneuve's finale",
+    "3": "Robbery-style scheme: the sandworm ___ in Dune: Part Three"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One name is all she needs, even when her on-screen lover picks another bride",
+    "2": "Star who plays Chani, abandoned by Paul for a strategic marriage",
+    "3": "Actress who plays Chani in the Dune films"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AHMED",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He put his own Wembley childhood under the spotlight, warts and all",
+    "2": "Oscar winner who spent a decade nervous about making his Bond-race comedy",
+    "3": "Riz, the star and creator of Bait"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAIT",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Critics have well and truly taken it: a hit about chasing 007",
+    "2": "Comedy in which actor Shah Latif fluffs a very big audition",
+    "3": "Riz Ahmed's show with two Golden Globe nominations"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "STEWART",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A knight of the stage, taught some ripe new vocabulary for a pig's head",
+    "2": "Patrick who lent his voice to a talking porker in Bait",
+    "3": "Star Riz Ahmed says he taught the word 'bloodclaat'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A delivery giant trying to deliver the festive chart-topper",
+    "2": "Company whose exclusive push helped Kylie's Xmas reach the top",
+    "3": "Retailer whose Music service commissions Christmas singles"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seven inches, twelve inches and a CD helped her wrap up the top spot",
+    "2": "Pop star whose Xmas beat the field with help from Alexa's owners",
+    "3": "Minogue, who had last year's Christmas No 1"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game over? A basement console causes chaos one last time",
+    "2": "Franchise bowing out with its fifth film, subtitled Open World",
+    "3": "Dwayne Johnson's body-swapping jungle game series"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DEVITO",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A small giant of comedy representing the older generation in the jungle",
+    "2": "Actor who plays grandfather Eddie in the Open World romp",
+    "3": "Danny who plays Spencer's grandad in the new Jumanji"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PANDORA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A new girl at school who opens up a box of teenage longing",
+    "2": "Classmate who has a certain young diarist infatuated on BBC One",
+    "3": "School newcomer Adrian Mole falls for"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MOLE",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Back above ground on screen, but where on earth are his glasses?",
+    "2": "Leicester teenage intellectual revived by David Nicholls",
+    "3": "Sue Townsend's diarist, Adrian ___"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "JAZZ",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Style of records sold in Ray's shrinking corner of Foyles",
+    "3": "Ray's ___ Shop, scene of a yearly present-buying ritual"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GOLD",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It's lost its shine: no medal for this year's performance",
+    "2": "Safe haven down almost 17% since January",
+    "3": "Precious metal heading for its worst year since 2013"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BULLION",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Stuff that suffered as a strong dollar reversed the 'debasement' trade",
+    "3": "Another word the report uses for slumping gold"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MAIL",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Five weeks late? MPs want to know why it's stuck in the post",
+    "2": "Royal service whose bosses are summoned by the business committee",
+    "3": "Royal ___, under fire for very late deliveries"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its repeated penalties seem to have gone unheeded at the sorting office",
+    "2": "Watchdog that has fined the postal service and told it to improve",
+    "3": "Regulator that keeps fining Royal Mail"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MUSEUM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hartlepool's history could be shut away to save money",
+    "2": "Attraction facing closure, along with an art gallery and cafe",
+    "3": "Protesters want to save the ___ of Hartlepool"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "REFORM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Change is in its name, and protesters don't like this change",
+    "2": "Party running the council accused of 'cultural vandalism'",
+    "3": "___ UK, whose councillors may close Hartlepool's art gallery"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A PM who'd no sooner hand a child a phone than a packet of cigarettes",
+    "2": "Leader who told a parenting podcast about his 10-year plan",
+    "3": "Andy, the prime minister wary of smartphones for children"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EASYJET",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An orange flyer heading for new American ownership",
+    "2": "Airline that agreed to a £5.7bn buyout by Apollo",
+    "3": "Budget carrier among the FTSE 100 firms being taken over"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHINESE",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ford's boss loved driving one, but Americans won't get the chance",
+    "2": "Nationality of the cheap electric cars Congress has voted to shut out",
+    "3": "___ cars are to be barred from the US for 15 years"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SPIES",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "They picked up a bag in Hyde Park and got more than they bargained for",
+    "2": "Suspected snoops who hijacked a news site's tip line",
+    "3": "Chinese ___ are thought to have targeted The Intercept"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SIGNAL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The wrong people were getting the message on this one",
+    "2": "Encrypted app where The Intercept's tip line was hijacked",
+    "3": "Messaging app used by sources to contact the US news site"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHURCH",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A political party got its pew, despite advice from on high",
+    "2": "Deanshanger setting for a festive advert the diocese advised against",
+    "3": "Where Reform UK filmed its Christmas ad"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PRINTER",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "AI may take over the world, but it can't unjam this",
+    "2": "Office gadget a columnist still can't get to work, despite the AI boom",
+    "3": "Gene Marks says AI may replace millions, but his ___ still won't work"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "PENNANT",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "A founder with a flag-like name who flies the colours for football fashion",
+    "2": "Chelsea fan whose zine SEASON has turned ten",
+    "3": "Felicia, editor-in-chief of SEASON"
+   },
+   "quality": 4
+  }
+ ]
+}

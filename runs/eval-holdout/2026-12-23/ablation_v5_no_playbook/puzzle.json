@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-23",
+ "grid": [
+  "######B##",
+  "LYON##O#I",
+  "##R#FUTON",
+  "##K###H#V",
+  "MANTOVA#I",
+  "##E###M#C",
+  "##Y##V##T",
+  "#####A##U",
+  "CORDUROYS"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BOTHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Cricketing Ian put in the Lords by Boris Johnson",
+   "topic": "current_affairs",
+   "source": {
+    "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "LYON",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Nathan, dropped from the squad to face New Zealand",
+   "topic": "sports",
+   "source": {
+    "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+    "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ORKNEY",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Islands where home values are sailing while London's sink",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+    "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "INVICTUS",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "An unconquered title that Morgan Freeman looks back on fondly",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood ",
+    "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "FUTON",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Friend's fold-out bed Luafalealo slept on before his breakthrough",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+    "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MANTOVA",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Second-tier spoilers who started a remarkable wake-up call",
+   "topic": "sports",
+   "source": {
+    "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+    "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "VAR",
+   "direction": "down",
+   "row": 7,
+   "col": 6,
+   "clue": "Video referee system marking its first decade",
+   "topic": "sports",
+   "source": {
+    "title": "After review: a clear and obvious history of football’s first decade with VAR",
+    "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CORDUROYS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Ribbed legwear that caught the eye in a festive political film",
+   "topic": "current_affairs",
+   "source": {
+    "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+    "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "LYON"
+    },
+    {
+     "word": "7D",
+     "guess": "VAR"
+    },
+    {
+     "word": "1D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "ORKNEY"
+    },
+    {
+     "word": "4D",
+     "guess": "INVICTUS"
+    },
+    {
+     "word": "5A",
+     "guess": "FUTON"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "VAR"
+    },
+    {
+     "word": "5A",
+     "guess": "FUTON"
+    },
+    {
+     "word": "1D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "INVICTUS"
+    },
+    {
+     "word": "2A",
+     "guess": "LYON"
+    },
+    {
+     "word": "3D",
+     "guess": "ORKNEY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CORDUROYS"
+    },
+    {
+     "word": "1D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "7D",
+     "guess": "VAR"
+    },
+    {
+     "word": "2A",
+     "guess": "LYON"
+    },
+    {
+     "word": "3D",
+     "guess": "ORKNEY"
+    },
+    {
+     "word": "4D",
+     "guess": "INVICTUS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
