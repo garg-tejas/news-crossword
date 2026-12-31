@@ -21,6 +21,19 @@ def extract_json(text):
     return None
 
 
+def salvage(text, key):
+    """Recover {key: [items]} when one bad quote spoils a long list: keep each item that parses."""
+    start = (text or "").find(f'"{key}"')
+    decoder, items, i = json.JSONDecoder(), [], start
+    while start >= 0 and (i := text.find("{", i)) >= 0:
+        try:
+            item, i = decoder.raw_decode(text, i)
+            items.append(item)
+        except ValueError:
+            i += 1
+    return {key: items} if items else None
+
+
 class LLM:
     def __init__(self, backend="auto", log_path=None, retries=3):
         if backend == "auto":
@@ -43,12 +56,16 @@ class LLM:
                     raise LLMError(f"{role} call failed after {attempt} attempts: {exc}") from exc
                 time.sleep(2 ** attempt + random.random())
 
-    def call_json(self, role, system, user, key, tries=2):
-        """Call until the reply holds a JSON object with `key`."""
+    def call_json(self, role, system, user, key, tries=3):
+        """Call until the reply holds a JSON object with `key`, salvaging a damaged list at the end."""
+        text = ""
         for _ in range(tries):
-            data = extract_json(self.call(role, system, user))
+            text = self.call(role, system, user)
+            data = extract_json(text)
             if isinstance(data, dict) and key in data:
                 return data
+        if data := salvage(text, key):
+            return data
         raise LLMError(f"{role} returned no JSON with '{key}'")
 
     def _cli(self, cfg, system, user):
