@@ -5,6 +5,7 @@ import random
 import re
 import threading
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 
 from . import config, grid, model
 
@@ -12,8 +13,7 @@ SEARCH_LOCK = threading.Lock()
 
 WRITER = """You set the clues for a small daily news crossword. Readers are three different people: a sports fan, an entertainment fan and a current affairs fan. Each reads full articles only on their own topic and just headlines for the rest.
 
-From today's articles, propose about {n} candidate answers spread across sports, entertainment and current affairs (a few from other is fine). Good answers are lively and recognisable: names, places, titles, teams, objects central to a story. Nothing obscure or incidental. Offer a varied pool: about half the answers should be words that appear in their own article's headline, and about half should appear only in the article text.
- This is a breakfast-table puzzle: no answers or clues about deaths, violence, abuse or illness.
+From today's articles, propose about {n} candidate answers spread across sports, entertainment and current affairs (a few from other is fine). {focus} Nothing obscure to someone who read the article, and nothing it mentions only in passing. This is a breakfast-table puzzle: no answers or clues about deaths, violence, abuse or illness.
 
 Rules for every candidate:
 - answer: {lo}-{hi} letters A-Z, one word or a name that is naturally written closed up. It must literally appear in the text of the article you cite.
@@ -27,6 +27,12 @@ Rules for every candidate:
 {playbook}
 Reply with JSON only:
 {{"candidates": [{{"answer": "...", "article": "a01", "clues": {{"1": "...", "2": "...", "3": "..."}}}}]}}"""
+
+# Two batches, so that the selection always has both kinds of answer to work with.
+FOCUS = {
+    "open": """This batch is for answers OPEN TO ALL: lively, well-known names, places, titles, teams and things that most well-informed people would recognise.""",
+    "readers": """This batch is for answers that REWARD READERS: someone who read the article will remember the answer, but an outsider could not produce it even with half its letters filled in. Choose people, characters, titles, places, animals or objects the story dwells on, from kinds with very many members (a goalkeeper, a film, a village, a lawyer), and never a famous member of its kind: no capitals or big cities, giant companies, superstars or household names. An everyday word in a surprising role in the story also works.""",
+}
 
 VERIFIER = """You fact-check crossword clues against their source articles. You are not solving the puzzle.
 For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? Also fail a clue that is unfair: imagine a reader who read the whole article this morning and sees only the clue and the answer length; if it is too vague for them to settle on this answer over other people or things in the story, it fails. Being hard or impossible for people who did not read the article is fine, and intended for level 1. List the levels of clues that fail. Then score each clue 1-5 as a crossword editor would, for a solver who may not have read the story:
@@ -102,7 +108,8 @@ def validate(raw, edition):
         elif not appears(answer, article_text(article)):
             why = "not in article text"
         good = {}
-        for level in "123":
+        # nobody reads "other" articles in full, so a readers-only clue from one is unfair to everyone
+        for level in "23" if article and article["topic"] == "other" else "123":
             clue = str(clues.get(level, "")).strip()
             if (len(clue.split()) >= config.CLUE_MIN_WORDS and len(clue) <= config.CLUE_MAX_CHARS
                     and not clue_leaks(clue, answer)):
@@ -123,11 +130,16 @@ def write_candidates(llm, edition, playbook):
     if playbook:
         rules = "\nYour playbook, learned from how earlier puzzles were solved. Follow it:\n" + \
                 "".join(f"- {r['text']}\n" for r in playbook)
-    system = WRITER.format(n=config.CANDIDATES_WANTED, lo=config.ANSWER_LEN[0],
-                           hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
-                           min_words=config.CLUE_MIN_WORDS, playbook=rules)
     user = "\n\n".join(f"[{a['id']}] ({a['topic']}) {article_text(a)}" for a in edition["articles"])
-    return llm.call_json("writer", system, user, "candidates")["candidates"]
+
+    def batch(focus):
+        system = WRITER.format(n=config.CANDIDATES_WANTED // len(FOCUS), lo=config.ANSWER_LEN[0],
+                               hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
+                               min_words=config.CLUE_MIN_WORDS, focus=focus, playbook=rules)
+        return llm.call_json("writer", system, user, "candidates")["candidates"]
+
+    with ThreadPoolExecutor(len(FOCUS)) as pool:
+        return [c for found in pool.map(batch, FOCUS.values()) for c in found]
 
 
 def verify(llm, edition, candidates):

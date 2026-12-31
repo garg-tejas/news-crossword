@@ -35,6 +35,16 @@ class ThinClueTests(unittest.TestCase):
         self.assertEqual(["1"], dropped[0]["levels"])
 
 
+class NobodyReadsOtherTests(unittest.TestCase):
+    def test_readers_only_clue_is_dropped_for_other_topics(self):
+        edition = news.load_edition("2026-01-01", None, FIXTURE)
+        topics = {a["id"]: a["topic"] for a in edition["articles"]}
+        answer, article = next((a, art) for a, art in CANDIDATES if topics[art] == "other")
+        clue = "Something seen by a very patient crowd"
+        kept, _ = creator.validate([cand(answer, article, {k: clue for k in "123"})], edition)
+        self.assertEqual({"2", "3"}, set(kept[0]["clues"]))
+
+
 class ValidatorTests(unittest.TestCase):
     def setUp(self):
         self.edition = news.load_edition("2026-01-01", None, FIXTURE)

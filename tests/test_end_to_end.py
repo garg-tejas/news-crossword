@@ -35,7 +35,7 @@ class EndToEndTests(unittest.TestCase):
             self.assertEqual([], pipeline.checker.check(json.loads(puzzle.read_text())))
             writer_prompts = [s for r, s, _ in ctx._llm.calls if r == "writer"]
             self.assertNotIn("playbook", writer_prompts[0])
-            self.assertIn("Prefer names that appear in headlines", writer_prompts[1])
+            self.assertIn("Prefer names that appear in headlines", writer_prompts[2])
 
             with self.assertRaises(SystemExit):
                 pipeline.train(ctx, ["2026-01-01", "2026-01-02"])          # no silent re-run
