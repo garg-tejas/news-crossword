@@ -19,6 +19,8 @@ TARGET_BAND = (5, 6)
 CANDIDATES_WANTED = 40
 ANSWER_LEN = (3, 9)
 CLUE_MAX_CHARS = 100
+CLUE_MIN_WORDS = 6           # shorter clues give a solver too little to work with
+MIN_CLUE_SCORE = 3           # verifier's 1-5 score per clue; weaker ones are dropped
 MAX_RULES = 8
 
 LAYOUT_SECONDS = 6.0
@@ -27,7 +29,7 @@ EVAL_WORKERS = 3             # puzzles evaluated at once; grid searches still ta
 ROUND_DECAY = 0.8            # evidence weight per round of age: the playbook changes the clues
 UNATTEMPTED_WEIGHT = 0.3     # evidence weight of a word the persona never tried
 # selection bonuses, small next to the sum of three P(in band) terms (0..3)
-W_QUALITY, W_CROSSINGS, W_SAME_ARTICLE = 0.15, 0.05, 0.10
+W_QUALITY, W_CROSSINGS, W_SAME_ARTICLE = 0.40, 0.05, 0.10
 W_DEAD, DEAD_BELOW = 0.25, 0.35   # penalty per word that even the best-placed persona will likely miss
 MAX_SAME_LEVEL = 4                # at most this many of the 8 words at any one clue level
 

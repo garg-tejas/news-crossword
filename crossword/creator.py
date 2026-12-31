@@ -18,9 +18,10 @@ From today's articles, propose about {n} candidate answers spread across sports,
 Rules for every candidate:
 - answer: {lo}-{hi} letters A-Z, one word or a name that is naturally written closed up. It must literally appear in the text of the article you cite.
 - three clues, defined by who can solve them with no crossing letters:
-  "1" readers only: someone who read the article can be sure of it from a concrete detail of the story; someone who did not read it cannot, because the clue gives no job, team, nationality, first name, famous work or everyday association that identifies the answer. Wordplay is welcome.
+  "1" readers only: someone who read the article can be sure of it from a concrete detail of the story; someone who did not read it cannot settle it without crossings, because the clue gives no team, nationality, first name, famous work or everyday association that singles out the answer. Wordplay is welcome.
   "2" in between: says plainly what sort of thing the answer is plus a story detail; a non-reader can get it with some crossing letters.
   "3" open to all: a well-informed person gets it without having read the article.
+- every clue, at every level, must name the kind of thing wanted in plain words ("midfielder", "sitcom", "animal", "retailer"), not just "he", "it" or "one", and must read as a complete, vivid little scene on its own: who or what did what, and the odd or telling detail. At least {min_words} words. Someone who has not read the story should understand what is being asked and be curious about it, even when they cannot answer. Too thin: "He says he missed it." Better: "Goalkeeper who slept through his own transfer announcement".
 - every clue, at every level, must be about this story: say what the answer is or does in the news. A dictionary definition that would work on any day is not allowed.
 - every clue must be answerable from that article, have one clear answer, be at most {cap} characters, and never contain the answer or part of its stem. Clues should be good fun.
 {playbook}
@@ -28,9 +29,10 @@ Reply with JSON only:
 {{"candidates": [{{"answer": "...", "article": "a01", "clues": {{"1": "...", "2": "...", "3": "..."}}}}]}}"""
 
 VERIFIER = """You fact-check crossword clues against their source articles. You are not solving the puzzle.
-For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? Also fail a clue that is unfair: imagine a reader who read the whole article this morning and sees only the clue and the answer length; if it is too vague for them to settle on this answer over other people or things in the story, it fails. Being hard or impossible for people who did not read the article is fine, and intended for level 1. List the levels of clues that fail. Then score quality 1-5: how enjoyable and satisfying the answer and its clues are.
+For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? Also fail a clue that is unfair: imagine a reader who read the whole article this morning and sees only the clue and the answer length; if it is too vague for them to settle on this answer over other people or things in the story, it fails. Being hard or impossible for people who did not read the article is fine, and intended for level 1. List the levels of clues that fail. Then score each clue 1-5 as a crossword editor would, for a solver who may not have read the story:
+5 = vivid, precise and satisfying, with a clear sense of what is wanted; 4 = good; 3 = plain but complete; 2 = thin, vague, clumsy, or never says what kind of thing is wanted (only "he", "it" or "one"); 1 = meaningless without the article.
 Reply with JSON only:
-{"results": [{"i": 0, "bad_clues": ["1"], "quality": 4, "reason": "short, only if something is bad"}]}"""
+{"results": [{"i": 0, "bad_clues": ["1"], "scores": {"1": 2, "2": 4, "3": 3}, "reason": "short, only if something is bad"}]}"""
 
 RATER = """You estimate how guessable crossword clues are for the general public. For each numbered item you see an answer and one clue. Imagine 100 well-informed adults who have NOT read the news story behind it. They see only the clue and the number of letters. How many would write this exact answer? Think about how well known the answer is, how strongly the clue points to it, and which other answers fit equally well. Use the whole range from 0 to 100.
 Reply with JSON only: {"ratings": [{"i": 0, "guessable": 40}]}"""
@@ -102,7 +104,8 @@ def validate(raw, edition):
         good = {}
         for level in "123":
             clue = str(clues.get(level, "")).strip()
-            if clue and len(clue) <= config.CLUE_MAX_CHARS and not clue_leaks(clue, answer):
+            if (len(clue.split()) >= config.CLUE_MIN_WORDS and len(clue) <= config.CLUE_MAX_CHARS
+                    and not clue_leaks(clue, answer)):
                 good[level] = clue
         if not why and not good:
             why = "no clue survived (leak or length)"
@@ -121,7 +124,8 @@ def write_candidates(llm, edition, playbook):
         rules = "\nYour playbook, learned from how earlier puzzles were solved. Follow it:\n" + \
                 "".join(f"- {r['text']}\n" for r in playbook)
     system = WRITER.format(n=config.CANDIDATES_WANTED, lo=config.ANSWER_LEN[0],
-                           hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS, playbook=rules)
+                           hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
+                           min_words=config.CLUE_MIN_WORDS, playbook=rules)
     user = "\n\n".join(f"[{a['id']}] ({a['topic']}) {article_text(a)}" for a in edition["articles"])
     return llm.call_json("writer", system, user, "candidates")["candidates"]
 
@@ -141,15 +145,17 @@ def verify(llm, edition, candidates):
         if not verdict:
             dropped.append({"answer": cand["answer"], "why": "verifier gave no verdict"})
             continue
+        given = verdict.get("scores") if isinstance(verdict.get("scores"), dict) else {}
+        scores = {k: min(5, max(1, given[k])) if isinstance(given.get(k), (int, float)) else 3
+                  for k in cand["clues"]}
         bad = {str(x) for x in verdict.get("bad_clues") or []}
+        bad |= {k for k, v in scores.items() if v < config.MIN_CLUE_SCORE}
         clues = {k: v for k, v in cand["clues"].items() if k not in bad}
         if bad:
             dropped.append({"answer": cand["answer"], "levels": sorted(bad),
                             "why": verdict.get("reason", "")})
         if clues:
-            quality = verdict.get("quality")
-            quality = min(5, max(1, quality)) if isinstance(quality, (int, float)) else 3
-            kept.append({**cand, "clues": clues, "quality": quality})
+            kept.append({**cand, "clues": clues, "quality": {k: scores[k] for k in clues}})
     return kept, dropped
 
 
@@ -241,7 +247,7 @@ def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS
     """Pick layout and clue variants maximising the summed P(each persona solves 5 or 6)."""
     by_answer = {c["answer"]: c for c in candidates}
     layouts = grid.generate(list(by_answer), rng, seconds, limit,
-                            [c["quality"] ** 2 for c in by_answer.values()])
+                            [max(c["quality"].values()) ** 2 for c in by_answer.values()])
     if not layouts:
         raise RuntimeError(f"no 8-word layout from {len(by_answer)} candidates")
     spread = [l for l in layouts if spread_ok([by_answer[p[0]] for p in l])]
@@ -264,15 +270,15 @@ def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS
                           if not any(appears(o, clue) for o in words if o != a)]
         if not all(options.values()):
             continue
-        bonus = (config.W_QUALITY * (sum(by_answer[a]["quality"] for a in words) / 8 - 1) / 4
-                 + config.W_CROSSINGS * min(1.0, (sum(crossings.values()) / 2 - 7) / 4)
+        bonus = (config.W_CROSSINGS * min(1.0, (sum(crossings.values()) / 2 - 7) / 4)
                  - config.W_SAME_ARTICLE * (8 - len({by_answer[a]["article"] for a in words})))
 
         def score(levels):
             rows = [probs(a, levels[a], crossings[a]) for a in words]
             dead = sum(max(r) < config.DEAD_BELOW for r in rows)
+            quality = (sum(by_answer[a]["quality"][levels[a]] for a in words) / 8 - 1) / 4
             return (sum(model.p_in_band([r[i] for r in rows]) for i in range(len(config.PERSONAS)))
-                    + bonus - config.W_DEAD * dead)
+                    + bonus + config.W_QUALITY * quality - config.W_DEAD * dead)
 
         found = search_levels(words, options, score)
         if found and (best is None or found[0] > best[0]):
@@ -314,7 +320,7 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
                       "clue": cand["clues"][level], "topic": cand["topic"],
                       "source": {"title": article["headline"], "url": article["url"],
                                  "published_date": article["published_date"]}})
-        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"], "guessable": cand["guessable"][level],
+        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"][level], "guessable": cand["guessable"][level],
                        "crossings": chosen["crossings"][answer], "p": chosen["word_probs"][answer],
                        "x": {p: features(edition, cand, level, p, chosen["crossings"][answer])
                              for p in config.PERSONAS}})

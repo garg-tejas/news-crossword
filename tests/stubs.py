@@ -41,11 +41,11 @@ class StubLLM:
         if role == "writer":
             return {"candidates": [
                 {"answer": a, "article": art, "clues": {
-                    "1": f"Oblique hint number {i}", "2": f"Medium hint number {i}",
-                    "3": f"Direct hint number {i}"}} for i, (a, art) in enumerate(CANDIDATES)]}
+                    "1": f"Oblique hint that has number {i}", "2": f"Medium hint that has number {i}",
+                    "3": f"Direct hint that has number {i}"}} for i, (a, art) in enumerate(CANDIDATES)]}
         if role == "verifier":
             n = len(re.findall(r"^\d+\. ", user, re.M))
-            return {"results": [{"i": i, "bad_clues": [], "quality": 3 + i % 3} for i in range(n)]}
+            return {"results": [{"i": i, "bad_clues": [], "scores": {k: 3 + i % 3 for k in "123"}} for i in range(n)]}
         if role == "rater":
             n = len(re.findall(r"^\d+\. ", user, re.M))
             return {"ratings": [{"i": i, "guessable": i % 101} for i in range(n)]}

@@ -12,7 +12,10 @@ between the rounds of a run; each attempt restarted from its untrained v0.
   solve them, which made better clues, but puzzles stayed a little easy (8/7/7, 6/5/5, 8/8/8, 7/7/6,
   7/6/6). Oblique clues to famous answers were solved by everyone, and the solve model could not see fame.
 
-The current engine (attempt 4) is in the main folders. For a like-for-like comparison, attempt 1's
+- **attempt-4**: complete. Difficulty was right, 89% of plays on 5-6 words, but its reader-only clues were
+  poor to meet as a solver ("Zanara is one"): a blind judge gave them 1.3 out of 5.
+
+The current engine (attempt 5) is in the main folders. For a like-for-like comparison, attempt 1's
 trained creator was also run on attempt 4's six test days: 54% of plays landed on 5-6 words, against
-89% for attempt 4 (`attempt-1/logs/evaluation_same_days_as_attempt_4.md`, `../logs/evaluation.md`).
+89% for attempt 4 (`attempt-1/logs/evaluation_same_days_as_attempt_4.md`, `attempt-4/logs/evaluation.md`).
 Attempts 2 and 3 were judged on their training rounds only.

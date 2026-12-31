@@ -7,7 +7,7 @@ from .stubs import CANDIDATES, FIXTURE
 
 
 def cand(answer, article="a01", clues=None):
-    return {"answer": answer, "article": article, "clues": clues or {"2": "A fine clue"}}
+    return {"answer": answer, "article": article, "clues": clues or {"2": "A fine clue with plenty of words"}}
 
 
 class RaterTests(unittest.TestCase):
@@ -18,6 +18,21 @@ class RaterTests(unittest.TestCase):
         c = [cand("WICKET", clues={"1": "a", "2": "b", "3": "c"})]
         creator.rate(Rater(), c)
         self.assertEqual({"1": 100, "2": 50, "3": 50}, c[0]["guessable"])
+
+
+class ThinClueTests(unittest.TestCase):
+    def test_short_and_low_scored_clues_are_dropped(self):
+        edition = news.load_edition("2026-01-01", None, FIXTURE)
+        fine = "Fielder's prize after a very long wait"
+        kept, _ = creator.validate([cand("WICKET", clues={"1": "Marwood took one", "2": fine})], edition)
+        self.assertEqual({"2": fine}, kept[0]["clues"])
+
+        class Verifier:
+            def call_json(self, *args):
+                return {"results": [{"i": 0, "bad_clues": [], "scores": {"1": 2, "2": 4}}]}
+        kept, dropped = creator.verify(Verifier(), edition, [cand("WICKET", clues={"1": "thin", "2": fine})])
+        self.assertEqual(({"2": fine}, {"2": 4}), (kept[0]["clues"], kept[0]["quality"]))
+        self.assertEqual(["1"], dropped[0]["levels"])
 
 
 class ValidatorTests(unittest.TestCase):
@@ -46,16 +61,16 @@ class ValidatorTests(unittest.TestCase):
         self.assertTrue(creator.clue_leaks("Thick etiquette", "KETI"))     # across words
         self.assertTrue(creator.clue_leaks("Bowling side", "BOWLER"))      # stem
         self.assertFalse(creator.clue_leaks("Stumps and bails", "WICKET"))
-        kept, _ = creator.validate([cand("WICKET", clues={"1": "x" * 200, "2": "Wickets", "3": "ok"})],
+        kept, _ = creator.validate([cand("WICKET", clues={"1": "x" * 200, "2": "Wickets", "3": "It fell to a very late appeal"})],
                                    self.edition)
-        self.assertEqual({"3": "ok"}, kept[0]["clues"])
+        self.assertEqual({"3": "It fell to a very late appeal"}, kept[0]["clues"])
 
 
 class SelectionTests(unittest.TestCase):
     def test_no_level_is_used_more_than_the_cap(self):
         edition = news.load_edition("2026-01-01", None, FIXTURE)
         topics = {a["id"]: a["topic"] for a in edition["articles"]}
-        pool = [{"answer": a, "article": art, "topic": topics[art], "quality": 3,
+        pool = [{"answer": a, "article": art, "topic": topics[art], "quality": {"1": 3, "2": 3, "3": 3},
                  "clues": {"1": "one", "2": "two", "3": "three"}} for a, art in CANDIDATES]
         state = learner.initial_state()
         weights = [state["model"]["mean"][n] for n in model.NAMES]
