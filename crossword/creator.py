@@ -1,0 +1,301 @@
+"""The creator: writer -> code validators -> verifier -> features -> grid + clue selection."""
+import hashlib
+import itertools
+import random
+import re
+import unicodedata
+
+from . import config, grid, model
+
+WRITER = """You set the clues for a small daily news crossword. Readers are three different people: a sports fan, an entertainment fan and a current affairs fan. Each reads full articles only on their own topic and just headlines for the rest.
+
+From today's articles, propose about {n} candidate answers spread across sports, entertainment and current affairs (a few from other is fine). Good answers are lively and recognisable: names, places, titles, teams, objects central to a story. Nothing obscure or incidental. Offer a varied pool: about half the answers should be words that appear in their own article's headline, and about half should appear only in the article text.
+ This is a breakfast-table puzzle: no answers or clues about deaths, violence, abuse or illness.
+
+Rules for every candidate:
+- answer: {lo}-{hi} letters A-Z, one word or a name that is naturally written closed up. It must literally appear in the text of the article you cite.
+- three clues at different directness: "1" oblique (wordplay, inference or a sideways angle), "2" medium, "3" direct (a plain reader of the story gets it at once).
+- every clue, at every level, must be about this story: say what the answer is or does in the news. A dictionary definition that would work on any day is not allowed.
+- every clue must be answerable from that article, have one clear answer, be at most {cap} characters, and never contain the answer or part of its stem. Clues should be good fun.
+{playbook}
+Reply with JSON only:
+{{"candidates": [{{"answer": "...", "article": "a01", "clues": {{"1": "...", "2": "...", "3": "..."}}}}]}}"""
+
+VERIFIER = """You fact-check crossword clues against their source articles. You are not solving the puzzle.
+For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? List the levels of clues that fail. Then score quality 1-5: how enjoyable and satisfying the answer and its clues are.
+Reply with JSON only:
+{"results": [{"i": 0, "bad_clues": ["1"], "quality": 4, "reason": "short, only if something is bad"}]}"""
+
+STOPWORDS = set("the a an of to in on at for and or with from by is was are be as that this its his her "
+                "their it he she they who what which after before over under new one".split())
+
+
+def ascii_fold(text):
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+
+
+def tokens(text):
+    text = re.sub(r"['’]s\b", " ", text)
+    return [t for t in re.sub(r"[^A-Z ]", " ", re.sub(r"['’]", "", ascii_fold(text).upper())).split()]
+
+
+def appears(answer, text, span=3):
+    """Answer equals a run of up to `span` whole words written closed up."""
+    words = tokens(text)
+    for i in range(len(words)):
+        joined = ""
+        for word in words[i:i + span]:
+            joined += word
+            if joined == answer:
+                return True
+    return False
+
+
+def clue_leaks(clue, answer):
+    """The checker's substring rule, plus obvious shared stems."""
+    letters = re.sub(r"[^a-z]", "", ascii_fold(clue).lower())
+    a = answer.lower()
+    if a in letters:
+        return True
+    stem = max(4, len(a) - 2)
+    for word in (t.lower() for t in tokens(clue)):
+        if len(word) >= stem and len(a) >= 4 and word[:stem] == a[:stem]:
+            return True
+        if len(word) >= 4 and a.startswith(word) and len(word) >= len(a) - 3:
+            return True
+    return False
+
+
+def article_text(article):
+    return f"{article['headline']}\n{article['trail']}\n{article['body']}"
+
+
+def validate(raw, edition):
+    """Code checks on the writer's proposals. Returns (kept candidates, rejections)."""
+    articles = {a["id"]: a for a in edition["articles"]}
+    lo, hi = config.ANSWER_LEN
+    kept, rejected, seen = [], [], set()
+    for item in raw:
+        if not isinstance(item, dict):
+            continue
+        answer = re.sub(r"[^A-Z]", "", ascii_fold(str(item.get("answer", ""))).upper())
+        article = articles.get(item.get("article"))
+        clues = item.get("clues") if isinstance(item.get("clues"), dict) else {}
+        why = None
+        if not lo <= len(answer) <= hi:
+            why = "length"
+        elif answer in seen:
+            why = "duplicate"
+        elif not article:
+            why = "unknown article"
+        elif not appears(answer, article_text(article)):
+            why = "not in article text"
+        good = {}
+        for level in "123":
+            clue = str(clues.get(level, "")).strip()
+            if clue and len(clue) <= config.CLUE_MAX_CHARS and not clue_leaks(clue, answer):
+                good[level] = clue
+        if not why and not good:
+            why = "no clue survived (leak or length)"
+        if why:
+            rejected.append({"answer": answer, "why": why})
+            continue
+        seen.add(answer)
+        kept.append({"answer": answer, "article": article["id"], "topic": article["topic"],
+                     "clues": good})
+    return kept, rejected
+
+
+def write_candidates(llm, edition, playbook):
+    rules = ""
+    if playbook:
+        rules = "\nYour playbook, learned from how earlier puzzles were solved. Follow it:\n" + \
+                "".join(f"- {r['text']}\n" for r in playbook)
+    system = WRITER.format(n=config.CANDIDATES_WANTED, lo=config.ANSWER_LEN[0],
+                           hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS, playbook=rules)
+    user = "\n\n".join(f"[{a['id']}] ({a['topic']}) {article_text(a)}" for a in edition["articles"])
+    return llm.call_json("writer", system, user, "candidates")["candidates"]
+
+
+def verify(llm, edition, candidates):
+    articles = {a["id"]: a for a in edition["articles"]}
+    used = sorted({c["article"] for c in candidates})
+    user = "ARTICLES\n\n" + "\n\n".join(f"[{i}] {article_text(articles[i])}" for i in used)
+    user += "\n\nCANDIDATES\n" + "\n".join(
+        f"{i}. {c['answer']} (article {c['article']}) " +
+        " | ".join(f"{k}: {v}" for k, v in c["clues"].items()) for i, c in enumerate(candidates))
+    results = llm.call_json("verifier", VERIFIER, user, "results")["results"]
+    verdicts = {r.get("i"): r for r in results if isinstance(r, dict)}
+    kept, dropped = [], []
+    for i, cand in enumerate(candidates):
+        verdict = verdicts.get(i)
+        if not verdict:
+            dropped.append({"answer": cand["answer"], "why": "verifier gave no verdict"})
+            continue
+        bad = {str(x) for x in verdict.get("bad_clues") or []}
+        clues = {k: v for k, v in cand["clues"].items() if k not in bad}
+        if bad:
+            dropped.append({"answer": cand["answer"], "levels": sorted(bad),
+                            "why": verdict.get("reason", "")})
+        if clues:
+            quality = verdict.get("quality")
+            quality = min(5, max(1, quality)) if isinstance(quality, (int, float)) else 3
+            kept.append({**cand, "clues": clues, "quality": quality})
+    return kept, dropped
+
+
+def features(edition, cand, level, persona, crossings):
+    """Feature vector for one (candidate, clue variant, persona)."""
+    from .player import PERSONAS
+    articles = {a["id"]: a for a in edition["articles"]}
+    head = articles[cand["article"]]["headline"]
+    head_words = {t[:5] for t in tokens(head)}
+    content = [t for t in tokens(cand["clues"][level]) if len(t) > 2 and t.lower() not in STOPWORDS]
+    overlap = sum(t[:5] in head_words for t in content) / len(content) if content else 0.0
+    return model.vector(
+        persona, own_topic=PERSONAS[persona]["reads"] == cand["topic"],
+        headline_self=appears(cand["answer"], head),
+        headline_other=any(appears(cand["answer"], a["headline"]) for a in edition["articles"]
+                           if a["id"] != cand["article"]),
+        clue_overlap=overlap, directness=int(level), length=len(cand["answer"]), crossings=crossings)
+
+
+def spread_ok(cands):
+    return all(sum(c["topic"] == t for c in cands) >= 2
+               for t in ("sports", "entertainment", "current_affairs"))
+
+
+def start_levels(words, options):
+    """A level per word with no level used more than MAX_SAME_LEVEL times, or None."""
+    levels = {}
+
+    def assign(i):
+        if i == len(words):
+            return True
+        for level in sorted(options[words[i]], key=lambda lv: lv != "2"):  # try medium first
+            if list(levels.values()).count(level) < config.MAX_SAME_LEVEL:
+                levels[words[i]] = level
+                if assign(i + 1):
+                    return True
+                del levels[words[i]]
+        return False
+
+    return levels if assign(0) else None
+
+
+def neighbours(words, levels, options):
+    """Single level changes and pairwise swaps that keep the cap on each level."""
+    used = list(levels.values())
+    for a in words:
+        for level in options[a]:
+            if level != levels[a] and used.count(level) < config.MAX_SAME_LEVEL:
+                yield {**levels, a: level}
+    for a, b in itertools.combinations(words, 2):
+        if levels[a] != levels[b] and levels[b] in options[a] and levels[a] in options[b]:
+            yield {**levels, a: levels[b], b: levels[a]}
+
+
+def search_levels(words, options, score):
+    """Hill climb from a feasible assignment. Returns (score, levels) or None."""
+    levels = start_levels(words, options)
+    if levels is None:
+        return None
+    current, improved = score(levels), True
+    while improved:
+        improved = False
+        for candidate in neighbours(words, levels, options):
+            value = score(candidate)
+            if value > current + 1e-12:
+                current, levels, improved = value, candidate, True
+                break
+    return current, levels
+
+
+def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS,
+           limit=config.MAX_LAYOUTS):
+    """Pick layout and clue variants maximising the summed P(each persona solves 5 or 6)."""
+    by_answer = {c["answer"]: c for c in candidates}
+    layouts = grid.generate(list(by_answer), rng, seconds, limit,
+                            [c["quality"] ** 2 for c in by_answer.values()])
+    if not layouts:
+        raise RuntimeError(f"no 8-word layout from {len(by_answer)} candidates")
+    spread = [l for l in layouts if spread_ok([by_answer[p[0]] for p in l])]
+    cache = {}
+
+    def probs(answer, level, crossings):
+        key = answer, level, crossings
+        if key not in cache:
+            cache[key] = [model.predict(weights, features(edition, by_answer[answer], level, p,
+                                                          crossings), cov) for p in config.PERSONAS]
+        return cache[key]
+
+    best = None
+    for layout in spread or layouts:
+        words = [p[0] for p in layout]
+        crossings = grid.crossing_counts(layout)
+        options = {}
+        for a in words:  # a clue must not hand over another answer in the same grid
+            options[a] = [lv for lv, clue in by_answer[a]["clues"].items()
+                          if not any(appears(o, clue) for o in words if o != a)]
+        if not all(options.values()):
+            continue
+        bonus = (config.W_QUALITY * (sum(by_answer[a]["quality"] for a in words) / 8 - 1) / 4
+                 + config.W_CROSSINGS * min(1.0, (sum(crossings.values()) / 2 - 7) / 4)
+                 - config.W_SAME_ARTICLE * (8 - len({by_answer[a]["article"] for a in words})))
+
+        def score(levels):
+            rows = [probs(a, levels[a], crossings[a]) for a in words]
+            dead = sum(max(r) < config.DEAD_BELOW for r in rows)
+            return (sum(model.p_in_band([r[i] for r in rows]) for i in range(len(config.PERSONAS)))
+                    + bonus - config.W_DEAD * dead)
+
+        found = search_levels(words, options, score)
+        if found and (best is None or found[0] > best[0]):
+            best = found[0], layout, found[1], crossings
+    if best is None:
+        raise RuntimeError("no layout had usable clues within the clue level cap")
+    score_value, layout, levels, crossings = best
+    prediction = {}
+    for i, persona in enumerate(config.PERSONAS):
+        row = [probs(a, levels[a], crossings[a])[i] for a in levels]
+        prediction[persona] = {"expected_solved": round(sum(row), 2),
+                               "p_in_band": round(model.p_in_band(row), 3)}
+    word_probs = {a: dict(zip(config.PERSONAS,
+                              (round(p, 3) for p in probs(a, levels[a], crossings[a]))))
+                  for a in levels}
+    return {"layout": layout, "levels": levels, "crossings": crossings, "score": round(score_value, 3),
+            "prediction": prediction, "word_probs": word_probs, "layouts_tried": len(layouts),
+            "topic_spread_met": bool(spread)}
+
+
+def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
+    """Full creator pipeline. Returns (puzzle without plays, artefacts for learning and review)."""
+    proposed = write_candidates(llm, edition, state["playbook"])
+    valid, rejected = validate(proposed, edition)
+    candidates, dropped = verify(llm, edition, valid)
+    seed = hashlib.sha256(f"{edition['date']}|{state['version']}|{puzzle_id}".encode()).hexdigest()
+    weights = [state["model"]["mean"][n] for n in model.NAMES]
+    chosen = select(edition, candidates, weights, state["model"]["cov"], random.Random(seed), seconds)
+    by_answer = {c["answer"]: c for c in candidates}
+    articles = {a["id"]: a for a in edition["articles"]}
+    rows, entries = grid.number(chosen["layout"])
+    words, detail = [], []
+    for wid, answer, row, col, direction in entries:
+        cand, level = by_answer[answer], chosen["levels"][answer]
+        article = articles[cand["article"]]
+        words.append({"id": wid, "answer": answer, "direction": direction, "row": row, "col": col,
+                      "clue": cand["clues"][level], "topic": cand["topic"],
+                      "source": {"title": article["headline"], "url": article["url"],
+                                 "published_date": article["published_date"]}})
+        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"],
+                       "crossings": chosen["crossings"][answer], "p": chosen["word_probs"][answer],
+                       "x": {p: features(edition, cand, level, p, chosen["crossings"][answer])
+                             for p in config.PERSONAS}})
+    puzzle = {"puzzle_id": puzzle_id, "news_date": edition["date"], "grid": rows, "words": words}
+    artefacts = {
+        "candidates": {"proposed": len(proposed), "rejected_by_code": rejected,
+                       "rejected_by_verifier": dropped, "pool": candidates},
+        "prediction": {**{k: chosen[k] for k in ("prediction", "score", "layouts_tried",
+                                                 "topic_spread_met")}, "words": detail},
+    }
+    return puzzle, artefacts
