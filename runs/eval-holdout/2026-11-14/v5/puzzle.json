@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-14",
+ "grid": [
+  "######Z#B",
+  "S##S#PILL",
+  "KOPA##M#U",
+  "E##B##B#N",
+  "L#TRABANT",
+  "L#####B##",
+  "Y#####W##",
+  "###ERIE##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ZIMBABWE",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Nation with Harare as its capital, due its first home Test against England since 1996",
+   "topic": "sports",
+   "source": {
+    "title": "England ready to play first Test in Zimbabwe since bad-tempered 1996 tour",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/england-first-test-zimbabwe-since-1996-cricket-exclusive",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BLUNT",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "'You're Beautiful' singer, chatting cheerfully about Ibiza, pubs and his critics",
+   "topic": "entertainment",
+   "source": {
+    "title": "James Blunt: ‘Do I have a nickname? Yes, it rhymes with blunt’",
+    "url": "https://www.theguardian.com/music/2026/nov/15/james-blunt-10-chaotic-questions-interview",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SKELLY",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Actor praised for playing a waitress who refuses to know her place in any hierarchy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Honey review – a hugely entertaining Killing Eve prequel that’s packed with naughty jokes",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/honey-review-killing-eve-prequel-bbc-one-iplayer",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SABR",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Short-titled memoir whose claims set a former team's players squabbling again",
+   "topic": "sports",
+   "source": {
+    "title": "‘Stinks of a cover-up’: David Warner fans flames with new sandpapergate claim",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/david-warner-statement-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "PILL",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "Economist who warns that absence of evidence is not evidence of absence",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
+    "url": "https://www.theguardian.com/business/2026/nov/14/interest-rate-rises-inflation-bank-of-england-chief-economist",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "KOPA",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Ballon d'Or night prize for young footballers, named after a French great",
+   "topic": "sports",
+   "source": {
+    "title": "De la Fuente feels the strain as Lamine Yamal club v country debate rages in Spain",
+    "url": "https://www.theguardian.com/football/2026/nov/14/lamine-yamal-luis-de-la-fuente-spain-england-club-country",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TRABANT",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Boxy East German car that carries a novice spy in a new BBC drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Honey: this flirty, kinky Killing Eve prequel should have been called Carré on Spying",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/honey-bbc-flirty-kinky-killing-eve-prequel-should-have-been-called-carre-on-spying",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ERIE",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Shallowest of the Great Lakes, lapping Ohio, with a mystery leak in a mine below",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Underwater salt mine closure in Ohio raises safety and supply concerns for winter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/salt-mine-ohio-flooding-safety-winter",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ZIMBABWE"
+    },
+    {
+     "word": "6A",
+     "guess": "KOPA"
+    },
+    {
+     "word": "8A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "2D",
+     "guess": "BLUNT"
+    },
+    {
+     "word": "7A",
+     "guess": "TRABANT"
+    },
+    {
+     "word": "4D",
+     "guess": "SABR"
+    },
+    {
+     "word": "5A",
+     "guess": "MILL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "TRABANT"
+    },
+    {
+     "word": "2D",
+     "guess": "BLUNT"
+    },
+    {
+     "word": "6A",
+     "guess": "KOPA"
+    },
+    {
+     "word": "1D",
+     "guess": "ZIMBABWE"
+    },
+    {
+     "word": "8A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "PILL"
+    },
+    {
+     "word": "1D",
+     "guess": "ZIMBABWE"
+    },
+    {
+     "word": "8A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "6A",
+     "guess": "KOPA"
+    },
+    {
+     "word": "7A",
+     "guess": "TRABANT"
+    },
+    {
+     "word": "2D",
+     "guess": "BLUNT"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

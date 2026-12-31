@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-14",
+ "grid": [
+  "####K####",
+  "#B#TUCHEL",
+  "#R##L#I##",
+  "#ALGIERS#",
+  "#G##N#A##",
+  "FAX#T#E##",
+  "###SALT##",
+  "####N#H##",
+  "#GENGE###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "KULINTANG",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Row of small tuned gongs from the southern Philippines, heard in Sobra-Sobra",
+   "topic": "entertainment",
+   "source": {
+    "title": "Philippines’ Carmelle wins first Eurovision contest in Asia",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/philippines-carmelle-wins-first-eurovision-contest-in-asia",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BRAGA",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Northern Portuguese city hosting the first game since Ronaldo bowed out",
+   "topic": "sports",
+   "source": {
+    "title": "Portugal did the extraordinary with Cristiano Ronaldo. Can they do it without him?",
+    "url": "https://www.theguardian.com/football/2026/nov/14/portugal-cristiano-ronaldo-football-memories-future",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TUCHEL",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "England boss told by his Spanish counterpart that there is no racism there",
+   "topic": "sports",
+   "source": {
+    "title": "De la Fuente adamant there is no racism in Spain despite England reminder to players",
+    "url": "https://www.theguardian.com/football/2026/nov/14/luis-de-la-fuente-spain-england-racism-thomas-tuchel-natiions-league",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HIRAETH",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Welsh word for a kind of homesick longing, evoked by Kyffin Williams's art",
+   "topic": "entertainment",
+   "source": {
+    "title": "Immersive show brings Kyffin Williams’ rugged Welsh landscapes to life",
+    "url": "https://www.theguardian.com/artanddesign/2026/nov/14/sir-kyffin-williams-artist-immersive-exhibition-national-library-wales-aberystwyth",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ALGIERS",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Part of New Orleans across the Mississippi, namesake of Algeria's capital",
+   "topic": "current_affairs",
+   "source": {
+    "title": "All passengers and crew accounted for after New Orleans boat crash in ‘miracle on the Mississippi’",
+    "url": "https://www.theguardian.com/us-news/2026/nov/13/mississippi-river-crash-new-orleans",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "FAX",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Outdated office device sought at a crown court when Microsoft went down",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Microsoft says services fully restored after global outage hits governments",
+    "url": "https://www.theguardian.com/technology/2026/nov/14/microsoft-says-services-fully-restored-after-global-outage",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SALT",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Road de-icer in short supply after a mine under Lake Erie sprang a leak",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Underwater salt mine closure in Ohio raises safety and supply concerns for winter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/salt-mine-ohio-flooding-safety-winter",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "GENGE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Prop Ellis, among England's try scorers in the 78-15 rout of the Brave Blossoms",
+   "topic": "sports",
+   "source": {
+    "title": "Five-try Will Joseph equals record as England steamroller Japan",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/england-japan-nations-championship-match-report",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SALT"
+    },
+    {
+     "word": "3A",
+     "guess": "TUCHEL"
+    },
+    {
+     "word": "8A",
+     "guess": "GENGE"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAGA"
+    },
+    {
+     "word": "6A",
+     "guess": "FAX"
+    },
+    {
+     "word": "5A",
+     "guess": "ALGIERS"
+    },
+    {
+     "word": "1D",
+     "guess": "KULINTANG"
+    },
+    {
+     "word": "4D",
+     "guess": "HIRAETH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "FAX"
+    },
+    {
+     "word": "8A",
+     "guess": "GENGE"
+    },
+    {
+     "word": "1D",
+     "guess": "KULINTANG"
+    },
+    {
+     "word": "7A",
+     "guess": "SALT"
+    },
+    {
+     "word": "4D",
+     "guess": "HIRAETH"
+    },
+    {
+     "word": "5A",
+     "guess": "ALGIERS"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAGA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "FAX"
+    },
+    {
+     "word": "7A",
+     "guess": "SALT"
+    },
+    {
+     "word": "3A",
+     "guess": "TUCHEL"
+    },
+    {
+     "word": "2D",
+     "guess": "BRAGA"
+    },
+    {
+     "word": "8A",
+     "guess": "GENGE"
+    },
+    {
+     "word": "5A",
+     "guess": "ALGIERS"
+    },
+    {
+     "word": "4D",
+     "guess": "HIRAETH"
+    },
+    {
+     "word": "1D",
+     "guess": "KULINTANG"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-14",
+ "grid": [
+  "########E",
+  "######F#R",
+  "###S##J#I",
+  "##SCROOGE",
+  "###H##R##",
+  "#L#U##D##",
+  "#O#M###K#",
+  "#L#ERIVO#",
+  "SABR###I#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ERIE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Great Lake on Ohio's northern shore, now sitting over a flooding salt mine",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Underwater salt mine closure in Ohio raises safety and supply concerns for winter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/salt-mine-ohio-flooding-safety-winter",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FJORD",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Film that keeps viewers waiting through 15 studio logos before it begins",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Guide #269: The ident epidemic, and the true cost of movie-making",
+    "url": "https://www.theguardian.com/culture/2026/nov/13/the-ident-epidemic-and-the-true-cost-of-movie-making",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SCHUMER",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "New York senator Chuck, whose grip on his party's top job is being tested",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘We must deliver’: jubilant Democrats gather in Denver to chart way forward",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/democrats-denver-whats-next-conference",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SCROOGE",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Dickens character invoked as the Bank of England eyes a festive rate rise",
+   "topic": "current_affairs",
+   "source": {
+    "title": "A rapid interest rate rise seems inevitable – and UK households are expected to pick up the tab ",
+    "url": "https://www.theguardian.com/business/2026/nov/14/interest-rate-rise-phillip-inman-inflation-economy",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LOLA",
+   "direction": "down",
+   "row": 6,
+   "col": 2,
+   "clue": "Traveller who gave just one name before giving up and heading home",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Flights slowly resume after US aviation agency lifts nationwide ground stop",
+    "url": "https://www.theguardian.com/world/2026/nov/13/faa-nationwide-ground-stop-flights",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KOI",
+   "direction": "down",
+   "row": 7,
+   "col": 8,
+   "clue": "Prized pond fish, a kind of carp, used to mock Japan's Twickenham mismatch",
+   "topic": "sports",
+   "source": {
+    "title": "Five-try Will Joseph equals record as England steamroller Japan",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/england-japan-nations-championship-match-report",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ERIVO",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Cynthia of 'Wicked' fame, dazzling critics in a new legal drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Cunk on Cinema to Prima Facie: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/14/from-cunk-on-cinema-to-prima-facie-the-week-in-rave-reviews",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SABR",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Book whose allegations set a dressing-room quarrel blazing all over again",
+   "topic": "sports",
+   "source": {
+    "title": "‘Stinks of a cover-up’: David Warner fans flames with new sandpapergate claim",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/david-warner-statement-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "KOI"
+    },
+    {
+     "word": "1D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "8A",
+     "guess": "SABR"
+    },
+    {
+     "word": "4A",
+     "guess": "SCROOGE"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "4A",
+     "guess": "SCROOGE"
+    },
+    {
+     "word": "1D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "6D",
+     "guess": "KOI"
+    },
+    {
+     "word": "2D",
+     "guess": "FJORD"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "4A",
+     "guess": "SCROOGE"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "6D",
+     "guess": "KOI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
