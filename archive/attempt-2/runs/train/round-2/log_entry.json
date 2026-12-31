@@ -1,0 +1,123 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 6.25,
+  "entertainment_fan": 6.33,
+  "current_affairs_fan": 6.22
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.488,
+  "entertainment_fan": 0.47,
+  "current_affairs_fan": 0.487
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "2"
+ ],
+ "diagnosis": "The puzzle was too easy overall: the fans solved 8, 8 and 7 against predictions of about 6.2 to 6.3. That is for the refitted solve model to correct, not the playbook. The only miss was SINATRA, which the current affairs fan left blank at S_N__R_. The clue gave a first name and a role ('Frank, the crooner'), as R1 asks, but then trailed into 'recalled from the start of the last 19-year record sales streak', which is hard to parse without the article. That goes against R2's expectation, and LOWRY's clue ('to whose door collector Monty Bloom was sent by Theodore Major') is similarly tangled, though all three solved it. In both cases the answer is a side detail of its story, and the clue strains to explain the link. R1's expectation also failed on this one miss, since the solver left a blank instead of offering a name, but a single miss that may be down to the wording is too little to change R1.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.4062,
+   1.7997,
+   0.5616
+  ],
+  "own_topic": [
+   1.3072,
+   1.3399,
+   0.8774
+  ],
+  "headline_self": [
+   0.5068,
+   0.5707,
+   0.8303
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0283,
+   0.0289,
+   0.6911
+  ],
+  "clue_overlap": [
+   0.0532,
+   -0.0281,
+   0.6893
+  ],
+  "directness": [
+   0.5269,
+   0.0499,
+   0.553
+  ],
+  "off_x_directness": [
+   -0.0189,
+   -0.2277,
+   0.4527
+  ],
+  "length": [
+   0.0322,
+   -0.0494,
+   0.4834
+  ],
+  "crossings": [
+   0.1525,
+   -0.0696,
+   0.4697
+  ],
+  "is_sports_fan": [
+   0.1767,
+   0.2541,
+   0.4624
+  ],
+  "is_entertainment_fan": [
+   0.1887,
+   0.2506,
+   0.4626
+  ],
+  "is_current_affairs_fan": [
+   -0.0138,
+   -0.0548,
+   0.4565
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "Write each clue as one natural phrase that makes sense on its own. Say plainly what happened in the story; don't compress it into vague links like 'cited in' or clip a detail until it loses its meaning.",
+   "text": "Write each clue as one natural phrase that makes sense without the article. If the answer is only a side detail of the story, state its link to the story in plain words; don't chain names, dates or figures the solver can't untangle.",
+   "reason": "The original rule did not prevent tangled clues. The weak spot is answers that are incidental to their story, where the writer packs in background to justify the link and the clue stops reading naturally.",
+   "evidence": "SINATRA's 'recalled from the start of the last 19-year record sales streak' never says plainly what the link is, and it was the round's only miss (blank at S_N__R_). LOWRY's clue strings together two unfamiliar names in a passive construction. SPROUTS and LARRY, which are central to their stories, had clear and playful clues that all three solved.",
+   "expectation": "Clues for answers that are side details of a story will state a link that can be understood without the article, and no miss will be traceable to a tangled or unexplained story reference."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

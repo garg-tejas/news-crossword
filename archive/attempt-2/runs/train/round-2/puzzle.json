@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "##SPROUTS",
+  "##I#####L",
+  "TINUBU##A",
+  "##A###B#D",
+  "##T#L#R#E",
+  "#GREAVES#",
+  "##A#R#X##",
+  "####R#I##",
+  "LOWRY#T##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SPROUTS",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Much-maligned mini cabbages that shine when shaved and left uncooked",
+   "topic": "other",
+   "source": {
+    "title": "How to make the perfect raw brussels sprout salad – recipe",
+    "url": "https://www.theguardian.com/food/2026/dec/27/how-to-make-the-perfect-raw-brussels-sprout-salad-recipe",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "SINATRA",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Frank, the crooner recalled from the start of the last 19-year record sales streak",
+   "topic": "entertainment",
+   "source": {
+    "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year ",
+    "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SLADE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Exeter's Henry, whose 76th-minute penalty sank Saracens 20-19",
+   "topic": "sports",
+   "source": {
+    "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TINUBU",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "A leader nicknamed T-Pain for what his policies have done to household budgets",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+    "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BREXIT",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "A political break that shut off an easy route to hiring European builders",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
+    "url": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LARRY",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "A veteran mouser whose peace may be disturbed by a prime minister's bichon-poo",
+   "topic": "other",
+   "source": {
+    "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GREAVES",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Beau, the 22-year-old who beat Jack Drayton to earn a tie with Rob Cross",
+   "topic": "sports",
+   "source": {
+    "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LOWRY",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Lancashire artist to whose door collector Monty Bloom was sent by Theodore Major",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "6A",
+     "guess": "GREAVES"
+    },
+    {
+     "word": "1A",
+     "guess": "SPROUTS"
+    },
+    {
+     "word": "3A",
+     "guess": "TINUBU"
+    },
+    {
+     "word": "5D",
+     "guess": "LARRY"
+    },
+    {
+     "word": "1D",
+     "guess": "SINATRA"
+    },
+    {
+     "word": "7A",
+     "guess": "LOWRY"
+    },
+    {
+     "word": "4D",
+     "guess": "BREXIT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LOWRY"
+    },
+    {
+     "word": "3A",
+     "guess": "TINUBU"
+    },
+    {
+     "word": "6A",
+     "guess": "GREAVES"
+    },
+    {
+     "word": "5D",
+     "guess": "LARRY"
+    },
+    {
+     "word": "1D",
+     "guess": "SINATRA"
+    },
+    {
+     "word": "2D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "1A",
+     "guess": "SPROUTS"
+    },
+    {
+     "word": "4D",
+     "guess": "BREXIT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "TINUBU"
+    },
+    {
+     "word": "6A",
+     "guess": "GREAVES"
+    },
+    {
+     "word": "2D",
+     "guess": "SLADE"
+    },
+    {
+     "word": "4D",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "1A",
+     "guess": "SPROUTS"
+    },
+    {
+     "word": "5D",
+     "guess": "LARRY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "LOWRY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

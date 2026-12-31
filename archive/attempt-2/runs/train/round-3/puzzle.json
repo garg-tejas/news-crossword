@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "####B###P",
+  "ARBELOA#O",
+  "##U#O#R#U",
+  "#CRANSTON",
+  "##N#D#E#D",
+  "##H#E#T#L",
+  "WHAM#RAYA",
+  "##M#####N",
+  "########D"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BLONDE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Frank Ocean's last studio album, which his new song lives up to",
+   "topic": "entertainment",
+   "source": {
+    "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+    "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "POUNDLAND",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Poundstretcher's rival retailer, where 10,000 jobs were saved",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ARBELOA",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Former Real Madrid interim boss now fighting to keep his job in west London",
+   "topic": "sports",
+   "source": {
+    "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+    "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Former Greater Manchester mayor whose constituents say give him a chance",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Mikel, the coach of the Premier League leaders",
+   "topic": "sports",
+   "source": {
+    "title": "Why does the Premier League season so far feel like a mess?",
+    "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CRANSTON",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Bryan, back in the Malcolm in the Middle revival",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "WHAM",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "George Michael's duo, UK Christmas No 1 again with Last Christmas",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "RAYA",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "Arsenal's Spanish keeper who says the Premier League keeps getting harder",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence ",
+    "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RAYA"
+    },
+    {
+     "word": "7A",
+     "guess": "WHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3A",
+     "guess": "ARBELOA"
+    },
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "BLONDE"
+    },
+    {
+     "word": "6A",
+     "guess": "CRANSTON"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "WHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "BLONDE"
+    },
+    {
+     "word": "8A",
+     "guess": "RAYA"
+    },
+    {
+     "word": "5D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "6A",
+     "guess": "CRANSTON"
+    },
+    {
+     "word": "3A",
+     "guess": "ARBELOA"
+    },
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "WHAM"
+    },
+    {
+     "word": "8A",
+     "guess": "RAYA"
+    },
+    {
+     "word": "3A",
+     "guess": "ARBELOA"
+    },
+    {
+     "word": "1D",
+     "guess": "BLONDE"
+    },
+    {
+     "word": "5D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "4D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "CRANSTON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

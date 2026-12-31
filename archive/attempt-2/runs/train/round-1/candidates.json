@@ -1,0 +1,477 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [
+  {
+   "answer": "TOBLERONE",
+   "why": "not in article text"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "BAVUMA",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2: the score of 84 does not appear in the article text. 3: bare identification that would work any day."
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare identification that would work any day."
+  },
+  {
+   "answer": "EMERY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare identification that would work any day."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare identification that would work any day."
+  },
+  {
+   "answer": "DIOR",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare fact that would work any day."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare identification that would work any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "HULL",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "East Yorkshire hosts whose 'band of brothers' left Merseyside visitors grumbling",
+    "2": "Tigers still unbeaten at home after holding Liverpool 1-1",
+    "3": "Club for whom John Egan scored a disputed equaliser against Liverpool"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ISAK",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "A Christmas gift from young Ngumoha went unopened by this Liverpool man",
+    "2": "Liverpool forward who headed against the bar at the MKM Stadium",
+    "3": "Alexander who missed from yards out for Liverpool at Hull"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LULAMBA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Playful 'puppy' who galloped rings round his elders on Boxing Day",
+    "2": "Five-year-old whose 13-length romp has Henderson talking Gold Cups",
+    "3": "Nicky Henderson's horse that won the King George VI Chase"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARKLE",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Two-mile route that Henderson admits was the wrong road for his young star",
+    "2": "Path Lulamba went down last year, before stepping up in trip",
+    "3": "'We had to go down the ___ route last year', said Henderson"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOYES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His 600th match in charge came with an unwanted chorus from his own side's fans",
+    "2": "Scot hearing 'sacked in the morning' after a 2-0 home defeat",
+    "3": "Everton manager under fire after losing to Sunderland"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PICKFORD",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Easily the busier man between the posts as Sunderland ran riot",
+    "2": "Keeper who clawed away Mukiele's looping header",
+    "3": "Everton goalkeeper Jordan, beaten by Angulo and Sadiki"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GREALISH",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Jack whose selection over Tyrique George did Everton's cause no good",
+    "2": "Attacker Moyes preferred to George in the Sunderland defeat",
+    "3": "Everton's Jack, picked in the 2-0 loss to Sunderland"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "VANCE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Heir apparent whose road to 2028 has a media mogul-shaped pothole",
+    "2": "Politician booed and heckled at a Turning Point USA convention",
+    "3": "US vice-president under attack from Fox News and the Wall Street Journal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MURDOCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nonagenarian still moving pieces around, now on a Republican chessboard",
+    "2": "Mogul said to prefer Marco Rubio for the 2028 White House race",
+    "3": "Rupert, whose media empire is attacking JD Vance"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RUBIO",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A mogul's reported pick to carry the Republican standard",
+    "2": "Secretary of state seen as a rival to Vance for 2028",
+    "3": "Marco, whom Rupert Murdoch reportedly favours"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Slow-cooking captain who turned up the heat at Centurion"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LOWDOWN",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sterlin Harjo's detective tale has the inside story, by its name",
+    "2": "Show in which Lee Raybon, bookseller and 'truthstorian', returns",
+    "3": "Ethan Hawke's detective series, back for season two"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Briny burger sidekick now getting star billing in festive glasses",
+    "2": "Juice behind a Christmas craze for grown-up soft drinks",
+    "3": "Flavour of Yew's polarising new sparkling water"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LIPA",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Pop star who gave her Diet Coke a salty, spicy makeover",
+    "2": "Dua whose TikTok helped make briny drinks go viral",
+    "3": "Singer Dua, seen adding pickles and jalapeños to her cola"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALCARAZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Court star who turns to a briny swig when his muscles tighten",
+    "2": "Wimbledon champion spotted drinking pickle juice mid-match",
+    "3": "Tennis player Carlos, a fan of pickle juice"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Grocer where a virgin bloody mary in a bottle is flying off the shelves",
+    "2": "Supermarket reporting a 130% rise for Pickle House's drink",
+    "3": "Lizzie Haywood's supermarket employer"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Goggle-eyed pink guest tasked with guessing who's in disguise",
+    "2": "Spotted Mr joining the festive Masked Singer panel",
+    "3": "Mr ___, judging on The Masked Singer Christmas Special"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AZTECA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Mexican cauldron whose drama an early-season league match can't match",
+    "2": "Stadium where Mexico met England at the World Cup",
+    "3": "The ___, scene of operatic World Cup drama for England"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Legendary name with an Ocarina remake on the Switch 2",
+    "2": "Series whose 1998 classic returns as a sumptuous fairytale",
+    "3": "'The Legend of ___', recommended for holiday gaming"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DOKU",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Instant answer to Donnarumma's gift, giving City the points",
+    "2": "Winger who troubled Lewis Miley and Lewis Hall on Tyneside",
+    "3": "Jérémy who scored Manchester City's winner at Newcastle"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian who surged past all comers onto Gvardiol's pass",
+    "2": "City centre-forward who shot left-footed past Hornicek"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EMERY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Rebuild boss whom even the future king thinks may deserve a statue",
+    "2": "Manager who asked for Villa Park to become a fortress"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Spaniard who'd rather win 3-2 than 1-0, if victory's guaranteed",
+    "2": "Boss who sounded a 'big alarm' before the Crystal Palace trip"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Seasiders who have never before stood so high after Christmas Day",
+    "2": "Hinshelwood's double helped them hit Fulham for four",
+    "3": "Fabian Hürzeler's side, 4-0 winners at Craven Cottage"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party-named favourite that rolled out of a German plant until 2023",
+    "2": "Small Ford, a UK bestseller, once built at Cologne",
+    "3": "Ford model produced in Cologne from 1976"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cathedral city where the 'electric future' banner now rings hollow",
+    "2": "German city losing Ford's vehicle assembly in 2028",
+    "3": "Home of the Ford-Niehl plant that will stop making cars"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DIOR",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion house whose creative chief is dressing a film about tech bros",
+    "2": "Label where Artificial's costume designer is creative director"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HOODIE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Silicon Valley's 'I'm here to disrupt you' garment, now losing to cashmere",
+    "2": "With jeans, the old engineer-to-engineer uniform"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Jensen Huang's firm, cheering on history's biggest buildout",
+    "2": "Chip-world giant whose boss urged Davos to 'get involved' in AI"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GROMIT",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cracking canine whose tribute show had viewers reaching for tissues",
+    "2": "'Cracking Job, ___!' marked 50 years of Aardman",
+    "3": "Wallace's dog, named in the title of an Aardman anniversary show"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ELBA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter whose youth theatre dreams were funded by the charity he now salutes",
+    "2": "Actor with 'hugely telegenic' royal chemistry in The Trust",
+    "3": "Idris, who presents a documentary about the King's Trust"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ANTINORI",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Centuries-old Tuscan family whose bottles left by the lorryload",
+    "2": "Maker of Tignanello that lost 30,000 bottles in a warehouse raid",
+    "3": "Marchesi ___, the winery hit by Italy's great wine heist"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROMANCE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Love is on the shelves, twice over, in a Cotswolds market town",
+    "2": "Genre for which Cirencester now claims to be a capital",
+    "3": "Type of fiction sold at Hollyhocks and Fully Booked"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Sixth-minute scrapper who settled a dour afternoon for De Zerbi",
+    "2": "His early strike was enough to sink Bournemouth",
+    "3": "James, scorer of Tottenham's winner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NANDY",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "1": "Minister blowing the whistle on unlicensed betting sponsors",
+    "2": "Lisa who says everyone must play by the rules on gambling deals",
+    "3": "Culture secretary behind the Premier League sponsor crackdown"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Body-swap game world where the Rock gets to play a mum",
+    "2": "Franchise reaching its allegedly final, 'Open World' chapter",
+    "3": "Film series starring Kevin Hart and the Rock"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Parlour-game backstabbers, back with a civilian line-up",
+    "2": "TV game whose civilian edition returns in the week ahead",
+    "3": "'From Jumanji to The ___'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "GODZILLA",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "1": "Monster nickname for a Pacific warm spell bringing 30ft waves",
+    "2": "Movie beast lending its name to this record-breaking El Niño",
+    "3": "'___' El Niño, which could revive US climate interest"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "NASDAQ",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech-heavy index whose October peak hints the AI bubble is leaking",
+    "2": "US market that has slid jaggedly since October",
+    "3": "Exchange index cited in the question of an AI crash"
+   },
+   "quality": 3
+  }
+ ]
+}

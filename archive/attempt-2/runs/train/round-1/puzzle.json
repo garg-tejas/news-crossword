@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#########",
+  "#########",
+  "EMERY####",
+  "###O#F###",
+  "Z##M#I#I#",
+  "ELBA#E#S#",
+  "L##NASDAQ",
+  "D##C#T#K#",
+  "AZTECA###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Manager who asked for Villa Park to become a fortress",
+   "topic": "sports",
+   "source": {
+    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+    "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ROMANCE",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Genre for which Cirencester now claims to be a capital",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
+    "url": "https://www.theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "FIESTA",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Small Ford, a UK bestseller, once built at Cologne",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ZELDA",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "'The Legend of ___', recommended for holiday gaming",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+    "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ISAK",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Alexander who missed from yards out for Liverpool at Hull",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ELBA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Actor with 'hugely telegenic' royal chemistry in The Trust",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NASDAQ",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Exchange index cited in the question of an AI crash",
+   "topic": "current_affairs",
+   "source": {
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "AZTECA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "The ___, scene of operatic World Cup drama for England",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed",
+    "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "5D",
+     "guess": "ISAK"
+    },
+    {
+     "word": "3D",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "8A",
+     "guess": "AZTECA"
+    },
+    {
+     "word": "7A",
+     "guess": "NASDAQ"
+    },
+    {
+     "word": "2D",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "4D",
+     "guess": "ZELDA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "7A",
+     "guess": "NASDAQ"
+    },
+    {
+     "word": "4D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "1A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "3D",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "5D",
+     "guess": "ISAK"
+    },
+    {
+     "word": "8A",
+     "guess": "AZTECA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "7A",
+     "guess": "NASDAQ"
+    },
+    {
+     "word": "1A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "2D",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "3D",
+     "guess": "FIESTA"
+    },
+    {
+     "word": "4D",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "8A",
+     "guess": "AZTECA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
