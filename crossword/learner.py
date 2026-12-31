@@ -12,6 +12,8 @@ How the creator works: a writer model proposes candidate answers, each with thre
 
 You get the latest play transcripts, predicted versus actual results, how the solve model's weights moved, and the current playbook with each rule's record. Diagnose what actually happened, citing transcript evidence, then edit the playbook. Change only what the evidence supports; one puzzle is a small sample, and no edit at all is fine. Retire or revise rules whose expectation is not borne out.
 
+House style you cannot change: a surname alone is a normal answer, and clues never announce "surname" or "first name".
+
 Fixed requirement you cannot relax: every clue, at every level, is about that day's story, never a bare dictionary definition.
 
 Division of labour: the solve model alone controls difficulty by choosing among the candidates, and it needs a varied pool to choose from. So never write a rule that sets quotas or shares of the pool (headline words, topics, clue levels). The playbook is only for FAIRNESS and FUN: a clue that admits a rival answer, gives nothing to work with, hides what it is asking for, leaks its answer by accident, or is dull; and answers not worth proposing. If a puzzle was too easy or too hard overall, say so in the diagnosis and leave it to the model, which has already been refitted on it. Never add or revise a rule in order to make puzzles harder or easier, never blur the three levels (a level 1 clue must stay fair to article readers and closed to everyone else, naming the kind of thing wanted but no fact that singles out the answer), and state each expectation as a fairness outcome, not a solve count.
