@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-08",
+ "grid": [
+  "##T####P#",
+  "MOURINHO#",
+  "##T##V#R#",
+  "#CUMMINS#",
+  "#O###D#C#",
+  "#L###I#H#",
+  "#M#HEAVEN",
+  "#A#######",
+  "ANTHROPIC"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TUTU",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "South African cleric whose fiery side is revealed in a new documentary",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Reagan can go to hell’: the riveting film revealing the fierce and furious side of archbishop Desmond Tutu",
+    "url": "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PORSCHE",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Maker of the 911, used to show up a quirk of Britain's share tax",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour should be bolder than the Tories over stamp duty on shares: just abolish it",
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "MOURINHO",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Real Madrid boss who thinks his old Man United deserve the 2018 title",
+   "topic": "sports",
+   "source": {
+    "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+    "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Chipmaker whose technology was allegedly smuggled to China",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CUMMINS",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Fast bowler leading Australia into the Test series with New Zealand",
+   "topic": "sports",
+   "source": {
+    "title": "Pat Cummins leaves Khawaja relationship on shaky ground: ‘Not a priority for me’",
+    "url": "https://www.theguardian.com/sport/2026/dec/08/pat-cummins-says-khawaja-relationship-not-a-priority-after-sandpapergate",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "COLMAN",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Oscar winner from The Favourite, now marrying off daughters on Netflix",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pride and Prejudice just got given a new ending – and it changes everything",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HEAVEN",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "United's Ayden, whose surname suggests he's on cloud nine",
+   "topic": "sports",
+   "source": {
+    "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+    "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ANTHROPIC",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "AI firm banning the use of its chatbot to crack encryption",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "published_date": "2026-12-08"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "MOURINHO"
+    },
+    {
+     "word": "6A",
+     "guess": "HEAVEN"
+    },
+    {
+     "word": "5A",
+     "guess": "CUMMINS"
+    },
+    {
+     "word": "1D",
+     "guess": "TUTU"
+    },
+    {
+     "word": "7A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "PORSCHE"
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TUTU"
+    },
+    {
+     "word": "6A",
+     "guess": "HEAVEN"
+    },
+    {
+     "word": "7A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "3A",
+     "guess": "MOURINHO"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "PORSCHE"
+    },
+    {
+     "word": "5A",
+     "guess": "CUMMINS"
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "MOURINHO"
+    },
+    {
+     "word": "7A",
+     "guess": "ANTHROPIC"
+    },
+    {
+     "word": "2D",
+     "guess": "PORSCHE"
+    },
+    {
+     "word": "1D",
+     "guess": "TUTU"
+    },
+    {
+     "word": "6A",
+     "guess": "HEAVEN"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "5A",
+     "guess": "CUMMINS"
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

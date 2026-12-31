@@ -1,0 +1,685 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "BUNNINGS",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: David Jones was the latest victim, so Bunnings was not added to a list that already included it."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It was due at most £22m a year, until 13 extra products joined the basket",
+    "2": "US data firm whose NHS bill has more than tripled",
+    "3": "Peter Thiel's company, now set to cost the NHS £570m"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 72,
+    "3": 78
+   }
+  },
+  {
+   "answer": "HEPBURN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One night in 1953 gets one film; a troubled shoot gets the rival one",
+    "2": "Screen legend who is the subject of two competing new films",
+    "3": "Breakfast at Tiffany's star about to be portrayed by Lily Collins"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GIVENCHY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Half of a friendship that Amritraj says joined two of the world's greatest icons",
+    "2": "Couturier whose bond with a film star inspires Dinner with Audrey",
+    "3": "French fashion name who dressed Audrey Hepburn, now part of a new film about her"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BUDAPEST",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its period buildings did a convincing impression of somewhere else",
+    "2": "European capital where Dinner with Audrey was mostly shot",
+    "3": "Hungarian capital standing in for Paris in a new Audrey Hepburn film"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOLE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He claimed to have finished War and Peace and found it 'quite good'",
+    "2": "Teenage diarist called Adrian who is heading back to TV",
+    "3": "Sue Townsend's angst-ridden hero, aged 13¾, returning to the screen"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TOWNSEND",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A young David Nicholls wondered how this person could possibly know",
+    "2": "Author named Sue whose comic diaries are being brought to television",
+    "3": "Creator of Adrian Mole, whose work David Nicholls is adapting"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 82,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ABBA",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Painfully uncool, alongside libraries and Malcolm Muggeridge",
+    "2": "Pop group adored by the teenage diarist now returning to TV",
+    "3": "Swedish hitmakers that Adrian Mole loved when it wasn't cool"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 6,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MARTA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "A kind draw might just tempt this 41-year-old to go round a seventh time",
+    "2": "Brazilian great who may yet play at her home World Cup",
+    "3": "Brazil's legendary number 10, weighing up a seventh Women's World Cup"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 87,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SWEDEN",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "'Inevitable', sighed Emma Hayes when this one came out of the draw",
+    "2": "Country the US women must face again in their World Cup group",
+    "3": "Nordic side that knocked the US out of the 2023 Women's World Cup on penalties"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DENMARK",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "The world No 11, saved for the last group date on 5 July",
+    "2": "European side drawn in England's World Cup group, led by Pernille Harder",
+    "3": "Scandinavian team joining the Lionesses, Colombia and Morocco in Group B"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MOROCCO",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A 6-0 thumping on debut did not stop them reaching the last 16",
+    "2": "African side England have never played, but will meet first in Brazil",
+    "3": "North African nation facing the Lionesses in their World Cup opener"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 15,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His machines count as 'mobile' so long as they don't sit still for over 364 days",
+    "2": "Billionaire whose Tennessee AI hub is making a plume seen from space",
+    "3": "Tesla boss whose Colossus 2 datacentre runs on gas turbines"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MEMPHIS",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A cloud from just over the state line has been drifting its way",
+    "2": "Tennessee city that is home to the giant Colossus 2 datacentre",
+    "3": "City of Elvis where Elon Musk's huge AI facility is under scrutiny"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SAUDI",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "A union wants three presidential hopefuls to take a second look at it",
+    "2": "___ Arabia, whose hosting of a World Cup worries a trade union",
+    "3": "Gulf kingdom due to stage the 2034 men's World Cup"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 8,
+    "2": 96,
+    "3": 95
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Some say changing article 27 too quickly would let him off the hook",
+    "2": "Fifa boss whose role in a striker's red card reprieve is questioned",
+    "3": "Fifa president who took Donald Trump's calls about a suspended player"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 82,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BALOGUN",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "His punishment went on probation for a year, to Belgium's dismay",
+    "2": "US striker whose red card inspired a now-abandoned rule change",
+    "3": "Player cleared to face Belgium at the World Cup after Trump phoned Fifa"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ROWLING",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sent huge congratulations and 'Have a great time!' from afar",
+    "2": "Author who is skipping the London premiere of a big new HBO series",
+    "3": "Harry Potter creator who won't walk the red carpet for the TV version"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LITHGOW",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He says what they've made is so superb that it sweeps away a lot of issues",
+    "2": "Actor playing the headmaster in HBO's new wizarding series",
+    "3": "The new TV Dumbledore, speaking up about the show before its premiere"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Its nearly $4bn offer leaves Univision and Amazon on the sidelines",
+    "2": "Streaming giant that has won US World Cup rights",
+    "3": "Home of Stranger Things, taking the 2030 World Cup off Fox in the US"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "About 10 minutes in a tulip shape, then into a suit",
+    "2": "Actor whose archive McQueen dress stole the show at a London premiere",
+    "3": "Dune star styled by Law Roach, hailed as fashion's MVP"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ARMADILLO",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Only 24 pairs of these 9in-heeled wonders were ever made",
+    "2": "Animal that gives its name to the towering shoes worn at a premiere",
+    "3": "Armoured creature whose name McQueen's famous shoes share, seen on Zendaya"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "He says 'we' have created a monster",
+    "2": "Arsenal manager demanding higher standards after a winless run",
+    "3": "Spanish boss of the reigning Premier League champions, now wobbling"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 93,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SAKA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Expected back on the training ground within 10 days",
+    "2": "Arsenal winger whose return Mikel Arteta is awaiting",
+    "3": "England forward nicknamed Starboy, nearing a comeback for the Gunners"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "SPEARS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Booed on tour by fans who didn't want their idols to have girlfriends",
+    "2": "Pop star named Britney, revisited in a Timberlake documentary",
+    "3": "'...Baby One More Time' singer whose media treatment a new series recalls"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Says the BBC's funding options are all still on the table",
+    "2": "Prime minister about to publish a 10-year plan",
+    "3": "Former Greater Manchester mayor now promising 'profound' change from No 10"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ETIHAD",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where a testimonial chat in the stands was snapped in September 2019",
+    "2": "Manchester City's stadium, scene of a meeting with the club's chair",
+    "3": "Ground named after an airline, featuring in the PM's City diary"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 95,
+    "3": 75
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "£438.4m in fees, and Hastings's MP would rather it had fixed pipes",
+    "2": "Water firm spending heavily to avoid temporary nationalisation",
+    "3": "Debt-laden supplier named after London's river"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHARKEY",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One word from him sums up the fee bill: 'abomination'",
+    "2": "Water campaigner called Feargal, angry at a supplier's legal costs",
+    "3": "Undertones singer turned river champion, blasting Thames Water"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WICKES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thanked customers for 'bearing with us' after more than two days dark",
+    "2": "DIY chain whose website went down in an apparent cyber-attack",
+    "3": "Home improvement retailer offline alongside B&Q and Travis Perkins"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Australian DIY giant among the recent victims of hackers",
+    "3": "Aussie warehouse chain, famed for sausage sizzles, caught in cyber-attacks"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Speaking from Qatar, he promised to watch certain sellers 'like a hawk'",
+    "2": "Chancellor telling petrol retailers to cut their pump prices",
+    "3": "Britain's finance minister, acting on a CMA fuel report"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 45
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "£8.25 feeds eight, says its offer",
+    "2": "German-owned grocer claiming the cheapest festive dinner",
+    "3": "Discounter undercutting Tesco and Sainsbury's in the Christmas price war"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FIGS",
+   "article": "a33",
+   "topic": "other",
+   "clues": {
+    "1": "Some even managed a second crop outdoors this year, a greenhouse sort of trick",
+    "2": "Fruit whose trees are selling well as British summers heat up",
+    "3": "Mediterranean fruit the RHS says is thriving in a warming Britain"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DEBENHAMS",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Named with Beales as an anchor whose troubles left a mark",
+    "2": "Department store whose difficulties hit shopping centres hard",
+    "3": "Former high street giant, now blamed in part for the decline of malls"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DUCKETT",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Scored the only red-ball century of the summer, yet craves a fresh start",
+    "2": "England opening batter who says it was time to move on from McCullum",
+    "3": "Left-handed Ben, looking to Stephen Fleming for a Test revival"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FLEMING",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "A man averaging 23 hopes he will help the side evolve",
+    "2": "New England head coach taking over from Brendon McCullum",
+    "3": "Former New Zealand captain now in charge of England's Test cricketers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RUSSO",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Wrongly flagged offside early on, but still finished with two",
+    "2": "Arsenal forward called Alessia who scored a double at Everton",
+    "3": "England striker who fired the Gunners to a 4-1 WSL win"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 92,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sigourney Weaver will be the last guest to be stranded on this watch",
+    "2": "Presenter named Lauren who is leaving a much-loved Radio 4 show",
+    "3": "6 Music favourite stepping down from Desert Island Discs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DRIVER",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sympathised over late trains with a tale of almost missing a flight",
+    "2": "Actor called Adam who plays an ex-cop in Paper Tiger",
+    "3": "Kylo Ren actor, now talking about his new James Gray crime film"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Accused of selling the jigsaw in pieces, then asking us not to describe it",
+    "2": "Studio whose extra scenes give away clues about Avengers: Doomsday",
+    "3": "Disney-owned superhero factory facing a spoiler row"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DIAZ",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her character has a 'pinky promise' to keep and a towed car to cope with",
+    "2": "Star called Cameron whose comeback continues with Bad Day",
+    "3": "There's Something About Mary actor, now back on Netflix"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHREK",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its fifth outing next summer will test millennial loyalty",
+    "2": "Animated ogre whose next film also features Cameron Diaz",
+    "3": "DreamWorks' green hero, due back soon with his Princess Fiona voice star"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 93,
+    "3": 98
+   }
+  }
+ ]
+}

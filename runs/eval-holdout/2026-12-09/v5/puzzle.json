@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-09",
+ "grid": [
+  "MACAW####",
+  "O####M###",
+  "Z##M#B###",
+  "ARTETA#W#",
+  "R##L#P#A#",
+  "T#COOPER#",
+  "###N#E#S#",
+  "FIJI###H#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MACAW",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Zanara is one",
+   "topic": "sports",
+   "source": {
+    "title": "Women’s World Cup 2027 draw: what is the Matildas’ ideal group?",
+    "url": "https://www.theguardian.com/football/2026/dec/10/womens-world-cup-2027-draw-matildas-australia-ideal-best-group",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MOZART",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "The Magic Flute man, who gave Messiah an 18th-century makeover",
+   "topic": "entertainment",
+   "source": {
+    "title": "The trumpets shall sound – and you will never hear Messiah in the same way again ",
+    "url": "https://www.theguardian.com/music/2026/dec/09/handel-messiah-reimagined-quincy-jones-mozart-gospel",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MBAPPE",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Kylian, the forward who scored twice as Madrid won in north London",
+   "topic": "sports",
+   "source": {
+    "title": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
+    "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MELONI",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Italy's prime minister, hosting a rightwing gathering",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Priti Patel accuses Marine Le Pen of spreading ‘toxic rhetoric’",
+    "url": "https://www.theguardian.com/politics/2026/dec/09/priti-patel-accuses-marine-le-pen-of-spreading-toxic-rhetoric",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ARTETA",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Arsenal boss whose team shipped four first-half goals to Real Madrid",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta says Arsenal mistakes helped heavy Real Madrid defeat",
+    "url": "https://www.theguardian.com/football/2026/dec/09/mikel-arteta-says-arsenal-mistakes-helped-heavy-real-madrid-defeat",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WARSH",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "He says he didn't get that email",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "COOPER",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Kyle MacLachlan's coffee-loving sleuth, now playable",
+   "topic": "entertainment",
+   "source": {
+    "title": "Twin Peaks video game being developed in partnership with David Lynch estate",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "FIJI",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "This time there will be real beds across four resorts",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fyre festival will be back next year, without Billy McFarland",
+    "url": "https://www.theguardian.com/music/2026/dec/09/fyre-festival-returns-fiji",
+    "published_date": "2026-12-09"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MACAW"
+    },
+    {
+     "word": "4A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": "MOZART"
+    },
+    {
+     "word": "2D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "6A",
+     "guess": "COOPER"
+    },
+    {
+     "word": "3D",
+     "guess": "MELONI"
+    },
+    {
+     "word": "5D",
+     "guess": "SHRUG"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "COOPER"
+    },
+    {
+     "word": "4A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": "MOZART"
+    },
+    {
+     "word": "2D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "3D",
+     "guess": "MELONI"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "2D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "5D",
+     "guess": "WARSH"
+    },
+    {
+     "word": "3D",
+     "guess": "MELONI"
+    },
+    {
+     "word": "1D",
+     "guess": "MOZART"
+    },
+    {
+     "word": "6A",
+     "guess": "COOPER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

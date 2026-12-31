@@ -1,0 +1,663 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "SHARD",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the article doesn't say the suction cups on sheer glass were used on the Shard (the passage sits within the Eiffel film discussion), and the wording is garbled."
+  },
+  {
+   "answer": "WALTZ",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: tango and samba are also five-letter dances on the semi-final bill."
+  },
+  {
+   "answer": "WIEGMAN",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: general biography, not tied to this story."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PARCEL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One turned up in Diana's rose bed",
+    "2": "Delivery item that readers say gets soaked, lost or left at the wrong door",
+    "3": "Ofcom is looking at customers' woes when this goes astray in the post"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SATNAV",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A driver blamed it for sending him past the care home to Diana",
+    "2": "Gadget a courier said had directed him to the wrong house",
+    "3": "In-car guide that can lead delivery drivers to the wrong doorstep"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 82,
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "POUFFE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A man in Powys got one in a large square box, then another",
+    "2": "Piece of soft furniture that arrived for a stranger in rural Wales",
+    "3": "Padded footstool delivered twice to the wrong man in a parcel mix-up"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 4,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He joked that he was practising his swing before some winter sun",
+    "2": "Prime minister heading to a summit at a golf resort",
+    "3": "Keir Starmer's successor, off to the G20 in the US"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MIAMI",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Three days of winter sun there may prove far from relaxing",
+    "2": "US city hosting the G20 at a presidential golf resort",
+    "3": "Florida city where world leaders are gathering at Trump's course"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 78,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ZELENSKYY",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His host had \"never even thought\" of asking him along",
+    "2": "President left off the G20 guest list until a war ends",
+    "3": "Ukraine's leader, not invited to Trump's summit"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LIBRARIES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "180 areas have seen theirs shut since 2016",
+    "2": "Book-lending places promised to deprived towns in a 10-year plan",
+    "3": "Along with youth clubs and green space, Burnham vows to bring these back"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 40
+   }
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It has until the end of next year to decide whether Diana's sort of woe needs new rules",
+    "2": "Regulator reviewing complaints about couriers",
+    "3": "UK communications watchdog now looking into parcel delivery"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "GUMTREE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It admitted \"some data was copied\", but said no payment details were",
+    "2": "Online marketplace among the latest hit by hackers",
+    "3": "UK classified-ads site caught up in a spate of cyber-attacks"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RYANAIR",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "About 500,000 had booking references exposed via its payment partner",
+    "2": "Budget airline whose passenger data was breached",
+    "3": "Michael O'Leary's carrier, caught in the wave of cyber-attacks"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HAGRID",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The biggest role yet for a man who got his first tattoo at 20",
+    "2": "Bearded Harry Potter character recast for the new TV series",
+    "3": "Nick Frost takes over this half-giant from Robbie Coltrane"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HOGWARTS",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a man with a gold chain inked on his chest now tends the grounds",
+    "2": "Fictional school where Nick Frost's new character works",
+    "3": "Harry Potter's alma mater, returning in an HBO series"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SANTACON",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its organiser allegedly used takings to buy a car and do up his house",
+    "2": "Annual New York fancy-dress pub crawl that locals dread",
+    "3": "Festive Manhattan bar crawl packed with red suits and white beards"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Only three UK cinemas could show all of Agamemnon's helmet",
+    "2": "Film whose 70mm Imax screenings sold out for months",
+    "3": "Christopher Nolan's epic based on Homer"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ACASTER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He owned up at a round table without being asked",
+    "2": "Comedian whose confession nearly broke a TV game",
+    "3": "James, the Celebrity Traitors star accused of \"ruining the show\""
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 60
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its producers once had to apologise and rewrite a casting call",
+    "2": "Hit musical that won the new Old Vic Scrooge an Olivier",
+    "3": "Lin-Manuel Miranda show about America's founding fathers"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPEARS",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her 2023 book made claims that a four-part series now disputes",
+    "2": "Pop star whose memoir troubled her ex, Justin Timberlake",
+    "3": "Britney, back in the news over an old romance"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 93,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PYRAMID",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A 265-metre bronze wedge planned to bookend Canary Wharf",
+    "2": "Shape of the giant London tower a US bank wants to build",
+    "3": "JP Morgan's planned skyscraper has pharaohs nodding in approval"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "EIFFEL",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Adam Lockwood's plan for it includes not getting arrested",
+    "2": "Paris tower scaled in a new Channel 4 documentary",
+    "3": "Gustave's iron landmark, now tackled by a climber without ropes"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 95,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHARD",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "London skyscraper scaled before the climber turned to Paris",
+    "3": "Glass spike by London Bridge that a free climber went up"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WALTZ",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "John and Katya pair it with a samba",
+    "3": "Three-time dance that a Strictly couple hope will waft them to the final"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Their third group game may let Joe Montemurro rest key players",
+    "2": "Women's football team drawn with the World Cup holders",
+    "3": "Australia's national side, heading to Brazil in 2027"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SPAIN",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "They have lost just one game all year and meet Montemurro's side first",
+    "2": "Reigning world champions in Australia's group",
+    "3": "Country whose women won the 2023 World Cup, now preparing to defend it"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "One camp, then fly out to each game: England's plan for next summer there",
+    "2": "Host country of the next Women's World Cup",
+    "3": "Land of Pelé, where the Lionesses will seek a base next year"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MARACANA",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "It is pencilled in for both a semi-final and the final",
+    "2": "Famous stadium where England Women have a group game",
+    "3": "Rio's great football cathedral, on the Lionesses' schedule"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "She called the draw tough but is said to like the travel plan",
+    "2": "Manager plotting England Women's World Cup base"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ARAMCO",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "First of 14 new venues to be finished, in Al Khobar",
+    "2": "Oil giant that gives its name to a new Saudi stadium",
+    "3": "Saudi state oil firm now branding a 2034 World Cup ground"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRONZE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A week after cap 150, she set up one goal and blocked a shot at the far end",
+    "2": "Chelsea and England defender praised for a stellar display",
+    "3": "Lucy, a Lioness whose surname is a third-place medal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JOSHUA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "He asked forgiveness for missing his daughter's birth",
+    "2": "Boxer who won the big heavyweight showdown in Cardiff",
+    "3": "AJ, now world champion for a third time after beating Fury"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CARDIFF",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a 75,000 crowd sang Britpop into the small hours",
+    "2": "City that staged the Joshua v Fury showdown",
+    "3": "Welsh capital, home of the Principality Stadium's big night"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Their 5-0 win in 1972 still haunts Sunday's visitors",
+    "2": "Bottom club hosting Manchester United",
+    "3": "The Eagles of Selhurst Park, preparing to face United"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Versatility saw Janelt drop into defence for their derby win",
+    "2": "West London club who beat Fulham 2-0",
+    "3": "The Bees, buzzing into a Champions League place"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A summer rethink about mindset is paying off, says their boss",
+    "2": "WSL leaders who put five past London City Lionesses",
+    "3": "Sonia Bompastor's Blues, pulling clear at the top"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Morgan Rogers couldn't believe he missed: \"The guy's a freak\"",
+    "2": "Manchester City striker who scored but wasted chances against Chelsea",
+    "3": "Norway's goal machine, on target in a 3-3 thriller"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "His late fingertip save denied Wirtz",
+    "2": "Leeds goalkeeper who shone in a 0-0 draw at Liverpool",
+    "3": "James, the England keeper who frustrated the Reds for Leeds"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Their manager blamed flu and painkillers for his fist-pumps",
+    "2": "Club that held Liverpool to a goalless draw",
+    "3": "Daniel Farke's side, taking a point from Anfield"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Home fans there booed referee Stuart Attwell",
+    "2": "Stadium where Leeds earned a battling point",
+    "3": "Home of the Kop, where the Reds drew another blank"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KOMPANY",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His 2019 testimonial brought a mayor five tickets",
+    "2": "Former Manchester City player whose events appear on Burnham's list",
+    "3": "Vincent, the ex-City captain who went on to manage Bayern Munich"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 93
+   }
+  },
+  {
+   "answer": "SULTANA",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Solicitors' letter arrived on day one of her maternity leave",
+    "2": "MP who has quit the party she helped to launch",
+    "3": "Zarah, who has parted ways with Jeremy Corbyn's new outfit"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Howard Lutnick is due to testify on 17 December in its boss's saga",
+    "2": "Chip company whose CEO is facing questions from US lawmakers",
+    "3": "Jensen Huang's AI chip giant, under Senate scrutiny"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 96
+   }
+  }
+ ]
+}

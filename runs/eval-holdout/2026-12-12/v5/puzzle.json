@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-12",
+ "grid": [
+  "BUSBY##A#",
+  "R#A####C#",
+  "A#NVIDIA#",
+  "Z#T####S#",
+  "I#A#L##T#",
+  "L#CHELSEA",
+  "##O#E##R#",
+  "##N#D####",
+  "####SHARD"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BUSBY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "He delayed a sacking in order to discredit a suspected mole",
+   "topic": "sports",
+   "source": {
+    "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life",
+    "url": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "BRAZIL",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "South American host of next year's Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+    "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SANTACON",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Annual Manhattan bar crawl full of red suits and white beards",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ACASTER",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "He owned up at a crucial round table without even being asked",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Guide #273: Traitor tryhards, format fetishism and banal band names – my culture gripes of 2026",
+    "url": "https://www.theguardian.com/culture/2026/dec/11/traitor-tryhards-format-fetishism-and-banal-band-names",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "NVIDIA",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Its boss admitted his phone and other devices were sometimes left unsupervised",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LEEDS",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Daniel Farke's side, who took a point from Anfield",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
+    "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CHELSEA",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Sonia Bompastor's side, pulling clear at the top of the WSL",
+   "topic": "sports",
+   "source": {
+    "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+    "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SHARD",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Pointed glass London Bridge landmark conquered by a free climber",
+   "topic": "entertainment",
+   "source": {
+    "title": "Skyclimber: Scaling the Eiffel Tower – the most vicarious excitement I’ve felt in months",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/12/skyclimber-scaling-the-eiffel-tower-this-awesome-climber-has-given-me-the-most-vicarious-excitement-ive-felt-in-months",
+    "published_date": "2026-12-12"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "1A",
+     "guess": "BUSBY"
+    },
+    {
+     "word": "1D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTACON"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARD"
+    },
+    {
+     "word": "5D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ACASTER"
+    },
+    {
+     "word": "6A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "1D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARD"
+    },
+    {
+     "word": "5D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTACON"
+    },
+    {
+     "word": "4A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2D",
+     "guess": "SANTACON"
+    },
+    {
+     "word": "4A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "1D",
+     "guess": "BRAZIL"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARD"
+    },
+    {
+     "word": "5D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

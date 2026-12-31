@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-09",
+ "grid": [
+  "#MBAPPE#C",
+  "######V#H",
+  "##DOSSIER",
+  "#B####A#I",
+  "ERIKSEN#S",
+  "#O######T",
+  "INSTAGRAM",
+  "#Z######A",
+  "LEVITICUS"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MBAPPE",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Star who scored twice for Real Madrid at Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
+    "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EVIAN",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Water brand in the tale told in the documentary about the first Fyre",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fyre festival will be back next year, without Billy McFarland",
+    "url": "https://www.theguardian.com/music/2026/dec/09/fyre-festival-returns-fiji",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CHRISTMAS",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "A busy season when extra hands may be harder to come by",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
+    "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DOSSIER",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "File of club contacts that Andy Burnham is expected to publish",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+    "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BRONZE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "A defender with a golden wish for equal prize pots",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
+    "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ERIKSEN",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Denmark midfielder announcing his retirement from football at 34",
+   "topic": "sports",
+   "source": {
+    "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+    "url": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "INSTAGRAM",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "It is trying to talk Australians out of switching off its recommendations",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Instagram launches algorithm offensive in push to maintain control of Australian feeds ",
+    "url": "https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "LEVITICUS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "A biblical book's name is scaring up 14 chances at Australian glory",
+   "topic": "entertainment",
+   "source": {
+    "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "published_date": "2026-12-09"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "6A",
+     "guess": "ERIKSEN"
+    },
+    {
+     "word": "7A",
+     "guess": "INSTAGRAM"
+    },
+    {
+     "word": "4A",
+     "guess": "DOSSIER"
+    },
+    {
+     "word": "2D",
+     "guess": "EVIAN"
+    },
+    {
+     "word": "5D",
+     "guess": "BRONZE"
+    },
+    {
+     "word": "8A",
+     "guess": "LEVITICUS"
+    },
+    {
+     "word": "3D",
+     "guess": "CHRISTMAS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ERIKSEN"
+    },
+    {
+     "word": "1A",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "4A",
+     "guess": "DOSSIER"
+    },
+    {
+     "word": "2D",
+     "guess": "EVIAN"
+    },
+    {
+     "word": "3D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "8A",
+     "guess": "LEVITICUS"
+    },
+    {
+     "word": "7A",
+     "guess": "INSTAGRAM"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ERIKSEN"
+    },
+    {
+     "word": "1A",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "2D",
+     "guess": "EVIAN"
+    },
+    {
+     "word": "4A",
+     "guess": "DOSSIER"
+    },
+    {
+     "word": "7A",
+     "guess": "ALGORITHM"
+    },
+    {
+     "word": "3D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "7A",
+     "guess": "INSTAGRAM"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "LEVITICUS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRONZE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

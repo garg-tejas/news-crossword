@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-10",
+ "grid": [
+  "SEYFRIED#",
+  "A######I#",
+  "T######M#",
+  "U#P####O#",
+  "R#O#KHAN#",
+  "D#R##U###",
+  "ARTETA###",
+  "Y#O##N###",
+  "###NIGHY#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SEYFRIED",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Her surprise arrival halfway through has awards bodies checking rulebooks",
+   "topic": "entertainment",
+   "source": {
+    "title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+    "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "SATURDAY",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Weekend day your postie could stop bringing letters",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning",
+    "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DIMON",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "He warned that 'unfair penalties' would have trade-offs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PORTO",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "They finally got it right at the 26th attempt",
+   "topic": "sports",
+   "source": {
+    "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "KHAN",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "The capital's Labour mayor, set to stand yet again",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+    "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "HUANG",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Nvidia boss quizzed behind closed doors, Jensen ___",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+    "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ARTETA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Arsenal boss now six matches without a win",
+   "topic": "sports",
+   "source": {
+    "title": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers",
+    "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NIGHY",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Love Actually's ageing rocker, newly honoured at the BIFAs",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+    "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+    "published_date": "2026-12-10"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "7A",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "6A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "1D",
+     "guess": "SATURDAY"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "SUPERSUB"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "4A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "1A",
+     "guess": "SEYFRIED"
+    },
+    {
+     "word": "6A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "1D",
+     "guess": "SATURDAY"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "KHAN"
+    },
+    {
+     "word": "7A",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "5D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "2D",
+     "guess": "DIMON"
+    },
+    {
+     "word": "1D",
+     "guess": "SATURDAY"
+    },
+    {
+     "word": "6A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

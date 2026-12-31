@@ -1,0 +1,698 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CHEESE",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: butter is also a six-letter dairy food that the article says is getting cheaper."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: Arteta says the chat was about 'another topic', not about finding the net."
+  },
+  {
+   "answer": "SAKA",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: general biography with no tie to this story."
+  },
+  {
+   "answer": "FINLAND",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: general trivia about Finland that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PACHO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "His late header from a training-ground routine was his side's only effort on target",
+    "2": "PSG player who nodded in Vitinha's cross to force a draw in Birmingham",
+    "3": "Ecuadorian defender whose header rescued the European champions at Villa Park"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 1,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "VILLA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A prince on his feet applauded their midfielder's exit, but their night ended all square",
+    "2": "Club that led PSG for 50 minutes before being pegged back late on",
+    "3": "Birmingham club, a royal favourite, held 1-1 by the champions of Europe"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BECKHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "He watched from the stands beside Nasser al-Khelaifi and Thiago Silva",
+    "2": "Famous ex-footballer spotted among PSG's VIPs at Villa Park",
+    "3": "Former England captain, once of PSG, who watched them draw in Birmingham"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CLEGG",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He fears a cuddly avatar could fool people into thinking it has emotions",
+    "2": "Ex-politician and former Meta executive urging new laws on chatbots",
+    "3": "Former Lib Dem deputy PM who wants children shielded from AI chatbots"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "REDDIT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "If it thinks you're 13 to 17, it now limits you to safe search",
+    "2": "Online platform, recently fined £14.5m, that has started screening users"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 60
+   }
+  },
+  {
+   "answer": "TUTU",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "\"A man of peace, but not a pacifist\", he says in Sam Pollard's film",
+    "2": "South African cleric whose fiery side is revealed in a new documentary",
+    "3": "Nobel-winning archbishop and apartheid foe, now the subject of a film"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her character swings to mania, then calms down by thinking about dinner",
+    "2": "Actress playing Mrs Bennet in Dolly Alderton's new adaptation",
+    "3": "Oscar winner from The Favourite, now marrying off daughters on Netflix"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "They only just squeezed into pot 2, with Iceland the last to join them there",
+    "2": "Women's football team awaiting a World Cup draw in Rio",
+    "3": "Nickname of Australia's women footballers, facing the 2027 World Cup draw"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OPENAI",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its 177-page paper says a four-dimensional puzzle has a 'no' for an answer",
+    "2": "Tech firm claiming to have cracked a century-old maths conjecture",
+    "3": "ChatGPT's maker, now claiming a big mathematical breakthrough"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POINCARE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "In 1904 he wondered whether things that look like 3D spheres really are",
+    "2": "French mathematician whose century-old conjecture AI claims to disprove",
+    "3": "Henri behind the famous sphere conjecture that Grigori Perelman tackled"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "COCKTAIL",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ready in a can, its sort has seen sales leap 24% since last November",
+    "2": "Pre-mixed festive drink that British shoppers are stocking up on",
+    "3": "Mojito or margarita, now flying off UK shelves in tins for Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CHEESE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Down 2.4%, it was beaten in the price-fall stakes only by the spreads",
+    "3": "Cheddar or stilton, for instance, now costing UK shoppers less than before"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RAPHINHA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Wasn't he meant to be a winger? That was goal number 26 of the season",
+    "2": "Barcelona forward who scored the winner against Manchester City",
+    "3": "Brazilian whose strike sank Pep's old club at the Camp Nou"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 65
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Making his debut at this ground, he moved to 63 goals in 63 games",
+    "2": "Manchester City striker whose header wasn't enough in Spain",
+    "3": "Prolific Norwegian who scored but still lost at Barcelona"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "RODRI",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "His calm authority from deep helped get the better of his old employers",
+    "2": "Barcelona midfielder up against his former club, Manchester City",
+    "3": "Spanish Ballon d'Or winner who left City and has now helped beat them"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "STREEP",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fans of Loretta may find this run is even top form",
+    "2": "Star playing Loretta in the London-set series of a hit mystery comedy",
+    "3": "Multiple Oscar winner appearing in Only Murders in London"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TENNANT",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He turns up as a very rudely described snapper",
+    "2": "Scottish actor playing a paparazzo in Only Murders in London",
+    "3": "A former Doctor Who joining Steve Martin's sleuths in London"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Manager who admits Declan Rice's workload needs careful handling",
+    "3": "Spanish boss of Arsenal, preparing to face Real Madrid"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SAKA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A quad problem picked up against Bayern still has him sitting out",
+    "2": "Arsenal forward whose top pay packet Declan Rice has now matched"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 75
+   }
+  },
+  {
+   "answer": "HEAVEN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Unmarked in injury time, he fluffed it from a superb Maguire cross",
+    "2": "Young Manchester United defender who missed a late chance v Leipzig",
+    "3": "United's Ayden, whose surname suggests he's on cloud nine"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ABBA",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Their 1,282 weeks leave even Fleetwood Mac behind",
+    "2": "Swedish group whose Gold is the UK's longest-charting album",
+    "3": "Quartet behind Dancing Queen, still ruling the UK album chart longevity"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPOTIFY",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "On it, the Dark Side band pulls more monthly listeners than Bowie",
+    "2": "Streaming service showing Pink Floyd still winning new fans",
+    "3": "Swedish music app where old prog rockers rack up monthly listeners"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Proving her accent belonged on the station was, she says, a lovely bonus",
+    "2": "Presenter stepping down from Desert Island Discs",
+    "3": "Sunderland-born 6 Music host saying farewell to the BBC's castaways"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WEAVER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "\"Brilliant\" Sigourney, booked for a festive farewell",
+    "2": "Surname of the actress who is the final castaway for a departing host",
+    "3": "Alien star due on Desert Island Discs at Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 85,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "The captain calls it \"utter nonsense\" that the whole team knew of this plan",
+    "2": "Rough item at the heart of Australian cricket's revived 2018 scandal",
+    "3": "DIY abrasive used to tamper with the ball in Cape Town, back in the news"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He admits he has left Uzzy waiting for a reply",
+    "2": "Australia captain at odds with his old team-mate Usman Khawaja",
+    "3": "Fast bowler leading Australia into the Test series with New Zealand"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MICROSOFT",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It wants the most advanced research treated rather like nuclear work",
+    "2": "Tech giant urging Congress to pass AI safety laws by July 2027",
+    "3": "Bill Gates's company, now warning AI is slipping beyond our control"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PORSCHE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Buy into this rather than Aston Martin and you dodge a 0.5% levy",
+    "2": "German carmaker whose shares escape UK stamp duty",
+    "3": "Maker of the 911, used to show up a quirk of Britain's share tax"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A sketch writer says this person treats every morning as day zero",
+    "2": "Party leader mocked for holding press conference after press conference",
+    "3": "Tory leader who, says one columnist, can't say sorry"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "LOTUS",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its creator, who did time on Survivor, may gather his best for a last rumble",
+    "2": "Flower in the title of a TV hit that may end with an all-star season",
+    "3": "The White ___: Mike White's luxury-resort satire"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "AUDI",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Unions have nicknamed its plan \"Operation Axe\"",
+    "2": "German carmaker clashing with staff over plans to cut 12,500 jobs",
+    "3": "Volkswagen-owned brand with a four-ring badge, planning big cuts"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SOLOMON",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where others see a hoop earring, she sees a chic bauble",
+    "2": "Stacey in a BBC One festive crafting show with Joe",
+    "3": "Loose Women regular and Sort Your Life Out host, getting crafty on TV"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DISNEY",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its marketing copy seems to be beamed into a plaid-loving cast's brains",
+    "2": "Entertainment giant whose parks star in a new Hallmark Christmas film",
+    "3": "Mickey Mouse's company, teaming up for a festive romance"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "JEPSEN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A blast of her sax fanfare set a newlywed writer's party playlist going",
+    "2": "Canadian singer whose 2015 song is charting thanks to a video game",
+    "3": "Call Me Maybe star, now tipped by a fan for Christmas No 1"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SANTA",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Run Away With Me makes sense as a festive hit if you elope with him",
+    "2": "Festive figure one writer imagines in a Carly Rae Jepsen love song",
+    "3": "Sleigh driver offered as the dream partner in a would-be Xmas No 1"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its survey of 2,000 found some took time off to play a new game",
+    "2": "Bank whose card figures show a GTA VI spending boost",
+    "3": "High street bank with an eagle logo, reporting on November's spending"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FINLAND",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Nine years running at the top, thanks seemingly to trust among citizens",
+    "2": "Nordic country held up as a model in a plea for more community singing"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 70,
+    "2": 30
+   }
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "He jokes that Bernardo could hand him a medal in the dressing room",
+    "2": "Real Madrid boss who thinks his old Man United deserve the 2018 title",
+    "3": "The self-styled Special One, weighing in on Manchester City's verdict"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LANKSHEAR",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A free-kick just before the break made it 16 goals in 18 league games",
+    "2": "Middlesbrough striker who helped sink West Ham",
+    "3": "Will, the young forward Boro signed from Spurs, scoring at West Ham"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It slid to a two-year low as code-cracking worries spread",
+    "2": "Cryptocurrency hit by fears that AI can break encryption",
+    "3": "The original digital coin, tumbling on news of AI's codebreaking"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its co-founder wants defenders, not misusers, to get the powerful tools",
+    "2": "AI firm banning the use of its chatbot to crack encryption",
+    "3": "The company behind Claude, tightening its rules on codebreaking"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its boss denies that a certain Alice is any kind of intelligence asset",
+    "2": "Chipmaker whose technology was allegedly smuggled to China",
+    "3": "Jensen Huang's AI chip giant, caught up in an export-control case"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 98
+   }
+  }
+ ]
+}

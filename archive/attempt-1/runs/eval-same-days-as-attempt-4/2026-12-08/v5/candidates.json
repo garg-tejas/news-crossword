@@ -1,0 +1,499 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "OFCOM",
+   "levels": [
+    "3"
+   ],
+   "why": "Level 3 is close to a generic definition of Ofcom, with nothing specific to this story."
+  },
+  {
+   "answer": "CLAUDE",
+   "levels": [
+    "3"
+   ],
+   "why": "Level 3 is a bare definition that would work on any day."
+  },
+  {
+   "answer": "NORFOLK",
+   "levels": [
+    "3"
+   ],
+   "why": "Hunter-Clarke was elected leader of the council, not Reform leader."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PACHO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "His late nod left Villa feeling that one point was two lost",
+    "2": "PSG defender who spoiled Villa's big European night with two minutes left",
+    "3": "PSG player whose 88th-minute header earned a 1-1 draw at Aston Villa"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GORETZKA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "His ovation on 79 minutes came before the claret-and-blue mood turned flat",
+    "2": "Ex-Bayern midfielder who looked like being Villa's match-winner against PSG",
+    "3": "Villa midfielder who scored their goal in the 1-1 draw with PSG"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BECKHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "A famous face in the stands, keeping company with the visitors' top brass",
+    "2": "Ex-England star who watched Villa v PSG beside Nasser al-Khelaifi",
+    "3": "Former England football captain spotted sitting with the PSG president at Villa Park"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RAPHINHA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Supposedly out on the wing, yet he struck at the heart of City's night",
+    "2": "Barcelona forward whose winner took City's hope away at the Camp Nou",
+    "3": "Barcelona player who scored the decider in the 2-1 win over Manchester City"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "63 in 63, but this Camp Nou first-timer still went home beaten",
+    "2": "Norwegian striker whose header briefly drew City level in Barcelona",
+    "3": "Manchester City's scorer in their 2-1 Champions League defeat at Barcelona"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "His triple switch turned the tide, but not the result, in Catalonia",
+    "2": "City boss who felt a 2-1 loss at Barcelona was 'too much punishment'",
+    "3": "Manchester City manager who lamented his team's lack of a clinical edge at the Camp Nou"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He must keep an eye on the mileage of a newly signed-up midfielder",
+    "2": "Gunners boss who says his England pair's workload needs care",
+    "3": "Arsenal manager speaking after Declan Rice signed a new contract"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RICE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "He's committed until 2031, though the miles on the clock are a worry",
+    "2": "England midfielder now level with Saka at the top of Arsenal's pay scale",
+    "3": "Arsenal midfielder who has just signed a new deal worth over £300,000 a week"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HEAVEN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "United fans would have been in raptures had he not fluffed it at the death",
+    "2": "Young United player left ruing an unmarked miss against Leipzig",
+    "3": "Manchester United player who wasted Harry Maguire's injury-time cross"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "They narrowly scraped into the second pot and now wait on Rio",
+    "2": "Joe Montemurro's team, hoping to dodge Spain in the World Cup group stage",
+    "3": "Nickname of Australia's women's football team, placed in pot 2 for the 2027 World Cup draw"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He's left a message on read, with plenty of cricket to think about",
+    "2": "Fast bowler who says replying to Khawaja is 'not a priority' for him",
+    "3": "Australia's cricket captain, preparing for the Test series against New Zealand"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BANCROFT",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "An olive branch is held out to this opener after 4,500 heartfelt words",
+    "2": "Batter who said a 68-minute press conference left him feeling betrayed",
+    "3": "Cricketer banned for nine months in 2018, whom Cummins hopes can win back a Test place"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "It's why old teammates are still rubbing each other up the wrong way",
+    "2": "The 2018 Cape Town scandal that has resurfaced takes its name from this",
+    "3": "Rough sheet Bancroft was caught handling on the field to alter the ball"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "A runner-up who reckons a belated gold could be handed over in the dressing room",
+    "2": "Real Madrid boss who says his 2018 Man United side should get the title",
+    "3": "Manager who joked that Bernardo Silva could give him his City medal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LANKSHEAR",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "His curling set-piece added to the misery at the London Stadium",
+    "2": "Striker, a £10m buy from Spurs, who scored for Boro at West Ham",
+    "3": "Middlesbrough forward whose free-kick opened the 2-0 win over West Ham"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HELLBERG",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "His brave visitors took control in east London after a shaky start",
+    "2": "Boss who called Aidan Morris the best midfielder in the Championship",
+    "3": "Middlesbrough's head coach for their 2-0 victory at West Ham"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "COLMAN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her matriarch now gets the last word at Longbourn",
+    "2": "Actor who flits from despair to delight in Netflix's new Austen series",
+    "3": "Star who plays Mrs Bennet in the new Pride and Prejudice"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ALDERTON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She dared to give Mum the big chat that Dad used to have",
+    "2": "Writer who turns the tables on Mr Bennet in a new Netflix drama",
+    "3": "Author of the Netflix adaptation of Pride and Prejudice"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TUTU",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A man of the cloth shown to have been a man of steel too",
+    "2": "South African cleric who told reporters that President Reagan could go to hell",
+    "3": "Archbishop who is the subject of Sam Pollard's new documentary"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "POLLARD",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He set out to show there was nothing meek about a famous peacemaker",
+    "2": "Film-maker behind MLK/FBI who now turns to an anti-apartheid hero",
+    "3": "Director of the new documentary about Archbishop Desmond Tutu"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RUMOURS",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "At 1,178 weeks, this studio effort keeps the UK talking",
+    "2": "Fleetwood Mac record named as the UK's longest-charting studio album",
+    "3": "Fleetwood Mac album currently at No 19 after more than 1,100 weeks on the UK chart"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GILMOUR",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A bandmate claims he never wrote a thing, as a prog feud rumbles on",
+    "2": "Pink Floyd guitarist on the receiving end of Roger Waters' latest broadside",
+    "3": "David who, according to Waters, had 'never written anything in his life'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "After eight years with castaways, she's rowing off to a new project",
+    "2": "Radio host who bows out of a Radio 4 favourite this Christmas",
+    "3": "Presenter who has announced she is leaving Desert Island Discs"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "WEAVER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This 'brilliant' guest will help bring a host's voyage to an end",
+    "2": "Hollywood star who is the final castaway for the departing Radio 4 presenter",
+    "3": "Sigourney who features in Lauren Laverne's last Desert Island Discs"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JEPSEN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A video game has given her old sax blast a fresh wind",
+    "2": "Singer whose 2015 track is tipped for Christmas No 1 thanks to GTA VI",
+    "3": "Carly Rae, whose Run Away With Me has stormed back into the charts"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "JETSKI",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A ride that sent an old pop song surging back up the charts",
+    "2": "Lucia and Jason rev one as the sax kicks in during a hit video game",
+    "3": "Water scooter ridden in GTA VI while Run Away With Me plays"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HALLMARK",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This festive film factory has climbed into bed with a mouse",
+    "2": "Channel behind a Christmas romance stuffed with theme park plugs",
+    "3": "Company whose new movie is Holiday Ever After: A Disney World Wish Come True"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CHABERT",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Once again she's the big city go-getter, now wishing among the rides",
+    "2": "Actor made to profess her love for every Disney snack and app",
+    "3": "Lacey, star of the Hallmark movie Holiday Ever After"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CLEGG",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Once inside Meta, he now wants its cuddly helper kept in check",
+    "2": "Ex-politician who says children are being 'duped' by AI chatbots",
+    "3": "Former deputy PM calling for new laws to protect children from AI"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NANDY",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She pulled an 'emergency brake' on endless scrolling",
+    "2": "Cabinet minister who told MPs about the under-16s social media ban",
+    "3": "Culture secretary who urged tech firms to join a 'race to the top'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Campaigners wonder whether it has the muscle to tame Big Tech",
+    "2": "Watchdog facing doubts over policing the under-16s social media ban"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CLAUDE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ask him to crack a secret code now and you're breaking house rules",
+    "2": "AI model whose usage policy now bars research into breaking encryption"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Code-cracking jitters sent this into freefall",
+    "2": "Digital asset that sank to a two-year low amid fears over AI and encryption",
+    "3": "Best-known cryptocurrency, whose price plunged late last week"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MICROSOFT",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "This giant fears the genie is slipping out of human hands",
+    "2": "Tech firm urging Congress to pass sweeping AI safety laws by July 2027",
+    "3": "Company whose president Brad Smith says AI is 'evading human control'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "POINCARE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His 1904 puzzle about spheres has AI claiming a new twist",
+    "2": "French mathematician whose 4D conjecture OpenAI says it has disproved",
+    "3": "Henri, whose century-old conjecture is at the centre of OpenAI's claim"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "AUDI",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Four rings, and unions up in arms over an 'Axe'",
+    "2": "German carmaker in a fight with IG Metall over 12,500 jobs",
+    "3": "Volkswagen-owned German car brand planning big job cuts to take on Chinese rivals"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "XPENG",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A partner from the East whose know-how divides Volkswagen's bosses",
+    "2": "Chinese electric car firm that helped develop software VW may bring home",
+    "3": "Chinese EV maker that co-developed the China Electronic Architecture with Volkswagen"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "NORFOLK",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An eastern county where the right has shaken hands",
+    "2": "County whose minority Reform council has a new pact with Restore's local allies"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A fast-sounding firm now in the slow grind of a US chip inquiry",
+    "2": "Singapore company said to be the destination for diverted Nvidia servers",
+    "3": "Firm a Chinese executive was allegedly working for when AI chips were diverted"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "COCKTAIL",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ready-mixed cheer that shoppers are stocking up on by the can",
+    "2": "Pre-mixed tipple whose sales are up 24% ahead of Christmas",
+    "3": "Type of canned mixed drink leaping in popularity in UK supermarkets"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its tills-eye view shows gamers helped November's spending level up",
+    "2": "Bank whose card data shows a GTA VI boost to UK spending",
+    "3": "High street bank that reported card transactions up 2.6% in November"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SLYE",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His sudden exit left the keepers of the lights under fresh scrutiny",
+    "2": "Fintan who quit after eight years in charge of Britain's grid operator",
+    "3": "Neso chief executive who resigned last Thursday"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "BARDWELL",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She had to pull down the online shutters after digital intruders struck",
+    "2": "Retail boss who apologised for halting Woolworths' web orders",
+    "3": "Amanda, chief executive of Woolworths Group"
+   },
+   "quality": 2
+  }
+ ]
+}

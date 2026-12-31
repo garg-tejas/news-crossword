@@ -1,0 +1,528 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "GIVENCHY",
+   "levels": [
+    "1"
+   ],
+   "why": "1: nothing indicates which half of the friendship is wanted; Hepburn fits equally."
+  },
+  {
+   "answer": "MUSK",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the satellite tracked the turbines' pollution; the article doesn't say it spotted the turbines themselves."
+  },
+  {
+   "answer": "SAUDI",
+   "levels": [
+    "1"
+   ],
+   "why": "1: doesn't signal that the host country is wanted. The answer is also only half of the country's name."
+  },
+  {
+   "answer": "NETFLIX",
+   "levels": [
+    "1"
+   ],
+   "why": "1: nothing asks for the broadcaster, so it doesn't point clearly to Netflix, and 'American football' misleads."
+  },
+  {
+   "answer": "SPEARS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Timberlake was not Spears's bandmate."
+  },
+  {
+   "answer": "BALOGUN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: states Trump's phone calls as the cause. He claimed credit, but Fifa denies Infantino got involved."
+  },
+  {
+   "answer": "RAJAN",
+   "levels": [
+    "1"
+   ],
+   "why": "1: he is tipped to be the host, not a castaway."
+  },
+  {
+   "answer": "WICKES",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1 and 3: B&Q and Travis Perkins sites were also shut, and Travis Perkins also posted 'down for maintenance'."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech firm whose health service bill has had a very unhealthy growth spurt",
+    "2": "US data company whose NHS England deal has soared to £570m",
+    "3": "Firm running the NHS federated data platform, at triple the original price"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HEPBURN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "One icon, two cameras: rival film-makers both want her story",
+    "2": "Screen legend whose Tiffany's troubles and Paris friendship are being filmed",
+    "3": "Star of Breakfast at Tiffany's who is the subject of two new rival films"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "GIVENCHY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Designer whose bond with a screen idol is at the heart of Dinner with Audrey",
+    "3": "French couturier Hubert, whose friendship with Audrey is being filmed"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MCKENZIE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A New Zealander has a dinner date with an icon",
+    "2": "Actor playing the screen idol in Ashok Amritraj's new film",
+    "3": "Thomasin, the New Zealand actor playing Audrey in Dinner with Audrey"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOLE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A teenage diarist is burrowing his way on to television",
+    "2": "Self-absorbed schoolboy hero whose secret diaries are heading to TV",
+    "3": "Sue Townsend's diarist, aged 13¾, being brought to TV by David Nicholls"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "TOWNSEND",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She knew exactly what a teenage David was privately thinking",
+    "2": "Author whose comic diaries David Nicholls says changed his life",
+    "3": "Sue, the writer who created Adrian Mole"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NICHOLLS",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A lifelong fan of a teenage diary now gets to put it on screen",
+    "2": "Writer who saw himself in a flares-wearing schoolboy and is adapting him",
+    "3": "One Day creator who is bringing Adrian Mole to television"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MARACANA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Where the hosts will get the ball rolling against New Zealand",
+    "2": "Famous football ground staging the opener of the 2027 Women's World Cup",
+    "3": "Rio stadium where Brazil begin their Women's World Cup campaign"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MARTA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Could a kind draw tempt a veteran to make it number seven?",
+    "2": "Brazilian footballer who may play a seventh World Cup on home soil",
+    "3": "Brazil player, 41, who may be persuaded to go to her seventh World Cup"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MUSK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His AI ambitions are visible from space, for all the wrong reasons",
+    "2": "Billionaire whose Tennessee datacentre is creating a pollution plume"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MEMPHIS",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A plume is drifting towards this city's schools",
+    "2": "Tennessee city that is home to the giant Colossus 2 datacentre",
+    "3": "City whose neighbourhoods are in the path of pollution from AI turbines"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BOLTON",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A battlebus blunder has put this council in the headlines",
+    "2": "Greater Manchester town where Reform's group leader is under fire",
+    "3": "Council where Trevor Jones leads Reform, and called a resident a 'scrounger'"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SAUDI",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Kind of Arabia whose World Cup plans face human rights questions",
+    "3": "Gulf kingdom due to host the 2034 men's World Cup"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "GADHIA",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Asked about sons, she carried on championing women in the City",
+    "2": "Banker who pushed for more women in top finance jobs",
+    "3": "Former Virgin Money chief behind the women in finance charter"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ROWLING",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A wizard absence: the creator won't be on the red carpet",
+    "2": "Author skipping the London unveiling of HBO's new TV series",
+    "3": "Harry Potter writer who will miss the series' world premiere"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LITHGOW",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This new headmaster says superb work sweeps issues away",
+    "2": "Actor playing Dumbledore in HBO's new Harry Potter series",
+    "3": "John, the star cast as the Hogwarts head in the TV reboot"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "Streaming giant that has outbid Fox for World Cup rights",
+    "3": "Winner of exclusive US rights to the 2030 and 2034 men's World Cups"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her armadillo steps made fashion history on a sandy carpet",
+    "2": "Actor who wore a coveted archive McQueen look to a premiere",
+    "3": "Dune star styled by Law Roach for the London premiere"
+   },
+   "quality": 5
+  },
+  {
+   "answer": "ROACH",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A year of begging paid off for this master of the red carpet",
+    "2": "Stylist who persuaded a fashion house to open its vault",
+    "3": "Zendaya's stylist, called Law"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "He says success has left him with a hungry monster to feed",
+    "2": "Football manager demanding more after a six-game winless run",
+    "3": "Arsenal boss who wants higher standards from the champions"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SPEARS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer who toured with 'NSync and was booed by some fans",
+    "3": "Britney, Justin Timberlake's former girlfriend and Mickey Mouse Club co-star"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hackers did a bit of DIY on this Australian chain",
+    "2": "Australian retailer among the recent victims of a wave of cyber-attacks",
+    "3": "Hardware giant named as hit by hackers, as Woolworths stayed offline"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SHARKEY",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Once a frontman, now making waves about a utility's legal bills",
+    "2": "Campaigner who called Thames Water's fee spending an 'abomination'",
+    "3": "Feargal, the former Undertones singer now campaigning on water"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "THAMES",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its £438m in professional fees has critics boiling over",
+    "2": "Debt-laden supplier fighting to avoid temporary nationalisation",
+    "3": "Britain's biggest water company, run by chief executive Chris Weston"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ISAK",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "His spark has been missed on Merseyside since the trip to Bruges",
+    "2": "Liverpool player who last impressed in the Champions League win at Brugge",
+    "3": "Alexander, the Liverpool footballer mentioned in Iraola's search for a spark"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EISENKOT",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A new leader's promise of a new chapter helped cool the oil price",
+    "2": "Successor to Netanyahu as Israel's prime minister",
+    "3": "Gadi, sworn in as Israel's new PM with a pledge to heal division"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BALOGUN",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "A footballer's red card reprieve won't be getting a rule named after it",
+    "2": "USA striker whose suspension row prompted a proposed Fifa rule change"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SWEDEN",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "The Americans are having nightmares about meeting them yet again",
+    "2": "Team that knocked the US women out of the 2023 World Cup on penalties",
+    "3": "European side drawn with the USA and Ireland in World Cup Group H"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAYES",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "She saw that Scandinavian reunion coming",
+    "2": "Coach who says it was 'inevitable' her team would face Sweden",
+    "3": "Emma, head coach of the US women's football team"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MCQUEEN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A royal-sounding label let a treasure out of its vault",
+    "2": "Designer whose 2009 closing look was revived at the Dune premiere",
+    "3": "Lee Alexander, creator of the archive minidress Zendaya wore"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She's leaving the island, and everyone wants her chair",
+    "2": "Broadcaster stepping down from Desert Island Discs after eight years",
+    "3": "Lauren, the departing Radio 4 host whose successor is being debated"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAJAN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Broadcaster installed as favourite to host Desert Island Discs",
+    "3": "Amol, the University Challenge host tipped for the Radio 4 job"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WICKES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Retailer whose website was down for days, alongside B&Q's"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "DENMARK",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "England's last group hurdle comes from Scandinavia",
+    "2": "World No 11 side drawn in England's World Cup group",
+    "3": "Pernille Harder's national team, facing the Lionesses on 5 July"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Her Lionesses have been dealt a tough hand",
+    "2": "Manager who called England's World Cup group tough but exciting",
+    "3": "Sarina, head coach of the England women's football team"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DUCKETT",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "A batter ready to turn over a new leaf after a lean spell",
+    "2": "England cricketer who says it was time to move on from the McCullum era",
+    "3": "England opener Ben, hoping new coach Fleming can improve his game"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "FLEMING",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "A fresh broom for England's Test cricketers",
+    "2": "Cricket coach who has succeeded Brendon McCullum with England"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He's got his hawk eyes on the forecourts",
+    "2": "Minister telling fuel retailers to cut their pump prices",
+    "3": "Chancellor who warned petrol sellers 'we're watching you'"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FIGS",
+   "article": "a33",
+   "topic": "other",
+   "clues": {
+    "1": "A hot summer had some growers celebrating a second helping",
+    "2": "Mediterranean fruit that the RHS says is all the rage in a warming climate",
+    "3": "Jammy fruit whose tree sales at the RHS are up 17%"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One producer says price cuts have made this cheaper than chicken",
+    "2": "Festive bird at the centre of the supermarket price war",
+    "3": "Bird Aldi is selling for £6.87 as part of its Christmas dinner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALDI",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its Christmas sum comes to just £1.03 a head",
+    "2": "Supermarket undercutting Tesco and Sainsbury's on festive dinners",
+    "3": "Grocer claiming the UK's cheapest Christmas dinner, at £8.25 for eight"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EILISH",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A blockbuster director turned his cameras on her gig",
+    "2": "Singer whose Manchester show was filmed by James Cameron",
+    "3": "Pop star Billie, whose Hit Me Hard and Soft concert film is on TV"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DIAZ",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her comeback continues, with everything going wrong on screen",
+    "2": "Star playing a frazzled single mum in Netflix's Bad Day",
+    "3": "Cameron, the actor who returned to films in Back in Action"
+   },
+   "quality": 3
+  }
+ ]
+}

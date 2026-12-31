@@ -1,0 +1,667 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [
+  {
+   "answer": "WOOLWORTHS",
+   "why": "length"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "CARSON",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: sales have soared since the Nobel award, not since the trip to Sweden, which was only last week."
+  },
+  {
+   "answer": "ODYSSEY",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: 'in South Kensington's line of work' is garbled and makes no sense."
+  },
+  {
+   "answer": "CARSE",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2: Olly Stone, also five letters, is a fast bowler in the same article hoping to get back into the Test side."
+  },
+  {
+   "answer": "STARLINK",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition that would work on any day."
+  },
+  {
+   "answer": "ROBLOX",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the family and the $49.99 request are a hypothetical scenario in the article, not a real case."
+  },
+  {
+   "answer": "VIKING",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 has no real definition pointing to VIKING; it only remarks on Knut's costume."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KITTY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Carrie Kablean's spin-off picks up what she did after being left unwed",
+    "2": "A Bennet sister whose further adventures have earned her a spin-off novel",
+    "3": "Pride and Prejudice sister named with Mary and Lydia as ripe for a starring role"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TREES",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Their upright stance helps us bond with them, Rebecca Solnit believes",
+    "2": "Plants starring in Sam Green's live documentary, coming to the Barbican",
+    "3": "Ancient pines and Latvian oaks get the big-screen treatment as these"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 75,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her garden has a leafy resident answering to Peter Bowles",
+    "2": "Actress and Dame who gives a film-maker a tour of her garden",
+    "3": "Oscar-winning Judi who shows off her own planting in the film Trees"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HADLOW",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She says even the smallest figures have a life story waiting to be unfolded",
+    "2": "Author who gave overlooked Mary Bennet a novel of her own",
+    "3": "Janice who wrote The Other Bennet Sister, returning to TV for Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CARLILE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Secretly requested Hero on the radio from bed, against the family's wishes",
+    "2": "Country singer who learned Elton John lyrics without owning the albums",
+    "3": "Brandi who owns up to her karaoke showing-off in an honest playlist"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CARSON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Celebrated an earlier 'genius grant' by buying socks and a pillow case",
+    "3": "Anne who won this year's Nobel prize in literature"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ICELAND",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Gets a mention in a famously brief back-flap biography",
+    "2": "North Atlantic country where a new Nobel laureate lives part of the time",
+    "3": "Island nation Anne Carson partly calls home"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TRNSMT",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Amelia's friend says you might catch the Snuts there by chance",
+    "2": "Glasgow music festival that will not be back in 2027",
+    "3": "Scottish event once billed as the country's biggest, now scrapped"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 35
+   }
+  },
+  {
+   "answer": "SHEEN",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He underwrote things for more money than he actually had",
+    "2": "Welsh actor who says running a new theatre company takes its toll",
+    "3": "Michael behind the launch of the Welsh National Theatre"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PALIN",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He told Broadcasting House that he doesn't particularly like standoffs",
+    "2": "Comedian who sees little hope of a 'Christmas truce' between old pals",
+    "3": "Michael who laments the feud between Cleese and Idle"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Epic film that has been packing out giant screens this year",
+    "3": "Christopher Nolan's voyage that had cinemagoers hunting 70mm tickets"
+   },
+   "quality": 4,
+   "guessable": {
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "IMAX",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its film runs sideways through the projector, says Tom Smith",
+    "2": "Giant-screen format that had a bumper year at the Science Museum",
+    "3": "Big-screen brand where The Odyssey tickets were like gold dust"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAPLAND",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a slick lobbyist finds a world he does not understand",
+    "2": "Snowy northern region that is the setting for The Last to Disappear",
+    "3": "Santa's homeland, now hosting a frosty new TV drama"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 60,
+    "3": 93
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hot favourite to edge out Amy Hunt and Josh Kerr at teatime",
+    "2": "Footballer tipped to be crowned Sports Personality of the Year",
+    "3": "England captain who landed the 2026 Ballon d'Or"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "VILLA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Scored with six of their eight efforts on target",
+    "2": "Football club that hit Coventry for six",
+    "3": "Unai Emery's side, fresh from a 6-0 romp"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "JACKSON",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Tapped in after Manzambi squared it, on the way to taking home the ball",
+    "2": "Striker whose hat-trick helped sink Coventry",
+    "3": "Nicolas, Aston Villa's club-record summer signing, who bagged three"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "He chucked his coat away in delight",
+    "2": "Manager serenaded with chants for ten more years",
+    "3": "Unai, who has just signed a new five-year deal at Villa Park"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "He said his side gifted the last three goals",
+    "2": "Coventry coach who sat seething as his team imploded",
+    "3": "Frank, Chelsea great left to rue a 6-0 home hammering"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 96
+   }
+  },
+  {
+   "answer": "RANGERS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Djeidi Gassama set them on their way inside ten minutes",
+    "2": "Glasgow football club that ended a three-year trophy drought",
+    "3": "Derek McInnes's side, new holders of the Scottish League Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MATETA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Gratefully profited from loose marking to open the scoring",
+    "2": "Palace forward who struck in each half against Manchester United",
+    "3": "Jean-Philippe whose double gave Thomas Frank a first league win"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Back off the bench for a first appearance since 13 October",
+    "2": "Forward who set up Mbeumo's late goal at Selhurst Park",
+    "3": "Marcus, whose assist could not save Manchester United from defeat"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 30,
+    "3": 93
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Its points penalty was trimmed from ten to six on appeal",
+    "2": "Football club that the prime minister admits he can't stop mentioning",
+    "3": "The Toffees, Andy Burnham's beloved team"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Went more direct after half-time to beat a high press",
+    "2": "Football club that ended a winless run by beating Bournemouth 4-1",
+    "3": "Premier League champions, now six points clear at Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Converted one of the spot-kicks Tyler Adams gave away",
+    "2": "Arsenal forward among the scorers against Bournemouth",
+    "3": "Kai, the German who helped the Gunners to a 4-1 win"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CARSE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Local knowledge could help him, having been born in Gqeberha",
+    "3": "Brydon, back in the frame for the South Africa series"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His vaunted ten-year plan is due next week",
+    "2": "Political leader with a bulging in-tray before Christmas",
+    "3": "The prime minister, weighing up the BBC licence fee"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 20,
+    "3": 70
+   }
+  },
+  {
+   "answer": "NANDY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She shares a big call on how Auntie gets her money",
+    "2": "Culture secretary facing a decision on the BBC's funding",
+    "3": "Lisa, the cabinet minister with the licence fee on her desk"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its verdict was expected before Christmas, but the can went into 2027",
+    "2": "North Sea oilfield still awaiting a government decision",
+    "3": "Contentious drilling project west of Shetland that ministers have put off"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NATO",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Britain is talking to it about what counts towards a 3.5% goal",
+    "2": "Military alliance whose spending target the chancellor is eyeing",
+    "3": "Western defence club that wants members to dig deeper"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 85,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MIAMI",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its sun-kissed glamour may outshine next year's northern host",
+    "2": "US city hosting this week's G20 summit",
+    "3": "Florida hotspot where Trump is welcoming world leaders"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "STARLINK",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "BT paused a tie-up to reach rural customers because of how it might be seen",
+    "2": "Satellite network that Europe wants a home-grown rival to"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 60,
+    "2": 88
+   }
+  },
+  {
+   "answer": "CAPITA",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its chief executive resigned this month over a failure to improve",
+    "2": "Outsourcing firm under fire for delays to civil service pensions",
+    "3": "Company that took over the Whitehall retirement scheme last December"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "ROBLOX",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Popular children's game being imitated by scam apps",
+    "3": "Blocky online gaming platform whose logo fraudsters have copied"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BLUNKETT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He suggests £500,000 a year as the most any one giver should hand over",
+    "2": "Labour peer seeking a cap on political donations",
+    "3": "David, the former home secretary taking on big money in the Lords"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His outfit received two bumper gifts of £36m each",
+    "2": "Party leader whose side was given £72m by crypto donors",
+    "3": "Nigel at the helm of Reform UK"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BIOTIN",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Named with K1 and folic acid as made by only one firm outside China",
+    "2": "Vitamin with a last-of-its-kind producer beyond China",
+    "3": "Supplement, popular for hair and nails, at the heart of a supply worry"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHASTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Three students' eight-hour outing there became a two-day saga",
+    "2": "California mountain where AI-planned climbers needed rescuing",
+    "3": "Volcanic Californian peak where trusting Google Gemini backfired"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "VIKING",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Kind of Norse warrior starring in a viral AI music video",
+    "3": "Horned-helmet stereotype now being churned out as online 'slop'"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EMU",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "1": "McIntosh counted maybe 37 little ones while reversing out of her drive",
+    "2": "Big Australian bird whose dad led a huge brood across town",
+    "3": "Flightless Aussie whose fathers do all the childcare"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 90
+   }
+  }
+ ]
+}

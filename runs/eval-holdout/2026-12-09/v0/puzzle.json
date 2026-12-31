@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-09",
+ "grid": [
+  "#A###L###",
+  "BRUSSELS#",
+  "#T###V###",
+  "#E#F#I#F#",
+  "STRICTLY#",
+  "#A#F#I#R#",
+  "###ARCHER",
+  "#####U###",
+  "JARVIS###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Arsenal manager who admitted his side helped Madrid win",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta says Arsenal mistakes helped heavy Real Madrid defeat",
+    "url": "https://www.theguardian.com/football/2026/dec/09/mikel-arteta-says-arsenal-mistakes-helped-heavy-real-madrid-defeat",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LEVITICUS",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Adrian Chiarella's queer chiller, named like a book of the Old Testament",
+   "topic": "entertainment",
+   "source": {
+    "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BRUSSELS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Belgian capital where the Diversify EU plan was hatched",
+   "topic": "current_affairs",
+   "source": {
+    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "FIFA",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Governing body setting rules on Women's World Cup prize money",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
+    "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FYRE",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Notorious festival brand being 'reborn' in the South Pacific",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fyre festival will be back next year, without Billy McFarland",
+    "url": "https://www.theguardian.com/music/2026/dec/09/fyre-festival-returns-fiji",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "STRICTLY",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Ballroom contest where Craig Revel Horwood is hoarding his 10s",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It’s not special any more!’ Is Strictly’s Craig Revel Horwood right to be so stingy with his 10s?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/strictly-come-dancing-craig-revel-horwood-ten-scores",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARCHER",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "England quick expected not to take the new ball in the first Test",
+   "topic": "sports",
+   "source": {
+    "title": "England forced into rethink as South Africa Test warm-up plans go awry",
+    "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JARVIS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Dan, the security minister at the launch of the national cyber action plan",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+    "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+    "published_date": "2026-12-09"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "6A",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "7A",
+     "guess": "ARCHER"
+    },
+    {
+     "word": "5D",
+     "guess": "FYRE"
+    },
+    {
+     "word": "4D",
+     "guess": "FIFA"
+    },
+    {
+     "word": "8A",
+     "guess": "JARVIS"
+    },
+    {
+     "word": "2D",
+     "guess": "LEVITICUS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "FYRE"
+    },
+    {
+     "word": "2D",
+     "guess": "LEVITICUS"
+    },
+    {
+     "word": "6A",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "4D",
+     "guess": "FIFA"
+    },
+    {
+     "word": "3A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "8A",
+     "guess": "JARVIS"
+    },
+    {
+     "word": "7A",
+     "guess": "ARCHER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "JARVIS"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "4D",
+     "guess": "FIFA"
+    },
+    {
+     "word": "5D",
+     "guess": "FYRE"
+    },
+    {
+     "word": "7A",
+     "guess": "ARCHER"
+    },
+    {
+     "word": "2D",
+     "guess": "LEVITICUS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

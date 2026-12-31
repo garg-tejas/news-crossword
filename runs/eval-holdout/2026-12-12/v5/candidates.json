@@ -1,0 +1,663 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a generic description that would work on any day."
+  },
+  {
+   "answer": "PALMER",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 fits both Rogers and Palmer, which are both six letters."
+  },
+  {
+   "answer": "EIFFEL",
+   "levels": [
+    "2"
+   ],
+   "why": "Clue 2 calls Eiffel a 'first name', but it is a surname, so the wording misleads."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "JOSHUA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "He used one padded hand to conduct a huge crowd's singalong",
+    "2": "Boxer Anthony, a points winner in Cardiff",
+    "3": "He beat Tyson Fury in their long-awaited heavyweight showdown"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 85,
+    "3": 72
+   }
+  },
+  {
+   "answer": "FURY",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "He admitted the other man was simply better on the night",
+    "2": "Boxer Tyson, who did too much holding in Cardiff",
+    "3": "Heavyweight beaten by Anthony Joshua in their grudge match"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CARDIFF",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "This city kept spectators waiting into the small hours of Saturday",
+    "2": "Welsh city whose Principality Stadium hosted a late-night title bout",
+    "3": "Where Joshua and Tyson finally met in the ring"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 18,
+    "2": 95,
+    "3": 40
+   }
+  },
+  {
+   "answer": "HAGRID",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This character is the biggest role yet for a man with a gold chain inked on him",
+    "2": "Hogwarts character played by Nick Frost in the new HBO series",
+    "3": "Bearded half-giant returning to screens in HBO's Harry Potter"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "FROST",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This actor's philosophy on tattoos: the worse, the better",
+    "2": "Actor Nick, taking on the role of Hogwarts groundskeeper",
+    "3": "Hot Fuzz star Nick who is HBO's new Hagrid"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MIAMI",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "At this city's summit, Russia's envoy will be left out of the 'family photo'",
+    "2": "US city where the PM is heading for the G20",
+    "3": "Florida city where Trump hosts world leaders at his golf resort"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He joked that he'd been practising his swing before flying out",
+    "2": "PM Andy, off to a summit at a Trump golf course",
+    "3": "Britain's prime minister, bound for the G20"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 90,
+    "3": 75
+   }
+  },
+  {
+   "answer": "LIBRARIES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Deprived areas were about four times likelier to lose these than rich ones",
+    "2": "Book-lending places promised to hard-up towns, along with youth clubs",
+    "3": "Shelf-filled public buildings in Burnham's 10-year revival pledge"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Group games in this country mean flights of only about an hour for one squad",
+    "2": "South American host of next year's Women's World Cup",
+    "3": "Where the Lionesses will chase World Cup glory in 2027"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "His one-base travel plan is being copied, hopefully without 1,900-mile trips",
+    "2": "Thomas, whose men's World Cup template the England women will follow",
+    "3": "German boss of England's men at the 2026 World Cup"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "She is said to be pleased with a relatively forgiving travel schedule",
+    "2": "Sarina, the England manager who called her group tough",
+    "3": "Dutch coach plotting the Lionesses' next World Cup campaign"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MALAWI",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "This side lost 5-0 in their only meeting with Australia, back in April",
+    "2": "African nation making its Women's World Cup debut in the Matildas' group",
+    "3": "African debutants drawn with Spain and Argentina for the 2027 World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 12
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "This club's boss credits a big summer rethink about mindset",
+    "2": "WSL leaders who hit London City Lionesses for five",
+    "3": "Sonia Bompastor's side, pulling clear at the top of the WSL"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRONZE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "She set up a goal, then slid in at the other end to block a shot",
+    "2": "Lucy, Chelsea star fresh from her 150th England cap",
+    "3": "England's Lucy, a standout in the 5-1 win over London City Lionesses"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "This side ended Saturday down the District line in a dream position",
+    "2": "West London club that struck twice early to beat Fulham",
+    "3": "Keith Andrews' Bees, flying high after a derby win"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Its boss rued 'two easy goals' and poor work on second balls",
+    "2": "London club beaten 2-0 at Craven Cottage",
+    "3": "Álvaro Arbeloa's struggling side, beaten by Brentford"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Its boss jokingly blamed flu and painkillers for his fist-pumps",
+    "2": "Yorkshire club that held Liverpool to a goalless draw",
+    "3": "Daniel Farke's side, who took a point from Anfield"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "His late fingertip stop denied Florian Wirtz",
+    "2": "James, the Leeds goalkeeper who frustrated Liverpool",
+    "3": "England-born keeper who kept a clean sheet for Leeds at Anfield"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 35
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "A rival called him 'a freak' who doesn't usually miss those",
+    "2": "Erling, who scored but then wasted chances to beat Chelsea"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 95
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "He is happy to wait ages for a screen check, so long as it's right",
+    "2": "Enzo, the manager left frustrated by a 3-3 draw",
+    "3": "Former Chelsea boss now in charge at Manchester City"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PALMER",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Cole, a Chelsea scorer in the chaotic 3-3 draw",
+    "3": "England forward nicknamed 'Cold', on target at Manchester City"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BUSBY",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "He delayed a sacking in order to discredit a suspected mole",
+    "2": "Matt, the Manchester United great who undermined his successors",
+    "3": "Manager who led United to the 1968 European Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SANTACON",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "This event's organiser allegedly spent takings on holidays and his house",
+    "2": "New York's costumed Christmas pub crawl",
+    "3": "Annual Manhattan bar crawl full of red suits and white beards"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "PYRAMID",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A bronze-toned one could block out much of Canary Wharf from the City",
+    "2": "Shape of JP Morgan's planned London colossus",
+    "3": "Ancient Egyptian shape a US banking giant wants beside the Thames"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHARD",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A man went up it like Spider-Man before turning his sights on Paris",
+    "2": "London skyscraper scaled without ropes by Adam Lockwood",
+    "3": "Pointed glass London Bridge landmark conquered by a free climber"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "EIFFEL",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A secret plan for getting up it without arrest left a critic agog",
+    "3": "French engineer whose tower a daredevil sets out to scale on Channel 4"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SULTANA",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "She got a solicitors' letter on the first day of maternity leave",
+    "2": "Zarah, the MP who has walked out of Your Party",
+    "3": "Coventry MP who has split from Jeremy Corbyn's new outfit"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 90,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CORBYN",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He told supporters to ignore an email asking them for money",
+    "2": "Jeremy, accused by his Your Party co-founder of bullying",
+    "3": "Former Labour leader in a bitter row within Your Party"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 88,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He is now on his tenth actor in ten years of one theatre's staging",
+    "2": "Dickens miser played this year by Giles Terera",
+    "3": "'Bah, humbug!' character at the Old Vic this Christmas"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This show's producers once apologised and rewrote a casting call",
+    "2": "Musical that won Giles Terera an Olivier award",
+    "3": "Lin-Manuel Miranda hit, cited as colour-conscious casting"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "STRICTLY",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "In this show, Delta and Kai have survived the toughest showdown yet",
+    "2": "BBC One dance contest that has reached its semi-final",
+    "3": "Glitterball TV favourite, for short, with final places up for grabs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Only three UK cinemas could show this film the way it was shot",
+    "2": "Christopher Nolan's epic, a gripe for film format fans",
+    "3": "Nolan's 2026 movie based on Homer's tale"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ACASTER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He owned up at a crucial round table without even being asked",
+    "2": "James, whose confession rocked The Celebrity Traitors",
+    "3": "Comedian and Off Menu co-host who outed himself as a Traitor"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SPEARS",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her 2023 book made claims that a new four-part documentary disputes",
+    "2": "Britney, whose relationship is revisited by Justin Timberlake",
+    "3": "'Toxic' singer back in the news over an ex's Apple TV series"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its boss admitted his phone and other devices were sometimes left unsupervised",
+    "2": "AI chip giant facing questions from US senators",
+    "3": "Jensen Huang's company, under scrutiny over China"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RYANAIR",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "About 500,000 of its customers had booking reference numbers exposed",
+    "2": "Irish budget carrier hit by a data breach",
+    "3": "Michael O'Leary's company, caught up in the latest hacks"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GUMTREE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It said 'some data was copied', but no payment information",
+    "2": "UK online marketplace reporting a data breach",
+    "3": "Classified ads website among the latest victims of hackers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "NUCLEAR",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Type of agency that closed some Microsoft services as a precaution",
+    "2": "Kind of fusion studied by the UK authority that was hacked",
+    "3": "Atomic sort of research body forced to suspend work by a cyber breach"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It has until the end of next year to decide whether new rules are needed",
+    "2": "Regulator reviewing complaints about parcel couriers",
+    "3": "UK communications watchdog looking into delivery woes"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BUNNYMEN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Their 13th album is called Apples for Isaac",
+    "2": "Echo and the ..., Liverpool band on a December tour",
+    "3": "Ian McCulloch's band, still playing The Killing Moon"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 95,
+    "3": 85
+   }
+  }
+ ]
+}

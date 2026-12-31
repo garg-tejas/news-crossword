@@ -3,6 +3,10 @@
 A creator builds a 9x9, 8-word crossword from one day's news. A frozen player solves it as three
 readers. The creator learns only from how they solved it. Python 3.13, standard library only.
 
+**Result:** on six unseen days, 7% of plays landed on the 5-6 word target before training and 89%
+after ([comparison](logs/evaluation.md), [improvement log](logs/improvement_log.md),
+[write-up](WRITEUP.md)). Earlier versions of the engine are in [archive/](archive/README.md).
+
 ## Run
 
 Needs either `ANTHROPIC_API_KEY` or a logged-in `claude` CLI. News comes from the Guardian Content
@@ -25,7 +29,7 @@ are skipped, and a puzzle already played is not played again).
 ## How it works
 
 ```
-news.py ── edition ──> creator.py: writer LLM -> code checks -> fact-check LLM -> features
+news.py ── edition ──> creator.py: writer LLM -> code checks -> fact check -> guessability rating
                           |                                                       |
                           |        grid.py (8-word layouts) + model.py  <─────────┘
                           v
@@ -39,10 +43,16 @@ The creator state (`state/creator_vN.json`) has two learned parts:
 - **Solve model** (numbers): a Bayesian logistic regression for "persona solves word", refit on every
   play so far. The creator searches layouts and clue variants to maximise the sum over personas of
   P(solves 5 or 6). This is what controls difficulty. Probabilities account for posterior
-  uncertainty (they stay nearer 0.5 while the weights are poorly known).
+  uncertainty (they stay nearer 0.5 while the weights are poorly known). Older rounds count a little
+  less (0.8 per round), since playbook edits change what the writer produces.
 - **Playbook** (words): at most 8 general rules for the writer, edited after each round by a
-  reflector LLM. Code rejects rules naming that puzzle's answers. The reflector cannot change the
+  reflector LLM. It covers fairness and fun only; difficulty belongs to the solve model. Code rejects rules naming that puzzle's answers. The reflector cannot change the
   checks, the player, the target or the thresholds.
+
+Each answer gets three clues, defined by who can solve them: 1 only people who read the article, 2 in
+between, 3 any well-informed person. A separate rater model, which sees the answer and clue but is
+not the player, estimates how guessable each clue is without the article. v0 gives that rating no
+weight; the creator has to learn from the plays whether it is worth trusting.
 
 v0 has an empty playbook and a mild prior: readers do better on their own topic and with more direct
 clues. Everything else starts at zero.

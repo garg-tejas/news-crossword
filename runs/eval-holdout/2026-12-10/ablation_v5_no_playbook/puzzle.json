@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-10",
+ "grid": [
+  "N########",
+  "I#T#KONSA",
+  "G#H###V##",
+  "HUANG#I##",
+  "Y#M###D#E",
+  "##E###I#M",
+  "##SCYTALE",
+  "########R",
+  "#CLEVERLY"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "NIGHY",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Bill, the Love Actually star just honoured for outstanding contribution",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+    "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "THAMES",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "River next to the site of JP Morgan's planned London tower",
+   "topic": "current_affairs",
+   "source": {
+    "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "KONSA",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "He hung on to an arm like a novice water-skier being towed",
+   "topic": "sports",
+   "source": {
+    "title": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers",
+    "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "World's most valuable maker of AI processors, under scrutiny over China",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang to be paid $1 a year after Nvidia reinstatement ",
+    "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HUANG",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Jensen, the chip chief in the leather jacket, now facing lawmakers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+    "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "EMERY",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Spanish coach who led Villa to Europa League glory and has now renewed",
+   "topic": "sports",
+   "source": {
+    "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SCYTALE",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "A shape-shifting role brought a certain actor to a UK premiere",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
+    "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CLEVERLY",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Allies of a rival say he would relish the fight with this man",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+    "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+    "published_date": "2026-12-10"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "5A",
+     "guess": "HUANG"
+    },
+    {
+     "word": "3A",
+     "guess": "KONSA"
+    },
+    {
+     "word": "1D",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "5A",
+     "guess": "HUANG"
+    },
+    {
+     "word": "7A",
+     "guess": "SCYTALE"
+    },
+    {
+     "word": "2D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "6D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "8A",
+     "guess": "CLEVERLY"
+    },
+    {
+     "word": "5A",
+     "guess": "HUANG"
+    },
+    {
+     "word": "2D",
+     "guess": "THAMES"
+    },
+    {
+     "word": "4D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

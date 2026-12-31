@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-12",
+ "grid": [
+  "###L####Z",
+  "###E####E",
+  "R##EIFFEL",
+  "Y##D##U#E",
+  "ACASTER#N",
+  "N#####Y#S",
+  "ARAMCO##K",
+  "I#######Y",
+  "R#KOMPANY"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LEEDS",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Yorkshire side managed by Daniel Farke, happy with a point on Merseyside",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
+    "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ZELENSKYY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Ukraine's leader, left off Donald Trump's G20 guest list",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+    "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RYANAIR",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Airline hit by a breach at a third-party payment platform",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks ",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "EIFFEL",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Gustave whose iron tower is the target of a Channel 4 daredevil",
+   "topic": "entertainment",
+   "source": {
+    "title": "Skyclimber: Scaling the Eiffel Tower – the most vicarious excitement I’ve felt in months",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/12/skyclimber-scaling-the-eiffel-tower-this-awesome-climber-has-given-me-the-most-vicarious-excitement-ive-felt-in-months",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FURY",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Boxer beaten on points in a long-awaited Cardiff showdown",
+   "topic": "sports",
+   "source": {
+    "title": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
+    "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ACASTER",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "James who revealed he was a Traitor on the celebrity version of the BBC hit",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Guide #273: Traitor tryhards, format fetishism and banal band names – my culture gripes of 2026",
+    "url": "https://www.theguardian.com/culture/2026/dec/11/traitor-tryhards-format-fetishism-and-banal-band-names",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARAMCO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Company giving its name to the first new stadium built for the 2034 World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising",
+    "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KOMPANY",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Former City player whose testimonial appears on the mayor's meetings list",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+    "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+    "published_date": "2026-12-12"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "5D",
+     "guess": "FURY"
+    },
+    {
+     "word": "7A",
+     "guess": "ARAMCO"
+    },
+    {
+     "word": "4A",
+     "guess": "EIFFEL"
+    },
+    {
+     "word": "2D",
+     "guess": "ZELENSKYY"
+    },
+    {
+     "word": "3D",
+     "guess": "RYANAIR"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "EIFFEL"
+    },
+    {
+     "word": "6A",
+     "guess": "ACASTER"
+    },
+    {
+     "word": "2D",
+     "guess": "ZELENSKYY"
+    },
+    {
+     "word": "1D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "5D",
+     "guess": "FURY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "RYANAIR"
+    },
+    {
+     "word": "7A",
+     "guess": "ARAMCO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KOMPANY"
+    },
+    {
+     "word": "2D",
+     "guess": "ZELENSKYY"
+    },
+    {
+     "word": "5D",
+     "guess": "FURY"
+    },
+    {
+     "word": "1D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": "RYANAIR"
+    },
+    {
+     "word": "4A",
+     "guess": "EIFFEL"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

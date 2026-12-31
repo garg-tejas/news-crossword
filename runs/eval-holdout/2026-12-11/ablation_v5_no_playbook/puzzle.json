@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-11",
+ "grid": [
+  "MEMPHIS##",
+  "######H#P",
+  "#S##MARTA",
+  "#ABBA#E#L",
+  "#K##R#K#A",
+  "#A##V###N",
+  "####E###T",
+  "NETFLIX#I",
+  "########R"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MEMPHIS",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "A cloud from just over the state line has been drifting its way",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SHREK",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "DreamWorks' green hero, due back soon with his Princess Fiona voice star",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bad Day review – Cameron Diaz’s Falling Down for mums is an OK evening",
+    "url": "https://www.theguardian.com/film/2026/dec/11/bad-day-review-cameron-diaz",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PALANTIR",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Peter Thiel's company, now set to cost the NHS £570m",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cost of Palantir’s NHS data contract triples to £570m",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SAKA",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Expected back on the training ground within 10 days",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MARTA",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Brazil's legendary number 10, weighing up a seventh Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MARVEL",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Studio whose extra scenes give away clues about Avengers: Doomsday",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+    "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ABBA",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Painfully uncool, alongside libraries and Malcolm Muggeridge",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tortured poet! Spurned lover! Norwegian leather expert! It’s the raucously funny return of Adrian Mole",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/the-raucously-funny-return-of-adrian-mole-tv-david-nicholls",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NETFLIX",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Home of Stranger Things, taking the 2030 World Cup off Fox in the US",
+   "topic": "sports",
+   "source": {
+    "title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+    "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "2D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "5A",
+     "guess": "MARTA"
+    },
+    {
+     "word": "4D",
+     "guess": "SAKA"
+    },
+    {
+     "word": "3D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "1A",
+     "guess": "VAPOURS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "6A",
+     "guess": "ABBA"
+    },
+    {
+     "word": "7A",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "2D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "5A",
+     "guess": "MARTA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "BACK"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "7A",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "2D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "5A",
+     "guess": "MARTA"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "1A",
+     "guess": "VAPOURS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

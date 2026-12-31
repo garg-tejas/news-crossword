@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-10",
+ "grid": [
+  "####O#D##",
+  "A###CAINE",
+  "R#Z#E#M##",
+  "THERANOS#",
+  "E#N#N#N##",
+  "T#D##K###",
+  "A#A##H###",
+  "##Y##A###",
+  "HAALAND##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "OCEAN",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "'Our last great wilderness', says Britain's best-loved naturalist",
+   "topic": "entertainment",
+   "source": {
+    "title": "David Attenborough working on first children’s book ‘about the real world’ ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DIMON",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "JP Morgan boss unhappy about a UK bank tax rise",
+   "topic": "current_affairs",
+   "source": {
+    "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Manager whose side's defending turned cartoonish against Madrid",
+   "topic": "sports",
+   "source": {
+    "title": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers",
+    "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CAINE",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "The Italian Job star, a favourite impression on The Trip",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trip to the Northern Lights review – Rob Brydon and Steve Coogan are superbly sad and strange",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/the-trip-to-the-northern-lights-review-rob-brydon-steve-coogan-sky-atlantic-now",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ZENDAYA",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Euphoria star who shared a 2026 film with the new 007",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
+    "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "THERANOS",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Blood-testing start-up whose fall inspired The Dropout",
+   "topic": "entertainment",
+   "source": {
+    "title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+    "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "KHAN",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "Mayor now planning to run for a fourth term",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+    "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "HAALAND",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Striker who Raphinha would love to see join him at Barcelona",
+   "topic": "sports",
+   "source": {
+    "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+    "published_date": "2026-12-10"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CAINE"
+    },
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "7D",
+     "guess": "KHAN"
+    },
+    {
+     "word": "6A",
+     "guess": "THERANOS"
+    },
+    {
+     "word": "2D",
+     "guess": "DIMON"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CAINE"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "6A",
+     "guess": "THERANOS"
+    },
+    {
+     "word": "7D",
+     "guess": "KHAN"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "2D",
+     "guess": "DIMON"
+    },
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "KHAN"
+    },
+    {
+     "word": "2D",
+     "guess": "DIMON"
+    },
+    {
+     "word": "4A",
+     "guess": "CAINE"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "6A",
+     "guess": "THERANOS"
+    },
+    {
+     "word": "8A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

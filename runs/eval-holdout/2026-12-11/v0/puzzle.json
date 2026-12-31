@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-11",
+ "grid": [
+  "#########",
+  "###L#MUSK",
+  "##FIFA#H#",
+  "###T#R#R#",
+  "###HEALEY",
+  "###G#C#K#",
+  "##DOHA###",
+  "###W#N###",
+  "####RAJAN"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LITHGOW",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "The new TV Dumbledore",
+   "topic": "entertainment",
+   "source": {
+    "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "MUSK",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "Tech boss whose AI datacentre has a pollution plume visible from space",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MARACANA",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Stadium that stages the opening match of the Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "England drawn with Denmark in Women’s World Cup group stage while Ireland face USA challenge",
+    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SHREK",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Green ogre whose princess is voiced by the star of Bad Day",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bad Day review – Cameron Diaz’s Falling Down for mums is an OK evening",
+    "url": "https://www.theguardian.com/film/2026/dec/11/bad-day-review-cameron-diaz",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "FIFA",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Governing body being pressed to reassess the risks of its 2034 tournament",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
+    "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HEALEY",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Britain's money chief, taking on pricey forecourts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+    "url": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "DOHA",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Gulf city where football's bosses gather, minus the red card amendment",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa abandons plans to introduce Folarin Balogun amendment on red cards",
+    "url": "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RAJAN",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Quiz host who is the bookies' favourite for a coveted radio job",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘One of the most coveted seats in broadcasting’: who will be the next Desert Island Discs host?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/who-will-be-the-next-desert-island-discs-host",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4A",
+     "guess": "FIFA"
+    },
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "1D",
+     "guess": "LITHGOW"
+    },
+    {
+     "word": "2D",
+     "guess": "MARACANA"
+    },
+    {
+     "word": "5A",
+     "guess": "HEALEY"
+    },
+    {
+     "word": "6A",
+     "guess": "DOHA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RAJAN"
+    },
+    {
+     "word": "1D",
+     "guess": "LITHGOW"
+    },
+    {
+     "word": "2A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "4A",
+     "guess": "FIFA"
+    },
+    {
+     "word": "2D",
+     "guess": "MARACANA"
+    },
+    {
+     "word": "5A",
+     "guess": "HEALEY"
+    },
+    {
+     "word": "6A",
+     "guess": "DOHA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4A",
+     "guess": "FIFA"
+    },
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "1D",
+     "guess": "LITHGOW"
+    },
+    {
+     "word": "5A",
+     "guess": "HEALEY"
+    },
+    {
+     "word": "6A",
+     "guess": "DOHA"
+    },
+    {
+     "word": "2D",
+     "guess": "MARACANA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

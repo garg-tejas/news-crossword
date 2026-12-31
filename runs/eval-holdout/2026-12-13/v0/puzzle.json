@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-12-13",
+ "grid": [
+  "##I#####N",
+  "##M#M###A",
+  "#FARAGE#N",
+  "##X#T#V#D",
+  "####EMERY",
+  "####T#R##",
+  "##SHASTA#",
+  "######O##",
+  "#CARSON##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "IMAX",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Big-screen brand where The Odyssey tickets were like gold dust",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+    "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NANDY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Culture secretary facing a decision on the BBC's funding",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The four key items in Andy Burnham’s bulging in-tray",
+    "url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MATETA",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Jean-Philippe whose double gave Thomas Frank a first league win",
+   "topic": "sports",
+   "source": {
+    "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+    "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Party leader whose side was given £72m by crypto donors",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
+    "url": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "EVERTON",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Football club that the prime minister admits he can't stop mentioning",
+   "topic": "sports",
+   "source": {
+    "title": "Burnham discussed football regulator with Man City executives at 2023 meeting",
+    "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Manager serenaded with chants for ten more years",
+   "topic": "sports",
+   "source": {
+    "title": "Jackson hat-trick and Alysson double help Aston Villa hit Coventry for six",
+    "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SHASTA",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Volcanic Californian peak where trusting Google Gemini backfired",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+    "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CARSON",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Anne who won this year's Nobel prize in literature",
+   "topic": "entertainment",
+   "source": {
+    "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson ",
+    "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CARSON"
+    },
+    {
+     "word": "6A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "5D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "3D",
+     "guess": "MATETA"
+    },
+    {
+     "word": "2D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "4A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "7A",
+     "guess": "SHASTA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CARSON"
+    },
+    {
+     "word": "1D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "2D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "6A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "7A",
+     "guess": "LASSEN"
+    },
+    {
+     "word": "3D",
+     "guess": "MATETA"
+    },
+    {
+     "word": "7A",
+     "guess": "SHASTA"
+    },
+    {
+     "word": "4A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "5D",
+     "guess": "EVERTON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CARSON"
+    },
+    {
+     "word": "7A",
+     "guess": "SHASTA"
+    },
+    {
+     "word": "4A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "2D",
+     "guess": "NANDY"
+    },
+    {
+     "word": "5D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "3D",
+     "guess": "MATETA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

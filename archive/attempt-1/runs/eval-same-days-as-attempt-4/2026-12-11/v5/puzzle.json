@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-11",
+ "grid": [
+  "A#SHARKEY",
+  "L####O###",
+  "DIAZ#W###",
+  "I##E#L##I",
+  "#BUNNINGS",
+  "###D#N##A",
+  "###A#G##K",
+  "###Y#####",
+  "MARACANA#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ALDI",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Grocer claiming the UK's cheapest Christmas dinner, at £8.25 for eight",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+    "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SHARKEY",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Once a frontman, now making waves about a utility's legal bills",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation",
+    "url": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ROWLING",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "A wizard absence: the creator won't be on the red carpet",
+   "topic": "entertainment",
+   "source": {
+    "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DIAZ",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Cameron, the actor who returned to films in Back in Action",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bad Day review – Cameron Diaz’s Falling Down for mums is an OK evening",
+    "url": "https://www.theguardian.com/film/2026/dec/11/bad-day-review-cameron-diaz",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ZENDAYA",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Dune star styled by Law Roach for the London premiere",
+   "topic": "entertainment",
+   "source": {
+    "title": "Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere",
+    "url": "https://www.theguardian.com/film/2026/dec/11/method-dressing-zendaya-shows-she-is-fashions-mvp-in-coveted-mcqueen-look-at-dune-premiere",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ISAK",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Alexander, the Liverpool footballer mentioned in Iraola's search for a spark",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BUNNINGS",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "clue": "Hackers did a bit of DIY on this Australian chain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MARACANA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Where the hosts will get the ball rolling against New Zealand",
+   "topic": "sports",
+   "source": {
+    "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MARACANA"
+    },
+    {
+     "word": "4A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "1D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "3D",
+     "guess": "ROWLING"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "6D",
+     "guess": "ISAK"
+    },
+    {
+     "word": "7A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "3D",
+     "guess": "ROWLING"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "1D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "7A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "6D",
+     "guess": "ISAK"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BUNNINGS"
+    },
+    {
+     "word": "2A",
+     "guess": "SHARKEY"
+    },
+    {
+     "word": "1D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "5D",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "4A",
+     "guess": "DIAZ"
+    },
+    {
+     "word": "3D",
+     "guess": "ROWLING"
+    },
+    {
+     "word": "6D",
+     "guess": "ISAK"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

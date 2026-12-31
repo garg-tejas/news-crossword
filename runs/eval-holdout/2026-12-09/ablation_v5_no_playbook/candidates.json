@@ -1,0 +1,682 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "ARCHER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'only one of note to go wicketless' isn't supported, since the article indicates other bowlers (such as Baker) may also have gone without; the wording is also muddled."
+  },
+  {
+   "answer": "SPOTIFY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic description of Spotify and Wrapped, not tied to this story."
+  },
+  {
+   "answer": "BLACKPOOL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general trivia about the Tower Ballroom, which the article doesn't mention, and not tied to this story."
+  },
+  {
+   "answer": "INSTAGRAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare description of Instagram that would work on any day; Reels isn't part of this story."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARSENAL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Their run of five draws ended, though not in the way the manager had hoped",
+    "2": "London club who were 2-0 down after four minutes against Real Madrid",
+    "3": "Mikel Arteta's side, beaten 4-2 at home by Real Madrid"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 72,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MBAPPE",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Took a touch, opened up his body and found the far corner",
+    "2": "French forward whose 'jet-heeled menace' brought two goals in London",
+    "3": "Real Madrid's Kylian, who scored twice against the Gunners"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 82,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Declared that all his players were perfect, and recalled a 6-0 from 2014",
+    "2": "Real Madrid manager who says his team exploited the opposition's DNA",
+    "3": "The 'Special One', now celebrating a 4-2 Madrid win over Arsenal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 70,
+    "2": 68,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DIOMANDE",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Got there before the chaser to smuggle home a bobbling low cross",
+    "2": "Real Madrid winger Yan, who struck in the fourth minute in London",
+    "3": "Ivorian Yan, picked ahead of Vinícius Júnior and on target at Arsenal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 1,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "WYCOMBE",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Finished with nine players and surely won't be ordering a copy of that one",
+    "2": "League One club who led their local rivals 3-0 after 72 minutes, then lost",
+    "3": "The Chairboys, who blew a three-goal lead against Oxford United"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 8,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ERIKSEN",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "'No doctor has told me I have to stop, and neither has anyone else'",
+    "2": "Danish midfielder who is hanging up his boots at 34",
+    "3": "Christian, ex-Spurs and Man United playmaker, now calling it a career"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 82,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CELTIC",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Shared an eventful flight home with their opponents 40 years ago",
+    "2": "Scottish champions who met Liverpool in a 1986 friendly in the desert",
+    "3": "Glasgow's green-and-white hoops, recalling a Gulf trip with Liverpool"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DUBAI",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Barren back then compared with the sprawling metropolis it is today",
+    "2": "Gulf city that staged a Super Cup between English and Scottish champions",
+    "3": "Emirate of the Burj Khalifa, where Liverpool met Celtic in 1986"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Scraped into Pot 2 after some recent friendlies",
+    "2": "Australian women's team waiting to learn their World Cup group",
+    "3": "Sam Kerr's national side, with an eye on the draw for Brazil 2027"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 82,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRONZE",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Urged the governing body to 'lead the way' before a 150th appearance",
+    "2": "England defender calling for equal World Cup prize money",
+    "3": "Lucy, the much-decorated Lioness pushing Fifa on equal pay"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Walked out with six down to a mix of jeers and cheers",
+    "2": "Australian skipper given a mixed reception at the Perth Test",
+    "3": "Pat, fast-bowling captain facing fresh sandpapergate questions"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 72,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ARCHER",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "2": "England quick who looks set to lose the new ball for the first Test",
+    "3": "Jofra, England's speedster, warming up for the South Africa series"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PORTO",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Posed for a group photo after ending a 25-visit wait",
+    "3": "Club from the city famed for fortified wine, 2-1 winners at Liverpool"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TENZING",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Has 16 chances at the Aactas, level with a Miles Franklin adaptation",
+    "2": "Mountaineering biopic with Tom Hiddleston that leads the film nominations",
+    "3": "Film named for the Sherpa who reached the top of the world with Hillary"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EVEREST",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its first summit is reconstructed in a film with 16 award nominations",
+    "2": "Mountain that Tom Hiddleston's character climbs in an Apple TV biopic",
+    "3": "The world's highest peak, conquered again on screen by Tom Hiddleston"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 60,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ABUDU",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Spoke to the interviewer mid makeup appointment",
+    "2": "Media mogul who has opened a cinema for African film in London",
+    "3": "Mo, the Nigerian boss of EbonyLife, championing Black cinema"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 1,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "LAGOS",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a busy afternoon found a mogul preparing to shoot promos",
+    "2": "Nigerian city where Mo Abudu was when she took the interviewer's call",
+    "3": "Africa's bustling megacity and Nollywood hub, home to EbonyLife"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RAMONES",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Booed at Nassau Coliseum while opening for Blue Öyster Cult",
+    "2": "Punk band whose story 'End of the Century' is returning to theatres",
+    "3": "Queens punks behind 'Blitzkrieg Bop', back on the big screen"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SPOTIFY",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Introduced one listener to a 46-year-old Aquarius in Tokyo",
+    "2": "Streaming service whose yearly recap now finds your 'audio twin'"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 92
+   }
+  },
+  {
+   "answer": "STRICTLY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Here a lazy left foot swivel can ruin your whole weekend",
+    "2": "BBC dance show where one judge is holding back his 10s",
+    "3": "Glitterball contest with Craig Revel Horwood, now at the semi-final"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a missing smile cost a Love Island star top marks",
+    "2": "Seaside town where Cach Mercer was denied a 10 by Craig Revel Horwood"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 75
+   }
+  },
+  {
+   "answer": "DUNESDAY",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Robert Downey Jr said, 'We've decided to coin it'",
+    "2": "Nickname for the box office clash between an Avengers film and a sci-fi epic",
+    "3": "This year's answer to Barbenheimer, with sandworms and superheroes"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 72
+   }
+  },
+  {
+   "answer": "IMAX",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its boss says it has 'increasingly been appointment viewing'",
+    "2": "Giant-screen firm whose 70mm seats for Dune sold out in minutes",
+    "3": "Super-sized cinema format on course for a record $1.4bn year"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 12,
+    "2": 88,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MESSIAH",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Written for Easter, but now a fixture of a quite different season",
+    "2": "Oratorio that Tom Randle is reimagining at the Barbican",
+    "3": "Handel work with the 'Hallelujah' chorus, getting yet another remix"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MOZART",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Couldn't resist adding trombones to another man's work",
+    "2": "First composer to remake Handel's great oratorio, back in 1789",
+    "3": "Wolfgang Amadeus, whose take on Messiah is now oddly unfashionable"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SUNDANCE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Will show 107 films from 42 countries in its new home",
+    "2": "Film festival leaving Utah, with Keira Knightley in next year's lineup",
+    "3": "Indie movie showcase co-founded by Robert Redford, moving to Colorado"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BOULDER",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New home for 107 premieres next year",
+    "2": "Colorado city taking over as host of a famous film festival",
+    "3": "College city near Denver that is inheriting Sundance from Utah"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 82
+   }
+  },
+  {
+   "answer": "FYRE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This time it promises real beds and a separate account for your money",
+    "2": "Notorious festival brand planning a comeback without Billy McFarland",
+    "3": "Bahamas music fiasco of cheese sandwich fame, now eyeing the Pacific"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FIJI",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guests there will get sea transfers and optional wellness add-ons",
+    "2": "Island nation due to host the reborn Fyre festival next November",
+    "3": "Pacific home of the Mamanuca Islands, where Fyre hopes to reignite"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 4,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "COOPER",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Step into his shoes to gather clues, quiz suspects and build theories",
+    "2": "FBI agent, first name Dale, whom players control in a new video game",
+    "3": "Kyle MacLachlan's coffee-loving Twin Peaks hero, now playable"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "IRAN",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A security minister found it 'highly likely' to be responsible",
+    "2": "Country Britain says probably hacked industrial devices in July",
+    "3": "Tehran's nation, named by Dan Jarvis over a cyber-attack on a UK firm"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KIMI",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Turned down none of the researchers' requests on the cyber range",
+    "2": "Open-weight Chinese AI model found to rival Claude Mythos at hacking",
+    "3": "Moonshot AI's model, causing a stir at the UK AI Security Institute"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "MELROSE",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Once a 'buy, improve, sell' specialist, now a target itself",
+    "2": "Owner of GKN Aerospace that has received an £8.8bn buyout proposal",
+    "3": "FTSE 100 turnaround firm that took over GKN, now courted by Bain"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "WARSH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Says an email from the White House never reached him",
+    "2": "Fed chair who raised rates despite the president's wishes",
+    "3": "Kevin, Trump's pick to succeed Jerome Powell at the US central bank"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 6,
+    "2": 65,
+    "3": 82
+   }
+  },
+  {
+   "answer": "PATEL",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Preparing to address a conference in Italy with a swipe at 'toxic rhetoric'",
+    "2": "Tory MP for Witham who has criticised Marine Le Pen",
+    "3": "Priti, former home secretary, at odds with Le Pen over Ukraine"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MELONI",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Host of a gathering who is seen as a natural 'Thatcherite' partner",
+    "2": "Italian leader whose conference a senior Tory is due to address",
+    "3": "Giorgia, Rome's prime minister, courted by British Conservatives"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SIEGMUND",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His elevation is being called a political earthquake",
+    "2": "AfD politician who has become premier of Saxony-Anhalt",
+    "3": "Ulrich, the first far-right state leader in postwar Germany"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 50
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Wishes to show 'full transparency' about dinners and free tickets",
+    "2": "Prime minister due to publish a dossier of his Manchester City links",
+    "3": "Andy, the former Greater Manchester mayor now in No 10"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ETIHAD",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An interview near its Tunnel Club entrance was caught on film in 2018",
+    "2": "Manchester stadium at the centre of questions about the PM's tickets",
+    "3": "Man City's home ground, named after an Abu Dhabi airline"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ICELAND",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "1": "Its climate minister says, 'We live with volcanoes in our back yard'",
+    "2": "Island nation that calls an Atlantic current's collapse a threat to its existence",
+    "3": "Reykjavik's country, sounding the alarm over the warming Amoc current"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 85,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "INSTAGRAM",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Has turned to a video podcast to win over Australians",
+    "2": "Meta app defending its algorithm before new Australian feed rules"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 80
+   }
+  }
+ ]
+}

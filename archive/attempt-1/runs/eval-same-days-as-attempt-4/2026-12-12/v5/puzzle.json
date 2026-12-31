@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-12",
+ "grid": [
+  "#####N#N#",
+  "LAVROV#E#",
+  "O####I#W#",
+  "C#F##D#C#",
+  "K#U##I#A#",
+  "W#SPEARS#",
+  "O#I#V##T#",
+  "O#O#R##L#",
+  "D#NEIDLE#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "NVIDIA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Jensen Huang's AI chip company",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NEWCASTLE",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "They had a derby hangover, then cured it inside seven minutes",
+   "topic": "sports",
+   "source": {
+    "title": "Newcastle’s lightning start piles pressure on O’Neil after Fernandez-Pardo double",
+    "url": "https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "LAVROV",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "A stand-in who will be kept out of the family photo",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+    "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LOCKWOOD",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "A TV daredevil who goes up without strings attached",
+   "topic": "entertainment",
+   "source": {
+    "title": "Skyclimber: Scaling the Eiffel Tower – the most vicarious excitement I’ve felt in months",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/12/skyclimber-scaling-the-eiffel-tower-this-awesome-climber-has-given-me-the-most-vicarious-excitement-ive-felt-in-months",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "FUSION",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Nuclear process the breached British agency is researching",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SPEARS",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Singer Britney, whose romance with Justin is being picked over again",
+   "topic": "entertainment",
+   "source": {
+    "title": "Will we ever really know what happened between Justin Timberlake and Britney Spears?",
+    "url": "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "EVRI",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Courier firm mentioned, with Amazon, most often in delivery gripes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+    "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+    "published_date": "2026-12-12"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NEIDLE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Tax sleuth who has been stitching together City's image-rights sums",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+    "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+    "published_date": "2026-12-12"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "NEIDLE"
+    },
+    {
+     "word": "6D",
+     "guess": "EVRI"
+    },
+    {
+     "word": "5A",
+     "guess": "SPEARS"
+    },
+    {
+     "word": "4D",
+     "guess": "FUSION"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "LOCKWOOD"
+    },
+    {
+     "word": "5A",
+     "guess": "SPEARS"
+    },
+    {
+     "word": "1D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "FUSION"
+    },
+    {
+     "word": "6D",
+     "guess": "EVRI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "3A",
+     "guess": "LAVROV"
+    },
+    {
+     "word": "4D",
+     "guess": "FUSION"
+    },
+    {
+     "word": "6D",
+     "guess": "EVRI"
+    },
+    {
+     "word": "5A",
+     "guess": "SPEARS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "LEVITATE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

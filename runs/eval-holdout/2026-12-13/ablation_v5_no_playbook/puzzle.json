@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-13",
+ "grid": [
+  "EMERY####",
+  "L##A#S###",
+  "TRNSMT#I#",
+  "O##H#A#M#",
+  "N##F#R#A#",
+  "##ROBLOX#",
+  "###R#I###",
+  "###DENCH#",
+  "#####K###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Flung his coat away in delight as fans demanded ten more years",
+   "topic": "sports",
+   "source": {
+    "title": "Jackson hat-trick and Alysson double help Aston Villa hit Coventry for six",
+    "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "ELTON",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Rocket Man whose lyrics, penned with Bernie Taupin, a country star learned by heart",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I memorised every single Elton John song from the time I was 11’: Brandi Carlile’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/dec/13/brandi-carlile-honest-playlist-elton-john-mariah-carey-george-michael",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RASHFORD",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "First appearance since 13 October, and he set up a late goal",
+   "topic": "sports",
+   "source": {
+    "title": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+    "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "STARLINK",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "SpaceX's internet-from-orbit service, vital to Ukraine",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+    "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "TRNSMT",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Vowel-shy Scottish festival, once headlined by Lewis Capaldi, now scrapped",
+   "topic": "entertainment",
+   "source": {
+    "title": "What does the collapse of TRNSMT tell us about the state of the UK’s music festivals?",
+    "url": "https://www.theguardian.com/music/2026/dec/13/what-does-the-collapse-of-trnsmt-tell-us-about-the-state-of-the-uks-music-festivals",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "IMAX",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Big-screen brand where The Odyssey has been selling out",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+    "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ROBLOX",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "A lookalike icon had one child's parent facing a $49.99 request",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Download with care: fake mobile apps can cost you dear",
+    "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DENCH",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Her garden tour takes in nametags for Peter Bowles and Stephen Sondheim",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+    "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "RASHFORD"
+    },
+    {
+     "word": "1A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1D",
+     "guess": "ELTON"
+    },
+    {
+     "word": "5D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "3D",
+     "guess": "STARLINK"
+    },
+    {
+     "word": "4A",
+     "guess": "TRNSMT"
+    },
+    {
+     "word": "6A",
+     "guess": "ROBLOX"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "3D",
+     "guess": "STARLINK"
+    },
+    {
+     "word": "1D",
+     "guess": "ELTON"
+    },
+    {
+     "word": "4A",
+     "guess": "TRNSMT"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "STARLINK"
+    },
+    {
+     "word": "5D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "4A",
+     "guess": "TRNSMT"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "ROBLOX"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

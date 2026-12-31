@@ -1,0 +1,674 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "HEAVEN",
+   "levels": [
+    "3"
+   ],
+   "why": "Level 3: the article text does not say Heaven was substituted."
+  },
+  {
+   "answer": "SUBWAY",
+   "levels": [
+    "3"
+   ],
+   "why": "Level 3: essentially a dictionary definition with no tie to the story, and it is muddled by the London Tube comparison."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "AUSTEN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "This writer's bit-part players are said to be due their turn in the spotlight",
+    "2": "Novelist Jane, whose minor characters are being tipped for spin-offs of their own",
+    "3": "Pride and Prejudice author whose overlooked side characters keep getting spin-offs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She shows a film-maker round a garden where one tree answers to Peter Bowles",
+    "2": "Dame Judi, who gives a tour of her garden in a new tree documentary",
+    "3": "The screen M who appears among her own trees in Sam Green's new film"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TREES",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sam Green says nobody else is as dumb as him for filming these",
+    "2": "Title of a live documentary about plants people hug, heading to a London arts centre",
+    "3": "Oaks, pines and jacarandas star in this new live film with the London Symphony Orchestra"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BARBICAN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Venue where Caroline Shaw's residency will include a score about bark and branches",
+    "2": "London arts centre hosting the world premiere of a live tree documentary",
+    "3": "Brutalist City of London venue premiering Sam Green's Trees in December"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CARLILE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She won an album from a radio station, then spent her allowance on another",
+    "2": "Brandi, the country singer sharing her honest playlist",
+    "3": "The Story singer Brandi, who confesses to showing off with power ballads"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "KARAOKE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where Brandi Carlile now shows off with It's All Coming Back to Me Now",
+    "2": "Boozy sing-along where a country star says she goes full diva",
+    "3": "Japanese-born pastime at which Brandi Carlile belts out Bonnie Tyler and Céline Dion"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CARSON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She marked her big win with a poem ending 'Odd day'",
+    "2": "Anne, the Canadian poet newly honoured with a Nobel",
+    "3": "Autobiography of Red author, this year's literature laureate"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 80,
+    "3": 60
+   }
+  },
+  {
+   "answer": "NOBEL",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Honour that may tempt Anne Carson to buy a whole new bedding set",
+    "2": "Swedish prize just won by a Canadian poet",
+    "3": "This year's literature award from Stockholm, which went to Anne Carson"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "SHEEN",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He says money has been leaving but not coming in since his big venture began",
+    "2": "Michael, the actor who set up a Welsh theatre company",
+    "3": "Frost/Nixon star now leading the Welsh National Theatre"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Michael Sheen says this was intense, but unlike his new venture it's only a game",
+    "2": "TV gameshow set in a castle, which the boss of a Welsh theatre found less stressful",
+    "3": "Claudia Winkleman's castle show of banishments, where Michael Sheen played"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PALIN",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He is sad that old colleagues seem to have mislaid their ability to laugh",
+    "2": "Michael, who sees little chance of a Christmas truce between fellow comedians",
+    "3": "Globetrotting Python lamenting the rift between Idle and Cleese"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CLEESE",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He teased a reunion but left one old colleague off the list",
+    "2": "John, the comedian at odds with Eric Idle",
+    "3": "Basil Fawlty actor whose row with Eric Idle rumbles on"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PYTHON",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crew that Michael Palin calls the funniest people he has worked with",
+    "2": "Monty ___, the comedy troupe now split by a money row",
+    "3": "Holy Grail comedy team whose surviving members are squabbling"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 75,
+    "2": 99,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film booked for six weeks at a London museum that ran for 14",
+    "2": "Epic blockbuster that packed out giant-screen cinemas this year",
+    "3": "Christopher Nolan's Homeric hit, a sell-out on 70mm"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "IMAX",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its film runs sideways through the projector",
+    "2": "Giant-screen format that made 2026 its year",
+    "3": "Supersize cinema system whose 70mm Odyssey tickets were like gold dust"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DENIRO",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He swapped a monologue for a filmed spoof of one of his old roles",
+    "2": "Robert, the veteran actor hosting Saturday Night Live for the fourth time",
+    "3": "Raging Bull star who spoofed Taxi Driver on SNL"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAPLAND",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where a lobbyist lands in a world he doesn't understand, far from his glamorous life",
+    "2": "Snowy Finnish region that is the setting of a new crime drama",
+    "3": "Santa's Arctic homeland, backdrop to The Last to Disappear"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GLASGOW",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a Green will host single-act shows instead of a three-day bash",
+    "2": "Scottish city that is losing its TRNSMT music festival",
+    "3": "Home of Lewis Capaldi's recent headline slot on the Clyde, now minus a big festival"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "JACKSON",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "His opener dampened the home side's hot start, and two more goals followed",
+    "2": "Nicolas, the striker who hit a hat-trick at Coventry",
+    "3": "Ex-Chelsea forward who took home the match ball in Villa's 6-0 romp"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "He chucked his coat away in delight",
+    "2": "Unai, the manager serenaded with 'ten more years'",
+    "3": "Aston Villa's Spanish boss, fresh from signing a five-year deal"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RANGERS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Side whose manager says coming second and hard-luck stories don't make it",
+    "2": "Glasgow club that has just ended a three-year wait for silverware",
+    "3": "Ibrox outfit who beat Hibs 3-1 in the League Cup final"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HEAVEN",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He was only jogging when he should have been mopping up",
+    "2": "Ayden, the young defender at fault for Crystal Palace's winner"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 30
+   }
+  },
+  {
+   "answer": "MATETA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "He struck in each half to hand his new boss a first league win",
+    "2": "Jean-Philippe, the Crystal Palace scorer of two",
+    "3": "French striker whose double sank Manchester United"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Sergej Jakirovic marvels that he now has beers with this man",
+    "2": "Frank, the Coventry boss on the wrong end of a 6-0",
+    "3": "Chelsea's record scorer, now managing Coventry"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HULL",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Its tree has a paper cutout of the head coach halfway up",
+    "2": "Yorkshire club that is the Premier League's surprise package",
+    "3": "The Tigers, flying high under Sergej Jakirovic after promotion"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 4,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OLSSON",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "She needed only 16 minutes to get four",
+    "2": "Beata, Liverpool's record-breaking striker",
+    "3": "Swede whose quickfire four against Birmingham made WSL history"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 40,
+    "3": 40
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Andy Burnham says barely a meeting goes by without him mentioning it",
+    "2": "Football club whose points deduction Burnham protested about",
+    "3": "The Toffees, the prime minister's team"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "He praised his players for 'taking ownership' of their wobble",
+    "2": "Mikel, the manager whose side will be top at Christmas",
+    "3": "Spaniard in charge of the reigning Premier League champions"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CARSE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "He was born in Gqeberha, so he knows the local conditions",
+    "2": "Brydon, the England seamer hoping for a Test recall",
+    "3": "Fast bowler back in the frame in South Africa after a Derby nightclub incident"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 45
+   }
+  },
+  {
+   "answer": "MIAMI",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its sun-kissed glamour may outshine next year's host, Manchester",
+    "2": "Florida city linked with this year's G20 summit",
+    "3": "Where Trump's G20 gathering has drawn world leaders, before Britain takes the chair"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BODEGAS",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thousands are struggling as their regulars' federal benefits are cut",
+    "2": "New York corner shops feeling the pinch",
+    "3": "Spanish-named delis on the losing side of the Big Apple's two-speed economy"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SUBWAY",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "All you need to grasp a K-shaped economy is a ticket for this",
+    "2": "New York transport whose stops reveal rich and poor"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 70
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A party spokesperson insists he did not 'double down'",
+    "2": "Nigel, whose party apologised for an attack ad on a Tory MP",
+    "3": "Reform UK leader caught up in a row over a missed Brexit vote"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants 'private capital mobilised' and has set up a taskforce to find it",
+    "2": "John, the chancellor looking at how defence spending is counted",
+    "3": "Burnham's man at the Treasury, eyeing the Nato 3.5% target"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "STARLINK",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "BT paused a tie-up over how this might be viewed at the moment",
+    "2": "Satellite network that Europe wants to rival",
+    "3": "Elon Musk's internet-from-orbit service"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "CHINA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its name is unlikely to be on your jar, even if the raw ingredients came from there",
+    "2": "Asian country that dominates the world's vitamin supply",
+    "3": "Beijing's nation, maker of about 80% of the pills' key vitamins"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHATBOTS",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Their advice led climbers to turn an eight-hour hike into a two-day saga",
+    "2": "AI assistants that have been sending hikers astray",
+    "3": "ChatGPT and Gemini, for example, now blamed for some mountain rescues"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ROBLOX",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A lookalike icon for this can lead your child to a gambling site",
+    "2": "Popular kids' gaming app that scammers have been faking",
+    "3": "Blocky online platform whose Robux-hungry fans are targeted by copycat apps"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "VIKING",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ivar, in motorcycle boots, sings to his little one about becoming one of these",
+    "2": "Norse raider at the centre of a viral AI music video",
+    "3": "Longship warrior, the schmaltzy hero of a much-mocked online hit"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WHISKEY",
+   "article": "a36",
+   "topic": "other",
+   "clues": {
+    "1": "Uncle Nearest's product, once named spirit of the year",
+    "2": "Tennessee tipple at the heart of an alleged investor fraud",
+    "3": "Jack Daniel's is one; so is the brand whose founders have just been arrested"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EMU",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "1": "A dad of this kind was filmed leading dozens of youngsters through Denham",
+    "2": "Big Australian bird whose fathers do all the childcare",
+    "3": "Flightless Aussie with an unusually large brood crossing a road"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 95
+   }
+  }
+ ]
+}

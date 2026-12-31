@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-11",
+ "grid": [
+  "#########",
+  "B#DIAZ#T#",
+  "U###R##O#",
+  "R###T##W#",
+  "N#FLEMING",
+  "H#I#T##S#",
+  "A#G#A##E#",
+  "MUSK###N#",
+  "#####ALDI"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "The former Greater Manchester mayor now running the country from No 10",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham promises ‘profound’ change in 10-year plan",
+    "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "DIAZ",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Her character Joy has made a 'pinky promise' to get to a football game",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bad Day review – Cameron Diaz’s Falling Down for mums is an OK evening",
+    "url": "https://www.theguardian.com/film/2026/dec/11/bad-day-review-cameron-diaz",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Arsenal's Spanish boss, trying to end a six-game run without a win",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "TOWNSEND",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "'How could she possibly know?' marvelled a young reader of this writer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tortured poet! Spurned lover! Norwegian leather expert! It’s the raucously funny return of Adrian Mole",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/the-raucously-funny-return-of-adrian-mole-tv-david-nicholls",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "FLEMING",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Duckett is looking forward to seeing what this man can do for his game",
+   "topic": "sports",
+   "source": {
+    "title": "Duckett admits England needed to ‘move on’ and ‘evolve’ from McCullum era",
+    "url": "https://www.theguardian.com/sport/2026/dec/11/cricket-duckett-admits-england-needed-to-move-on-and-evolve-from-mccullum-era",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FIGS",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Jammy fruit the RHS says is thriving as Britain's climate warms",
+   "topic": "other",
+   "source": {
+    "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
+    "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MUSK",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Tesla boss whose supercomputer site has been spotted by a Nasa satellite",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ALDI",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Its offer works out at just £1.03 a head",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+    "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5A",
+     "guess": "FLEMING"
+    },
+    {
+     "word": "6A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "FIGS"
+    },
+    {
+     "word": "7A",
+     "guess": "MEAL"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "TOWNSEND"
+    },
+    {
+     "word": "7A",
+     "guess": "BIDS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "FIGS"
+    },
+    {
+     "word": "6A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4D",
+     "guess": "TOWNSEND"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5A",
+     "guess": "FLEMING"
+    },
+    {
+     "word": "2A",
+     "guess": "TEAM"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ALDI"
+    },
+    {
+     "word": "1D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "5D",
+     "guess": "FIGS"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5A",
+     "guess": "FIELDER"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

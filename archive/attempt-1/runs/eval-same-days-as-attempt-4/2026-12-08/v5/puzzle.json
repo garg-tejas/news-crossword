@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-08",
+ "grid": [
+  "SANDPAPER",
+  "######A##",
+  "RICE##C#B",
+  "U###C#H#I",
+  "MICROSOFT",
+  "O#L#L###C",
+  "U#E#M###O",
+  "R#G#A###I",
+  "S#G#N###N"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SANDPAPER",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "It's why old teammates are still rubbing each other up the wrong way",
+   "topic": "sports",
+   "source": {
+    "title": "Pat Cummins leaves Khawaja relationship on shaky ground: ‘Not a priority for me’",
+    "url": "https://www.theguardian.com/sport/2026/dec/08/pat-cummins-says-khawaja-relationship-not-a-priority-after-sandpapergate",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PACHO",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "PSG player whose 88th-minute header earned a 1-1 draw at Aston Villa",
+   "topic": "sports",
+   "source": {
+    "title": "Willian Pacho rescues European champions PSG to force Aston Villa draw",
+    "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "RICE",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Arsenal midfielder who has just signed a new deal worth over £300,000 a week",
+   "topic": "sports",
+   "source": {
+    "title": "Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031",
+    "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RUMOURS",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "At 1,178 weeks, this studio effort keeps the UK talking",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pink Floyd’s The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
+    "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BITCOIN",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Code-cracking jitters sent this into freefall",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "COLMAN",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Star who plays Mrs Bennet in the new Pride and Prejudice",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pride and Prejudice just got given a new ending – and it changes everything",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MICROSOFT",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "This giant fears the genie is slipping out of human hands",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ ",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "CLEGG",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Former deputy PM calling for new laws to protect children from AI",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+    "published_date": "2026-12-08"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "RICE"
+    },
+    {
+     "word": "2D",
+     "guess": "PACHO"
+    },
+    {
+     "word": "7D",
+     "guess": "CLEGG"
+    },
+    {
+     "word": "3D",
+     "guess": "RUMOURS"
+    },
+    {
+     "word": "6A",
+     "guess": "MICROSOFT"
+    },
+    {
+     "word": "4D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "PACHO"
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    },
+    {
+     "word": "3A",
+     "guess": "RICE"
+    },
+    {
+     "word": "7D",
+     "guess": "CLEGG"
+    },
+    {
+     "word": "3D",
+     "guess": "RUMOURS"
+    },
+    {
+     "word": "4D",
+     "guess": "PLUMMET"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "CLEGG"
+    },
+    {
+     "word": "2D",
+     "guess": "PACHO"
+    },
+    {
+     "word": "3A",
+     "guess": "RICE"
+    },
+    {
+     "word": "5D",
+     "guess": "PAULLE"
+    },
+    {
+     "word": "4D",
+     "guess": "BITCOIN"
+    },
+    {
+     "word": "6A",
+     "guess": "MICROSOFT"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "RUMOURS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

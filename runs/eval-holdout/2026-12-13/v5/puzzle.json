@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-13",
+ "grid": [
+  "#######L#",
+  "##BODEGAS",
+  "#####M#P#",
+  "N#F#HULL#",
+  "O#A####A#",
+  "BARBICAN#",
+  "E#A####D#",
+  "L#G######",
+  "#HEAVEN##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LAPLAND",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Where a lobbyist lands in a world he doesn't understand, far from his glamorous life",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Last to Disappear review – blockbuster Scandi crime dramas are back!",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/the-last-to-disappear-review-scandi-crime-drama-itv",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BODEGAS",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Thousands are struggling as their regulars' federal benefits are cut",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Is the US economy struggling or booming? Depends on your subway stop",
+    "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "EMU",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Flightless Aussie with an unusually large brood crossing a road",
+   "topic": "other",
+   "source": {
+    "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+    "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NOBEL",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Swedish prize just won by a Canadian poet",
+   "topic": "entertainment",
+   "source": {
+    "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson ",
+    "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "FARAGE",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Reform UK leader caught up in a row over a missed Brexit vote",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral",
+    "url": "https://www.theguardian.com/politics/2026/dec/13/reform-apologises-attack-tory-mp-richard-holden-missed-eu-vote",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HULL",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "clue": "The Tigers, flying high under Sergej Jakirovic after promotion",
+   "topic": "sports",
+   "source": {
+    "title": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+    "url": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BARBICAN",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Brutalist City of London venue premiering Sam Green's Trees in December",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+    "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "HEAVEN",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "He was only jogging when he should have been mopping up",
+   "topic": "sports",
+   "source": {
+    "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+    "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "HEAVEN"
+    },
+    {
+     "word": "3D",
+     "guess": "EMU"
+    },
+    {
+     "word": "6A",
+     "guess": "HULL"
+    },
+    {
+     "word": "4D",
+     "guess": "NOBEL"
+    },
+    {
+     "word": "7A",
+     "guess": "BARBICAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "OUTLAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BARBICAN"
+    },
+    {
+     "word": "3D",
+     "guess": "EMU"
+    },
+    {
+     "word": "4D",
+     "guess": "NOBEL"
+    },
+    {
+     "word": "6A",
+     "guess": "HULL"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "1D",
+     "guess": "FINLAND"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "BODEGAS"
+    },
+    {
+     "word": "3D",
+     "guess": "EMU"
+    },
+    {
+     "word": "6A",
+     "guess": "HULL"
+    },
+    {
+     "word": "4D",
+     "guess": "NOBEL"
+    },
+    {
+     "word": "7A",
+     "guess": "BARBICAN"
+    },
+    {
+     "word": "5D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -3,44 +3,47 @@
 *Draft. The final three puzzles are not made yet; their results go in the last section.*
 
 ## How it works
-**Creator.** A writer model reads the day's news and proposes about 40 answers, each with an oblique, a medium and a direct clue. Code rejects leaks and answers that are not in the article; a second model fact-checks the clues. A plain search then builds up to 2,500 valid grids and picks the grid and clue levels most likely to put every persona on 5 or 6.
+**Creator.** A writer model reads the day's news and proposes about 40 answers with three clues each: one only a reader of the article can solve, one in between, one open to anybody. Code rejects leaks and answers not in the article, a second model checks facts, and a third rates how guessable each clue is without the article. A plain search builds up to 2,500 valid grids and picks the grid and clues most likely to put every persona on 5 or 6.
 
-**Player.** One fixed prompt and model, three personas. Each reads full articles on its own topics and headlines for the rest, answers one clue at a time, and learns only right or wrong. It is handed an object with no answers, topics or sources in it, so it cannot leak them. A hash check stops the run if the player changes.
+**Player.** One fixed prompt and model, three personas. Each reads full articles on its own topics and headlines for the rest, answers one clue at a time, and learns only right or wrong. It is never handed answers, topics or sources. A hash check stops the run if the player changes.
 
-**Learning.** After each round two things update from the play transcripts:
-1. *Solve model:* a small Bayesian logistic regression for "will this persona solve this word?", using own topic, answer in headline, clue directness, length and crossings. It keeps its uncertainty, so little data does not produce confident choices.
-2. *Playbook:* a reflector model edits at most eight clue-writing rules, each with evidence and a testable expectation, and revises those that fail.
+**Learning.** After each round, two things update from the play transcripts:
+1. *Solve model:* a small Bayesian logistic regression for "will this persona solve this word?" It controls difficulty, and keeps track of how unsure it is.
+2. *Playbook:* up to eight clue-writing rules, edited by a reflector model, each with evidence and a testable expectation. It covers fairness and fun only.
 
 ## Key choices
 | Choice | Why | Rejected |
 |---|---|---|
-| Statistics for difficulty, language model for clue craft | Hitting 5-6 is a numbers problem; good clues are not | A prompt that rewrites itself, which is hard to measure |
-| Code builds the grid | Always valid, and thousands can be compared | Asking a model to draw it |
-| One play per puzzle, no rehearsal | The brief allows learning only from how the player plays | Testing drafts on the player until one lands in band |
-| Guardian API | Full text with exact dates, including past days | News feeds: no full text or reliable history |
-| Small, fast model as player; larger ones for writing and reflecting | The player is called most and should not know everything | One large model throughout |
+| Statistics for difficulty, language model for craft | Hitting 5-6 is a numbers problem; good clues are not | Letting both steer difficulty: they over-corrected |
+| Code builds the grid | Always valid, thousands compared | Asking a model to draw it |
+| One play per puzzle, no rehearsal | Learning must come from how the player plays | Testing drafts on the player until one fits |
+| Guardian API | Full text with exact dates | News feeds: no full text or history |
+| Small, fast model as player | Called most, and should not know everything | One large model throughout |
 
 ## Did it improve?
-Training rounds use different days, so they cannot prove it. Instead the untrained (v0) and trained (v5) creators each made puzzles for the same six unseen days (19-24 December), and each puzzle was played three times.
+Training days differ, so the rounds alone prove nothing. Instead, the untrained (v0) and trained (v5) creators made puzzles for the same six unseen days, 8-13 December, each played three times.
 
 | Creator | Mean solved | Plays landing on 5-6 | Prediction error (words) |
 |---|---|---|---|
-| v0, untrained | 7.11 | 13% | 2.34 |
-| v5, trained | 4.91 | 59% | 1.10 |
-| v5 without its playbook | 6.11 | 59% | 0.76 |
+| v0, untrained | 7.52 | 7% | 2.84 |
+| v5, trained | 5.80 | 89% | 0.37 |
+| v5 without its playbook | 5.61 | 85% | 0.38 |
 
-v5 beats v0 by 46 points (rough 95% interval 26 to 70), and was better on all six days. **The gain comes from the solve model.** The playbook made puzzles harder without landing more of them: both parts pushed against "too easy", so together they overshot. v5 now leans slightly hard, especially for the sports and entertainment fans.
+The gain is 81 points (rough 95% interval 63 to 96), and v5 was better on all six days. Nearly all of it comes from the solve model; the playbook's effect on difficulty is too small to separate from noise, as intended.
+
+This is my fourth version of the engine. The first reached 54% on these same days. The second made every clue too helpful; the third could not tell famous answers from obscure ones. I changed the engine between versions, never between rounds, and each version restarted untrained. All are in `archive/`.
 
 ## What the creator learned
-- Reading the full article matters most (weight +1.0 to +2.4). Direct clues help and long answers hurt.
-- It started with puzzles everyone could finish and moved to a mix: words anyone can get, plus a few that only one persona's reading unlocks.
-- Its rules include: never give half of a famous name; rule out same-length rivals (LIDL drew ALDI); do not leak an ordinary word through its associations (a cassock gives away PRIEST).
+- **Trust the guessability rating.** It started at zero weight and became one of the strongest signals.
+- **Reading the article matters most** (weight 1.0 to 2.3).
+- **The winning recipe:** about four words open to all, plus four that only one persona's reading unlocks. Nobody told it this.
+- **Craft rules:** say whether a person, work or place is wanted; skip answers mentioned only in passing.
 
 ## Where the player is unlike a person
-It remembers every article perfectly, knows far more trivia than a casual reader, never gets bored, and picks its surest clue each time. It can also miss wordplay a person would enjoy. So "5 or 6 solved" is a difficulty target for this player, not proof that people will find the puzzle fun.
+It remembers every article perfectly, knows more trivia than a casual reader, never gets bored, and always picks its surest clue. So "5 or 6 solved" is a difficulty target for this player, not proof that people will enjoy the puzzle.
 
 ## Limits
-Six days is a small test. Some words are solved by nobody (CORENSWET, BADENOCH), which is unsatisfying. The news is UK-centred.
+Six days is a small test. Puzzles split into easy and hard with little in between, and some reader-only clues are too thin ("Zanara is one" for MACAW). The news is UK-centred.
 
 ## Final run
 *To be added after the 2 January 2027 edition is available.*

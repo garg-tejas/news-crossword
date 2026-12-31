@@ -1,0 +1,524 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "EMERY",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'so' implies the chant made him fling off his coat; the article ties that to delight at the goal."
+  },
+  {
+   "answer": "MANZAMBI",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Jackson scored the opener, not Manzambi."
+  },
+  {
+   "answer": "MCINNES",
+   "levels": [
+    "2"
+   ],
+   "why": "2: 'Scottish cup' suggests the Scottish Cup, but it was the League Cup."
+  },
+  {
+   "answer": "EMU",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2: 'bird whose dad' is wrong, since the emu in the story is the dad. 3: 'Flightless-looking' is inaccurate and muddled."
+  },
+  {
+   "answer": "CAPALDI",
+   "levels": [
+    "1"
+   ],
+   "why": "1: could equally be Ashcroft or another of the headline trio."
+  },
+  {
+   "answer": "LAPLAND",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the Scandi tingle is the viewers', not the Irish lobbyist's."
+  },
+  {
+   "answer": "FISHTOWN",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": "2 and 3: Northern Liberties and Society Hill are listed in the same way, so the answer is ambiguous."
+  },
+  {
+   "answer": "VIKING",
+   "levels": [
+    "1"
+   ],
+   "why": "1: no definition of the answer; it could point to Knut or something else."
+  },
+  {
+   "answer": "BIOTIN",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1 and 2: several vitamins fit equally (B1, B6, K1, C, folic acid)."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "AUSTEN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her background players are being auditioned for leading roles",
+    "2": "Novelist whose minor characters could be due their own spin-offs",
+    "3": "Pride and Prejudice author whose bit-part players are inspiring new stories"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KITTY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Unwed in one mystery, she gets another chance to shine with Carrie Kablean",
+    "2": "Bennet sister whose further adventures are told by Carrie Kablean",
+    "3": "Bennet sister still without a husband at the start of Death Comes to Pemberley"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HADLOW",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She saw a whole life waiting behind a much-mocked middle sister",
+    "2": "Writer who moved an overlooked Bennet to centre stage",
+    "3": "Author of The Other Bennet Sister, the novel adapted for TV this year"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "TREES",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sam Green's subjects stand upright, and one is called Peter Bowles",
+    "2": "A hug in New York led Sam Green to make these the stars of his film",
+    "3": "Subject of Sam Green's live documentary, premiering at the Barbican"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her garden has a Peter Bowles that keeps on growing",
+    "2": "Acting Dame who gives film-maker Sam Green a tour of her planting",
+    "3": "Star who shows off the trees in her garden in Sam Green's new film"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BARBICAN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "London spot where a Latvian oak and a Venetian library-holder will get a big-screen debut",
+    "2": "Arts centre where Caroline Shaw's score will accompany a new film",
+    "3": "London venue hosting the world premiere of Sam Green's Trees"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALYSSON",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A January arrival who doubled the fun in a six-goal romp",
+    "2": "Young Aston Villa player who struck twice in the rout of Coventry",
+    "3": "Villa's 20-year-old who scored a double alongside Jackson's hat-trick"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Their soft centre was feasted on, leaving Frank seething",
+    "2": "Football side who managed no shots on target while conceding six at home",
+    "3": "Club managed by Frank Lampard, thrashed 6-0 by Aston Villa"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EMERY",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "2": "Boss who signed a new five-year deal, then saw his team hit six",
+    "3": "Aston Villa's manager, serenaded during the 6-0 win at Coventry"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MANZAMBI",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "A summer recruit who laced one in, then served up a tap-in",
+    "3": "Villa footballer who scored against Coventry and set up Jackson"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "CARLILE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She protests too much about a lady in red",
+    "2": "Country star whose karaoke showpieces include a Céline Dion epic",
+    "3": "Singer who memorised every Elton John song and shares her honest playlist"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RANGERS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Their three-year thirst for silverware is finally quenched",
+    "2": "Football side whose cup final win is Derek McInnes's first trophy with them",
+    "3": "Glasgow-based club that beat Hibs 3-1 to lift the Scottish League Cup"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MCINNES",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "No longer the nearly man, he says this is just the start",
+    "3": "Rangers boss who celebrated League Cup victory over Hibs"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NADERI",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "He split Hibs open with a clever pass, then got goal number three",
+    "2": "Rangers player who netted the third in the League Cup final",
+    "3": "Ryan who scored for Rangers in their 3-1 final win over Hibs"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "EMU",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "1": "A dad in Denham with far more than his fair share of followers"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CARSON",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her verdict on a momentous day was simply that it was odd",
+    "2": "Canadian poet whose sales have soared since a big win in Sweden",
+    "3": "Author of Autobiography of Red who won this year's Nobel prize in literature"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TRNSMT",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It won't be broadcasting from Glasgow in 2027",
+    "2": "Music event headlined by Kasabian this summer that is not coming back",
+    "3": "Scotland's former biggest music festival, now scrapped"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "CAPALDI",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer Lewis who headlined TRNSMT this summer",
+    "3": "Scottish star named with Richard Ashcroft and Kasabian as a TRNSMT headliner"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "SHEEN",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A Welshman who found hunting traitors easier than running a stage company",
+    "2": "Actor who sometimes underwrote his new theatre with money he didn't have",
+    "3": "Star who set up the Welsh National Theatre, subject of a new documentary"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Castle show that was mere child's play next to running a theatre",
+    "2": "TV gameshow with banishments in which Michael Sheen took part",
+    "3": "Hit castle gameshow Sheen says was enjoyable, unlike the stress of his company"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MATETA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "His brace gave a new boss at the bottom club something to celebrate",
+    "2": "Crystal Palace player who scored in each half against Manchester United",
+    "3": "Jean-Philippe whose double sealed Thomas Frank's first league win at Palace"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A Hull boss once watched him on TV and now shares a beer",
+    "2": "Coventry coach who admitted his side gifted Villa their last three goals",
+    "3": "Frank in the Coventry dugout during the 6-0 defeat"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "JAKIROVIC",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A Del Boy fan who has tree-topping status among Hull admirers",
+    "2": "Football coach who took Hull from strugglers to the Premier League",
+    "3": "Hull City's head coach, a former Bosnia and Herzegovina international"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ILICALI",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "He puts a Fergie spin on his head coach's name",
+    "2": "Club chief in Hull who nicknamed his manager after Sir Alex",
+    "3": "Acun, the owner of Hull City"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "PALIN",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He sees no festive ceasefire and misses the old laughter",
+    "2": "Comic who says a truce between Idle and Cleese is highly unlikely",
+    "3": "Python star who told Radio 4 he is saddened by his co-stars' feud"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Booked for six weeks, this epic journey lasted 14",
+    "2": "Film a London projectionist reckons he has seen up to 40 times",
+    "3": "Blockbuster that packed out Imax cinemas, including every BFI showing"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "IMAX",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Format that made 2026 its year, with film running sideways",
+    "2": "Giant-screen system whose rare 70mm tickets have been scarce",
+    "3": "Big-screen format at the Science Museum where The Odyssey ran for 14 weeks"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "LAPLAND",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Snowy northern region where Agatha is police chief in a new drama",
+    "3": "Finnish Arctic region where The Last to Disappear sends Alex"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He wants a new way of counting what guards the realm",
+    "2": "Cabinet minister discussing with Nato what counts as military spending",
+    "3": "Chancellor who may seek to redefine defence spending"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ALBANESE",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fresh off the plane in Miami, he wants humans to stay the boss of machines",
+    "2": "Australian leader warning AI firms after a wave of hacks",
+    "3": "Australia's prime minister, speaking on cyber-attacks at the G20"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BLUNKETT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A peer who wants a ceiling on generosity to parties",
+    "2": "Former home secretary proposing a £500,000 yearly limit per donor",
+    "3": "Labour Lord David who tabled an amendment to cap political donations"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "STARLINK",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brussels wants its own answer to this network overhead",
+    "2": "Musk's satellite service that Europe hopes to rival",
+    "3": "SpaceX network with over 11,000 satellites that BT paused a tie-up with"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "EUTELSAT",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "French hope in a space race where it lags far behind",
+    "2": "Satellite firm in which the UK government holds a small stake",
+    "3": "French operator of OneWeb, Europe's biggest bet against Starlink"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "ROBLOX",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A lookalike icon for this can lead your child to a gambling site",
+    "2": "Popular children's game copied by fraudsters' fake apps",
+    "3": "Game whose imitation on Google Play asked for $49.99 from a parent's card"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "FISHTOWN",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A Philly patch on the upward arm of the K, despite its watery name"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BODEGAS",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thousands of these are feeling the pinch from federal benefits cuts",
+    "2": "New York's corner shops, struggling as their regulars lose support",
+    "3": "Small city grocery stores said to be struggling in New York's K-shaped economy"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SHASTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Where an AI-planned eight-hour outing became a two-day saga",
+    "2": "California peak where three students needed rescue after using Google Gemini",
+    "3": "Mount from which a search team helped three college climbers down"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "VIKING",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Norse warrior type at the heart of a much-viewed AI slop music video",
+    "3": "Completes the story of the AI hit's young hero: One Day, Little ___"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BIOTIN",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "3": "Supplement named by Martyna Wojnarowska alongside B1, B6, K1, C and folic acid"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "His players took ownership, and he'll be top of the tree at Christmas",
+    "2": "Manager who called Ødegaard's display against Bournemouth phenomenal",
+    "3": "Arsenal boss delighted by the 4-1 win that ended a winless run"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CARSE",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "A seamer hoping his time of reflection earns a Wanderers return",
+    "2": "England fast bowler in line for a Test recall after a Lions outing",
+    "3": "Brydon, the cricketer expected to rejoin England's Test squad"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "OLSSON",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Sixteen minutes was all she needed to rewrite WSL history",
+    "2": "Liverpool striker from Sweden who scored four against Birmingham",
+    "3": "Beata who delivered the quickest four-goal haul in WSL history"
+   },
+   "quality": 3
+  }
+ ]
+}

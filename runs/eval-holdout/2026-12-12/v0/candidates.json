@@ -1,0 +1,677 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "CARDIFF",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says the writer's group waited into the early hours, not the ringside stars."
+  },
+  {
+   "answer": "PALMER",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1: the supplied text doesn't show that Palmer's goal was the one given after a long check. 2: also fits Rogers, a Chelsea scorer with the same letter count."
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1: the Rogers quote is not in the supplied text. 2: the wasted chances are not supported by the supplied text."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PARCEL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "One turned up in Diana's rose bed",
+    "2": "Delivery item that Diana keeps finding on her doorstep instead of the care home's",
+    "3": "Ofcom is reviewing whether customers need more protection when one of these goes astray"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It has until the end of next year to decide if Diana's sort of woe needs new rules",
+    "2": "Regulator launching a review of courier problems",
+    "3": "UK communications watchdog now looking into delivery firms' failings"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "POUFFE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It came in a big square box, and then its twin followed",
+    "2": "Piece of furniture mistakenly delivered to a man in Powys, twice",
+    "3": "Soft padded footstool that turned up uninvited in a tale of courier chaos"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ACASTER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His unprompted owning-up left viewers wailing and gnashing",
+    "2": "Comedian whose confession at a round table nearly broke a TV game",
+    "3": "James who revealed he was a Traitor on the celebrity version of the BBC hit"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Only three UK cinemas could show you all of Agamemnon's helmet in it",
+    "2": "Film at the centre of a gripe about giant-screen format snobbery",
+    "3": "Christopher Nolan's Homeric epic, whose Imax screenings sold out for months"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He says his decade-long blueprint was decades in the making",
+    "2": "Politician promising youth clubs and green space to deprived towns",
+    "3": "Prime minister about to unveil a 10-year plan for Britain"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 35
+   }
+  },
+  {
+   "answer": "LIBRARIES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "180 areas have seen theirs shut since 2016",
+    "2": "Book-lending places promised to deprived towns in a new plan",
+    "3": "Along with youth clubs and green spaces, what Burnham pledges every community by 2036"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 88,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MIAMI",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Three days of winter sun here may prove anything but relaxing",
+    "2": "US city where the PM heads for a summit at a golf resort",
+    "3": "Florida host of this year's G20, at a Trump property"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ZELENSKYY",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His invitation has an 'if' attached: end it, and he'll be first on the list",
+    "2": "President who the US host says he never even thought of asking to the summit",
+    "3": "Ukraine's leader, left off Donald Trump's G20 guest list"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Howard Lutnick is due to testify as the questions about this firm rumble on",
+    "2": "Tech company whose boss faced lawmakers over an alleged spy romance",
+    "3": "AI chip giant run by Jensen Huang"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NEWCASTLE",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Their new winger needed only seven minutes to bag a brace",
+    "2": "Football club that raced three goals up against Ipswich within nine minutes",
+    "3": "Magpies who bounced back from a Tyne-Wear derby defeat by beating Ipswich"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 93
+   }
+  },
+  {
+   "answer": "GUMTREE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It says 'some data was copied', but no payment details",
+    "2": "Online marketplace among the latest firms to report a data breach",
+    "3": "UK classified ads website caught up in the spate of cyber-attacks"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RYANAIR",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "About 500,000 of its customers had booking reference numbers exposed",
+    "2": "Airline hit by a breach at a third-party payment platform",
+    "3": "Michael O'Leary's budget carrier, among those reporting stolen customer data"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HAGRID",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The new gig for a man with a tattoo of a gold chain",
+    "2": "Bearded wizarding character Nick Frost is taking on for HBO",
+    "3": "Hogwarts gamekeeper once played by Robbie Coltrane, now being recast on TV"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HOGWARTS",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where Frost's latest character tends the grounds",
+    "2": "Fictional school featured in HBO's big festive reboot",
+    "3": "Harry Potter's alma mater, soon back on screen in a new series"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 82,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BAILEYS",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "The extra bottle that might stay on the shelf this December",
+    "2": "Creamy drink named as a festive treat some shoppers may now skip",
+    "3": "Irish cream liqueur that could feel the pinch as weight-loss jabs trim Christmas spending"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It shares in a predicted £15.1m drop",
+    "2": "Traditional festive bird that appetite-curbing jabs may leave less in demand",
+    "3": "Christmas dinner centrepiece that Britons on weight-loss drugs may buy less of"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "They were three up inside 20 minutes against the newcomers from Bromley",
+    "2": "Women's football club that thrashed London City Lionesses 5-1",
+    "3": "Sonia Bompastor's side, pulling clear at the top of the WSL"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SANTACON",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its organiser allegedly spent the takings on holidays, a car and his house",
+    "2": "Annual New York pub crawl that locals love to hate",
+    "3": "Festive mass bar tour where thousands dress in red suits and white beards"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MANHATTAN",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Maddy's boss there issued a very firm ban on serving certain costumed guests",
+    "2": "New York borough bracing for a boozy Christmas-costume crawl",
+    "3": "Island home of the East Village and Midtown, about to be overrun by Father Christmases"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "His single-base blueprint is being copied, hopefully with fewer air miles",
+    "2": "Manager who watched Brentford, and whose World Cup travel plan the Lionesses will adapt",
+    "3": "German in charge of England's men's football team, whose 2026 approach is being followed"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "She called the draw tough but is said to be pleased about the flights",
+    "2": "England manager planning a base near Rio for next year's World Cup",
+    "3": "Dutch boss of the Lionesses, preparing for Brazil"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ARAMCO",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Its name on a new venue in Al Khobar is called a telling irony",
+    "2": "Company giving its name to the first new stadium built for the 2034 World Cup",
+    "3": "Saudi oil giant whose branding is on a World Cup ground"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "EIFFEL",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Adam's plan to get up it, and away with it, made a reviewer's jaw drop",
+    "2": "Name of the Paris landmark scaled without ropes in a new documentary",
+    "3": "Gustave whose iron tower is the target of a Channel 4 daredevil"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SHARD",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A reviewer watched him tackle it as if it were K2",
+    "2": "London skyscraper climbed without ropes by Adam Lockwood",
+    "3": "Glass spike by London Bridge that drew a free solo climber"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SPEARS",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A 2023 book of hers made claims now being disputed on Apple TV",
+    "2": "Pop star whose memoir Justin Timberlake challenges in a new documentary",
+    "3": "Britney who sang Toxic, and whose ex is now giving his side"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Giles is the 10th to play him in this staging",
+    "2": "Dickens miser now being played by a star of Hamilton",
+    "3": "'Bah, humbug!' character at the heart of the Old Vic's festive hit"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It won Giles Terera his Olivier",
+    "2": "Musical where Terera played Aaron Burr before turning to Dickens",
+    "3": "Lin-Manuel Miranda's hip-hop show about America's founding fathers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "PYRAMID",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "265 metres of tinted bronze bulk proposed to bookend a business district",
+    "2": "Shape of the giant tower JP Morgan wants to build in London",
+    "3": "Pharaohs' favourite shape, now planned on a colossal scale near Canary Wharf"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Malawi's debut on the big stage includes a date with them",
+    "2": "Nickname of the team drawn to open against champions Spain",
+    "3": "Australia's women footballers, who now know their 2027 World Cup group"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 88
+   }
+  },
+  {
+   "answer": "JOSHUA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "He conducted a 75,000-strong choir with his glove",
+    "2": "Heavyweight who won a points verdict in Cardiff",
+    "3": "Anthony who finally met Tyson Fury in the ring"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FURY",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "He conceded that the better man won on the night",
+    "2": "Boxer beaten on points in a long-awaited Cardiff showdown",
+    "3": "Tyson known as the Gypsy King, loser to Anthony Joshua"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CARDIFF",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "2": "City that staged the Joshua v Fury heavyweight bout",
+    "3": "Welsh capital, home of the Principality Stadium, where a grudge match fell flat"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OASIS",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Their song carried on in 75,000 voices after the music faded",
+    "2": "Band whose Wonderwall soundtracked a boxer's ring walk",
+    "3": "Gallagher brothers' group, heard loud before Joshua met Fury"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "They ended Saturday down the District line in a lofty spot",
+    "2": "West London club that struck twice early to win at Craven Cottage",
+    "3": "Keith Andrews' Bees, who beat Fulham 2-0"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "PALMER",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "3": "Cole nicknamed 'Cold', on the scoresheet against his old club Manchester City"
+   },
+   "quality": 2,
+   "guessable": {
+    "3": 90
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "3": "Manchester City's towering Norwegian goal machine, held to a 3-3 draw"
+   },
+   "quality": 3,
+   "guessable": {
+    "3": 96
+   }
+  },
+  {
+   "answer": "PANTOMIME",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "The show Maresca invited his former family to, custard pies and all",
+    "2": "Kind of festive theatre a chaotic 3-3 draw was likened to",
+    "3": "'He's behind you!' entertainment, a fitting image for City v Chelsea's VAR farce"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Their manager put his fist-pumps down to flu and painkillers",
+    "2": "Club that held Liverpool to a goalless draw at Anfield",
+    "3": "Yorkshire side managed by Daniel Farke, happy with a point on Merseyside"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KOMPANY",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Burnham's party of five turned out for his big send-off match",
+    "2": "Former City player whose testimonial appears on the mayor's meetings list",
+    "3": "Belgian ex-captain of Manchester City, honoured at a dinner Burnham was asked to address"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SULTANA",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A solicitors' letter landed on the first day of her leave",
+    "2": "MP who has walked out of Your Party",
+    "3": "Zarah who co-founded a new left-wing group with Jeremy Corbyn, then quit"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 85
+   }
+  }
+ ]
+}

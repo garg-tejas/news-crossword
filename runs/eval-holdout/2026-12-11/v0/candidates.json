@@ -1,0 +1,701 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "PETROL",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the 9.8p to 11.1p supermarket margin is on fuel generally, not specifically petrol."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "PALANTIR",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its bill began as a £163m estimate and is now put at £570m",
+    "2": "US data firm whose health service deal has more than tripled in cost",
+    "3": "Peter Thiel's company, under fire over its soaring NHS contract"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 72,
+    "3": 88
+   }
+  },
+  {
+   "answer": "THIEL",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He co-founded the firm whose four software products were joined by 13 more",
+    "2": "Tech billionaire who co-founded the company running the NHS data platform",
+    "3": "PayPal pioneer and Trump backer who co-founded Palantir, now in the news over NHS costs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HEPBURN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Budapest stood in for Paris as one of two rival projects about her was shot",
+    "2": "Screen icon who is the subject of two new feature films",
+    "3": "Breakfast at Tiffany's star about to be portrayed by both Lily Collins and Thomasin McKenzie"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 82
+   }
+  },
+  {
+   "answer": "GIVENCHY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His friendship unfolds over one life-changing night in 1953",
+    "2": "French couturier whose bond with a screen star is central to a new film",
+    "3": "Designer behind Audrey's most famous looks, now featuring in Dinner with Audrey"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MOLE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He reckoned War and Peace was 'quite good'",
+    "2": "Teenage fictional diarist whose secrets are heading to television",
+    "3": "Sue Townsend's Adrian, being adapted for TV by David Nicholls"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 5,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "A 41-year-old may be tempted to a seventh tournament by the draw given to this side",
+    "2": "Country hosting the 2027 Women's World Cup",
+    "3": "Land of Marta and the Maracanã, staging next year's Women's World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MARACANA",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Where New Zealand are booked for a date on 24 June",
+    "2": "Stadium that stages the opening match of the Women's World Cup",
+    "3": "Rio's most famous football ground, set to kick off the 2027 Women's World Cup"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "His turbines can dodge rules if not left in one spot for more than 364 days",
+    "2": "Tech boss whose AI datacentre has a pollution plume visible from space",
+    "3": "Tesla chief whose Colossus 2 computing site in Memphis is under scrutiny"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MEMPHIS",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A plume from just over the state line drifted toward its neighbourhoods and schools",
+    "2": "Tennessee city that is home to the Colossus 2 datacentre",
+    "3": "City of Elvis, now hosting Elon Musk's giant AI datacentre"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FIFA",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Three men seeking its top job have been urged to set up a Remedy Fund",
+    "2": "Governing body being pressed to reassess the risks of its 2034 tournament",
+    "3": "Gianni Infantino's organisation, facing questions over the Saudi World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ROWLING",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She sent 'huge congratulations' for a London event she will not attend",
+    "2": "Author skipping the premiere of the TV version of her books",
+    "3": "Hogwarts' creator, staying away from HBO's big red carpet"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LITHGOW",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He says the quality of the finished work 'sweeps away a lot of issues'",
+    "2": "Actor playing a headmaster in HBO's big new series",
+    "3": "The new TV Dumbledore"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He is promising 'everyday fixes' and says it can't all be done in one parliament",
+    "2": "Prime minister about to publish a 10-year plan",
+    "3": "Former Greater Manchester mayor, now unveiling his blueprint from No 10"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ETIHAD",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 2019 photo taken here shows a chat that the diary entry doesn't name",
+    "2": "Stadium listed in the newly released diary of a former mayor",
+    "3": "Manchester City's home, visited by Andy Burnham with Prince Harry"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Its winning offer of almost $4bn will leave Fox out in the cold",
+    "2": "Streaming giant that has landed US rights to two World Cups",
+    "3": "Home of Stranger Things, now set to screen the 2030 and 2034 World Cups in America"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FOX",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "It says the beautiful game should not be hidden behind a paywall",
+    "2": "US broadcaster that has lost the World Cup rights it held since 2014",
+    "3": "Murdoch-linked network outbid by Netflix for football's biggest tournament"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Three archivists and a security guard accompanied what she wore for about 10 minutes",
+    "2": "Actor hailed as fashion's MVP for her premiere outfit",
+    "3": "Chani in Dune, who stunned London in a vintage McQueen look"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARMADILLO",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Name of the 9in-heeled footwear of which only 24 pairs were made",
+    "2": "Armoured animal that lends its name to Zendaya's towering shoes",
+    "3": "Creature giving its name to the famous McQueen boots back on the red carpet"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DUNE",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its London launch came with a sandy carpet",
+    "2": "Sci-fi film franchise whose third part prompted a fashion sensation",
+    "3": "Desert epic with Zendaya and spice, premiering its Part Three"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "He says success has created a hungry 'monster'",
+    "2": "Football manager urging the champions to raise standards again",
+    "3": "Arsenal's Spanish boss, trying to end a winless run"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SAKA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "His manager expects him back on the training ground within 10 days",
+    "2": "Winger whose return Arsenal are eagerly awaiting",
+    "3": "England's Bukayo, expected to rejoin the Gunners' training soon"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ISAK",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "He last impressed on the night of the win in Bruges",
+    "2": "Striker whose form is part of Liverpool's search for a spark",
+    "3": "Swede who swapped Newcastle for Anfield, now looking to rediscover his shine"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "£438.4m went on professional fees, says a letter to an MP",
+    "2": "Water company spending heavily to avoid temporary nationalisation",
+    "3": "Debt-laden utility supplying London, under fire over its legal bills"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SHARKEY",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "'Abomination' was his verdict on an enormous bill",
+    "2": "Former pop frontman now campaigning on water",
+    "3": "Undertones singer turned clean-rivers champion, attacking Thames Water's fees"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BALOGUN",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "A proposed rule change bearing his name stalled in Zurich",
+    "2": "US striker whose red card ban was controversially put on hold",
+    "3": "American forward who played Belgium at the World Cup after Trump's phone calls"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DOHA",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "A council will meet here without voting on the planned tweak to article 27",
+    "2": "Qatari capital hosting next week's Fifa Council",
+    "3": "Gulf city where football's bosses gather, minus the red card amendment"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SWEDEN",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "'Inevitable,' said a coach on drawing this side yet again",
+    "2": "Country the US women must face in their World Cup group",
+    "3": "Nordic team that knocked the Americans out on penalties in 2023, now facing them again"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DENMARK",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "World No 11 side awaiting the Lionesses on 5 July",
+    "2": "Country drawn in England's Women's World Cup group",
+    "3": "Pernille Harder's team, set to face England in Brazil"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "She says facing opponents rarely or never played is exciting",
+    "2": "England manager who calls the World Cup draw 'tough'",
+    "3": "Dutch coach of the Lionesses, weighing up Group B"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DUCKETT",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "He says he got 'everything we could' from three days in Durban",
+    "2": "England opening batter who says the team needed to move on",
+    "3": "Left-handed Ben, hoping for a fresh start under Stephen Fleming"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sigourney Weaver will be her final guest",
+    "2": "Broadcaster stepping down after eight years on a Radio 4 favourite",
+    "3": "Lauren who is leaving Desert Island Discs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RAJAN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He has reportedly been recording practice episodes with family and friends",
+    "2": "Quiz host who is the bookies' favourite for a coveted radio job",
+    "3": "University Challenge's Amol, tipped for Desert Island Discs"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WICKES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its website said it was 'down for maintenance' and thanked people for bearing with it",
+    "2": "DIY chain whose website went dark in an apparent hack",
+    "3": "Home improvement retailer offline alongside B&Q and Travis Perkins"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RUSSO",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Had one wrongly ruled offside, then struck twice on a Friday night",
+    "2": "Arsenal forward who scored a double at Everton",
+    "3": "Lionesses striker Alessia, on target in the Gunners' first game after Slegers"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Speaking in Qatar, he vowed to watch certain sellers 'like a hawk'",
+    "2": "Chancellor telling fuel retailers to cut their prices",
+    "3": "Britain's money chief, taking on pricey forecourts"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 40
+   }
+  },
+  {
+   "answer": "PETROL",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Fuel that some retailers have been too slow to make cheaper",
+    "3": "What drivers are overpaying for at some pumps, says the competition watchdog"
+   },
+   "quality": 2,
+   "guessable": {
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FIGS",
+   "article": "a33",
+   "topic": "other",
+   "clues": {
+    "1": "Sales are up 17%, and some gave a second crop this year",
+    "2": "Fruit whose trees are all the rage after a hot summer, says the RHS",
+    "3": "Mediterranean treats now thriving in British gardens as the climate warms"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 3kg one for £6.87 is part of an £8.25 spread for eight",
+    "2": "Festive bird caught up in a supermarket price war",
+    "3": "Christmas centrepiece that grocers are accused of selling below cost"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its offer works out at £1.03 a head",
+    "2": "Discount grocer claiming the UK's cheapest Christmas dinner",
+    "3": "German-owned chain undercutting Tesco on the festive feast"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "EILISH",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her show at Co-op Live had young fans weeping",
+    "2": "Pop star whose James Cameron concert film is a TV pick this week",
+    "3": "Billie of Hit Me Hard and Soft, coming to Paramount+"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fans are begged to stay quiet, though the studio keeps tacking on extra scenes",
+    "2": "Marvel superhero team whose Doomsday film-makers fear spoilers",
+    "3": "Iron Man's old squad, back in a film the Russos want kept secret"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 97,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DIAZ",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her character must honour a 'pinky promise' while everything goes wrong",
+    "2": "Star of the new Netflix action comedy Bad Day",
+    "3": "Cameron of Charlie's Angels, continuing her screen comeback"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHREK",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its fifth outing next summer will test millennial loyalty",
+    "2": "Animated film series that Cameron Diaz returns to next year",
+    "3": "Green ogre whose princess is voiced by the star of Bad Day"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 85
+   }
+  }
+ ]
+}

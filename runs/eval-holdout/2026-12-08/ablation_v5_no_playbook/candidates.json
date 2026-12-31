@@ -1,0 +1,700 @@
+{
+ "proposed": 42,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "2"
+   ],
+   "why": "'Newly signed midfielder' suggests a new signing, but Rice only signed a contract extension."
+  },
+  {
+   "answer": "LEIPZIG",
+   "levels": [
+    "1"
+   ],
+   "why": "'Their keeper's side survived' is garbled and doesn't make sense."
+  },
+  {
+   "answer": "MOON",
+   "levels": [
+    "1"
+   ],
+   "why": "'Its companion up the listings' is meaningless. The 147 to 123 climb was the Dark Side album itself."
+  },
+  {
+   "answer": "CHEESE",
+   "levels": [
+    "2"
+   ],
+   "why": "Butter is also a dairy food with falling prices and also has six letters."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "COLMAN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Flits from despair to delight to mania, then calms down thinking about dinner",
+    "2": "Actress given the final say in a new TV ending to a classic",
+    "3": "Oscar-winning Olivia, playing Mrs Bennet on Netflix"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 8,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PREJUDICE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its new ending takes the last word away from a man barely there",
+    "2": "Second noun in the title of a freshly reworked classic",
+    "3": "Pride's partner in Dolly Alderton's Netflix adaptation"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BENNET",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A self-confessed 'passive' sort who'd happily wallow in the study",
+    "2": "Surname of the family whose matriarch now gets the last word",
+    "3": "Elizabeth's family name in the new Pride and Prejudice"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PACHO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Turned a training-ground routine into a rescue with two minutes left",
+    "2": "Defending champions' player whose late header earned a 1-1 draw",
+    "3": "PSG's Willian, who headed the late leveller at Villa"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 12,
+    "3": 75
+   }
+  },
+  {
+   "answer": "VILLA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "They were left kicking themselves after facing just one effort on target",
+    "2": "English club pegged back late by the holders of Europe's top prize",
+    "3": "Birmingham side held 1-1 by PSG in the Champions League"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BECKHAM",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Famous face in the stands, sitting beside Nasser al-Khelaifi",
+    "2": "Ex-England star spotted watching the French champions",
+    "3": "Sir David, the former England captain watching PSG at Aston Villa"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "GORETZKA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Went off on 79 minutes to a near-universal standing ovation",
+    "2": "German midfielder whose goal had the English hosts ahead against PSG",
+    "3": "Ex-Bayern Leon, scorer for Aston Villa against PSG"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 25,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "A 63rd goal in 63 games still wasn't enough on this debut visit",
+    "2": "Norwegian striker whose header couldn't save the visitors at the Camp Nou",
+    "3": "Manchester City's Erling, on target in defeat at Barcelona"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RAPHINHA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Took the hope away five minutes after it arrived: a 26th of the season",
+    "2": "Barcelona's scorer of the winner against Manchester City",
+    "3": "Brazilian winger who sank City at the Camp Nou"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RODRI",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Brought calm authority from deep against some very familiar faces",
+    "2": "Spanish midfielder who helped beat his old club at the Camp Nou",
+    "3": "Ballon d'Or winner now facing Manchester City in Barcelona colours"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 2,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Made a triple change on 66 minutes and felt the result was 'too much punishment'",
+    "2": "Manager whose side lost 2-1 in Catalonia",
+    "3": "Enzo, the Italian now in charge of Manchester City"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Says there was another chat this morning and 'we're getting there'",
+    "3": "Arsenal's Spanish boss, minding Declan Rice's workload"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SAKA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A report warns his career minutes are piling up unprecedentedly early",
+    "2": "England forward whose top wage a midfield team-mate now matches",
+    "3": "Arsenal's Bukayo, level with Declan Rice on pay"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Squeezed into the second group of eight and now await news from Rio",
+    "2": "Nickname of a national team hoping to dodge Spain and England",
+    "3": "Australia's women footballers, awaiting their World Cup draw"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Ranked seventh, yet bumped up into the top group of eight",
+    "2": "Host nation that Australia's women could meet in their group",
+    "3": "South American country staging the 2027 Women's World Cup"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ICELAND",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Slid to 16th but clung on as the last name in the second pot",
+    "2": "Island nation that Australia cannot meet in the World Cup group stage",
+    "3": "Nordic side sharing pot 2 with Australia, famed for volcanoes"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 8,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Joked that Bernardo could hand over a medal in the dressing room",
+    "2": "Manager suggesting his old runners-up should now be champions",
+    "3": "Real Madrid's 'Special One', reacting to the Manchester City verdict"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LANKSHEAR",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Bent one in on 41 minutes for a 16th league goal of the campaign",
+    "2": "Young Middlesbrough striker who helped sink West Ham",
+    "3": "Will, the ex-Spurs forward scoring freely for Boro"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 2,
+    "2": 8,
+    "3": 35
+   }
+  },
+  {
+   "answer": "LEIPZIG",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "2": "German club that drew 1-1 at Old Trafford",
+    "3": "RB side from Saxony that faced Manchester United in Europe"
+   },
+   "quality": 2,
+   "guessable": {
+    "2": 45,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MOUNT",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Opened the scoring, then watched Baku cancel it out",
+    "2": "England midfielder on target for Manchester United",
+    "3": "Mason, United's scorer against RB Leipzig"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Says getting back to Uzzy is 'probably not a priority' just now",
+    "2": "Cricket captain at odds with a former team-mate over a new book",
+    "3": "Pat, Australia's fast-bowling skipper, facing New Zealand"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "A 4,500-word statement and a 68-minute reply both go back to this",
+    "2": "Abrasive item at the heart of an old cricket scandal that's flared again",
+    "3": "What Australian cricketers used on the ball in Cape Town in 2018"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LONDON",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Where an inquiry moves to, via high tea at the Rosewood",
+    "2": "City where the American podcast sleuths relocate for the new series",
+    "3": "'Only Murders in the Building' swaps New York for this capital"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "STREEP",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "For fans of Loretta, this series may be her show at top form",
+    "2": "Screen legend who plays Loretta in a comedy mystery",
+    "3": "Meryl, back alongside Steve Martin and Selena Gomez"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BAKEWELL",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A treat likened to cherries falling in love with marzipan",
+    "2": "Derbyshire-named tart savoured by visiting American sleuths",
+    "3": "Cherry-and-almond tart praised in the new 'Only Murders' series"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MOON",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Last word of an album title that's notched up 1,000 chart weeks",
+    "3": "Pink Floyd's Dark Side of the ..., still charting in the US"
+   },
+   "quality": 3,
+   "guessable": {
+    "2": 30,
+    "3": 99
+   }
+  },
+  {
+   "answer": "ABBA",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Their Gold has clocked 1,282 weeks, beating even Rumours",
+    "2": "Swedish group with the UK's longest-charting album",
+    "3": "Band of Agnetha and Frida, whose hits set is a UK chart fixture"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 70,
+    "2": 45,
+    "3": 98
+   }
+  },
+  {
+   "answer": "JOURNEY",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "With 938 weeks, their hits set trails only Bob Marley's and the leader",
+    "2": "US rock band near the top for chart longevity",
+    "3": "'Don't Stop Believin'' band with a very long-charting hits album"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAVERNE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Says an accent like hers annoying some people was 'a lovely bonus'",
+    "2": "Broadcaster stepping down from a long-running Radio 4 show",
+    "3": "Lauren, leaving Desert Island Discs after eight years"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 96
+   }
+  },
+  {
+   "answer": "WEAVER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Booked as the final, 'brilliant' castaway at Christmas",
+    "2": "Hollywood actress who is the guest on a host's farewell show",
+    "3": "Sigourney of 'Alien', heading to Lauren Laverne's desert island"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHABERT",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Forlornly wishes her trip would be perfect, and sis says it will",
+    "2": "Actress playing a big-city girl in a theme-park Christmas film",
+    "3": "Lacey of 'Mean Girls', now a Hallmark festive regular"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 1,
+    "2": 8,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DISNEY",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its marketing copy seems to be beamed into characters' brains",
+    "2": "Company whose parks get heavy plugging in a new Hallmark movie",
+    "3": "Mickey's empire, teaming up with Hallmark for Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JEPSEN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A blast of sax has sent an old single of hers zooming up the charts",
+    "2": "Canadian singer whose 2015 track features in a hit video game",
+    "3": "Carly Rae of 'Call Me Maybe', back in the charts thanks to GTA VI"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JETSKI",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rev it at the yacht party and the saxophone fanfare erupts",
+    "2": "Watercraft ridden in the game scene that revived an old pop song",
+    "3": "Water scooter powering a GTA VI moment that has fans buzzing"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Found 5% of those it surveyed had taken time off to play",
+    "2": "Bank whose card data showed a November spending boost",
+    "3": "High street bank with an eagle logo, reporting on GTA VI spending"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CLEGG",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fears youngsters will think a cuddly avatar is 'living, breathing'",
+    "2": "Former deputy PM urging laws to cover AI chat tools",
+    "3": "Nick, the ex-Lib Dem leader who went on to work at Meta"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHATBOTS",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Mostly slipping through the net due to arrive in May 2027",
+    "2": "AI talkers not covered by the under-16 social media ban",
+    "3": "ChatGPT and its conversational kin, now worrying campaigners"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CLAUDE",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its rulebook changed as a US security agency weighed curbs",
+    "2": "Anthropic's assistant, now barred from code-cracking research",
+    "3": "AI rival to ChatGPT that shares its name with painter Monet"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sank to a two-year low late last week and hasn't bounced back",
+    "2": "Digital currency rattled by fears AI could crack encryption",
+    "3": "The best-known cryptocurrency, hit by code-breaking jitters"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "AUDI",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its staff are up against what unions have dubbed 'Operation Axe'",
+    "2": "German carmaker planning 12,500 job cuts",
+    "3": "Volkswagen-owned brand with a four-ring badge, facing union anger"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COCKTAIL",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ready-mixed, canned and up 24% as the festive season nears",
+    "2": "Type of pre-mixed drink that UK shoppers are stocking up on",
+    "3": "A mojito or margarita, now selling fast in cans for Christmas"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHEESE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Down 2.4% while batteries and lightbulbs head the other way",
+    "3": "Cheddar or Stilton, getting cheaper as Christmas dinner costs rise"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 8,
+    "3": 95
+   }
+  }
+ ]
+}

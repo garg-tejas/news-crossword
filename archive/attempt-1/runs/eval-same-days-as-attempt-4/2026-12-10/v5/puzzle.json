@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-10",
+ "grid": [
+  "###M##N#P",
+  "INFANTINO",
+  "###M##G#R",
+  "#N#D##H#T",
+  "OSMAN#Y#O",
+  "#C#N#####",
+  "LATIMORE#",
+  "#L#######",
+  "ZENDAYA##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MAMDANI",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Big Apple host for a London leader still fizzing with ideas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+    "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NIGHY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Star of Pride and Emma who won a British Independent Film prize",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+    "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PORTO",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Club that won at Anfield for its first ever victory in England",
+   "topic": "sports",
+   "source": {
+    "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "INFANTINO",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "His golden gift idea has been kicked around committees ever since",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
+    "url": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "NSCALE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Nvidia-backed company that halted building for Anthropic",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "OSMAN",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Brighton's Ibrahim, scorer of the first goal against Monaco",
+   "topic": "sports",
+   "source": {
+    "title": "Hürzeler admits Brighton ‘threw the win away’ after Diop double rescues Monaco",
+    "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LATIMORE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "A fortune from coal may now be forged into rails",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Coal billionaire announced as preferred buyer of embattled Whyalla steelworks",
+    "url": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
+    "published_date": "2026-12-10"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ZENDAYA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "She shared a marital comedy with the man now bound for MI6",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
+    "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
+    "published_date": "2026-12-10"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "OSMAN"
+    },
+    {
+     "word": "3D",
+     "guess": "PORTO"
+    },
+    {
+     "word": "5D",
+     "guess": "NSCALE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ZENDAYA"
+    },
+    {
+     "word": "2D",
+     "guess": "NIGHY"
+    },
+    {
+     "word": "5D",
+     "guess": "NSCALE"
+    },
+    {
+     "word": "6A",
+     "guess": "OSMAN"
+    },
+    {
+     "word": "7A",
+     "guess": "RAILINGS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MAMDANI"
+    },
+    {
+     "word": "5D",
+     "guess": "NSCALE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  }
+ ]
+}

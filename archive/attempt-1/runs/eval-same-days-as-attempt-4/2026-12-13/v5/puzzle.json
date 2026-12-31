@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-13",
+ "grid": [
+  "####S####",
+  "#FISHTOWN",
+  "####E#L##",
+  "#EUTELSAT",
+  "I###N#S#R",
+  "M#####O#N",
+  "ALYSSON#S",
+  "X#######M",
+  "#BLUNKETT"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SHEEN",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Star who set up the Welsh National Theatre, subject of a new documentary",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It takes its toll’: Michael Sheen on spearheading the Welsh National Theatre",
+    "url": "https://www.theguardian.com/culture/2026/dec/13/michael-sheen-spearheading-welsh-national-theatre",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "FISHTOWN",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "A Philly patch on the upward arm of the K, despite its watery name",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Is the US economy struggling or booming? Depends on your subway stop",
+    "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "OLSSON",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Liverpool striker from Sweden who scored four against Birmingham",
+   "topic": "sports",
+   "source": {
+    "title": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
+    "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "EUTELSAT",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "French hope in a space race where it lags far behind",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+    "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TRNSMT",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Scotland's former biggest music festival, now scrapped",
+   "topic": "entertainment",
+   "source": {
+    "title": "What does the collapse of TRNSMT tell us about the state of the UK’s music festivals?",
+    "url": "https://www.theguardian.com/music/2026/dec/13/what-does-the-collapse-of-trnsmt-tell-us-about-the-state-of-the-uks-music-festivals",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "IMAX",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "Big-screen format at the Science Museum where The Odyssey ran for 14 weeks",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+    "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ALYSSON",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "A January arrival who doubled the fun in a six-goal romp",
+   "topic": "sports",
+   "source": {
+    "title": "Jackson hat-trick and Alysson double help Aston Villa hit Coventry for six",
+    "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BLUNKETT",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "A peer who wants a ceiling on generosity to parties",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
+    "url": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "3D",
+     "guess": "OLSSON"
+    },
+    {
+     "word": "7A",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "6D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "5D",
+     "guess": "TRNSMT"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "OLSSON"
+    },
+    {
+     "word": "1D",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "7A",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "6D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "5D",
+     "guess": "TRNSMT"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ALYSSON"
+    },
+    {
+     "word": "3D",
+     "guess": "OLSSON"
+    },
+    {
+     "word": "6D",
+     "guess": "IMAX"
+    },
+    {
+     "word": "1D",
+     "guess": "SHEEN"
+    },
+    {
+     "word": "2A",
+     "guess": "FISHTOWN"
+    },
+    {
+     "word": "8A",
+     "guess": "BLUNKETT"
+    },
+    {
+     "word": "4A",
+     "guess": "EUTELSAT"
+    },
+    {
+     "word": "5D",
+     "guess": "TRNSMT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

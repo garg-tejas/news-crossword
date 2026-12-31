@@ -1,0 +1,653 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "FATBOY",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 also fits NORMAN (6 letters), since the article says the artist also known as Norman Cook delivered the line. The answer is only half a stage name."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MBAPPE",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "His pair were 'incandescent', and Diomandé showed speed to match his",
+    "2": "Forward whose two goals helped sink Arsenal",
+    "3": "French superstar who struck twice for Real Madrid in London"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Their man on the right flank summed up a snowy night as 'catastrophic'",
+    "2": "German club blown away 5-3 by Slavia Prague",
+    "3": "Kompany's Munich giants, stunned at home in the Champions League"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "A possible 'off-ramp' has been floated for him, and a rival said that would be good",
+    "2": "Striker who Raphinha would love to see join him at Barcelona",
+    "3": "Manchester City's Norwegian goal machine, linked with a way out"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "His headache, says the verdict on a 4-2 night, needs painkillers",
+    "2": "Manager whose side's defending turned cartoonish against Madrid",
+    "3": "Arsenal's Spanish boss, now six games without a win"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "He says he has no hobbies, and couldn't resist bringing up his 200th game",
+    "2": "Manager whose comeback reached a new peak with victory over Arsenal",
+    "3": "The 'Special One', back on top with Real Madrid"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Its three-parter shows a man utterly consumed by winning",
+    "2": "Streaming service that released a series about Mourinho in August",
+    "3": "Home of Stranger Things, now telling the Special One's story"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MILAN",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "A light evening mist there felt like freezing fog to the visitors",
+    "2": "Italian side that put three past Sunderland",
+    "3": "Ruben Amorim's club, who share the San Siro"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SIRO",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "The away allocation here was 4,287, but far more fans had travelled",
+    "2": "Second word of the stadium where Sunderland's big night turned sour",
+    "3": "San ___, the famous Italian ground where Sunderland lost 3-0"
+   },
+   "quality": 2,
+   "guessable": {
+    "1": 8,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "EMERY",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "'We follow him, because he is our leader,' said his right-hand man",
+    "2": "Coach who has signed up to stay at Aston Villa until 2031",
+    "3": "Spaniard who led Villa to Europa League glory, now with a new deal"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FIFA",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Its social responsibility committee has passed a tricky award question back up",
+    "2": "Football body that won't hand out its peace prize this year",
+    "3": "World football's governing body, rethinking the honour it gave Trump"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "He sent a matter to a committee in October, and it seems to have come straight back",
+    "2": "Football president whose controversial award is on hold",
+    "3": "FIFA chief who handed Donald Trump a golden trophy"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "LIONESSES",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Jamaica's semi-final win helped them climb to second",
+    "2": "Team awaiting its group opponents at Friday's draw in Rio",
+    "3": "England's women footballers, preparing for the 2027 World Cup"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "A star of theirs says a promise on equal money is falling short",
+    "2": "National women's side whose midfielder criticised FIFA's prize offer",
+    "3": "Nickname of Australia's women footballers, pushing for equal pay"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FATBOY",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "First half of the stage name of the DJ who fired up Brighton fans",
+    "3": "___ Slim, Norman Cook's alias, heard rallying the Seagulls"
+   },
+   "quality": 2,
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His secret lasted about 20 minutes, until he passed a billboard",
+    "2": "Actor speaking for the first time about becoming 007",
+    "3": "The Twilight and Batman star who is the new James Bond"
+   },
+   "quality": 5,
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DUNE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "At its UK premiere, talk turned to a secret agent",
+    "2": "Sci-fi film in which Pattinson plays a shape-shifting villain",
+    "3": "Denis Villeneuve's desert saga, now on its third part"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She was opposite him in one of a busy year's films, a marital comedy",
+    "2": "Actress who starred with Pattinson in The Drama",
+    "3": "Euphoria star who shared a 2026 film with the new 007"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COOGAN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He offers a tour of the Zen room and gardens, wanted or not",
+    "2": "Comic actor who tags along on Brydon's Scandinavian trip",
+    "3": "The man behind Alan Partridge, back for a fifth series of The Trip"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BRYDON",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sent to make 'a little podcast', he has the better version of a certain impression",
+    "2": "Comedian bickering his way to the Arctic with Steve Coogan",
+    "3": "Welsh Would I Lie to You? regular, back on The Trip"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CAINE",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "The pair squabble over him in birch-panelled restaurants",
+    "2": "Actor, first name Michael, whom the travellers compete to imitate",
+    "3": "The Italian Job star, a favourite impression on The Trip"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 97,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NIGHY",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "'Nobody does tired' like him, he noted critics had said",
+    "2": "Actor whose 20 best performances have been ranked",
+    "3": "Love Actually's ageing rocker, honoured at the British indie film awards"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 30,
+    "2": 8,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Her surprise appearance has awards bodies checking the fine print",
+    "2": "Actress doing re-enactments in the Elizabeth Holmes documentary",
+    "3": "Mamma Mia! star in contention over You Can See Everything"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "THERANOS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Its disgraced founder is at the centre of a three-hour box office smash",
+    "2": "Elizabeth Holmes's company, background to a hit documentary",
+    "3": "Blood-testing start-up whose fall inspired The Dropout"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HAMLET",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A tattered copy of it goes everywhere with the lead in Elsinore",
+    "2": "Play that Andrew Scott's character rehearses on screen",
+    "3": "Shakespeare's Danish prince, part of this year's theatre-film wave"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 40,
+    "2": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BBC",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "It may need a free basic package to get through what follows 2027",
+    "2": "Broadcaster whose funding the government is wrestling with",
+    "3": "The licence-fee corporation behind Strictly, facing big reform"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "OCEAN",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Vampire squid and a 'headless chicken monster' will feature in a tour of it",
+    "2": "Subject of David Attenborough's first children's book on the real world",
+    "3": "'Our last great wilderness', says Britain's best-loved naturalist"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 75,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "KHAN",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Friends say he is 'still fizzing with ideas'",
+    "2": "Mayor now planning to run for a fourth term",
+    "3": "Sadiq of City Hall, set to take on James Cleverly"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEALEY",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He says departments must switch spending if they want to do certain things",
+    "2": "Cabinet minister refusing to promise inflation-matching pay rises",
+    "3": "The Chancellor, holding the line on Whitehall budgets"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 25
+   }
+  },
+  {
+   "answer": "OFCOM",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its new chair says 'continued realism' will be needed",
+    "2": "Regulator warning that Saturday letters could be scrapped",
+    "3": "UK communications watchdog, now looking hard at Royal Mail"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retention bonuses of $15m go to those handling its troubles",
+    "2": "Chip company cutting its reinstated boss's salary to $1",
+    "3": "AI chip giant run by Jensen Huang, now under investigation"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HUANG",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "'I should have been more careful,' he told a closed-door session",
+    "2": "Tech chief executive questioned by the House intelligence committee",
+    "3": "Nvidia's Jensen, facing Congress over a suspected spy affair"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "It had planned to spend up to $45bn using a site in the hills",
+    "2": "AI firm whose West Virginia datacentre work has been paused",
+    "3": "Maker of Claude, awaiting a delayed Nscale project"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RINEHART",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A family fight over Hope Downs has swung this person's way",
+    "2": "Mining magnate whose eldest children dropped a royalties claim",
+    "3": "Gina, Australia's richest person, winner in a long-running feud"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "WHYALLA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its MP reports a 'sigh of relief across the town'",
+    "2": "South Australian steel town whose works have a preferred buyer",
+    "3": "Home of the troubled steelworks Albanese wants a coal tycoon to revive"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PYRAMID",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "At 265 metres, it would overtake One Canada Square",
+    "2": "Shape of JP Morgan's planned glass headquarters",
+    "3": "Ancient Egyptian shape coming to the Canary Wharf skyline"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DIMON",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He warned of ways to offset 'unfair penalties'",
+    "2": "JP Morgan boss unhappy about a UK bank tax rise",
+    "3": "Jamie, America's best-known banker, with a big London project"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its owner says 70,000 customer and supplier records were accessed",
+    "2": "Australian hardware chain hit by a cyber-attack",
+    "3": "Wesfarmers' DIY warehouse giant, latest to report a data breach"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HORMUZ",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Its closure is part of why buyers are wary and house prices sluggish",
+    "2": "Strait whose closure choked off a fifth of global oil supply",
+    "3": "Narrow Gulf waterway shut by Iran, pushing up energy costs"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 50,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "OSTRICH",
+   "article": "a37",
+   "topic": "other",
+   "clues": {
+    "1": "Lab tests found its real thing in all seven supposedly faux items",
+    "2": "Bird whose genuine feathers were sold as fake by top retailers",
+    "3": "World's largest bird, at the centre of a fashion labelling scandal"
+   },
+   "quality": 4,
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COX",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He went from plasterer's mate to a gong he refuses to feel bad about",
+    "2": "DJ, first name Carl, answering readers' questions before a rave",
+    "3": "Techno legend and former scaffolder with an OBE"
+   },
+   "quality": 3,
+   "guessable": {
+    "1": 20,
+    "2": 80,
+    "3": 70
+   }
+  }
+ ]
+}

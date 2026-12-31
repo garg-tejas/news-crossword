@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-12-09",
+ "grid": [
+  "WARSH####",
+  "Y########",
+  "C####IMAX",
+  "O#E###B##",
+  "MATILDAS#",
+  "B#I#A#P##",
+  "E#H#G#P##",
+  "#RAMONES#",
+  "##D#S####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "WARSH",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Says an email from the White House never reached him",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "WYCOMBE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Finished with nine players and surely won't be ordering a copy of that one",
+   "topic": "sports",
+   "source": {
+    "title": "Has any football team come back from 3-0 down to win after the 72nd minute?",
+    "url": "https://www.theguardian.com/football/2026/dec/09/come-back-3-0-down-to-win-72nd-minute-the-knowledge",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "IMAX",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Super-sized cinema format on course for a record $1.4bn year",
+   "topic": "entertainment",
+   "source": {
+    "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
+    "url": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MBAPPE",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Real Madrid's Kylian, who scored twice against the Gunners",
+   "topic": "sports",
+   "source": {
+    "title": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
+    "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ETIHAD",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Man City's home ground, named after an Abu Dhabi airline",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+    "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MATILDAS",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Sam Kerr's national side, with an eye on the draw for Brazil 2027",
+   "topic": "sports",
+   "source": {
+    "title": "Women’s World Cup 2027 draw: what is the Matildas’ ideal group?",
+    "url": "https://www.theguardian.com/football/2026/dec/10/womens-world-cup-2027-draw-matildas-australia-ideal-best-group",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LAGOS",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Where a busy afternoon found a mogul preparing to shoot promos",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The boys’ club does exist. Women have to fight and I have no qualms about that’: Mo Abudu on championing Black cinema",
+    "url": "https://www.theguardian.com/film/2026/dec/09/the-boys-club-does-exist-women-have-to-fight-and-i-have-no-qualms-about-that-mo-abudu-on-championing-black-cinema",
+    "published_date": "2026-12-09"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RAMONES",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Punk band whose story 'End of the Century' is returning to theatres",
+   "topic": "entertainment",
+   "source": {
+    "title": "Drugs, music and sex work: inside the long-lost documentary on the Ramones",
+    "url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary",
+    "published_date": "2026-12-09"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "ETIHAD"
+    },
+    {
+     "word": "3D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "2A",
+     "guess": "IMAX"
+    },
+    {
+     "word": "5A",
+     "guess": "MATILDAS"
+    },
+    {
+     "word": "1D",
+     "guess": "WYCOMBE"
+    },
+    {
+     "word": "7A",
+     "guess": "RAMONES"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "IMAX"
+    },
+    {
+     "word": "7A",
+     "guess": "RAMONES"
+    },
+    {
+     "word": "3D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "4D",
+     "guess": "ETIHAD"
+    },
+    {
+     "word": "6D",
+     "guess": "LAGOS"
+    },
+    {
+     "word": "5A",
+     "guess": "MATILDAS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RAMONES"
+    },
+    {
+     "word": "3D",
+     "guess": "MBAPPE"
+    },
+    {
+     "word": "1A",
+     "guess": "WARSH"
+    },
+    {
+     "word": "2A",
+     "guess": "IMAX"
+    },
+    {
+     "word": "5A",
+     "guess": "MATILDAS"
+    },
+    {
+     "word": "4D",
+     "guess": "ETIHAD"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

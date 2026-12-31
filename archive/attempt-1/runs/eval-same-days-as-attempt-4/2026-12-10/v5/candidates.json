@@ -1,0 +1,483 @@
+{
+ "proposed": 40,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "MBAPPE",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: 'two flashes of lightning' can read as two quick players, since Diomandé also scored with devastating speed for Madrid."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1 names no team, opponent or match, so it does not point clearly to Arteta."
+  },
+  {
+   "answer": "KONSA",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3: the supplied article does not say Konsa was taken off at half-time."
+  },
+  {
+   "answer": "THERANOS",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "Clue 1: 'firm behind' implies Theranos made the film, when it is only the subject's company. Clue 3 is a bare definition."
+  },
+  {
+   "answer": "MAMDANI",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition that would work on any day."
+  },
+  {
+   "answer": "DIMON",
+   "levels": [
+    "3"
+   ],
+   "why": "Clue 3 is a bare definition that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MBAPPE",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "2": "French forward whose two dazzling goals helped sink Arsenal",
+    "3": "Real Madrid star who scored twice in the 4-2 win at Arsenal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAPHINHA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Twenty games, twenty-six reasons for defenders to feel unfit",
+    "2": "Barcelona player hailed by a teammate as the world's fittest",
+    "3": "Barcelona forward who made the difference in the 2-1 win over Manchester City"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "PORTO",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Visitors who needed 26 goes to enjoy an English away day",
+    "3": "Club that won at Anfield for its first ever victory in England"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "2": "Manager whose usually solid defence vanished against Madrid",
+    "3": "Arsenal boss left with questions after the 4-2 home defeat"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "KONSA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "He found himself towed along like a novice water-skier",
+    "2": "Arsenal defender left trailing by a French sprinter on the pitch"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "A Special comeback left one London dugout feeling very ordinary",
+    "2": "Portuguese manager enjoying a surprise renaissance back in Spain",
+    "3": "Real Madrid manager who masterminded the 4-2 win at Arsenal"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "RAMOS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "His supposedly weaker foot did the strongest talking in Italy",
+    "2": "Forward whose swerving 25-yarder set Sunderland on the slide",
+    "3": "Milan's Gonçalo, who opened the scoring against Sunderland"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "MILAN",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Where a misty night left the Wearside travellers in a fog",
+    "2": "Amorim's side, three goals too good for the visitors from Wearside",
+    "3": "Italian club that beat Sunderland 3-0 in the Europa League"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DIOP",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Three minutes off the bench was enough to spoil a seaside party",
+    "2": "Young substitute footballer whose quick double denied Brighton",
+    "3": "Monaco sub Edan, who scored twice to force a 2-2 draw"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Their big screens said the time was now; the last few minutes disagreed",
+    "2": "Seaside club that let a two-goal lead slip in the Conference League",
+    "3": "Hürzeler's team, held 2-2 at home by Monaco"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OSMAN",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "He struck early for the Seagulls' side, long before the party soured",
+    "2": "Footballer whose sixth-minute opener gave him four in the competition",
+    "3": "Brighton's Ibrahim, scorer of the first goal against Monaco"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "EMERY",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Midlands decision-maker who won't be going anywhere until 2031",
+    "2": "Spanish manager rewarded with a new deal after interest from rivals",
+    "3": "Aston Villa head coach who has signed a contract to 2031"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Her football lab has little room left for experiments before Brazil",
+    "2": "Manager awaiting a World Cup draw in Rio to plan England's trip",
+    "3": "Sarina, the Lionesses' head coach preparing for the 2027 World Cup"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "His golden gift idea has been kicked around committees ever since",
+    "2": "Football chief whose controversial peace award is on hold",
+    "3": "Fifa president who gave Trump the first Fifa peace prize"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MATILDAS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Down Under side waltzing into a row over who gets how much",
+    "2": "Football team whose midfielder says Fifa is short-changing women",
+    "3": "Australia's women's footballers, including Alanna Kennedy"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "COOGAN",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He counts his TV trophies carefully while showing off the Zen room",
+    "2": "Comedian heading north with Brydon, bickering all the way",
+    "3": "Comic star of The Trip who has a country house in Kent in the new series"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BRYDON",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "His Michael Caine wins the argument, according to the critic",
+    "2": "Comedian sent to Scandinavia on screen to make a little podcast",
+    "3": "Steve Coogan's travelling companion in The Trip to the Northern Lights"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SOUVLAKI",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Skewered memories of the pair's last outing, before the anoraks",
+    "2": "Greek food that featured in the comic duo's previous Trip",
+    "3": "Grilled dish Coogan and Brydon met on their odyssey around Greece"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "NIGHY",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Nobody does weary quite like him, by his own report",
+    "2": "Actor, turning 77, whose 20 best roles have just been ranked",
+    "3": "Star of Pride and Emma who won a British Independent Film prize"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Surprise second-half arrival who has awards rulebooks in a spin",
+    "2": "Actor who re-enacts scenes in the hit Elizabeth Holmes documentary",
+    "3": "Amanda, the Emmy winner revealed in You Can See Everything"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "THERANOS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Company whose founder is the subject of Nathan Fielder's film"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He kept a secret for 20 minutes until a billboard blew it",
+    "2": "Actor juggling a cape and cowl with a new licence from MI6",
+    "3": "Batman star who has spoken for the first time about being cast as 007"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "SCYTALE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A shifty customer on Arrakis, played by the next 007",
+    "2": "Villainous shape-shifter in the third Dune film",
+    "3": "Pattinson's character in Dune: Part Three"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "She shared a marital comedy with the man now bound for MI6",
+    "2": "Actor who starred opposite Pattinson this year in The Drama",
+    "3": "Robert Pattinson's co-star in the marital comedy The Drama"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "HAMLET",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "A tattered Danish script follows an actor all over London",
+    "2": "Stage role Andrew Scott's character rehearses in the film Elsinore",
+    "3": "Shakespeare part played by Ian Charleson in Elsinore"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "BUTFIELD",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "He's helping a centenarian get young readers into deep water",
+    "2": "Producer co-writing a children's ocean book with a famous naturalist",
+    "3": "Colin, David Attenborough's co-author on the new book"
+   },
+   "quality": 2
+  },
+  {
+   "answer": "WHYALLA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town breathing a sigh of relief as its metal gets a would-be buyer",
+    "2": "South Australian home of an embattled steel plant",
+    "3": "City whose steelworks has Matt Latimore as preferred buyer"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "LATIMORE",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A fortune from coal may now be forged into rails",
+    "2": "Billionaire picked by the PM to take on a struggling steel plant",
+    "3": "Matt, the M Resources owner named preferred buyer of the steelworks"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "RINEHART",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Iron-clad win for a mother as two of her brood step off the case",
+    "2": "Mining magnate whose eldest children are dropping a royalties claim",
+    "3": "Gina, Australia's richest person and boss of Hancock Prospecting"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "MAMDANI",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Big Apple host for a London leader still fizzing with ideas",
+    "2": "Mayor visited this week by Sadiq Khan"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CLEVERLY",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Smartly named rival awaiting a fourth-term contest in the capital",
+    "2": "Former foreign secretary standing for the Tories for London mayor",
+    "3": "James, the Conservative candidate Sadiq Khan may face in 2028"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "KRETINSKY",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He paid billions for a postbag that's getting lighter",
+    "2": "Czech billionaire whose postal firm could drop Saturday letters",
+    "3": "Daniel, the new owner who bought Royal Mail for £3.6bn"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "NSCALE",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A 'managed ramp-down' in the hills has the AI boom looking wobbly",
+    "2": "London datacentre firm pausing work on a big US site",
+    "3": "Nvidia-backed company that halted building for Anthropic"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A would-be $45bn tenant whose West Virginia home is on pause",
+    "2": "AI company waiting on a stalled Nscale datacentre cluster",
+    "3": "Developer of AI models for which the West Virginia site was being built"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "DIMON",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Banking boss who's unhappy about tax but still eyeing a tall order",
+    "2": "Wall Street chief who warned the UK over its bank surcharge rise"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "PYRAMID",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "An ancient Egyptian look is planned to tower over bankers' rivals",
+    "2": "Shape of the giant glass HQ JP Morgan plans in Canary Wharf",
+    "3": "The 265-metre triangular-faced design for the bank's new London tower"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "THAMES",
+   "article": "a41",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "A banker's glass giant hopes to admire its reflection here",
+    "2": "River beside which JP Morgan plans its new headquarters",
+    "3": "London river next to the planned Canary Wharf skyscraper"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "CHALMERS",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "He's found billions down the back of Canberra's sofa",
+    "2": "Australian minister unveiling an austere midyear budget",
+    "3": "Jim, the Treasurer announcing $13bn in savings"
+   },
+   "quality": 3
+  },
+  {
+   "answer": "BUNNINGS",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Aussie DIY favourite where hackers got more than nuts and bolts",
+    "2": "Wesfarmers chain reporting 70,000 records accessed",
+    "3": "Hardware retailer that is the latest company hit by a data breach"
+   },
+   "quality": 4
+  },
+  {
+   "answer": "OSTRICH",
+   "article": "a37",
+   "topic": "other",
+   "clues": {
+    "1": "Big bird whose plumes turned up where shoppers expected imitations",
+    "2": "Source of real feathers sold as faux by top fashion retailers",
+    "3": "Bird whose feathers were found in clothes labelled as fake"
+   },
+   "quality": 4
+  }
+ ]
+}

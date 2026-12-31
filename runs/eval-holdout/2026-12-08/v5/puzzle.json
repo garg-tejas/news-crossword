@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-12-08",
+ "grid": [
+  "###ABBA##",
+  "####A#U##",
+  "MOUNT#D#C",
+  "####T#I#O",
+  "#S##E###L",
+  "LAVERNE#M",
+  "#K##I###A",
+  "#A#JEPSEN",
+  "####S####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "ABBA",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Swedish foursome still ruling the UK album chart for longevity",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pink Floyd’s The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
+    "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BATTERIES",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Along with air fresheners and lightbulbs, they're up 8.7%",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
+    "url": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AUDI",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Volkswagen-owned brand with the four-ring badge, clashing with unions",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+    "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MOUNT",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "He opened the scoring, then saw Ridle Baku cancel it out",
+   "topic": "sports",
+   "source": {
+    "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+    "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "COLMAN",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "She flits from despair to delight to mania, then thinks about dinner",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pride and Prejudice just got given a new ending – and it changes everything",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "SAKA",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "clue": "Bukayo, the Arsenal and England star out with a thigh injury",
+   "topic": "sports",
+   "source": {
+    "title": "Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031",
+    "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LAVERNE",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "6 Music breakfast host stepping down from Desert Island Discs",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My 40s have taught me so much’: Lauren Laverne quits Desert Island Discs",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/lauren-laverne-steps-down-desert-island-discs",
+    "published_date": "2026-12-08"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JEPSEN",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Singer Carly Rae, back in the charts thanks to a video game",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grand Theft Auto VI has driven Carly Rae Jepsen’s lost 2015 banger into the charts. Now let’s get her to Christmas No 1!",
+    "url": "https://www.theguardian.com/music/2026/dec/08/grand-theft-auto-vi-has-driven-carly-rae-jepsens-lost-2015-banger-into-the-charts-now-lets-get-her-to-christmas-no-1",
+    "published_date": "2026-12-08"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "SAKA"
+    },
+    {
+     "word": "4A",
+     "guess": "MOUNT"
+    },
+    {
+     "word": "1A",
+     "guess": "ABBA"
+    },
+    {
+     "word": "2D",
+     "guess": "BATTERIES"
+    },
+    {
+     "word": "7A",
+     "guess": "LAVERNE"
+    },
+    {
+     "word": "3D",
+     "guess": "AUDI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "JEPSEN"
+    },
+    {
+     "word": "7A",
+     "guess": "LAVERNE"
+    },
+    {
+     "word": "1A",
+     "guess": "ABBA"
+    },
+    {
+     "word": "6D",
+     "guess": "SAKA"
+    },
+    {
+     "word": "3D",
+     "guess": "AUDI"
+    },
+    {
+     "word": "2D",
+     "guess": "BATTERIES"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "COLMAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LAVERNE"
+    },
+    {
+     "word": "6D",
+     "guess": "SAKA"
+    },
+    {
+     "word": "1A",
+     "guess": "ABBA"
+    },
+    {
+     "word": "2D",
+     "guess": "BATTERIES"
+    },
+    {
+     "word": "3D",
+     "guess": "AUDI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
