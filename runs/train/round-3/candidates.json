@@ -1,0 +1,933 @@
+{
+ "proposed": 43,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "HAVERTZ",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography with no tie to the story."
+  },
+  {
+   "answer": "CORBERAN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BAVUMA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography not tied to this match."
+  },
+  {
+   "answer": "INFANTINO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 would work on any day."
+  },
+  {
+   "answer": "POPOVIC",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is career biography that ignores the departure story."
+  },
+  {
+   "answer": "MAHREZ",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography with no tie to the article."
+  },
+  {
+   "answer": "LUCK",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BUBLE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a generic seasonal joke, not tied to this year's chart story."
+  },
+  {
+   "answer": "OCEAN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography that would work on any day."
+  },
+  {
+   "answer": "GHIBLI",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition using films not in the article."
+  },
+  {
+   "answer": "LESTAT",
+   "levels": [
+    "3"
+   ],
+   "why": "3 refers to the Tom Cruise film, not this story."
+  },
+  {
+   "answer": "CRANSTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is Breaking Bad trivia with no tie to the article."
+  },
+  {
+   "answer": "CHURCH",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography not tied to the listing."
+  },
+  {
+   "answer": "RAYNER",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography not tied to the listing."
+  },
+  {
+   "answer": "NARUTO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BITCOIN",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition with no tie to the article."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general description that would work on any day."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "FULHAM",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club weighing a new manager after a festive 4-0 home drubbing",
+    "2": "London football club, winless in nine league games, eyeing Vítor Pereira",
+    "3": "Craven Cottage football club where Álvaro Arbeloa is clinging to his job"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 22,
+    "3": 82
+   }
+  },
+  {
+   "answer": "ARBELOA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Football manager barracked by his own crowd after nine league games without a win",
+    "2": "Spanish football manager under pressure in west London after a brief Real Madrid spell",
+    "3": "Ex-Real Madrid defender called Álvaro, now struggling as Fulham's boss"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer whose Sunday goal ended a club scoring wait of more than two years",
+    "2": "Manchester United forward, back from a Barcelona loan and scoring again",
+    "3": "England forward Marcus, once frozen out at Old Trafford, now back in favour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BARCELONA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club where a forgotten forward won a league title while on loan",
+    "2": "Spanish football club where Marcus Rashford spent last season on loan",
+    "3": "Catalan football giants who borrowed Rashford and won La Liga"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 94
+   }
+  },
+  {
+   "answer": "RAYA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper left fuming by an 80th-minute leveller, urging his team to defend better",
+    "2": "Arsenal goalkeeper who says last season's standard is no longer good enough",
+    "3": "Spanish goalkeeper David, guarding the net for champions Arsenal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who appeared to handle the ball before volleying, yet the goal stood",
+    "2": "Arsenal's German forward, scorer of a disputed goal at Crystal Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 18,
+    "2": 75
+   }
+  },
+  {
+   "answer": "CORBERAN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "2": "Former Valencia manager in advanced talks to rescue bottom club Ipswich",
+    "3": "Spanish coach Carlos, once of West Brom, wanted at Portman Road"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 50
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose favoured coach chose to stay as England's No 2",
+    "2": "Bottom Premier League club in advanced talks with Carlos Corberán",
+    "3": "Suffolk football club known as the Tractor Boys, seeking a head coach"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BEDINGHAM",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter who told his wife it had been fun if this chance didn't work out",
+    "2": "South African batter whose sparkling 182 left England facing a record chase",
+    "3": "Durham and South Africa batter David, star of the second Test"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 1,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "DURHAM",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "County cricket side where a visiting batter learned to score mountains of runs",
+    "2": "English county cricket club that has had David Bedingham for six seasons",
+    "3": "North-east county cricket side based at Chester-le-Street, home to Bedingham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BAVUMA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricket captain who shrugged off a jarred hand to share a stand of 167",
+    "2": "South Africa's captain, who leapt back to flay Archer over cover"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Sports boss promising in March to reveal the bill for an abandoned sell-off plan",
+    "2": "Fifa president grilled in Doha over lawyers' fees for a scrapped project"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 88
+   }
+  },
+  {
+   "answer": "POPOVIC",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "National football coach whose Boxing Day decision to quit ended months of guesswork",
+    "2": "Australia's Socceroos coach, leaving with itchy feet for club football"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55
+   }
+  },
+  {
+   "answer": "MAHREZ",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer a writer loved imagining as a record shopper in a Kansas college town",
+    "2": "Algerian winger pictured browsing records at Love Garden during the World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 1,
+    "2": 35
+   }
+  },
+  {
+   "answer": "LUCK",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Thing a champion coach calls a word used by the mediocre to belittle winners",
+    "3": "Four-leaf clovers supposedly bring it, but De la Fuente says it's no factor"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CROSBY",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer back atop the US album chart after a record wait of nearly 69 years",
+    "2": "Vintage crooner whose festive compilation has just topped the US charts",
+    "3": "Bing, the crooner behind White Christmas, is a chart-topper again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BUBLE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose usual festive reign in the UK album chart was halted this year",
+    "2": "Canadian crooner held off the British top spot by Olivia Rodrigo"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80
+   }
+  },
+  {
+   "answer": "WHAM",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pop duo who won a hard-fought festive singles race for the third time",
+    "2": "Eighties pop duo whose Last Christmas is UK Christmas No 1 again",
+    "3": "George Michael and Andrew Ridgeley's pop duo, festive chart winners again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "OCEAN",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who ended a six-year song drought with a lo-fi post on Instagram",
+    "2": "R&B star Frank, whose surprise new song tells of a lonely Christmas"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80
+   }
+  },
+  {
+   "answer": "KFC",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fast-food chain where a song's dreamy couple tuck into their Christmas dinner",
+    "2": "Chicken chain name-checked as a festive feast in Frank Ocean's new song",
+    "3": "Colonel Sanders' chicken chain, a festive dinner spot in a new R&B song"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SLEIGH",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Vehicle a singer offers to help take over in a twinkly falsetto daydream",
+    "2": "Santa's vehicle, which Frank Ocean offers to lend a hand with in song",
+    "3": "Reindeer-drawn vehicle that gets a mention in Frank Ocean's new Christmas song"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 93,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KIKI",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film heroine, 13, who starts a courier business after returning a baby's pacifier",
+    "2": "Young witch heroine of a beloved Studio Ghibli comfort rewatch",
+    "3": "Broomstick-riding girl whose Delivery Service was animated by Miyazaki"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 78
+   }
+  },
+  {
+   "answer": "GHIBLI",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animation studio praised for adventurous yet sensitive heroines in a comfort rewatch",
+    "2": "Japanese animation studio behind Kiki's Delivery Service"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85
+   }
+  },
+  {
+   "answer": "LESTAT",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV antihero who turns glam rocker and boasts of an immortal appendage",
+    "2": "Anne Rice's vampire, now a shirtless rock star in his TV show's third season"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70
+   }
+  },
+  {
+   "answer": "CRANSTON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who thrashed about naked and got coated in glitter for a sitcom revival",
+    "2": "Actor back as accident-prone dad Hal in the Malcolm in the Middle revival"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 82
+   }
+  },
+  {
+   "answer": "CHURCH",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer performing What a Wonderful World at a busy London railway station",
+    "2": "Welsh songstress Charlotte, guesting on The Piano at Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RAYNER",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food critic back to defend his crown in a festive TV cook-off",
+    "2": "Restaurant critic Jay, returning to MasterChef for a festive rematch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65
+   }
+  },
+  {
+   "answer": "PIANO",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument that brings past TV winners back to a London station for a singalong",
+    "2": "Keyboard instrument giving its name to Claudia Winkleman's festive show",
+    "3": "Lang Lang's keyboard instrument, star of a Channel 4 station show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88,
+    "3": 96
+   }
+  },
+  {
+   "answer": "DOLPHINS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals that led a diving scientist from one illegal fish cage to another",
+    "2": "Clever Red Sea mammals filmed for 17 years by a Swiss scientist",
+    "3": "Clicking, leaping sea mammals like Flipper, stars of a new documentary"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FLASH",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "DJ whose childhood heroes were inventors, not boxers, according to his memoir",
+    "2": "Hip-hop pioneer Grandmaster, who calls himself a scientist masked as a DJ",
+    "3": "Grandmaster of the turntables who led the Furious Five"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 82,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MARCONI",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Inventor a young Bronx tinkerer idolised while unscrewing everything at home",
+    "2": "Italian radio inventor named as a childhood hero of Grandmaster Flash",
+    "3": "Italian wireless pioneer, a boyhood idol of a hip-hop DJ"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ANIME",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen genre that 41% of UK teenagers follow, says one streaming service",
+    "3": "Japan's cartoon style, as seen in Naruto and One Piece, booming in Britain"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "NARUTO",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Japanese ninja series that British teenagers are flocking to on TikTok",
+    "3": "Orange-clad ninja's anime series, a TikTok hit with British youngsters"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Asset that fell nine weeks running despite seemingly perfect conditions for it",
+    "2": "Cryptocurrency that lost almost half its value this year"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "HEINEKEN",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brewing giant that owns an Edinburgh pub now pouring a tiny local rival's IPA",
+    "2": "Dutch brewer that must share its taps with a guest beer in Scotland",
+    "3": "Amsterdam lager giant with the green bottles, owner of Star Pubs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SCOTLAND",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation whose guest beer rule is about to be copied across its border",
+    "2": "UK nation that let tied pubs stock a small brewer's guest ale in 2025",
+    "3": "Nation north of England whose pub rules are inspiring the Chancellor"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LEICESTER",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City housing the distribution centre of a budget retailer on the brink",
+    "2": "East Midlands city where struggling chain Poundstretcher has its depot",
+    "3": "Midlands city that reburied Richard III, home to a troubled retailer's depot"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer rescued just before Christmas by a Blackburn businessman's takeover",
+    "2": "Discount retail chain, a Poundstretcher rival, that escaped collapse",
+    "3": "High street bargain chain famous for its one-coin price tags, lately rescued"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "VIETJET",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airline promising to put fun back into flying as its first plane lands Down Under",
+    "2": "Vietnamese-backed airline challenging Qantas on Australian routes",
+    "3": "Hanoi-linked budget airline once known for bikini-clad cabin crew"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BIKINI",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Skimpy outfit worn by cabin crew in a new airline challenger's past stunts",
+    "2": "Two-piece swimwear that earned VietJet's flight attendants controversy",
+    "3": "Two-piece swimsuit named after an atoll, once VietJet's in-flight stunt wear"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SINGAPORE",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Country first to charge a tech firm in a saga over 576 computer servers",
+    "2": "Asian city-state taking Megaspeed to court over Nvidia chip shipments",
+    "3": "Island city-state with the Merlion, now prosecuting a chip-linked firm"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech company whose prized hardware sat inside servers at the heart of a court case",
+    "2": "AI chip maker whose products were allegedly smuggled towards China"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "BUTCHER",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Shopkeeper who says give the prime minister a chance, having had him in the shop",
+    "2": "Meat-selling tradesman Peter Cain, backing Burnham in Makerfield",
+    "3": "High street tradesman with a cleaver, quizzed about the new prime minister"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 75
+   }
+  }
+ ]
+}

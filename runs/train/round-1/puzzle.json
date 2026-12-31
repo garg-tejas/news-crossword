@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "######R#L",
+  "#####DOKU",
+  "I#P###M#D",
+  "R#I###A#W",
+  "A#CHIANTI",
+  "O#K###T#G",
+  "LULAMBA##",
+  "A#E###S##",
+  "####MOYES"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ROMANTASY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Book genre blending love stories with dragons and magic",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
+    "url": "https://www.theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LUDWIG",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Sitcom-style hit whose festive outing strands its puzzle-setter in a snowbound hotel",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "DOKU",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "Manchester City winger whose strike sank Newcastle",
+   "topic": "sports",
+   "source": {
+    "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "IRAOLA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Andoni, the Spanish boss now in the Anfield dugout",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "PICKLE",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Gherkin in vinegar, this festive season's unlikely drinks craze",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CHIANTI",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Tuscan red maturing in the cellar of the raided Antinori estate",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+    "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LULAMBA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Nicky Henderson's young chaser who has just stormed the King George VI Chase",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MOYES",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Everton boss serenaded with predictions of the sack after losing to Sunderland",
+   "topic": "sports",
+   "source": {
+    "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+    "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DOKU"
+    },
+    {
+     "word": "8A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "7A",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "5D",
+     "guess": "PICKLE"
+    },
+    {
+     "word": "4D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "1D",
+     "guess": "ROMANTASY"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIANTI"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DOKU"
+    },
+    {
+     "word": "7A",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "4D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "8A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "2D",
+     "guess": "LUDWIG"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIANTI"
+    },
+    {
+     "word": "1D",
+     "guess": "ROMANTASY"
+    },
+    {
+     "word": "5D",
+     "guess": "PICKLE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "3A",
+     "guess": "DOKU"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIANTI"
+    },
+    {
+     "word": "7A",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "4D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "1D",
+     "guess": "ROMANTASY"
+    },
+    {
+     "word": "5D",
+     "guess": "PICKLE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

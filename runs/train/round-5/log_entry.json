@@ -1,0 +1,128 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 6.31,
+  "entertainment_fan": 5.5,
+  "current_affairs_fan": 5.75
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.521,
+  "entertainment_fan": 0.714,
+  "current_affairs_fan": 0.714
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was slightly too easy: the sports and current affairs fans solved 7 and the entertainment fan solved 6, against predictions of 6.31, 5.75 and 5.5. That is for the solve model, which has already been refitted. R2 held up: the two wrong guesses were the right kind of thing (PEUGEOT for RENAULT at ______T, TZOLIS for MBEUMO at ______), and nobody entered a verb or common noun for a name. The other misses were blanks on level 1 clues outside the solver's topic (LAMPARD twice at _____R_, RENAULT once), which is how level 1 is meant to work. R1's expectation was not met: COATES was clued only as 'Britain's richest businesswoman, a betting tycoon from Stoke', with nothing about the £276m pay and dividends in the headline. RUSHMORE and MONET, also level 3, show the better pattern of a familiar description plus the day's news.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.2303,
+   1.3986,
+   0.5618
+  ],
+  "own_topic": [
+   1.9147,
+   1.9466,
+   0.7802
+  ],
+  "headline_self": [
+   0.7019,
+   0.6227,
+   0.6972
+  ],
+  "headline_other": [
+   -0.4255,
+   -0.3615,
+   0.6545
+  ],
+  "own_x_headline": [
+   0.0764,
+   0.0638,
+   0.6815
+  ],
+  "clue_overlap": [
+   0.0841,
+   0.0472,
+   0.686
+  ],
+  "directness": [
+   0.5485,
+   0.542,
+   0.5734
+  ],
+  "off_x_directness": [
+   0.8315,
+   0.8357,
+   0.6459
+  ],
+  "guessable": [
+   0.3871,
+   0.3299,
+   0.3263
+  ],
+  "length": [
+   0.0074,
+   -0.0932,
+   0.4474
+  ],
+  "crossings": [
+   0.4562,
+   0.3298,
+   0.4455
+  ],
+  "is_sports_fan": [
+   0.2549,
+   0.2288,
+   0.4266
+  ],
+  "is_entertainment_fan": [
+   -0.0208,
+   -0.0344,
+   0.4238
+  ],
+  "is_current_affairs_fan": [
+   0.0735,
+   0.1553,
+   0.4246
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "Tie every clue, names included, to what happened in that day's story. Career records, past feats and familiar descriptions may support it but are not the day's news; if the clue would work unchanged another day, rewrite it.",
+   "text": "Every clue, level 3 and names included, must include a detail of that day's news. A familiar description, career record or past feat may sit beside it, never replace it; if the clue would work unchanged another day, rewrite it.",
+   "reason": "The slip came in a level 3 clue, where a well-known description feels sufficient on its own. Naming level 3 and saying the description may accompany the news but never replace it closes that gap.",
+   "evidence": "COATES was clued 'Britain's richest businesswoman, a betting tycoon from Stoke', a standing description that omits the headline news of her £276m pay and dividends. RUSHMORE ('joined by Trump via AI') and MONET ('heading to Tate Modern in 2027') paired familiar facts with the story, and all three personas solved both.",
+   "expectation": "Every level 3 clue pairs its familiar description with a detail of that day's news, and no clue at any level could be reused unchanged on another day."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

@@ -1,0 +1,137 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.43,
+  "entertainment_fan": 5.64,
+  "current_affairs_fan": 5.81
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.647,
+  "entertainment_fan": 0.67,
+  "current_affairs_fan": 0.619
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas solved 6 of 8, inside the band and close to the predicted 5.43 to 5.81, so overall difficulty needs no comment beyond the refit. The clearest fairness problem was ITOJE: 'Captain penalised for cynically delaying a try in a festive thriller' never named the sport or signalled a surname, and both non-sports fans wrote STALL at _T___, answering the action instead of the person. SIEMENS was left blank by two solvers at _____N_. It was a level 1 clue, so misses are expected, but 'Manufacturer' with an unexplained 'selection' gave no hint of the industry. The current affairs fan's DOMBEYS for DICKENS looks like a solver slip, since the clue plainly asked for an author. LARRY was solved by everyone, but its clue, 'Famous No 10 cat who has seen a string of prime ministers', has nothing from that day's story, a gap R1 misses because it covers only dictionary words.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.0417,
+   0.9749,
+   0.629
+  ],
+  "own_topic": [
+   1.35,
+   1.7195,
+   0.8124
+  ],
+  "headline_self": [
+   0.295,
+   0.4102,
+   0.716
+  ],
+  "headline_other": [
+   -0.3335,
+   -0.2398,
+   0.6392
+  ],
+  "own_x_headline": [
+   0.1261,
+   0.1045,
+   0.6735
+  ],
+  "clue_overlap": [
+   0.1402,
+   0.069,
+   0.6889
+  ],
+  "directness": [
+   0.9574,
+   0.7846,
+   0.5788
+  ],
+  "off_x_directness": [
+   0.9754,
+   1.019,
+   0.6983
+  ],
+  "guessable": [
+   0.3642,
+   0.3208,
+   0.5471
+  ],
+  "length": [
+   0.0444,
+   0.2342,
+   0.4634
+  ],
+  "crossings": [
+   0.1055,
+   0.4462,
+   0.4388
+  ],
+  "is_sports_fan": [
+   0.0279,
+   0.0598,
+   0.4497
+  ],
+  "is_entertainment_fan": [
+   0.1728,
+   0.1697,
+   0.4512
+  ],
+  "is_current_affairs_fan": [
+   0.0598,
+   0.0141,
+   0.4489
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "For common nouns, genres, foods and other dictionary words, build the clue on a concrete detail from the story: who, where or what happened. A short gloss may support it, but if the clue would work unchanged on any other day, rewrite it.",
+   "text": "Tie every clue, for names as well as dictionary words, to a concrete detail from the day's story: who, where or what happened. A familiar description may support it, but if the clue would work unchanged on any other day, rewrite it.",
+   "reason": "The rule covered only dictionary words, but well-known names also tempt the writer into standing descriptions that ignore the day's story and break the fixed requirement.",
+   "evidence": "LARRY was clued 'Famous No 10 cat who has seen a string of prime ministers', with no mention of the pet dog plan in the headline. By contrast, the RABADA clue paired a familiar description with the Centurion bat mishap.",
+   "expectation": "Every clue, including those for famous names, contains at least one detail traceable to that day's article, and none could be reused unchanged on another day."
+  },
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "When the answer is a title or a name, say accurately what kind of thing it is (TV detective drama, novel, winger, trainer). Avoid loose labels such as '-style hit', and make clear whether the title or a character is wanted.",
+   "text": "Say accurately what kind of thing the answer is, including its field (cricket umpire, TV detective drama, car maker). Avoid loose labels, and make clear whether a title, a surname or a character is wanted, so no action in the clue reads as the answer.",
+   "reason": "A bare role such as captain or manufacturer hides the field, and a vivid verb can then be mistaken for the thing being asked for. Naming the kind and field is fair at every level and does not single out the answer.",
+   "evidence": "For ITOJE, both the entertainment and current affairs fans guessed STALL from 'cynically delaying a try'; the clue named no sport. SIEMENS was clued only as 'Manufacturer' and was left blank twice at _____N_.",
+   "expectation": "Wrong guesses on name and title answers are of the right kind (a person for a person, a company for a company), with no solver entering a verb or common noun where a name is wanted."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}

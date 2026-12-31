@@ -1,0 +1,914 @@
+{
+ "proposed": 39,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "TIGERS",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition not tied to the story."
+  },
+  {
+   "answer": "MOYES",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography that would work any day."
+  },
+  {
+   "answer": "VANCE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography that would work any day."
+  },
+  {
+   "answer": "RUBIO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography that would work any day."
+  },
+  {
+   "answer": "HAWKE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general filmography, not tied to the story."
+  },
+  {
+   "answer": "ALCARAZ",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general knowledge, not tied to the story."
+  },
+  {
+   "answer": "WAITROSE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "LUDWIG",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition not tied to the special."
+  },
+  {
+   "answer": "SUCHET",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography."
+  },
+  {
+   "answer": "CLUEDO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "BLOBBY",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general TV trivia, not tied to the story."
+  },
+  {
+   "answer": "TOTORO",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "CAPYBARA",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1 also fits the labrador (8 letters), another companion in Flow. 3 is a general definition."
+  },
+  {
+   "answer": "ZELDA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general knowledge, not tied to the story."
+  },
+  {
+   "answer": "GROMIT",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "ELBA",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3 is general biography."
+  },
+  {
+   "answer": "DOKU",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general description, not tied to the match."
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general description."
+  },
+  {
+   "answer": "GRUEV",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography."
+  },
+  {
+   "answer": "STATUE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "ARTETA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography."
+  },
+  {
+   "answer": "MADDISON",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general biography."
+  },
+  {
+   "answer": "AZTECA",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3 is general football history."
+  },
+  {
+   "answer": "COLOGNE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "FIESTA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "ICEHOUSE",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3 is general music trivia."
+  },
+  {
+   "answer": "JUMANJI",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general film history, not the new release."
+  },
+  {
+   "answer": "GODZILLA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "WINE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a dictionary definition."
+  },
+  {
+   "answer": "CHIANTI",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is general film trivia."
+  },
+  {
+   "answer": "CASHMERE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a dictionary definition."
+  },
+  {
+   "answer": "NVIDIA",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general description."
+  },
+  {
+   "answer": "BOOKTOK",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a general definition."
+  },
+  {
+   "answer": "ROMANTASY",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "3 is general genre trivia."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "IRAOLA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who raged that officials will always find a way to justify decisions",
+    "2": "Liverpool manager left fuming at a rule that had his defender waiting off the pitch",
+    "3": "Andoni, the Spanish boss now in the Anfield dugout"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 4,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TIGERS",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Team nickname for the hosts who have been dishing out maulings to visitors",
+    "2": "Animal nickname of Hull's side, still unbeaten at home after holding Liverpool"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "LULAMBA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Racehorse whose trainer says he just wants to play around like a puppy",
+    "2": "Five-year-old racehorse who romped home by 13 lengths at Kempton",
+    "3": "Nicky Henderson's young chaser who has just stormed the King George VI Chase"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 3,
+    "3": 12
+   }
+  },
+  {
+   "answer": "MOYES",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager whose 600th game in charge ended with his own fans joining the jeers",
+    "2": "Everton boss serenaded with predictions of the sack after losing to Sunderland"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose wantaway owners are told to spend in January or own a sinking asset",
+    "2": "Football club whose own supporters turned on the boss during a 2-0 home defeat",
+    "3": "Merseyside football club nicknamed the Toffees, currently struggling badly"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 12,
+    "3": 92
+   }
+  },
+  {
+   "answer": "VANCE",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician booed by young men at a convention that was meant to lift him",
+    "2": "Vice-president whose White House hopes are being pecked at by Fox News"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RUBIO",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician a media mogul reportedly fancies as his party's next standard-bearer",
+    "2": "Secretary of state whom Rupert Murdoch is said to prefer for 2028"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70
+   }
+  },
+  {
+   "answer": "HAWKE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose rambling, mushroom-fuelled awards speech is played for drama on screen",
+    "2": "Film star playing a bookshop-owning citizen journalist in The Lowdown"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65
+   }
+  },
+  {
+   "answer": "PICKLE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Flavour so divisive that its fans want hats declaring which people they are",
+    "2": "Briny snack now flavouring grown-up soft drinks, crisps and even lip balm",
+    "3": "Gherkin in vinegar, this festive season's unlikely drinks craze"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALCARAZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sports champion spotted swigging a sour kitchen liquid to fend off cramp",
+    "2": "Wimbledon tennis champion who sips gherkin juice during matches"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer where sales of a boozeless spiced tomato tipple have leapt 130%",
+    "2": "Supermarket whose trend expert says grown-ups now crave briny soft drinks"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 35
+   }
+  },
+  {
+   "answer": "LUDWIG",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sitcom-style hit whose festive outing strands its puzzle-setter in a snowbound hotel",
+    "2": "David Mitchell's cosy crime drama, whose Christmas special left a critic cold"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SUCHET",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guest actor playing a brusque doctor who keeps winning arguments at a hotel",
+    "2": "Poirot actor who checks into the Ludwig Christmas special"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CLUEDO",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Board game whose flavour hangs over a snowed-in festive TV puzzle",
+    "2": "Country-house board game that tinges the Ludwig Christmas special"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "BLOBBY",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Goggle-eyed guest judge asked to guess who is inside the Christmas costumes",
+    "2": "Pink spotted TV character joining the panel on The Masked Singer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 25
+   }
+  },
+  {
+   "answer": "TOTORO",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cartoon neighbour recommended for slobbing out, with a ride on a feline bus",
+    "2": "Studio Ghibli creature whose film features the magical catbus"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "CAPYBARA",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Giant rodent among the cat's companions in the Oscar-winning film Flow"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 92
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game series whose 1998 fairytale returns as a nostalgia bomb for millennials",
+    "2": "Nintendo adventure series back with a lavish remake of Ocarina of Time"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "GROMIT",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cartoon character in the title of a tear-jerking tribute to a studio turning 50",
+    "2": "Plasticine dog whose name appears in the Aardman anniversary documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 90
+   }
+  },
+  {
+   "answer": "ELBA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor fronting a documentary about the charity set up by King Charles"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 55
+   }
+  },
+  {
+   "answer": "DOKU",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer who replied instantly after his own goalkeeper gifted an equaliser",
+    "2": "Manchester City winger whose strike sank Newcastle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 6,
+    "2": 60
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who held off all comers to latch onto a pass that split the defence",
+    "2": "Manchester City centre-forward who surged clear to score at Newcastle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90
+   }
+  },
+  {
+   "answer": "GRUEV",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfield unfortunate who scored from over 30 metres at the wrong end",
+    "2": "Leeds player whose blind back-pass became a blooper against Aston Villa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30
+   }
+  },
+  {
+   "answer": "STATUE",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Tribute that admirers, a royal included, suggest a manager has earned",
+    "2": "Monument some Villa fans think Unai Emery deserves outside the ground"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who made a noise like a siren to warn about struggling opponents",
+    "2": "Arsenal boss who says he would rather win 3-2 than 1-0"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Club likened to an elite hair replacement system after a festive stroll",
+    "2": "Football club flying up to second after thrashing Fulham 4-0",
+    "3": "Seaside football club nicknamed the Seagulls, riding high this season"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MADDISON",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder whose sixth-minute tenacity ended a five-match wait for victory",
+    "2": "Spurs playmaker whose scrappy early goal beat Bournemouth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65
+   }
+  },
+  {
+   "answer": "AZTECA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "2": "Mexico City stadium where the hosts met England at the World Cup"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "COLOGNE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City whose mayor calls a carmaker's planned exit shattering",
+    "2": "German city where Ford will stop building cars in 2028"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70
+   }
+  },
+  {
+   "answer": "FIESTA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Small car model that rolled off a riverside production line until 2023",
+    "2": "Popular Ford hatchback once built at the Cologne plant"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ICEHOUSE",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Australian rock band fronted by Iva Davies, preparing an anniversary tour"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 60
+   }
+  },
+  {
+   "answer": "JUMANJI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film franchise whose allegedly final outing has a wrestler-turned-star play a mum",
+    "2": "Body-swap game franchise returning to cinemas with Kevin Hart and the Rock"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92
+   }
+  },
+  {
+   "answer": "GODZILLA",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "1": "Creature's name given to a phenomenon that has lured whale sharks north",
+    "2": "Movie monster nickname for this year's record-breaking El Niño"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65
+   }
+  },
+  {
+   "answer": "WINE",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Loot hauled off in two lorries, using the victims' own forklifts",
+    "2": "Drink of which 30,000 bottles vanished from a Tuscan warehouse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CHIANTI",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tipple named on the brown tag of a barrel as an anxious boss stood by",
+    "2": "Tuscan red maturing in the cellar of the raided Antinori estate"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80
+   }
+  },
+  {
+   "answer": "CASHMERE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fabric said to announce that the disruptor is now the establishment",
+    "2": "Luxury wool that tech bros are trading up to from their fleeces"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss urged the Davos crowd to join a historic buildout",
+    "2": "Chipmaker led by Jensen Huang, cheerleader for the datacenter boom"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 97
+   }
+  },
+  {
+   "answer": "BOOKTOK",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Online community credited with helping love stories fly off the shelves",
+    "2": "Social media reading craze boosting sales of romance novels"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 80
+   }
+  },
+  {
+   "answer": "ROMANTASY",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Book genre blending love stories with dragons and magic"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 75
+   }
+  }
+ ]
+}

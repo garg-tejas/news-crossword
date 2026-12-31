@@ -1,0 +1,855 @@
+{
+ "proposed": 41,
+ "rejected_by_code": [
+  {
+   "answer": "PADDINGTON",
+   "why": "length"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "GUNTER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CAICEDO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CHELSEA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "THIAGO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARNES",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TENNANT",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article says it is a first for HIGNFY, not that Tennant is a first-time quiz host."
+  },
+  {
+   "answer": "FEATHER",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WILDE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DJANGO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LARRY",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the feared pet is the PM's dog arriving at No 10, not a new pet next door."
+  },
+  {
+   "answer": "ODYSSEY",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose boss sees no reason he'd leave in next month's window",
+    "2": "Manchester United forward praised by his captain for always playing with joy",
+    "3": "England forward, once loaned to Barcelona, now sparking a Manchester United revival"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 22,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MBEUMO",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger who sold a dummy and won a footrace to set up a second-minute goal",
+    "2": "Manchester United attacker whose cross gave Rashford a flying start",
+    "3": "Cameroon forward, ex-Brentford, who teed up Manchester United's early goal against Sunderland"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Official who kept running the touchline into a second trimester",
+    "2": "Assistant referee who swapped a chemistry lab for World Cup history",
+    "3": "American assistant referee in the first all-female crew at a men's World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 20
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "New head coach whose first match in charge comes on Friday against West Ham",
+    "2": "Former Arsenal midfielder swapping Oxford's dugout for a relegation scrap",
+    "3": "Welsh midfield great named Aaron, now head coach at Bristol City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GUNTER",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Ex-Wales defender joining Aaron Ramsey's backroom staff at Bristol City",
+    "3": "Chris, the much-capped Wales right-back now helping Aaron Ramsey coach"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TZOLIS",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Attacker who, for now, mainly fills space energetically, yet sealed a comeback",
+    "2": "Arsenal forward whose goal helped the champions scrape past Fulham",
+    "3": "Greek winger Christos who completed Arsenal's comeback against Fulham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 60
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea midfielder whose two goals set up a rout at Ipswich",
+    "3": "Ecuador's Moisés, a Chelsea midfielder with a rare double at Portman Road"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "London football club that ran riot 4-0 against bottom side Ipswich",
+    "3": "Stamford Bridge football club, now managed by Xabi Alonso, winning 4-0"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MINGS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender who began by putting out fires, then left his side a man short",
+    "2": "Aston Villa defender whose red card sparked a Liverpool fightback",
+    "3": "Tyrone, the England centre-back sent off as Villa lost 5-2"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose travelling fans sang Christmas songs through a comeback",
+    "2": "Football club that fought back from two down to hit five past Aston Villa",
+    "3": "Anfield football club that turned 2-0 down into a 5-2 win"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who says the human side of video refereeing is having a bad time",
+    "2": "Coventry manager left aghast by a penalty and a red card against Brentford",
+    "3": "Chelsea's record scorer, now a manager, fuming at VAR at Coventry"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "THIAGO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Brentford's Brazilian striker who scored once and set up two",
+    "3": "Brentford forward Igor, scorer from the spot in a 3-1 win at Coventry"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Newcastle winger who scored twice before Nottingham Forest fought back",
+    "3": "Harvey, the ex-Leicester winger who bagged a brace against Forest"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EFIRA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who says she felt inferior to people she admired until she was 35",
+    "2": "Former TV talent show host now tipped for an Oscar nod as an actress",
+    "3": "Belgian-born French film star of All of a Sudden, up for a Golden Globe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 8,
+    "3": 45
+   }
+  },
+  {
+   "answer": "CANNES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festival where two co-stars of a three-hour drama shared one prize",
+    "2": "French film festival where Virginie Efira was named best actress",
+    "3": "Riviera film festival famous for the Palme d'Or, where Efira triumphed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV show whose behind-the-scenes science a critic found thuddingly obvious",
+    "2": "BBC reality game whose psychology Hannah Fry is probing",
+    "3": "Reality TV hit where Claudia Winkleman picks secret villains in a castle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TENNANT",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Scottish actor hosting an end-of-year special of Have I Got News for You",
+    "3": "Former Doctor Who star David, taking charge of a festive news quiz"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shape of a pin that vanished from a student's outfit before broadcast",
+    "3": "Bird's plume, worn as a rainbow badge that the BBC digitally removed"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "3": 40
+   }
+  },
+  {
+   "answer": "OATES",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Novelist who was told she was not a nice person, then said sorry",
+    "2": "Author who apologised to a Hollywood actor's mum over posts about his looks",
+    "3": "Joyce Carol, the prolific American novelist in an X spat over Seth Rogen"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose mum jumped online to defend how he looks",
+    "2": "Comedy actor in The Invite whom a novelist called unattractive",
+    "3": "Canadian star of Knocked Up, at the centre of an author's apology"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 88
+   }
+  },
+  {
+   "answer": "WILDE",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actress Olivia who plays Seth Rogen's partner in The Invite",
+    "3": "Booksmart director Olivia, co-starring with Rogen in a talked-about comedy"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Painter whose coming London show is about far more than pond flowers",
+    "2": "French painter whose whole career gets a Tate Modern show next year",
+    "3": "Impressionist painter of water lilies, heading to Tate Modern in 2027"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 35,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BAUHAUS",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Design movement whose renovated archive is a treat in store for 2027",
+    "2": "German art school movement tipped among next year's cultural unmissables",
+    "3": "Gropius's German design school, billed as 'burnished' in a 2027 preview"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose look back at youth sent a critic digging into a 1992 album",
+    "2": "Pop star whose album Erotica a writer belatedly fell for this year",
+    "3": "The Queen of Pop, whose Confessions II sparked a dive into her past"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DJANGO",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "First name of the gypsy jazz guitarist a writer now plays in a bookshop",
+    "3": "Reinhardt's first name, shared with a Tarantino western hero"
+   },
+   "quality": {
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Downing Street cat a reader hopes can move north to dodge a PM's dog",
+    "3": "Famous No 10 mouser, subject of a letter about Burnham's pet plans"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion house whose staff town hall leaked, to its boss's great regret",
+    "2": "Italian luxury label whose top shoppers were likened to livestock",
+    "3": "Kering's biggest fashion brand, famed for its double-G logo, in a PR mess"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COWS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Farm animals that a fashion boss invoked when describing big spenders",
+    "2": "Animals that Gucci's top customers were said to be milked like",
+    "3": "Dairy animals at the heart of a luxury boss's embarrassing remark"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RENAULT",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Carmaker where an under-fire fashion chief spent five years at the wheel",
+    "2": "French car company once led by Luca de Meo before his luxury job",
+    "3": "Maker of the Clio, former home of the boss in Gucci's leaked video row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer that had a record number of till visits yet no growth in takings",
+    "2": "German discount grocer that sold 47m pigs in blankets this Christmas",
+    "3": "Budget supermarket rival of Lidl, reporting flat festive sales"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LIDL",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Grocer whose share crept up to 8.5% while a bigger rival slipped",
+    "2": "Rival discounter gaining ground on Aldi, according to retail analysts",
+    "3": "German supermarket chain with a blue and yellow logo, nibbling at Aldi"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "OPENREACH",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Network firm shifting tens of thousands a week before a January deadline",
+    "2": "BT subsidiary racing to move landlines off old copper wires",
+    "3": "Company that looks after most UK broadband lines, ending old-style phones"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal whose ageing network will host temporary 'lifeboat' services",
+    "2": "Metal in the old phone lines that BT is retiring on 31 January",
+    "3": "Reddish-brown metal giving way to broadband for Britain's landlines"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SNAPCHAT",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Messaging app set to get default time limit settings for teenagers",
+    "2": "App whose owner will pay up to $500m to settle child privacy claims",
+    "3": "Disappearing-message app with a ghost logo, settling with US states"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ALLBIRDS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Struggling company that swapped woolly footwear for a tech gamble",
+    "2": "Sneaker maker loved in Silicon Valley that announced a leap into AI",
+    "3": "Wool trainer brand whose pivot to artificial intelligence raised eyebrows"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RUSHMORE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Landmark where a president used AI to picture his own face in stone",
+    "2": "Mountain monument that Trump's AI image had him carved into",
+    "3": "South Dakota mountain with four presidents' heads, joined by Trump via AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95,
+    "3": 99
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Christopher Nolan's Homeric epic, one of the year's big box office draws"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 97
+   }
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Boss whose pay packet came to £276m even as company profits slumped",
+    "2": "Bet365 boss Denise, whose earnings from gambling have passed £3bn",
+    "3": "Britain's richest businesswoman, a betting tycoon from Stoke"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CASSOCK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Garment a banned coach wore while perched on a ladder behind a fence",
+    "2": "Priest's robe used as a disguise by an Italian football coach",
+    "3": "Long clerical gown, worn by a coach to dodge his touchline ban"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DUCK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Animal whose presidential meeting earns a nod in the alternative awards",
+    "2": "Waterbird that met a president, starring in a sports review of the year",
+    "3": "Quacking bird among the animal cameos in 2026's offbeat sports awards"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 75
+   }
+  }
+ ]
+}

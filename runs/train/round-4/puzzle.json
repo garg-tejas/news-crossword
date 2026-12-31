@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "R#####F##",
+  "U###ZELDA",
+  "L#####E#U",
+  "LEEDS#M#S",
+  "I#X###I#T",
+  "#DOWMAN#E",
+  "##D#U#G#N",
+  "##U#S####",
+  "##S#K####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RULLI",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Stand-in goalkeeper whose stunning double save had opponents celebrating too soon",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City drop Donnarumma then two points at improved Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FLEMING",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Former New Zealand cricket captain now coaching England, fuming after defeat by South Africa",
+   "topic": "sports",
+   "source": {
+    "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ZELDA",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Video game franchise whose long-awaited film is expected to rake it in next year",
+   "topic": "entertainment",
+   "source": {
+    "title": "Why 2026 was the best year for gamer cinema yet",
+    "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "AUSTEN",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Novelist whose relatives run a literary prize caught up in an AI row",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Yorkshire football club playing in white at Elland Road, now flying high after a 5-0 romp",
+   "topic": "sports",
+   "source": {
+    "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+    "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "EXODUS",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Great departure of Londoners to the rest of Britain, blamed largely on housing costs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DOWMAN",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Arsenal wonderkid who became the Premier League's youngest ever goalscorer against Everton",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8D",
+   "answer": "MUSK",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Billionaire who gets a four-hour documentary, voiced on screen by a digital avatar",
+   "topic": "entertainment",
+   "source": {
+    "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+    "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "1D",
+     "guess": "RULLI"
+    },
+    {
+     "word": "2D",
+     "guess": "FLEMING"
+    },
+    {
+     "word": "7A",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "3A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "6D",
+     "guess": "EXODUS"
+    },
+    {
+     "word": "8D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2D",
+     "guess": "FLEMING"
+    },
+    {
+     "word": "7A",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "6D",
+     "guess": "EXODUS"
+    },
+    {
+     "word": "3A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "FLEMING"
+    },
+    {
+     "word": "5A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "4D",
+     "guess": "AUSTEN"
+    },
+    {
+     "word": "7A",
+     "guess": "DOWMAN"
+    },
+    {
+     "word": "6D",
+     "guess": "EXODUS"
+    },
+    {
+     "word": "8D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

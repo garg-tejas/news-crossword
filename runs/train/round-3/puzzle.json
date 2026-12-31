@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "####L####",
+  "HEINEKEN#",
+  "A###I####",
+  "V#LUCK##M",
+  "E###E#P#A",
+  "R#IPSWICH",
+  "T###T#A#R",
+  "Z#OCEAN#E",
+  "####R#O#Z"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LEICESTER",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Midlands city that reburied Richard III, home to a troubled retailer's depot",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "HEINEKEN",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Brewing giant that owns an Edinburgh pub now pouring a tiny local rival's IPA",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "HAVERTZ",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Striker who appeared to handle the ball before volleying, yet the goal stood",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence ",
+    "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "LUCK",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Four-leaf clovers supposedly bring it, but De la Fuente says it's no factor",
+   "topic": "sports",
+   "source": {
+    "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+    "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MAHREZ",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Footballer a writer loved imagining as a record shopper in a Kansas college town",
+   "topic": "sports",
+   "source": {
+    "title": " In the US, the 2026 World Cup already feels like little more than a moment in time",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "PIANO",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Lang Lang's keyboard instrument, star of a Channel 4 station show",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "IPSWICH",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Suffolk football club known as the Tractor Boys, seeking a head coach",
+   "topic": "sports",
+   "source": {
+    "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+    "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "OCEAN",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "Singer who ended a six-year song drought with a lo-fi post on Instagram",
+   "topic": "entertainment",
+   "source": {
+    "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+    "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "IPSWICH"
+    },
+    {
+     "word": "5D",
+     "guess": "PIANO"
+    },
+    {
+     "word": "7A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "2D",
+     "guess": "HAVERTZ"
+    },
+    {
+     "word": "3A",
+     "guess": "LUCK"
+    },
+    {
+     "word": "4D",
+     "guess": "MAHREZ"
+    },
+    {
+     "word": "1D",
+     "guess": "LEICESTER"
+    },
+    {
+     "word": "2A",
+     "guess": "HEINEKEN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "LUCK"
+    },
+    {
+     "word": "7A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "5D",
+     "guess": "PIANO"
+    },
+    {
+     "word": "6A",
+     "guess": "IPSWICH"
+    },
+    {
+     "word": "1D",
+     "guess": "LEICESTER"
+    },
+    {
+     "word": "2A",
+     "guess": "HEINEKEN"
+    },
+    {
+     "word": "2D",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "HEINEKEN"
+    },
+    {
+     "word": "3A",
+     "guess": "LUCK"
+    },
+    {
+     "word": "1D",
+     "guess": "LEICESTER"
+    },
+    {
+     "word": "5D",
+     "guess": "PIANO"
+    },
+    {
+     "word": "6A",
+     "guess": "IPSWICH"
+    },
+    {
+     "word": "2D",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "7A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

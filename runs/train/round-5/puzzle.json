@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "########R",
+  "LAMPARD#E",
+  "#####U##N",
+  "COATES##A",
+  "A#L##H##U",
+  "N#D##M##L",
+  "N#I#MONET",
+  "E####R###",
+  "S##MBEUMO"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RENAULT",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Carmaker where an under-fire fashion chief spent five years at the wheel",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "LAMPARD",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Manager who says the human side of video refereeing is having a bad time",
+   "topic": "sports",
+   "source": {
+    "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RUSHMORE",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "South Dakota mountain with four presidents' heads, joined by Trump via AI",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "COATES",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Britain's richest businesswoman, a betting tycoon from Stoke",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CANNES",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Festival where two co-stars of a three-hour drama shared one prize",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+    "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ALDI",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "German discount grocer that sold 47m pigs in blankets this Christmas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MONET",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "clue": "Impressionist painter of water lilies, heading to Tate Modern in 2027",
+   "topic": "entertainment",
+   "source": {
+    "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MBEUMO",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Winger who sold a dummy and won a footrace to set up a second-minute goal",
+   "topic": "sports",
+   "source": {
+    "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+    "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MBEUMO"
+    },
+    {
+     "word": "4A",
+     "guess": "COATES"
+    },
+    {
+     "word": "6A",
+     "guess": "MONET"
+    },
+    {
+     "word": "2A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSHMORE"
+    },
+    {
+     "word": "1D",
+     "guess": "PEUGEOT"
+    },
+    {
+     "word": "4D",
+     "guess": "CANNES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MONET"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSHMORE"
+    },
+    {
+     "word": "4A",
+     "guess": "COATES"
+    },
+    {
+     "word": "4D",
+     "guess": "CANNES"
+    },
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "MBEUMO"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "1D",
+     "guess": "RENAULT"
+    },
+    {
+     "word": "4A",
+     "guess": "COATES"
+    },
+    {
+     "word": "6A",
+     "guess": "MONET"
+    },
+    {
+     "word": "4D",
+     "guess": "CANNES"
+    },
+    {
+     "word": "7A",
+     "guess": "TZOLIS"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSHMORE"
+    },
+    {
+     "word": "7A",
+     "guess": "MBEUMO"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
