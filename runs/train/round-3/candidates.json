@@ -1,0 +1,1537 @@
+{
+ "proposed": 76,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "RASHFORD",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the school meals campaigning is not in the article."
+  },
+  {
+   "answer": "BUBLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "QANTAS",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "1 and 2 fit Virgin (also 6 letters) as well as Qantas."
+  },
+  {
+   "answer": "SAMIH",
+   "levels": [
+    "2"
+   ],
+   "why": "2 fits Sonja (also 5 letters) equally."
+  },
+  {
+   "answer": "SNIFF",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who ended a club goal drought of over two years from the No 9 spot",
+    "2": "England forward, once frozen out at Old Trafford, who is scoring again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose goalkeeper was left fuming by an 80th-minute leveller on Sunday",
+    "2": "Reigning champion club held by lowly Crystal Palace despite a disputed goal",
+    "3": "The Gunners, a club still top of the league despite a winter wobble"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Struggling club whose own crowd barracked the manager after a third straight defeat",
+    "2": "West London club weighing a change of manager after nine league games without a win",
+    "3": "Craven Cottage club where Álvaro Arbeloa's job is hanging by a thread"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 18,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "IPSWICH",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose favoured coach chose to stay a No 2, sending bosses to another target",
+    "2": "Bottom-placed club in advanced talks with a former Valencia manager",
+    "3": "Suffolk's Tractor Boys, a club courting Carlos Corberán to beat the drop"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager whose points target now demands a perfect run all the way to May",
+    "2": "Title-chasing manager who challenged his players to reach 100 points",
+    "3": "Spanish boss of the Gunners, still four points clear despite a wobble"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose beautiful pass helped make a goal in a bonkers nine-goal semi-final",
+    "2": "England forward whose lovely pass teed up Luis Díaz for a stunning goal",
+    "3": "England captain and Bayern Munich striker who set up a goal of the year contender"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "President who has promised to reveal the bill for an ill-fated sell-off plan",
+    "2": "Football chief grilled in Doha over money spent on a scrapped commercial scheme",
+    "3": "Fifa boss pledging to show what his abandoned rights sale plan cost"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SPAIN",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Country whose coach found his path through a tiny newspaper advert",
+    "2": "Football nation whose giggling coach says luck is a word for the mediocre",
+    "3": "Country that won the 2026 World Cup under Luis de la Fuente"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARCELONA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Club where a loaned forward helped win a title, yet no big offers followed",
+    "2": "Catalan club where an unwanted forward enjoyed a title-winning loan spell",
+    "3": "La Liga champion club that borrowed Marcus Rashford from Manchester United"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CROSBY",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer back on top of an album chart after a gap of nearly 69 years",
+    "2": "Festive crooner whose Christmas compilation has broken a US chart record",
+    "3": "White Christmas crooner whose seasonal collection is America's No 1 album"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WHAM",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pop act that came out on top after a hard-fought festive singles race",
+    "2": "Eighties pop duo who have claimed a third UK Christmas No 1",
+    "3": "George Michael's duo, festive chart-toppers once more with Last Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RODRIGO",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose un-festive album kept a seasonal favourite off the top spot",
+    "2": "Young pop star whose album beat Michael Bublé's festive one in the UK",
+    "3": "Drivers License singer whose new album rules the UK chart this Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BUBLE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Canadian crooner whose festive album lost out to Olivia Rodrigo",
+    "3": "Haven't Met You Yet singer, knocked off his usual Christmas chart perch"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CRANSTON",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who ended up naked and plastered in glitter for the sake of slapstick",
+    "2": "Actor who returned as accident-prone dad Hal in a sitcom revival",
+    "3": "Breaking Bad star back as the dad in a Malcolm in the Middle revival"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CARRIE",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Title character in a TV reboot who goes from adorable to terrifying",
+    "2": "Telekinetic teenage outsider given a social-media-age TV makeover",
+    "3": "Stephen King's prom-night heroine, rebooted for TV by Mike Flanagan"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OCEAN",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who broke a long silence with a lo-fi festive song on Instagram",
+    "2": "R&B great ending a six-year wait for new songs with a wistful yuletide number",
+    "3": "Blonde singer whose surprise new track has Christmas dinner at KFC"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 15
+   }
+  },
+  {
+   "answer": "WALTERS",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Performer who struck a new friend in 1971 as the funniest person ever seen",
+    "2": "Comic actress whose Manchester student meeting led to a great TV double act",
+    "3": "Educating Rita star whose partnership with Victoria Wood is being celebrated"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MIYAZAKI",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker whose heroine's lost knack for flying comforts one struggling writer",
+    "2": "Japanese animation master behind a feelgood tale of a teenage witch",
+    "3": "Spirited Away director whose young witch's courier firm is a comfort rewatch"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author a festive podcast suspects might have been a bit of a Scrooge",
+    "2": "Georgian-era novelist whose Christmases are explored in a bonus podcast",
+    "3": "Pride and Prejudice author whose festive habits get a podcast special"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANIME",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen craze that British teens love far more than their Gen X elders do",
+    "3": "Naruto and One Piece lead this booming genre of Japanese cartoons"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CHURCH",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guest singer joining a series winner for What a Wonderful World at a station",
+    "2": "Welsh songstress joining pianists for a festive singalong at King's Cross",
+    "3": "Voice of an Angel star dropping in on Claudia Winkleman's piano special"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Asset that slid for nine straight weeks despite seemingly ideal conditions",
+    "2": "Cryptocurrency that shed almost half its value over the course of 2026",
+    "3": "Best-known digital currency, left wondering whether its hype has run out"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss's affair with an unrelated namesake drew fresh scrutiny",
+    "2": "Chipmaker whose advanced AI hardware was allegedly smuggled to China",
+    "3": "Jensen Huang's chip giant, whose prized hardware figures in a Singapore case"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 88,
+    "3": 97
+   }
+  },
+  {
+   "answer": "QANTAS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "3": "Flying Kangaroo airline that may soon face Vietnamese-backed competition"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEINEKEN",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Brewer whose own pub saw a neighbouring firm's IPA muscle on to the taps",
+    "2": "Dutch brewing giant whose tied Scottish pubs can now pour a guest beer",
+    "3": "Amsterdam lager maker said to be losing no sleep over new pub rules"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician a butcher says deserves a chance after just over 100 days",
+    "2": "Prime minister getting the verdict of shoppers in his Makerfield seat",
+    "3": "Former Greater Manchester mayor, now PM, being judged by his voters"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer that dodged collapse thanks to a last-minute pre-Christmas saviour",
+    "2": "Budget retail chain rescued by a Blackburn businessman, saving 10,000 jobs",
+    "3": "High-street chain famed for one-quid bargains, saved just before Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "SINGAPORE",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Country first to charge a tech firm, at a hearing over in under five minutes",
+    "2": "Asian city-state whose police say 576 servers were illegally moved",
+    "3": "The Lion City, taking a firm to court over prized Nvidia AI chips"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 98
+   }
+  },
+  {
+   "answer": "SCOTLAND",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nation whose tweak to pub rules let small brewers join the big names on tap",
+    "2": "Nation where tied pubs won the right to stock a guest beer in 2025",
+    "3": "Home nation whose pub beer rule England and Wales are set to copy"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "STEEL",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Industry still waiting on billions promised to it in a party manifesto",
+    "2": "Struggling British industry urging ministers to release green upgrade cash",
+    "3": "Metal made at Scunthorpe, whose producers want a promised £2.5bn"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "GLITTER",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sparkly stuff that coats a thrashing, naked sitcom dad in a revival",
+    "2": "Party sparkle that smothers Bryan Cranston's character in a comedy comeback",
+    "3": "Sparkly craft material plastered over Hal in the Malcolm in the Middle revival"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "LYUDMILLA",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV functionary whose creepy half-smile seemed to promise a dose of polonium",
+    "2": "KGB character played by Anna Maxwell Martin in a space race drama",
+    "3": "Anna Maxwell Martin's chilling KGB woman in Apple TV's Star City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 25
+   }
+  },
+  {
+   "answer": "KORIKO",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seaside town where a teenage trainee sets up an airborne courier service",
+    "2": "Fictional coastal town in a Studio Ghibli film about a young witch",
+    "3": "Town where Kiki flies parcels about in Miyazaki's animated favourite"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "PACIFIER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Forgotten baby item whose airborne return launches a teenager's business",
+    "2": "Baby's soother that a young witch flies back to its owner for a baker",
+    "3": "Dummy, to Americans, that Kiki returns on her broomstick in a Ghibli film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "OSONO",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bakery owner whose errand helps a trainee witch find her calling",
+    "2": "Friendly baker in a Ghibli film who helps a flying delivery girl start out",
+    "3": "Kindly baker who takes in young Kiki in Miyazaki's Delivery Service"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 22,
+    "3": 30
+   }
+  },
+  {
+   "answer": "CAGE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Illegal underwater contraption that a scientist's wild friends beg her to open",
+    "2": "Fish trap that dolphins lead a diver to, as if asking her to free the catch",
+    "3": "Barred enclosure a Red Sea researcher cuts open after dolphins alert her"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ZILTENER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Maverick scientist whose flippered friends give her tours of illegal traps",
+    "2": "Swiss marine researcher filmed swimming with a wild Red Sea pod",
+    "3": "Angela, the Swiss 'dolphin whisperer' of the film My Close Encounters"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 3,
+    "3": 8
+   }
+  },
+  {
+   "answer": "SAMIH",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Excited sea creature that circles a snorkeller, then dives to show her a trap",
+    "3": "Dolphin, Sonja's companion, known to Angela Ziltener since he was a calf"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 1,
+    "3": 2
+   }
+  },
+  {
+   "answer": "CURLERS",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sisters' beauty gadgets that did not escape a young tinkerer's screwdriver",
+    "2": "Hair tools that the boy who became Grandmaster Flash took apart",
+    "3": "Hair rollers the young hip-hop pioneer Flash unscrewed out of curiosity"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SADDLER",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Memoirist born in 1958 whose boyhood heroes included the inventor Marconi",
+    "2": "Real name of a Bronx turntable pioneer who calls himself a scientist",
+    "3": "Joseph, the DJ better known to hip-hop fans as Grandmaster Flash"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 30
+   }
+  },
+  {
+   "answer": "SLEIGH",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festive vehicle a singer's lyric offers to help take over",
+    "2": "Santa's ride, which crops up in Frank Ocean's surprise new song",
+    "3": "Reindeer-drawn transport in Ocean's first new Christmas lyrics for fans"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 88,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HOMER",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Luxury jewellery label that kept a long-silent singer busy",
+    "2": "Frank Ocean's upmarket brand, named like an ancient Greek poet",
+    "3": "Ocean's jewellery line, sharing its name with Bart Simpson's dad"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KFC",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fast-food chain where a song's dreamy couple tuck into Christmas dinner",
+    "2": "Fried chicken outlet that gets a festive mention from Frank Ocean",
+    "3": "Colonel Sanders' chain, venue for a yuletide feast in Ocean's new song"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88,
+    "3": 98
+   }
+  },
+  {
+   "answer": "SINNERMAN",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Quiz-show favourite whose fallible side shows up in a bloopers special",
+    "2": "Nickname of a Chaser seen fluffing things in a festive ITV round-up",
+    "3": "Paul Sinha's nickname on the ITV quiz The Chase"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MALLET",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Woollen tool that a song's love rival is said to be duller than",
+    "2": "Hammer-like implement in a Twisted Teens put-down about a dull rival",
+    "3": "Croquet player's tool, made of wool in a garage punk band's insult"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 50,
+    "3": 88
+   }
+  },
+  {
+   "answer": "COYOTES",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wild animals that help make a novel's college town shaggy at the edges",
+    "2": "Prairie prowlers roaming the Texas city in Lucas Schaefer's debut",
+    "3": "Wile E.'s kind, lurking in the Austin of the boxing-gym novel The Slip"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ERUPCJA",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Micro-budget film in which a woman ducks a proposal by roaming city streets",
+    "2": "Indie film with a Polish title, starring a pop star adrift in Warsaw",
+    "3": "Peter Ohs movie in which Charli xcx plays restless Bethany"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 30
+   }
+  },
+  {
+   "answer": "GETXO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Town with a hanging bridge where a jobless coach read the papers daily",
+    "2": "Basque town where Spain's future champion coach breakfasted while unemployed",
+    "3": "Bilbao-area town where Luis de la Fuente spotted a life-changing advert"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 25
+   }
+  },
+  {
+   "answer": "ADVERT",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Tiny newspaper item that rescued a stalled career over breakfast",
+    "2": "Small notice in print that put an out-of-work manager on a golden path",
+    "3": "Job notice that set Spain's World Cup-winning coach on his way"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BREAKFAST",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Meal during which a coach's chance discovery led to a national job",
+    "2": "Morning meal Luis de la Fuente ate daily at one bar while unemployed",
+    "3": "First meal of the day that proved momentous for Spain's champion coach"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BATHROOM",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Room where a batter took five private minutes after a marathon innings",
+    "2": "Washroom refuge for emotional David Bedingham after his huge Test score",
+    "3": "Room with a tub, where South Africa's 182-run hero composed himself"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GRASS",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Browning souvenir a writer keeps in little labelled bags on his dresser",
+    "2": "Turf clumps a journalist collected from World Cup stadium pitches",
+    "3": "Natural playing surface that American stadiums laid for the World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAWRENCE",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "College town whose love affair with a visiting squad warmed hearts",
+    "2": "Kansas town that adopted Algeria's footballers during the World Cup",
+    "3": "Kansas university town where a writer imagines Mahrez browsing records"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SHAVE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Fresh grooming that had observers wondering if a coach was saying farewell",
+    "2": "Smooth-chin ritual read as a clue before the Socceroos faced Jordan",
+    "3": "Razor job that fans studied for hints about Tony Popovic's future"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ALUKO",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Stand-in boss who oversaw a goalless draw while his club hunted a coach",
+    "2": "Ipswich's interim manager while talks with Corberan dragged on",
+    "3": "Sone, the former Nigeria winger minding the Ipswich dugout"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 25
+   }
+  },
+  {
+   "answer": "CORBERAN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Out-of-work coach hoping to reunite with an assistant now at Huddersfield",
+    "2": "Ex-Valencia manager lined up to rescue struggling Ipswich",
+    "3": "Carlos, the Spanish ex-West Brom boss wanted at Portman Road"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ARBELOA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Embattled manager barracked by his own crowd after nine games without a win",
+    "2": "Fulham boss, once a Real Madrid stand-in, now fighting for his job",
+    "3": "Alvaro, the Spanish former Liverpool full-back under fire at Fulham"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TIELEMANS",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Scorer of an opening goal who says a recalled forward will be massive",
+    "2": "Manchester United midfielder who broke the deadlock against Forest",
+    "3": "Youri, the Belgian midfielder whose goal began United's 2-0 win"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CANVOT",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender whose block tackle kept out a rebound after a one-on-one miss",
+    "2": "Young Crystal Palace defender who denied Madueke against Arsenal",
+    "3": "Jaydee, the French centre-back on Crystal Palace's books"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 20
+   }
+  },
+  {
+   "answer": "FLEETWOOD",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Modest club whose cup win marked the start of a title leader's wobbles",
+    "2": "Lancashire side that knocked Arsenal out of the League Cup",
+    "3": "Cod Army football club that stunned the Gunners in October"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OLIMPICO",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Rare type of goal, struck straight from a corner in a championship match",
+    "2": "Spanish-named goal Vanessa DiBernardo scored direct from a corner flag",
+    "3": "Name for a corner kick that goes straight in, seen in the NWSL final"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "PUFINS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird-like acronym for public money bodies Labour hopes will boost growth",
+    "2": "Nickname for public financial institutions such as the National Wealth Fund",
+    "3": "Shorthand, one F short of a seabird, for state investors in the steel story"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 8,
+    "3": 65
+   }
+  },
+  {
+   "answer": "FURNACES",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fiery plant equipment experts say must be swapped for electric versions",
+    "2": "Blast or arc ones are at the heart of British Steel's green dilemma",
+    "3": "Very hot chambers where Scunthorpe turns iron ore into metal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tech firm granted eight more weeks after a court hearing of under five minutes",
+    "2": "Speedy-sounding company charged in Singapore in an AI server case",
+    "3": "Firm in the Nvidia chip affair whose ex-executive is suspected of spying"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 20
+   }
+  },
+  {
+   "answer": "SERVERS",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Computer hardware, 576 units of it, at the centre of a court case",
+    "2": "Machines holding AI chips that were allegedly moved unlawfully in Singapore",
+    "3": "Network computers allegedly used to get Nvidia chips towards China"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BIKINI",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Skimpy outfit behind a carrier's past cabin crew publicity stunt",
+    "2": "Beachwear once worn by flight attendants at VietJet, to some controversy",
+    "3": "Two-piece swimsuit that made an airline newcomer's parent notorious"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CALENDARS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Racy printed items that helped give an airline a cheeky reputation",
+    "2": "Saucy year planners among VietJet's controversial publicity stunts",
+    "3": "Wall charts of months, in risque versions from an airline bound for Australia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WESTAWAY",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Airline spokesman who insists Australians aren't fools",
+    "2": "VietJet Australia executive promising to put fun back into flying",
+    "3": "Simon, ex-airports lobby chief now pitching VietJet to Australians"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 1,
+    "2": 1,
+    "3": 3
+   }
+  },
+  {
+   "answer": "BUTCHER",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Shopkeeper who says to give the new PM, a past visitor, a chance",
+    "2": "Meat seller in Burnham's seat who wants clarity on trade with the EU",
+    "3": "Tradesman with a cleaver, quizzed about the PM in Ashton-in-Makerfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HONEY",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sweet stuff a union boss pairs with milk to describe what 2007 wasn't",
+    "2": "Bees' product in the TUC chief's remark about pre-crash working life",
+    "3": "Golden spread that flows with milk in the proverbial land Nowak cites"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NOWAK",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who says wage stagnation has become par for the course",
+    "2": "TUC chief warning ministers against real-terms pay cuts",
+    "3": "Paul, general secretary of the Trades Union Congress"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SNIFF",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of smell test that MPs' rules on side earnings are said to fail",
+    "2": "Nosy word for the public test a Labour MP says lobbying rules flunk"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BRIXTON",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Beer brand that was once a pub's only 'craft' tap, despite distant brewing",
+    "2": "Heineken-owned lager and ale label named after a London district",
+    "3": "South London area lending its name to a beer mostly brewed in Enfield"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 60
+   }
+  },
+  {
+   "answer": "PILOT",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Small brewery whose IPA couldn't get on tap just around the corner",
+    "2": "Edinburgh beer maker, named like an aviator, helped by a guest ale rule",
+    "3": "Scottish craft brewer now pouring at The Bonnington, a Heineken pub"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 20
+   }
+  },
+  {
+   "answer": "TIDBALL",
+   "article": "a38",
+   "topic": "other",
+   "clues": {
+    "2": "Disabled Labour MP pushing for job schemes for the under-25s",
+    "3": "Marie, the Penistone and Stocksbridge MP who fought benefit cuts"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 3,
+    "3": 15
+   }
+  },
+  {
+   "answer": "PENSIONS",
+   "article": "a07",
+   "topic": "other",
+   "clues": {
+    "2": "Retirement income industry that weight-loss drugs might upset",
+    "3": "Payments to retirees that GLP-1 medicines could make costlier"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 45,
+    "3": 80
+   }
+  }
+ ]
+}

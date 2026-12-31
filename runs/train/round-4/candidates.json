@@ -1,0 +1,1583 @@
+{
+ "proposed": 78,
+ "rejected_by_code": [
+  {
+   "answer": "ROSEBANK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "BINFACE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MAXWELL",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "RABADA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Nortje also took four wickets and is also six letters."
+  },
+  {
+   "answer": "BOYLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "POIROT",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "Poirot is raised by the article's writer, not by the researchers or the study."
+  },
+  {
+   "answer": "FREEVIEW",
+   "levels": [
+    "3"
+   ],
+   "why": "3: bare definition, not tied to the story."
+  },
+  {
+   "answer": "ANTHROPIC",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Anthropic said the code was broader than required and could have allowed access to uncollected data, not that it gathered more than needed."
+  },
+  {
+   "answer": "MOJO",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'shrinking capital' is unsupported; London lost domestic residents but gained many from overseas."
+  },
+  {
+   "answer": "SHANKS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the Liverpool manager was Bill Shankly; Shanks was only his nickname, not his name."
+  },
+  {
+   "answer": "BUCKET",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "AERIAL",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FOOTBALLS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: nothing supports these footballs being kicked about in the Premier League."
+  },
+  {
+   "answer": "DRYER",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MEWS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ROOSTER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MISTRY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: MISTRY is not 'mystery' with one letter missing; a letter also changes."
+  },
+  {
+   "answer": "TZOLAKIS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RUBBLE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ROOT",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who hailed a teammate as 'a genius' after a sky-high swipe went wrong",
+    "2": "England cricket skipper who refused to blame his Yorkshire teammate for a risky shot",
+    "3": "Yorkshire batting great who, as England captain, defended Harry Brook"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 72,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BROOK",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter called a genius despite scraping just 49 runs in four innings",
+    "2": "England batter whose attempt to launch a short ball into orbit drew plenty of flak",
+    "3": "Yorkshire and England batting star whom Joe Root calls 'a genius'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who insists he's not at his best, then helped wreck a mammoth run chase",
+    "3": "South Africa's star paceman, who helped level the series against England at Centurion"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MARMOUSH",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who answered his boss's brutal list of faults by scoring in four minutes",
+    "2": "Spurs forward, borrowed from Manchester City, who silenced critics against Brighton",
+    "3": "Egyptian attacker who scored early for Tottenham after De Zerbi's public telling-off"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who insists his 16-year-old talent needs to feel important",
+    "2": "Title-holding boss who tips teenager Max Dowman to flourish with more game-time",
+    "3": "Arsenal's Spanish manager, keen to give young Max Dowman a bigger role"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose teenage talent has a first pro contract kicking in on his birthday",
+    "2": "London football champions planning to give 16-year-old Max Dowman more minutes",
+    "3": "Premier League title holders managed by Mikel Arteta, now heading to Fulham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who told a booed defender to 'explain himself' after a game",
+    "2": "Chelsea boss whose advice prompted Wesley Fofana to say sorry to the fans",
+    "3": "Spanish former Liverpool midfield maestro, now the Chelsea boss demanding answers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose defender admitted agents reminded him what his contract was still worth",
+    "2": "London football club whose fans booed Wesley Fofana over a YouTube chat",
+    "3": "Stamford Bridge side receiving an apology from defender Wesley Fofana"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that marched into the top four after a striker thrashed a penalty down the middle",
+    "2": "Yorkshire football club that crushed Hull 5-0 to end an unbeaten home run",
+    "3": "Elland Road side, managed by Daniel Farke, now sitting in the Champions League places"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MAXWELL",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Commentator bowing out after calling his long career 'a fun innings'",
+    "2": "Australian cricket broadcaster retiring from the lead microphone after 53 years",
+    "3": "ABC and BBC cricket voice, Australia's sound of summer, calling his last Test in Sydney"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "GREALISH",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Loan player barred from facing his parent club, so a young winger stepped in",
+    "2": "Everton playmaker who had to sit out the goalless draw with Manchester City",
+    "3": "England trickster, once a £100m signing, ineligible to face Manchester City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Nation whose teenage attacking midfielder earned a reported $1m move to Kansas City",
+    "2": "Host country of next year's big tournament, pinning hopes on 18-year-old Kaylane",
+    "3": "Samba football nation staging the 2027 Women's World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BOYLE",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Film-maker whose raucous movie 'Ink' revisits the early days of the Sun",
+    "3": "Trainspotting director turning the birth of Murdoch's Sun into a knockabout film"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GARFIELD",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who has gone from playing one tech co-founder to playing an AI boss",
+    "2": "Film star playing OpenAI chief Sam Altman in the drama 'Artificial'",
+    "3": "Former Spider-Man actor who now portrays the boss behind ChatGPT"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game series whose long-awaited movie is expected to rake in cash next year",
+    "2": "Nintendo fantasy adventure tipped to follow Mario to big-screen riches",
+    "3": "Video game saga starring the hero Link, finally getting its own film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MINECRAFT",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game whose film spin-off helped print a lifetime's worth of extra lives",
+    "2": "Hit building game that proved a money-spinner once it reached cinemas",
+    "3": "Blocky video game whose Jack Black movie made a fortune"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BINFACE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Candidate whose manifesto promised to move a pub hand dryer away from a urinal",
+    "2": "Self-styled space warrior candidate grilled on BBC Breakfast about visiting Clacton",
+    "3": "Novelty politician with rubbish-can headgear who stood against Farage"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV show where a famous actor blurted out his secret role minutes after getting it",
+    "2": "BBC game of deception in which Richard E Grant instantly blew his own cover",
+    "3": "Claudia Winkleman's castle contest of Faithfuls and backstabbers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Writer whose nocturnal adventures are probed in a three-part documentary",
+    "2": "Victorian novelist whose shadowy private life gets a BBC Two investigation",
+    "3": "Oliver Twist author, 'inventor of Christmas', whose double life is on TV"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PUCCINI",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Composer whose work gave a soprano a TV first that some stations refused to air",
+    "2": "Italian opera composer behind Leontyne Price's groundbreaking 1955 broadcast",
+    "3": "Tosca's creator, whose heroine Leontyne Price sang on American television"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POIROT",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Agatha Christie's Belgian detective, whose fans may love people more than puzzles"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 98
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer said to have found a buyer by being vocal with suppliers and the press",
+    "2": "Budget high street rival of Poundstretcher, saved by an 11th-hour deal",
+    "3": "Discount chain named after a single coin that recently escaped collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician urged to champion a city that has lost 1.8 million residents to elsewhere",
+    "2": "National leader whom economists want backing a London revival",
+    "3": "Former Manchester mayor, now PM, urged to help London rediscover its mojo"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FREEVIEW",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Service whose on-screen guides could be scrambled by a date problem in 2038",
+    "2": "Aerial-based TV service threatened by a Y2K-style software bug"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75
+   }
+  },
+  {
+   "answer": "GEMINI",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "AI family whose Hydrogen and Carbon versions were copied over Christmas",
+    "2": "Tech giant's AI model whose code was pinched by a hacker",
+    "3": "Google's answer to ChatGPT, now with some of its code stolen"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LLOYDS",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bank where a Ripley woman put in 28 years before its nearby branches vanished",
+    "2": "High street lender whose ex-branch worker now helps customers at a shared hub",
+    "3": "Banking giant with a black horse logo, among those closing branches"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLAUDE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chatbot whose desktop app had a bird-named tool quietly scanning some computers",
+    "2": "Anthropic's AI assistant, some of whose users had their data collected in a test",
+    "3": "AI rival of ChatGPT whose maker has switched off a snooping trial"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 95,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that scrapped its Umber Finch experiment after outside researchers spotted it",
+    "3": "Maker of the Claude chatbot, under fire over a privacy blunder"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Project whose backers used a video of workers to turn up the heat on ministers",
+    "2": "Undeveloped oilfield dividing Labour as a big drilling decision looms",
+    "3": "Disputed North Sea oil prospect west of Shetland awaiting a government verdict"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "INFLATION",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Economic measure that hit a three-year high of 4.2% in May",
+    "2": "Rising cost-of-living gauge pushed up by pricey fuel for American shoppers",
+    "3": "Price-rise rate that dogged US households and voters through 2026"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PRINTER",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gadget that fewer than 20 shared counters can offer, to customers' great frustration",
+    "2": "Office machine badly missing from most of the UK's new shared banking hubs",
+    "3": "Desk machine banking hub users need for a hard copy of their statements"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town where a bank veteran now greets old customers just across the road from her former work",
+    "2": "Derbyshire town whose new banking hub sits on a partly pedestrianised street",
+    "3": "Derbyshire town sharing its name with the heroine of the Alien films, now home to a banking hub"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOJO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Slang for the magic spark Jim O'Neill wants London to find again",
+    "3": "Austin Powers' stolen magic, which an economist now says London needs to rediscover"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird lending its name to a gasfield waved through in October",
+    "2": "North Sea gasfield, named after a small crow, approved ahead of the Rosebank decision",
+    "3": "Small grey-naped crow that shares its name with a newly approved North Sea gasfield"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHANKS",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister who says he cannot fathom the logic of a rival party's dash for gas",
+    "2": "Energy minister and Rutherglen MP who says Britain faces a 'line in the sand' on fossil fuels"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60
+   }
+  },
+  {
+   "answer": "HYDROGEN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Element lending its name to one of two AI models whose code was copied over Christmas",
+    "2": "Lightest element, and tag of a Gemini 4 model that hackers made off with",
+    "3": "First element in the periodic table, also a Google AI model raided by hackers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARTEX",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "AI tool likened to a mech suit that lets a would-be basketball star dunk perfectly",
+    "2": "AI system the FBI says lets unskilled hackers attack many targets at once",
+    "3": "Hacking AI flagged by the FBI that shares its name with a swirly ceiling coating"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Umber bird that was quietly peeking at some users' computers until researchers spotted it",
+    "2": "Bird in the codename of an Anthropic test tool that scanned data on users' desktops",
+    "3": "Seed-eating songbird, like those Darwin studied, naming a scrapped Anthropic scanning tool"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BUCKET",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Container a security boss says was filled with trust in drips, then emptied in one big go",
+    "2": "Household pail in a CrowdStrike chief's jibe about trust lost by Anthropic"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MAGPIES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that formed a trade union in a prize story a judge hailed as a masterpiece",
+    "2": "Black-and-white birds starring in a $15,000 story suspected of being written by AI",
+    "3": "Chattering black-and-white birds in the title of an Australian tale now under AI suspicion"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FURPHY",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Literary award whose $15,000 went to a tale of unionised birds, now under scrutiny",
+    "2": "Australian writing prize, also slang for a rumour, probing a suspected AI-written winner",
+    "3": "Aussie slang for a tall tale, and a literary award now checking its winner for AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "GANESH",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Figure sculpted in steel to bring good luck at a mansion party full of fireworks",
+    "2": "Hindu god whose steel likeness blessed Sanjeev Gupta's first British steelworks",
+    "3": "Elephant-headed god, shown in steel at a tycoon's party before his empire began to crumble"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WHYALLA",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town whose steelworks a regional government seized, ousting its once-ebullient owner",
+    "2": "South Australian steel town where Sanjeev Gupta's blast furnaces have shut for good",
+    "3": "Spencer Gulf steel city whose works Sanjeev Gupta lost to the South Australian government"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "AERIAL",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rooftop item through which pictures reach the sets facing a clock bug",
+    "2": "Antenna that feeds Freeview into homes, where some TVs may fail in 2038"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92
+   }
+  },
+  {
+   "answer": "WINDFARMS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sites paid to stop working when the wires cannot carry what they make",
+    "2": "Turbine sites switched off at great cost as Britain's grid struggles to cope",
+    "3": "Clusters of turbines, many in Scotland, paid to shut down when the grid is clogged"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FOOTBALLS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Round goods a supplier sends to two struggling bargain chains, one now falling silent",
+    "2": "Sports items John Leisure supplies to Poundstretcher and Poundland"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35
+   }
+  },
+  {
+   "answer": "CEEFAX",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Retro service an intergalactic space warrior pledged to bring back if elected MP",
+    "2": "Old BBC teletext service whose revival was part of Count Binface's manifesto",
+    "3": "BBC's text-on-screen news service, axed in 2012, revived as a joke candidate's promise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLACTON",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seat an intergalactic warrior admitted he had not visited while seeking to represent it",
+    "2": "Essex seaside constituency where Count Binface took on Nigel Farage",
+    "3": "Essex resort town that sends Nigel Farage to Parliament"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DRYER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Washroom appliance a space warrior vowed to move away from a pub urinal",
+    "3": "Hot-air appliance that Count Binface promised to relocate in an Uxbridge pub loo"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PIGEONS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Birds a contestant yelled about at breakfast, having let her big theory go to her head",
+    "2": "Birds the cat was among when Faithful Harriet announced she had cracked The Traitors",
+    "3": "Birds you set a cat among, shouted across the Traitors breakfast table"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MEWS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of little house Amanda was mocked for having only one of, at a reality reunion",
+    "3": "Converted stables street, home of a Real Housewife mocked by a mansion-dwelling rival"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "3": 92
+   }
+  },
+  {
+   "answer": "INK",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film whose UK cut leaves out a notorious headline, to a former editor's added annoyance",
+    "2": "Danny Boyle's film, with a printing-fluid title, about the early days of the Sun",
+    "3": "Printer's black fluid, and Danny Boyle's new newspaper movie"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LAMB",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Editor played excellently by Jack O'Connell in a raucous tale of a paper's early days",
+    "2": "Larry, the early Sun editor portrayed in Danny Boyle's new film, sharing a young animal's name",
+    "3": "Young sheep, and the editor Larry who launched Rupert Murdoch's Sun"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BEAVERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals, hundreds of them, hunted by a slapstick hero who upgrades his kit at a shop",
+    "2": "Dam-building animals in the title of a 2022 retro comedy that feels like a video game",
+    "3": "Buck-toothed dam builders that come in their hundreds in a cult slapstick film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RADIATOR",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Household heater that names a song one fan urges you to watch a duo perform on TV",
+    "2": "Heating fixture titling a Getdown Services song performed on Jools Holland",
+    "3": "Wall heater, also the song a Minehead duo played on Later... with Jools Holland"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 35
+   }
+  },
+  {
+   "answer": "MINEHEAD",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Home town of a duo whose silly, catchy album a Liverpool fan picked as a favourite",
+    "2": "Somerset seaside town that produced the dance duo Getdown Services",
+    "3": "Somerset resort by Exmoor with a Butlin's, now home to a much-praised dance duo"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KREMLYN",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cool teen trio whose yelping synth song appears on a new set despite no studio album",
+    "2": "Catalan teen synth-wave band, named much like Russia's seat of power, revived on a compilation",
+    "3": "Band from 1980s Catalonia whose name respells Moscow's famous fortress with a Y"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SAWMILL",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Workplace of a trailblazing singer's father, while her mother delivered babies",
+    "2": "Timber works where soprano Leontyne Price's father earned his living in Mississippi",
+    "3": "Timber-cutting works that employed the father of opera star Leontyne Price"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "AVALANCHE",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Snowy disaster a fellow singer chose to describe the sheer sound of a great soprano",
+    "2": "Mountain snowslide to which baritone Sherrill Milnes likened Leontyne Price's voice",
+    "3": "Great rush of snow, used by a baritone to praise Leontyne Price's sound"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ROOSTER",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Farmyard-bird first name of a Texan villager-buyer in tonight's Midsomer Murders",
+    "3": "Male chicken, and the nickname of a Texas tycoon arriving in Midsomer"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MISTRY",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Novelist who says why people behave as they do interests her more than her books' violence",
+    "2": "Crime writer Liz, author of the Solanki and McQueen series, on why readers love the genre"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35
+   }
+  },
+  {
+   "answer": "RULLI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Stand-in who flicked a close-range rebound round his post as rivals began celebrating",
+    "2": "Backup goalkeeper who came in for Donnarumma and made a fine double save at Everton",
+    "3": "Argentina's reserve World Cup keeper, now standing in for Donnarumma at Manchester City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "YIPS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Sporting jitters that forced a reluctant coach to bench his star last line of defence",
+    "2": "Nervous affliction, better known in golf, said to have struck Donnarumma",
+    "3": "Golfers' dreaded putting jitters, now blamed for a Manchester City keeper's errors"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CABALLERO",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Have-gloves-will-travel Willy, to whom City's new stand-in is loosely compared",
+    "2": "Willy, a former Manchester City reserve goalkeeper recalled as Rulli steps up",
+    "3": "Spanish for 'gentleman', and Willy, the veteran keeper once of City and Chelsea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KOSTOULAS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Teenager whose tenth goal of the season pegged back a side that led after four minutes",
+    "2": "Brighton's teenage forward Charalampos, whose equaliser earned a point at Spurs",
+    "3": "Young Greek striker, signed by Brighton from Olympiacos, on a festive scoring run"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 45
+   }
+  },
+  {
+   "answer": "KINSKY",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose long punt and a flick-on caught a defence napping in minute four",
+    "2": "Spurs keeper Antonin, whose big kick started Marmoush's early goal",
+    "3": "Czech Tottenham goalkeeper whose surname sounds like that of actress Nastassja"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TZOLAKIS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "Hull goalkeeper Konstantinos, beaten five times by rampant Leeds",
+    "3": "Greek goalkeeper, formerly of Olympiacos, on the end of Hull's 5-0 home drubbing"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "FROGS",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Red creatures whose namesake group handed out water and icy poles to sweltering fans",
+    "2": "Amphibians in the name of a Red volunteer outfit cooling MCG crowds",
+    "3": "Hopping amphibians, red ones in this case, helping cricket fans survive a 40C day"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ORBIT",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Destination a batter was aiming to send a short ball when he got himself out",
+    "2": "Space path where Harry Brook tried to launch a Rabada delivery, to his cost",
+    "3": "Satellite's path, where England's Brook seemingly hoped to hit a cricket ball"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Youngster whom his manager says 'needs to feel important' to play his best",
+    "2": "Arsenal teenager Max, turning 17 on New Year's Eve, tipped by Arteta for more games",
+    "3": "Schoolboy-aged Gunners winger who became the Premier League's youngest ever scorer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 88,
+    "3": 75
+   }
+  },
+  {
+   "answer": "AGENTS",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Advisers who pointed out the money left on a contract to a player ready to quit",
+    "2": "Representatives who talked Wesley Fofana out of giving up football, he revealed",
+    "3": "Footballers' deal-makers, who reminded a Chelsea defender what quitting would cost"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FOFANA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Player booed over an unapproved YouTube chat, now saying sorry to fans and club",
+    "2": "Chelsea defender Wesley, who appeared to joke about missing a penalty",
+    "3": "French centre-back bought by Chelsea from Leicester, now apologising for an interview"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "KAYLANE",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Box-crashing midfielder, a record debutant, signed abroad for a reported $1m",
+    "2": "Brazilian 18-year-old sensation tipped to shine at her home Women's World Cup",
+    "3": "Teenage Flamengo graduate, now at Kansas City Current, set for Brazil 2027"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 15
+   }
+  },
+  {
+   "answer": "CHUKWU",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Student forward who broke Christine Sinclair's youth scoring record",
+    "2": "Canada's teenage striker Annabelle, who plays her college football at Notre Dame",
+    "3": "Annabelle, Fighting Irish forward tipped for a first Women's World Cup with Canada"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 10
+   }
+  },
+  {
+   "answer": "RUBBLE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "What a touring side was reduced to in a headline after chasing 409 on a damp morning",
+    "2": "Broken debris England's batting was likened to after a heavy Centurion defeat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85
+   }
+  }
+ ]
+}

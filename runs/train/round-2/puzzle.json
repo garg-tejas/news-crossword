@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "C#F######",
+  "HEAPS##E#",
+  "A#R##M#U#",
+  "N#A##I#R#",
+  "C#G##ROOT",
+  "EXETER#S#",
+  "R####O#T#",
+  "Y##DURGA#",
+  "#######R#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CHANCERY",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Court division home to Jarndyce and Jarndyce, spotlighted in a new Dickens exhibition",
+   "topic": "entertainment",
+   "source": {
+    "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FARAGE",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Politician who once made a show of delivering petitions to No 10",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+    "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HEAPS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Former financier so smitten by an oily scene of telephone poles that he turned art dealer",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "EUROSTAR",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Company whose depot staff ride pink bikes around a huge shed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MIRROR",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "Looking glass that Arsenal's manager prescribed for his leaky team",
+   "topic": "sports",
+   "source": {
+    "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+    "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ROOT",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "clue": "Yorkshire great, England's record Test run-scorer, who made 46 at Centurion",
+   "topic": "sports",
+   "source": {
+    "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in ",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "EXETER",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Team that clung on with 13 players and won by a single point",
+   "topic": "sports",
+   "source": {
+    "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DURGA",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Hindu goddess whose costumed women were removed from Shah Rukh Khan's film King",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+    "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "7A",
+     "guess": "CHIEFS"
+    },
+    {
+     "word": "8A",
+     "guess": "DURGA"
+    },
+    {
+     "word": "1D",
+     "guess": "CHANCERY"
+    },
+    {
+     "word": "7A",
+     "guess": "EXETER"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DURGA"
+    },
+    {
+     "word": "6A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "3A",
+     "guess": "HEAPS"
+    },
+    {
+     "word": "1D",
+     "guess": "CHANCERY"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "7A",
+     "guess": "EXETER"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ROOT"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRROR"
+    },
+    {
+     "word": "4D",
+     "guess": "EUROSTAR"
+    },
+    {
+     "word": "2D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "8A",
+     "guess": "DURGA"
+    },
+    {
+     "word": "1D",
+     "guess": "CHANCERY"
+    },
+    {
+     "word": "7A",
+     "guess": "EXETER"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

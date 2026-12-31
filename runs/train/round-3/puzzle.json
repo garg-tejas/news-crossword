@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "##T#OCEAN",
+  "##I##R###",
+  "#WESTAWAY",
+  "##L##N#R#",
+  "A#E##S#S#",
+  "L#M#STEEL",
+  "U#A##O#N#",
+  "KANE#N#A#",
+  "O#S####L#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TIELEMANS",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Scorer of an opening goal who says a recalled forward will be massive",
+   "topic": "sports",
+   "source": {
+    "title": "Rashford raising United from the depths would be a fine redemption arc",
+    "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "OCEAN",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Blonde singer whose surprise new track has Christmas dinner at KFC",
+   "topic": "entertainment",
+   "source": {
+    "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+    "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CRANSTON",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Actor who ended up naked and plastered in glitter for the sake of slapstick",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "WESTAWAY",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "Airline spokesman who insists Australians aren't fools",
+   "topic": "current_affairs",
+   "source": {
+    "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+    "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ARSENAL",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "The Gunners, a club still top of the league despite a winter wobble",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence ",
+    "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ALUKO",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "Stand-in boss who oversaw a goalless draw while his club hunted a coach",
+   "topic": "sports",
+   "source": {
+    "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+    "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "STEEL",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "Metal made at Scunthorpe, whose producers want a promised £2.5bn",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Steel industry calls on UK government for £2.5bn promised investment",
+    "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "England captain and Bayern Munich striker who set up a goal of the year contender",
+   "topic": "sports",
+   "source": {
+    "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+    "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": "TIELEMANS"
+    },
+    {
+     "word": "7A",
+     "guess": "STEEL"
+    },
+    {
+     "word": "6D",
+     "guess": "ALUKO"
+    },
+    {
+     "word": "5D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2A",
+     "guess": "KYLIE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "7A",
+     "guess": "STEEL"
+    },
+    {
+     "word": "5D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "CRANSTON"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "STEEL"
+    },
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "4A",
+     "guess": "WESTAWAY"
+    },
+    {
+     "word": "5D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2A",
+     "guess": "KYLIE"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

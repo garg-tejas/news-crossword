@@ -1,0 +1,127 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.74,
+  "entertainment_fan": 5.84,
+  "current_affairs_fan": 5.8
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.857,
+  "entertainment_fan": 0.837,
+  "current_affairs_fan": 0.844
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas landed in band (5, 6 and 6 against predictions of 5.74, 5.84 and 5.80), so difficulty needs no comment. The weights moved only slightly: own_topic rose from 2.05 to 2.30 and the intercept fell from 0.62 to 0.37. The one fairness flaw was ARTEX, where the sports and entertainment fans both entered CODEX from ____X. The clue asked for an 'AI tool', and CODEX is a better-known AI tool of the same length and ending, while the mech suit comparison does nothing to exclude it for a non-reader. The other misses were blanks. KAYLANE and KREMLYN are obscure names clued at level 1 and were closed to non-readers as intended, and the entertainment fan got KREMLYN from the story. The sports fan's blank on BOYLE came with only two of five letters in place, despite a plain career handle ('Trainspotting director'), so it does not count against R1. No clue printed half a name, and no one entered an alternative name for a correct team or misread a title, so R1 to R4 stand.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.623,
+   0.3733,
+   0.5277
+  ],
+  "own_topic": [
+   2.0521,
+   2.3001,
+   0.7209
+  ],
+  "headline_self": [
+   0.4671,
+   0.605,
+   0.6995
+  ],
+  "headline_other": [
+   -0.0632,
+   -0.0412,
+   0.6642
+  ],
+  "own_x_headline": [
+   0.1123,
+   0.1074,
+   0.6717
+  ],
+  "clue_overlap": [
+   0.0205,
+   0.0629,
+   0.6871
+  ],
+  "directness": [
+   0.4324,
+   0.3634,
+   0.5277
+  ],
+  "off_x_directness": [
+   0.1898,
+   0.0997,
+   0.6881
+  ],
+  "guessable": [
+   1.6768,
+   1.5716,
+   0.5183
+  ],
+  "length": [
+   -0.1135,
+   -0.0836,
+   0.4476
+  ],
+  "crossings": [
+   0.276,
+   0.2286,
+   0.4685
+  ],
+  "is_sports_fan": [
+   -0.0313,
+   -0.1422,
+   0.4379
+  ],
+  "is_entertainment_fan": [
+   0.1387,
+   0.1464,
+   0.4473
+  ],
+  "is_current_affairs_fan": [
+   0.0483,
+   0.0891,
+   0.44
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R5",
+   "text": "For a product, firm or tool, think of the best-known rival of the same kind and length. If the clue fits it too, add a story detail that rules it out; at level 1, one that still does not single out the answer to non-readers.",
+   "reason": "R4 checks for better-known rivals only when the answer is a person. A bare category such as a type of tool can point just as firmly to a more famous product, so a solver reasons correctly from the clue and is still marked wrong.",
+   "evidence": "ARTEX (level 1) was clued as 'AI tool likened to a mech suit that lets a would-be basketball star dunk perfectly'. The sports fan and the entertainment fan both answered CODEX from ____X, a better-known five-letter AI tool. Only the current affairs fan, who read the article, got it.",
+   "expectation": "No two solvers enter the same better-known wrong name for a product, firm or tool, and any wrong guess on such an answer conflicts with at least one detail stated in the clue."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

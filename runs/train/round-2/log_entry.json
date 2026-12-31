@@ -1,0 +1,127 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.69,
+  "entertainment_fan": 5.82,
+  "current_affairs_fan": 5.78
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.634,
+  "entertainment_fan": 0.627,
+  "current_affairs_fan": 0.629
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports fan (5) and entertainment fan (6) landed in band. The current affairs fan solved 7, one too many, which is a difficulty matter for the already refitted solve model. That fan got EXETER, a level 1 sports clue, only with E_E__R in place, and missed only HEAPS. The one clear fairness fault was EXETER: 'Team that clung on with 13 players' drew CHIEFS from the sports fan, the clue's own readership. CHIEFS is the same club's nickname and also has six letters, so the clue did not say which name it wanted. The other misses were blanks on level 1 clues outside the solver's topic (HEAPS, FARAGE, EUROSTAR), which is how level 1 is meant to work. R2 held, with no clue printing part of a person's name. R1 was barely tested, because the only person clued at level 2 or 3 was ROOT and everyone solved it, so both rules stay unchanged.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.1328,
+   1.0817,
+   0.5955
+  ],
+  "own_topic": [
+   1.3787,
+   1.6607,
+   0.8142
+  ],
+  "headline_self": [
+   0.2012,
+   0.623,
+   0.739
+  ],
+  "headline_other": [
+   -0.1778,
+   -0.2144,
+   0.6622
+  ],
+  "own_x_headline": [
+   0.0646,
+   0.094,
+   0.6759
+  ],
+  "clue_overlap": [
+   0.0784,
+   -0.0119,
+   0.6877
+  ],
+  "directness": [
+   0.7371,
+   0.7913,
+   0.5889
+  ],
+  "off_x_directness": [
+   0.3492,
+   0.7988,
+   0.7852
+  ],
+  "guessable": [
+   0.859,
+   0.7265,
+   0.6814
+  ],
+  "length": [
+   -0.065,
+   -0.1581,
+   0.4659
+  ],
+  "crossings": [
+   0.002,
+   0.1392,
+   0.4893
+  ],
+  "is_sports_fan": [
+   0.178,
+   0.0074,
+   0.4518
+  ],
+  "is_entertainment_fan": [
+   0.1322,
+   0.1229,
+   0.4559
+  ],
+  "is_current_affairs_fan": [
+   -0.027,
+   0.1401,
+   0.4554
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "If the answer is one of several names for the same thing (a team's place or nickname, a firm or its brand), word the clue so only one fits: ask for the city, the nickname or the brand, not just 'team' or 'company'. Reveal no more than that at level 1.",
+   "reason": "A solver who knows the story can identify the right subject and still enter a different valid name for it, which is unfair to the very reader the clue is meant to reward.",
+   "evidence": "EXETER was clued as 'Team that clung on with 13 players and won by a single point'. The sports fan first answered CHIEFS, the same club's nickname and also six letters, and was marked wrong. They got EXETER only on a second try with the E in place.",
+   "expectation": "No solver enters an alternative name for the correct team, company or organisation; wrong guesses on such answers name a different entity altogether."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 3
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "C##MONET#",
+  "A#C###Z#A",
+  "STOCKWELL",
+  "S#A###N#D",
+  "O#T###W#I",
+  "C#EFIRA##",
+  "K#S###T##",
+  "###CLOAK#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CASSOCK",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Priest's robe that disguised an Italian football coach dodging a touchline ban",
+   "topic": "sports",
+   "source": {
+    "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "MONET",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "French impressionist famed for water lilies, heading for a big London exhibition",
+   "topic": "entertainment",
+   "source": {
+    "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "EZENWATA",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Academy striker told 'casually' the day before that he was in the squad",
+   "topic": "sports",
+   "source": {
+    "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+    "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "COATES",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Denise, the Bet365 founder whose family long ran Stoke City",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ALDI",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Lidl's great rival, Britain's fourth-biggest supermarket, has a flat festive season",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "STOCKWELL",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Researcher who warns whole deception pipelines could be handed to bots",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI agents could be tasked with running disinformation drives, experts warn",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "EFIRA",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Actor who says feeling intellectually inferior dogged her until she was 35",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+    "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CLOAK",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Sweeping garment favoured by schemers in the Traitors castle",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "2A",
+     "guess": "MONET"
+    },
+    {
+     "word": "4D",
+     "guess": "COATES"
+    },
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "3D",
+     "guess": "EZENWATA"
+    },
+    {
+     "word": "8A",
+     "guess": "CLOAK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "2A",
+     "guess": "MONET"
+    },
+    {
+     "word": "8A",
+     "guess": "CLOAK"
+    },
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "4D",
+     "guess": "COATES"
+    },
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "2A",
+     "guess": "MONET"
+    },
+    {
+     "word": "1D",
+     "guess": "CASSOCK"
+    },
+    {
+     "word": "4D",
+     "guess": "COATES"
+    },
+    {
+     "word": "6A",
+     "guess": "STOCKWELL"
+    },
+    {
+     "word": "8A",
+     "guess": "CLOAK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

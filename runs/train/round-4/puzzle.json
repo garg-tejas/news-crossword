@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "KAYLANE##",
+  "R########",
+  "E##B###Y#",
+  "MOJO#C#I#",
+  "L##Y#E#P#",
+  "Y##LEEDS#",
+  "N##E#F###",
+  "#####A###",
+  "#ARTEX###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KAYLANE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Box-crashing midfielder, a record debutant, signed abroad for a reported $1m",
+   "topic": "sports",
+   "source": {
+    "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts ",
+    "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "KREMLYN",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Cool teen trio whose yelping synth song appears on a new set despite no studio album",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+    "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BOYLE",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Trainspotting director turning the birth of Murdoch's Sun into a knockabout film",
+   "topic": "entertainment",
+   "source": {
+    "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+    "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "YIPS",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Golfers' dreaded putting jitters, now blamed for a Manchester City keeper's errors",
+   "topic": "sports",
+   "source": {
+    "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MOJO",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Austin Powers' stolen magic, which an economist now says London needs to rediscover",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CEEFAX",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Old BBC teletext service whose revival was part of Count Binface's manifesto",
+   "topic": "entertainment",
+   "source": {
+    "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LEEDS",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "clue": "Elland Road side, managed by Daniel Farke, now sitting in the Champions League places",
+   "topic": "sports",
+   "source": {
+    "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+    "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARTEX",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "AI tool likened to a mech suit that lets a would-be basketball star dunk perfectly",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cyber-attackers steal code linked to Google’s Gemini AI models ",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KAYLANE"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "4A",
+     "guess": "MOJO"
+    },
+    {
+     "word": "3D",
+     "guess": "YIPS"
+    },
+    {
+     "word": "5D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "7A",
+     "guess": "CODEX"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MOJO"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": "YIPS"
+    },
+    {
+     "word": "2D",
+     "guess": "BOYLE"
+    },
+    {
+     "word": "5D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "1D",
+     "guess": "KREMLYN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "CODEX"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MOJO"
+    },
+    {
+     "word": "7A",
+     "guess": "ARTEX"
+    },
+    {
+     "word": "6A",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": "YIPS"
+    },
+    {
+     "word": "5D",
+     "guess": "CEEFAX"
+    },
+    {
+     "word": "2D",
+     "guess": "BOYLE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.55,
+  "entertainment_fan": 5.62,
+  "current_affairs_fan": 5.71
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.785,
+  "entertainment_fan": 0.806,
+  "current_affairs_fan": 0.801
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three personas solved 6 of 8, inside the band and close to the predicted 5.55 to 5.71, so difficulty needs no comment beyond the refit already done. All six misses were blanks on level 1 answers outside the solver's own topic: EFIRA and STOCKWELL for the sports fan, STOCKWELL and EZENWATA for the entertainment fan, EFIRA and EZENWATA for the current affairs fan. Each of those answers was solved by the persona who follows that topic, so level 1 worked as intended. Nobody entered a wrong word, which fits the expectations of R3, R4 and R5, though one round with no wrong guesses is only a light test of them. The one clue fault was COATES, which opened with 'Denise' and so broke R2. The sports and current affairs fans both solved it with no letters in place, but the transcript cannot show whether the first name or the Bet365 description did the work.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.3733,
+   0.5516,
+   0.5402
+  ],
+  "own_topic": [
+   2.3001,
+   2.2777,
+   0.7257
+  ],
+  "headline_self": [
+   0.605,
+   0.5001,
+   0.7115
+  ],
+  "headline_other": [
+   -0.0412,
+   -0.0312,
+   0.6703
+  ],
+  "own_x_headline": [
+   0.1074,
+   0.1167,
+   0.6698
+  ],
+  "clue_overlap": [
+   0.0629,
+   0.0401,
+   0.6889
+  ],
+  "directness": [
+   0.3634,
+   0.4273,
+   0.5319
+  ],
+  "off_x_directness": [
+   0.0997,
+   0.2328,
+   0.704
+  ],
+  "guessable": [
+   1.5716,
+   1.7041,
+   0.5358
+  ],
+  "length": [
+   -0.0836,
+   -0.0472,
+   0.4522
+  ],
+  "crossings": [
+   0.2286,
+   0.1188,
+   0.4573
+  ],
+  "is_sports_fan": [
+   -0.1422,
+   -0.1022,
+   0.4415
+  ],
+  "is_entertainment_fan": [
+   0.1464,
+   0.1547,
+   0.4498
+  ],
+  "is_current_affairs_fan": [
+   0.0891,
+   0.0853,
+   0.4441
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R2",
+   "before": "Never print the other half of a person's name in the clue when the answer is their surname or first name. Describe them by what they did in the story or are known for, so the solver identifies a person instead of completing a name.",
+   "text": "Never print any other part of a person's name in their clue, at any level. At level 3, make it plain through their job, best-known work or role in the story instead. Before submitting, cut any first name or surname of theirs.",
+   "reason": "The rule was broken in a level 3 clue. The old wording did not say that it covers the plainest level, where giving a first name is the tempting shortcut. The revision says so and offers a fair alternative.",
+   "evidence": "COATES (level 3) was clued as 'Denise, the Bet365 founder whose family long ran Stoke City'. The first name leaks half the answer, although 'Bet365 founder' and the Stoke City link already identify her fairly. All three personas solved it, two of them with no crossing letters.",
+   "expectation": "No clue at any level, including level 3, contains another part of the answer person's name, and each level 3 person clue still identifies one person through role, work or story alone."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

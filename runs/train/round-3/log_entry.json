@@ -1,0 +1,127 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 5,
+  "current_affairs_fan": 4
+ },
+ "predicted": {
+  "sports_fan": 5.83,
+  "entertainment_fan": 5.29,
+  "current_affairs_fan": 5.35
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.7,
+  "entertainment_fan": 0.771,
+  "current_affairs_fan": 0.733
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was slightly too hard: the sports and entertainment fans landed in the band with 5 each, but the current affairs fan got 4 against a predicted 5.35. The clearest fault was one clue, not the overall mix. OCEAN, at level 3, opened with 'Blonde singer', meant as a nod to the album Blonde but naturally read as hair colour. Both non-entertainment personas entered KYLIE, a sensible answer to the clue as worded, and a fair clue there could have put the current affairs fan in the band. The other misses were all level 1 clues (TIELEMANS, ALUKO, WESTAWAY, CRANSTON) left blank by non-readers and solved by the matching fan, which is how level 1 should work. Overall difficulty is left to the refitted solve model, which now leans much more on guessability (+0.73 to +1.68). WESTAWAY, a quoted spokesman, was a dull answer for anyone who had not read the story, but one case is not enough for a rule.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.0817,
+   0.623,
+   0.5582
+  ],
+  "own_topic": [
+   1.6607,
+   2.0521,
+   0.7537
+  ],
+  "headline_self": [
+   0.623,
+   0.4671,
+   0.7055
+  ],
+  "headline_other": [
+   -0.2144,
+   -0.0632,
+   0.6572
+  ],
+  "own_x_headline": [
+   0.094,
+   0.1123,
+   0.6709
+  ],
+  "clue_overlap": [
+   -0.0119,
+   0.0205,
+   0.6875
+  ],
+  "directness": [
+   0.7913,
+   0.4324,
+   0.5404
+  ],
+  "off_x_directness": [
+   0.7988,
+   0.1898,
+   0.6854
+  ],
+  "guessable": [
+   0.7265,
+   1.6768,
+   0.581
+  ],
+  "length": [
+   -0.1581,
+   -0.1135,
+   0.4485
+  ],
+  "crossings": [
+   0.1392,
+   0.276,
+   0.4733
+  ],
+  "is_sports_fan": [
+   0.0074,
+   -0.0313,
+   0.4412
+  ],
+  "is_entertainment_fan": [
+   0.1229,
+   0.1387,
+   0.4533
+  ],
+  "is_current_affairs_fan": [
+   0.1401,
+   0.0483,
+   0.4439
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R4",
+   "text": "If a clue uses a title or nickname that also reads as a plain description, mark it as a title ('the album ...', 'the film ...'). Then reread the clue literally: if a better-known person of the same length fits, reword it.",
+   "reason": "An unmarked title that looks like an ordinary adjective gives solvers a false fact about the person. They can reason correctly from the clue and still be marked wrong.",
+   "evidence": "OCEAN (level 3) was clued as 'Blonde singer whose surprise new track has Christmas dinner at KFC'. 'Blonde' is his album but reads as hair colour. The sports fan and the current affairs fan both answered KYLIE, a five-letter blonde singer with Christmas songs. Only the entertainment fan, who read the article, got it.",
+   "expectation": "No two solvers enter the same wrong name for a person clue, and no wrong guess is explained by reading a title or nickname in the clue as a literal description."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

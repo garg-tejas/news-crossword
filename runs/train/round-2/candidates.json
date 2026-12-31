@@ -1,0 +1,1475 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "ATKINSON",
+   "why": "duplicate"
+  },
+  {
+   "answer": "GREAVES",
+   "why": "duplicate"
+  },
+  {
+   "answer": "CHIMNEY",
+   "why": "not in article text"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "RABADA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BAYERN",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "OPRAH",
+   "levels": [
+    "1"
+   ],
+   "why": "Oprah was not a festival host; the article's 'the host' refers to her as a talk show host at Telluride."
+  },
+  {
+   "answer": "NETFLIX",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "VODAFONE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LARRY",
+   "levels": [
+    "3"
+   ],
+   "why": "Larry is not about to meet the dog; the working assumption is that they should never meet."
+  },
+  {
+   "answer": "FENCE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "THEATRE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TORCHES",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CARPENTER",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COLESLAW",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ATKINSON",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricketer who walked in at No 8 and upstaged the specialist batters",
+    "2": "Seam bowler whose 75 from 85 balls hauled his side into the lead",
+    "3": "England paceman named Gus who turned batting hero at Centurion"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 10,
+    "3": 72
+   }
+  },
+  {
+   "answer": "ROOT",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter whose 46 was the only top-six effort to get past 18",
+    "2": "Star batter and ex-captain who made 46 as colleagues faltered around him",
+    "3": "Yorkshire great, England's record Test run-scorer, who made 46 at Centurion"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 94
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Fast bowler who stuck up for a team-mate after a flying bat hit a fan",
+    "3": "South Africa's pace spearhead, defending Markram after his bat took flight"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 78
+   }
+  },
+  {
+   "answer": "GREAVES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who rallied from 2-1 down and declared herself really chuffed",
+    "2": "Trailblazing thrower, 22, now £60,000 richer after beating Jack Drayton",
+    "3": "Beau who became the first woman in the last 16 at Ally Pally's big event"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 22,
+    "2": 50,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LITTLER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who made history three years ago and also got through on Sunday",
+    "2": "Young oche superstar who advanced on the night a woman stole the show",
+    "3": "Teenage sensation turned darts world champion, known as 'The Nuke'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DARTS",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Sport where physical build is said to matter less, leaving a door ajar",
+    "2": "Sport in which a woman has just stormed into the last 16 of the worlds",
+    "3": "Pub game turned Ally Pally spectacle where Beau Greaves is making history"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose first club goal in more than two years drew an ovation",
+    "2": "Wythenshawe-born forward, back from loan at Barcelona, on target again",
+    "3": "England forward and school meals campaigner scoring for Man United again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BAYERN",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "2": "European giants said to be eyeing a Manchester United goalscorer",
+    "3": "Munich football giants, Harry Kane's club, said to fancy Marcus Rashford"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who told his side to take a good long look at their reflection",
+    "2": "Boss frustrated that a title-chasing side cannot keep a clean sheet",
+    "3": "Spaniard in charge of Arsenal, rueing a draw with Crystal Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer who thighed and volleyed home, then blew a one-on-one",
+    "2": "Striker whose disputed goal off a Ødegaard pass had rivals crying handball",
+    "3": "Arsenal's German forward, once a Chelsea final hero, who scored at Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PALMER",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose perfectly weighted pass helped set up a hat-trick opener",
+    "2": "Chelsea playmaker who had a hand in the first goal against Coventry",
+    "3": "England midfielder nicknamed 'Cold', on creative duty for Chelsea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who had a brief word with his limping hat-trick hero",
+    "2": "Chelsea boss who says a booed defender must accept responsibility",
+    "3": "Spanish World Cup winner, once Leverkusen's coach, now leading Chelsea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 40,
+    "3": 80
+   }
+  },
+  {
+   "answer": "EXETER",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that clung on with 13 players and won by a single point",
+    "2": "Devon rugby side whose late long-range penalty sank Saracens",
+    "3": "Rugby club nicknamed the Chiefs, thrilling a sold-out festive crowd"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author who fought writer's block while insisting all was merrily blazing",
+    "2": "Novelist whose tale of an endless court case is getting a museum show",
+    "3": "Creator of Scrooge, whose Bleak House turns 175 with a London exhibition"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 78,
+    "3": 98
+   }
+  },
+  {
+   "answer": "HARINGTON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who cannot drag a gloomy period drama out of the doldrums",
+    "2": "Star playing debauched lawyer Sydney Carton in a panned BBC drama",
+    "3": "Jon Snow in Game of Thrones, now heroic in A Tale of Two Cities"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "VINYL",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Format whose whisper of a comeback has become a full-throated roar",
+    "2": "Music format on course for almost 20 straight years of rising sales",
+    "3": "Material of LPs, whose revival may soon see them outsell CDs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LOWRY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Painter to whom a Rolls-Royce-driving collector was sent packing",
+    "2": "Famed northern artist who rated a little-known Wigan painter above himself",
+    "3": "Salford painter of matchstick men, outshone, he felt, by Theodore Major"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "KHAN",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film star who urged fans to go have fun after a sequence was axed",
+    "2": "Screen idol whose action film King has lost a disputed fight scene",
+    "3": "Bollywood superstar Shah Rukh, trimming his latest blockbuster"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose black leotard an actor would still try to pull off",
+    "2": "Pop star behind the first single Jodie Whittaker ever bought",
+    "3": "Australian pop princess from Neighbours, idol of a former Doctor Who"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KARAOKE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pastime for which an actor barges to the front, invited or not",
+    "2": "Singalong activity where Jodie Whittaker gives Rihanna her all",
+    "3": "Japanese-born bar entertainment a former Doctor Who attacks with gusto"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "OPRAH",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Chat show queen filmed clinging to Andrew Scott like a comfort blanket",
+    "3": "US talk show legend Winfrey, moved to tears by the drama Elsinore"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 40,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Streaming service linked to the murky style of House of Cards",
+    "3": "Home of Stranger Things, cited in a row over gloomy-looking TV"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EUROSTAR",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose depot staff ride pink bikes around a huge shed",
+    "2": "Train operator forced to share its London depot with a new rival",
+    "3": "Channel Tunnel rail service bracing for competition after 30 years"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRANSON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon putting money where his mouth is with a return to the rails",
+    "2": "Billionaire whose planned trains will muscle into a Leyton depot",
+    "3": "Bearded Virgin boss with ambitions to take on Eurostar"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "VODAFONE",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Telecoms giant that took systems offline after hackers got in",
+    "3": "Mobile network with a red logo, latest big firm hit by cybercriminals"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who once made a show of delivering petitions to No 10",
+    "2": "Party leader whose promoted petitions Downing Street says never arrived",
+    "3": "Reform UK chief whose party is accused of harvesting voters' data"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Elderly tabby whose peace may be upset by a prime minister's pooch"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Much-maligned festive veg that a cook suggests shredding into a salad",
+    "3": "Brussels buttons that divide the Christmas table, here served raw"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FENCE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Obstacle that sent a flung piece of kit bouncing back over a balcony into the crowd",
+    "2": "Barrier by a dressing room that Markram's bat rebounded from before hitting a fan"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50
+   }
+  },
+  {
+   "answer": "BARMY",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Adjective in the name of the fan group whose member got an unexpected delivery from above",
+    "2": "Daft-sounding word for the travelling army of supporters that received a South African apology",
+    "3": "First word of the nickname for England cricket's noisy travelling army, one of whom was owed a sorry"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ACKERMAN",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Opening batter pouched at third slip, though the bowler admitted the ball was nothing special",
+    "2": "Batter Marques, Markram's opening partner, snapped up by Dan Lawrence at Centurion",
+    "3": "South African opener Marques, who fell early to Gus Atkinson in the second Test"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "CANTEEN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Eating spot where a manager got blunt advice from a pundit about needing an A-lister",
+    "2": "Training-ground dining room where Carragher was quizzed by Arteta about Arsenal",
+    "3": "Workplace dining room where Arsenal's boss sought a former Liverpool defender's verdict"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Youngster who couldn't beat the goalkeeper on his first league start of the campaign",
+    "2": "Arsenal teenager Max, whose development helped persuade the club not to buy another forward",
+    "3": "Arsenal's 16-year-old prodigy Max, who started against Crystal Palace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 78
+   }
+  },
+  {
+   "answer": "MIRROR",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Household object a frustrated manager says his players need to face after a draw",
+    "2": "Reflective object Arteta says Arsenal must look into after failing to beat Crystal Palace",
+    "3": "Looking glass that Arsenal's manager prescribed for his leaky team"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "THIGH",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Body part that cushioned a dropped-in pass just before a whipped left-footed volley",
+    "2": "Part of the leg Havertz used to set up his disputed goal at Selhurst Park",
+    "3": "Upper part of the leg that Arsenal's German forward used to control the ball before scoring"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "DIY item that a cricketer was sprung with down his trousers, nearly nine years ago",
+    "2": "Abrasive material at the heart of Australian cricket's ball-tampering scandal, revisited in 2026",
+    "3": "Rough decorating sheet that gave a 2018 Australian cricket scandal its '-gate' nickname"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "SHERROCK",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose back-to-back wins threatened a breakthrough that someone else has now completed",
+    "2": "Darts trailblazer Fallon, whose two 2019 victories have now been surpassed by Beau Greaves",
+    "3": "Darts player Fallon, nicknamed the Queen of the Palace after her Ally Pally heroics"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BALLOONS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Inflatables whose confiscation by stadium security was branded petty",
+    "2": "Green party items seized from Manchester United fans during an anti-owner protest",
+    "3": "Inflatable decorations, in green, taken off protesting fans at Old Trafford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PLACARDS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Twenty thousand of these signs, in a club's original colours, demanded a change at the top",
+    "2": "Protest signs reading 'Old Trafford, New Owners', held up by Manchester United fans",
+    "3": "Hand-held protest boards waved by fans who want the Glazers gone from United"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "THEATRE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Kind of venue in a ground's grand nickname that raises eyebrows among long-suffering fans",
+    "2": "Playhouse word the Old Trafford announcer uses before '...of Dreams'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 95
+   }
+  },
+  {
+   "answer": "HITCHCOCK",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Film director invoked to describe a rugby match that lurched one way and then the other",
+    "2": "Master-of-suspense director whose thrillers were likened to Exeter's win over Saracens",
+    "3": "Psycho director who served as a byword for tension in Exeter's 20-19 rugby win"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 96,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BILLBOARD",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Giant advert costing £650 a month, put up by a collector desperate for more paintings",
+    "2": "Huge Wigan sign rented by a financier who wanted Theodore Major's artworks",
+    "3": "Roadside advertising hoarding used in one man's hunt for a forgotten painter's work"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 50
+   }
+  },
+  {
+   "answer": "WIGAN",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town whose smog and distant factories obsessed a painter who refused to sell to the rich",
+    "2": "Lancashire town where a financier rented signage to hunt for Theodore Major paintings",
+    "3": "Pier-famous Lancashire town that was home to a 'forgotten English master'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HEAPS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Former financier so smitten by an oily scene of telephone poles that he turned art dealer",
+    "2": "Collector Martin who rented a giant Wigan sign seeking Theodore Major's paintings",
+    "3": "Martin, champion of painter Theodore Major, whose name also means piles"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OUIJA",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of board linked to a friend's disappearance three decades ago in a TV drama",
+    "2": "Spirit-summoning board that Gracie used before vanishing in an unsettling Aussie series",
+    "3": "Séance board with letters that haunts the ITV1 thriller Playing Gracie Darling"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PENDULUMS",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Swinging objects featured, alongside quartz, in a physicist's first festive lecture",
+    "2": "Swaying clock parts Jim Al-Khalili covers in his Christmas Lectures on time",
+    "3": "Swinging weights whose regular beat Galileo studied, now part of a festive TV science talk"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PAMPHLETS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Twenty fragile publications normally hidden from sunlight, now briefly on public show",
+    "2": "Monthly booklets in which Bleak House first appeared, displayed at a London museum",
+    "3": "Thin booklets, the form in which Dickens first serialised his novel of the law courts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 50
+   }
+  },
+  {
+   "answer": "SHILLING",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Coin an eager public handed over for each monthly slice of a hefty story",
+    "2": "Old coin that bought an instalment of Bleak House when it launched in 1852",
+    "3": "Pre-decimal coin worth 12 pence, the price of a monthly part of a Dickens novel"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHANCERY",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Court where a never-ending inheritance wrangle grinds on, in a novel now on display",
+    "2": "Legal court satirised in Bleak House for its self-serving, snail-paced cases",
+    "3": "Court division home to Jarndyce and Jarndyce, spotlighted in a new Dickens exhibition"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BLANKET",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comforting item an actor was likened to as a famous host clung to him after a screening",
+    "2": "Bedcover Oprah seemed to treat Andrew Scott as, clinging to him at Telluride",
+    "3": "Cosy bed covering that, for emotional support, an actor became in Oprah's viral embrace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CROISETTE",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seafront boulevard where a strong LGBTQ+ showing sparked a distributor bidding frenzy",
+    "2": "Famous Cannes promenade where Club Kid fetched this year's heftiest deal",
+    "3": "Palm-lined waterfront where film stars parade during a French Riviera festival"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 72
+   }
+  },
+  {
+   "answer": "LEOTARD",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Black garment, worn with high-waisted jeans, that an actor would still try to pull off",
+    "2": "Kylie's stretchy black one-piece that Jodie Whittaker still covets",
+    "3": "Dancer's skintight one-piece that a former Doctor Who star admired on Kylie"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "JAZZ",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Grown-up music genre an actor says she isn't clever enough to understand",
+    "2": "Style of music that Jodie Whittaker leaves off her playlists, blaming herself",
+    "3": "Improvised music of Miles Davis that a former Time Lord admits defeats her"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CLOCKWORK",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sound engineer Andy, whose moniker sounds wound-up, who chronicled an east London scene",
+    "2": "Pirate radio expert Andy, whose alias suggests the workings of a wind-up toy",
+    "3": "Alias of the author of Clapton Pirate Park, shared with the middle of an Orange film title"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DURGA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Goddess whose lookalikes were cut from a new blockbuster after religious groups objected",
+    "2": "Hindu goddess whose costumed women were removed from Shah Rukh Khan's film King",
+    "3": "Many-armed Hindu goddess celebrated in Bengal's great autumn Puja festival, now in a film row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BREECHES",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Old-fashioned legwear a comedian dons for a sketch show branded a turkey",
+    "2": "Knee-length trousers Larry David wore, with a powdered wig, in a panned history comedy",
+    "3": "Knee-length pantaloons of the 1700s, part of Larry David's costume in a TV flop"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DEPOT",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Workplace where staff pedal pink bikes to get around an enormous shed",
+    "2": "East London train base that Eurostar is being forced to share with Virgin",
+    "3": "Maintenance base at Temple Mills where a rail rivalry is brewing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BOGIES",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Undercarriage units rolled away separately once a whole train has been hoisted",
+    "2": "Wheel assemblies under carriages that Eurostar's special lifts let staff remove",
+    "3": "Railway wheel trucks, spelt like something children pick from their noses, in a train overhaul"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SIEMENS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Manufacturer whose selection set off a 'small thermonuclear diplomatic explosion'",
+    "2": "German train builder chosen by Eurostar in 2010, to French dismay",
+    "3": "German engineering giant picked over a French rival to enlarge Eurostar's fleet"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "LEYTON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "District housing a 435-metre shed where a sole tenant must now make room for a newcomer",
+    "2": "East London district where Virgin is to move in beside Eurostar's trains",
+    "3": "East London home of Orient football club, and of a disputed train depot"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "AXEL",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Andy Burnham's dog, whose Downing Street arrival worries guardians of the resident cat",
+    "3": "Prime ministerial bichon-poo who may soon share an address with Larry the mouser"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 15
+   }
+  },
+  {
+   "answer": "TABBY",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Striped kind of cat that Larry, Downing Street's chief mouser, happens to be",
+    "3": "Stripy moggy type, like the veteran resident of No 10 now facing a canine newcomer"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BICHON",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Frise-type breed mixed with poodle in Andy Burnham's pet, Downing Street-bound",
+    "3": "Small white curly breed, part of the PM's dog that may unsettle Larry the cat"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 93,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DILYN",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Boris Johnson's rescue dog, one of the pets Larry has seen off from Downing Street",
+    "3": "Pet of Boris and Carrie Johnson at No 10, recalled as a new prime ministerial dog looms"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CRATES",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tight enclosures for mother animals that are to give way to pens under a planned law",
+    "2": "Cramped farrowing boxes for sows that the EU says it will phase out",
+    "3": "Box-like containers used to confine breeding pigs, targeted by new Brussels rules"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TORCHES",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rechargeable kit a police sergeant took to market for charging, after cadging a lift",
+    "2": "Portable lights that a Nigerian officer needed to power up days before Christmas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "MINIBUS",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vehicle a police sergeant hopes a loan will buy, so he can change career",
+    "2": "Small passenger vehicle a squeezed Nigerian officer wants for an interstate business",
+    "3": "People carrier that could be one officer's way out of Nigeria's cost of living crisis"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 35
+   }
+  },
+  {
+   "answer": "CARPENTER",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Trade a 55-year-old Welsh site manager began in, before warning of job insecurity",
+    "2": "Woodworking trade where Gareth started his building career, in an industry short of youth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85
+   }
+  },
+  {
+   "answer": "MANDOLINE",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Slicing tool, also handy for dauphinoise, used to shave raw brussels sprouts",
+    "3": "Bladed vegetable slicer whose name sounds like a small stringed instrument, used on sprouts"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COLESLAW",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "3": "Creamy shredded cabbage classic, recommended as a clue to liking raw sprouts"
+   },
+   "quality": {
+    "3": 3
+   },
+   "guessable": {
+    "3": 90
+   }
+  },
+  {
+   "answer": "MAGICIAN",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Conjuror booked for a 1988 birthday, recalled in an essay about nostalgia",
+    "3": "Children's party wizard, though not the real reason a nostalgic writer sobbed at four"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "JELLICLE",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Black and white pet, named like T.S. Eliot's felines, that a nostalgic writer recalls",
+    "3": "Kind of cat in Eliot's verse and Cats, borrowed for a writer's childhood kitten"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  }
+ ]
+}

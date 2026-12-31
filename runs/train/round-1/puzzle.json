@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#######H#",
+  "####ELBA#",
+  "SULK#U#A#",
+  "U#I##L#L#",
+  "CAPYBARA#",
+  "H#A##M#N#",
+  "E####B#D#",
+  "TWIXMAS##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HAALAND",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Manchester City striker who surged clear to score left-footed at Newcastle",
+   "topic": "sports",
+   "source": {
+    "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+    "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "ELBA",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Actor fronting a documentary about the King's Trust alongside Charles",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LULAMBA",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Henderson's young chaser, winner of Kempton's King George VI Chase on Boxing Day weekend",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SULK",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Huffy mood in which a columnist says Keir Starmer left Downing Street",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards",
+    "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SUCHET",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Guest star as the mysterious Dr Caspian in the Ludwig Christmas special",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LIPA",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Levitating singer Dua, whose odd Diet Coke recipe set TikTok talking",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CAPYBARA",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "World's largest rodent, one of the stars of the Latvian animated hit Flow",
+   "topic": "entertainment",
+   "source": {
+    "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+    "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TWIXMAS",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Jokey name for the limbo days between 25 December and New Year",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+    "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "2A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "3D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "6A",
+     "guess": "CAPYBARA"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "4A",
+     "guess": "SULK"
+    },
+    {
+     "word": "5D",
+     "guess": "LIPA"
+    },
+    {
+     "word": "4D",
+     "guess": "SUCHET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "4D",
+     "guess": "SUCHET"
+    },
+    {
+     "word": "3D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "1D",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "6A",
+     "guess": "CAPYBARA"
+    },
+    {
+     "word": "5D",
+     "guess": "LIPA"
+    },
+    {
+     "word": "4A",
+     "guess": "SULK"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "SULK"
+    },
+    {
+     "word": "5D",
+     "guess": "LIPA"
+    },
+    {
+     "word": "6A",
+     "guess": "CAPYBARA"
+    },
+    {
+     "word": "2A",
+     "guess": "ELBA"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "1D",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "3D",
+     "guess": "LULAMBA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

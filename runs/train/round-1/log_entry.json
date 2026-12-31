@@ -1,0 +1,135 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 4.61,
+  "entertainment_fan": 4.76,
+  "current_affairs_fan": 4.8
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.457,
+  "entertainment_fan": 0.485,
+  "current_affairs_fan": 0.493
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy: solves were 8, 8 and 7 against predictions of 4.6 to 4.8, so every persona finished above the band. Many answers fell with little or no crossing help. The sports fan got HAALAND and SULK from blank grids, the entertainment fan got LULAMBA from L______, and the current affairs fan got ELBA and TWIXMAS from blanks. That is a calibration miss, and the refit has already responded (intercept +1.13, guessable +0.86), so I leave difficulty to the model. The only miss was the current affairs fan leaving SUCHET blank at S_C__T. That clue offered only a character name from one TV special, so a non-reader had nothing about the actor to reason from. Separately, the LIPA clue printed 'Dua', which turns the clue into completing a name. With one puzzle played, I add only two rules, both on clue craft.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.0,
+   1.1328,
+   0.7232
+  ],
+  "own_topic": [
+   1.0,
+   1.3787,
+   0.8772
+  ],
+  "headline_self": [
+   0.0,
+   0.2012,
+   0.8126
+  ],
+  "headline_other": [
+   0.0,
+   -0.1778,
+   0.6544
+  ],
+  "own_x_headline": [
+   0.0,
+   0.0646,
+   0.6827
+  ],
+  "clue_overlap": [
+   0.0,
+   0.0784,
+   0.6896
+  ],
+  "directness": [
+   0.5,
+   0.7371,
+   0.6531
+  ],
+  "off_x_directness": [
+   0.0,
+   0.3492,
+   0.8992
+  ],
+  "guessable": [
+   0.0,
+   0.859,
+   0.8176
+  ],
+  "length": [
+   0.0,
+   -0.065,
+   0.4783
+  ],
+  "crossings": [
+   0.0,
+   0.002,
+   0.491
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.178,
+   0.4746
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.1322,
+   0.4787
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   -0.027,
+   0.4715
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "When the answer is a person, don't let a level 2 or 3 clue rest only on a minor story detail such as a character name. Add a handle from their wider career: hinted at level 2, plain at level 3. Keep level 1 to the story.",
+   "reason": "A non-reader who knows the person well still has nothing to work with if the clue cites only an obscure detail from the article.",
+   "evidence": "SUCHET (level 2) was clued only as 'Guest star as the mysterious Dr Caspian in the Ludwig Christmas special'. The current affairs fan left it blank even with S_C__T, the only miss of the round. Nothing in the clue pointed to the actor's well-known career.",
+   "expectation": "When non-readers miss a person clued at level 2 or 3, they offer a plausible wrong name rather than leaving it blank with half or more of the letters in place."
+  },
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "Never print the other half of a person's name in the clue when the answer is their surname or first name. Describe them by what they did in the story or are known for, so the solver identifies a person instead of completing a name.",
+   "reason": "Printing half the name leaks the answer by accident and makes the rest of the clue, including the story detail, irrelevant.",
+   "evidence": "The LIPA clue read 'Levitating singer Dua, whose odd Diet Coke recipe set TikTok talking'. 'Dua' alone settles the answer, so the song pun and the story detail did no work. All three personas solved it, though each also had at least one crossing letter.",
+   "expectation": "No clue for a person's name contains another part of that name, and each such clue still points to one identifiable person through description alone."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}
