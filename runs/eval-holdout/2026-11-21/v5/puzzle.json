@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-21",
+ "grid": [
+  "#P#T#####",
+  "MULANEY##",
+  "#T#P#####",
+  "DENEUVE##",
+  "#L#####B#",
+  "#L#####R#",
+  "BARBER#A#",
+  "#S#U###D#",
+  "##ASTLEY#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "PUTELLAS",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Two-time Ballon d'Or winner, long of Barcelona, now scoring in the Women's Super League",
+   "topic": "sports",
+   "source": {
+    "title": "WSL roundup: Chelsea thwarted by Liverpool keeper, London City move to third",
+    "url": "https://www.theguardian.com/football/2026/nov/21/liverpool-chelsea-london-city-lionesses-crystal-palace-wsl",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TAPE",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Box-sealing material that Amazon's system measures out for its workers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘The doom of humanity’: will the quest to make robotic hands render us obsolete?",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "MULANEY",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Comedian touting a free, live-in, round-the-clock carer in a spoof advert",
+   "topic": "entertainment",
+   "source": {
+    "title": "SNL’s skit Sister captures the quiet agony of caregiving for women: ‘I’ve never felt seen like that’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/snl-sister-caregiving",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DENEUVE",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Screen legend of 'Belle de Jour' and 'The Umbrellas of Cherbourg', feted on TV",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: a lively look at the chaos and controversy at Blackpool FC",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/tv-tonight-a-lively-look-at-the-chaos-and-controversy-at-blackpool-fc",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BRADY",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Seven-time Super Bowl-winning quarterback eyeing a piece of Chelsea",
+   "topic": "sports",
+   "source": {
+    "title": "Elon Musk’s lawyer joining Tom Brady in buying Chelsea stake",
+    "url": "https://www.theguardian.com/football/2026/nov/21/elon-musk-lawyer-tom-brady-nfl-chelsea-stake",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BARBER",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Cheerful club chief who talks like someone with nowhere else to be",
+   "topic": "sports",
+   "source": {
+    "title": "Brighton are rocking the Premier League elite. But can they mount a title tilt?",
+    "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "BUS",
+   "direction": "down",
+   "row": 7,
+   "col": 4,
+   "clue": "Vehicle a manager may 'park', where De Zerbi saw his young star watching clips",
+   "topic": "sports",
+   "source": {
+    "title": "Teenage ace Williams-Barnett puts Tottenham on path to win over Ipswich",
+    "url": "https://www.theguardian.com/football/2026/nov/21/tottenham-ipswich-premier-league-match-report",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ASTLEY",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Village whose videos inspired a distant resident to take on developers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘National scandal’: residents in England rally against surge in mega-warehouse developments",
+    "url": "https://www.theguardian.com/politics/2026/nov/21/national-scandal-residents-in-england-rally-against-surge-in-mega-warehouse-developments",
+    "published_date": "2026-11-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "BUS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "1D",
+     "guess": "PUTELLAS"
+    },
+    {
+     "word": "6A",
+     "guess": "BARBER"
+    },
+    {
+     "word": "4A",
+     "guess": "DENEUVE"
+    },
+    {
+     "word": "2D",
+     "guess": "TAPE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "MULANEY"
+    },
+    {
+     "word": "4A",
+     "guess": "DENEUVE"
+    },
+    {
+     "word": "1D",
+     "guess": "PUTELLAS"
+    },
+    {
+     "word": "7D",
+     "guess": "BUS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "2D",
+     "guess": "TAPE"
+    },
+    {
+     "word": "6A",
+     "guess": "GABBER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASTLEY"
+    },
+    {
+     "word": "1D",
+     "guess": "PUTELLAS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "4A",
+     "guess": "DENEUVE"
+    },
+    {
+     "word": "2D",
+     "guess": "TAPE"
+    },
+    {
+     "word": "7D",
+     "guess": "BUS"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "JABBER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

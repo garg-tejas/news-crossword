@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-20",
+ "grid": [
+  "##DALLAS#",
+  "###R###O#",
+  "###T###L#",
+  "#CHELSEA#",
+  "#L#T#T#R#",
+  "#A#A#O#I#",
+  "#U##GRASS",
+  "#D###K###",
+  "MESSI####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DALLAS",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Eighties soap that wrote off a whole storyline as Bobby Ewing's wife's dream",
+   "topic": "entertainment",
+   "source": {
+    "title": "Now get out of that! How can the new James Bond film get around 007’s death in No Time to Die?",
+    "url": "https://www.theguardian.com/film/2026/nov/20/james-bond-movie-007s-death-in-no-time-to-die-robert-pattinson",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Arsenal manager who says Bukayo Saka may not be back before Christmas",
+   "topic": "sports",
+   "source": {
+    "title": "Bukayo Saka may not return for Arsenal before Christmas, Mikel Arteta admits",
+    "url": "https://www.theguardian.com/football/2026/nov/20/bukayo-saka-injury-may-not-play-arsenal-before-christmas-mikel-arteta",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SOLARIS",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Sun-named grape in Three Choirs' First Release white from Gloucestershire",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Gloucestershire nouveau’: UK vineyard uncorks its 2026 answer to beaujolais ",
+    "url": "https://www.theguardian.com/business/2026/nov/20/three-choirs-vineyard-2026-first-release-wine-record-early-harvest-beaujolais-nouveau",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CHELSEA",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Club whose Club World Cup party Tom Brady joined, and may now buy into",
+   "topic": "sports",
+   "source": {
+    "title": "Tom Brady in talks over buying Chelsea stake after Birmingham City exit",
+    "url": "https://www.theguardian.com/football/2026/nov/20/tom-brady-chelsea-talks-stake-birmingham-city",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CLAUDE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Anthropic's chatbot, in the spotlight as its maker goes public",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic’s historic stock market debut: key takeaways, and what comes next for the AI industry",
+    "url": "https://www.theguardian.com/technology/2026/nov/20/anthropic-ipo-historic-stock-market-debut-key-takeaways-what-next-for-ai",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "STORK",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Long-legged bird, famed for delivering babies, in a 'Mad' Raiders nickname",
+   "topic": "entertainment",
+   "source": {
+    "title": "NFL legend John Madden’s unlikely, unfiltered brilliance: ‘Coach was indeed animated’",
+    "url": "https://www.theguardian.com/film/2026/nov/20/john-madden-nfl-football-biopic",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GRASS",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "clue": "Turf that Manchester United's new coach Pochettino says he is an animal of",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino demands say on all big first-team decisions at Manchester United",
+    "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MESSI",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Inter Miami superstar awaiting the Columbus Crew in a best-of-three series",
+   "topic": "sports",
+   "source": {
+    "title": "How the Columbus Crew switched paths en route to the MLS playoffs",
+    "url": "https://www.theguardian.com/football/2026/nov/20/columbus-crew-mls-playoffs",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "2D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "4D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "6A",
+     "guess": "GRASS"
+    },
+    {
+     "word": "4A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "1A",
+     "guess": "DALLAS"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLARIS"
+    },
+    {
+     "word": "5D",
+     "guess": "STORK"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "4D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "5D",
+     "guess": "STORK"
+    },
+    {
+     "word": "7A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "1A",
+     "guess": "DALLAS"
+    },
+    {
+     "word": "4A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLARIS"
+    },
+    {
+     "word": "6A",
+     "guess": "GRASS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "2D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLARIS"
+    },
+    {
+     "word": "4A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "4D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "1A",
+     "guess": "DALLAS"
+    },
+    {
+     "word": "5D",
+     "guess": "STORK"
+    },
+    {
+     "word": "6A",
+     "guess": "GRASS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-20",
+ "grid": [
+  "CELLAR##S",
+  "A#O#####H",
+  "T#V#####R",
+  "##E#FOWKE",
+  "##L###I#K",
+  "##A#MILK#",
+  "##N###C##",
+  "RYDSTROM#",
+  "######X##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CELLAR",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Basement room for bottles, one of the prizes in a small-screen billionaire split",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘If they play dirty, we’ll be total and utter filth!’ Gasp-inducing sex-and-scandal drama War is here to stay",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/20/war-final-episode-dominic-west-sienna-miller-hbo-max-sky-atlantic-now",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "CAT",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Purring pet, one of the random words a young jobseeker recited to prove she was human",
+   "topic": "other",
+   "source": {
+    "title": "‘You can’t get experience if no one’s employing you’: the vicious circle facing Blackpool’s Neets",
+    "url": "https://www.theguardian.com/society/2026/nov/20/blackpool-neets-job-shortages-employment-vicious-circle",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LOVELAND",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Third album, with a Fleetwood Mac drummer's cameo, being toured by a busy multi-tasker",
+   "topic": "entertainment",
+   "source": {
+    "title": "Suki Waterhouse and Robert Pattinson to become Britain’s next big Hollywood power couple",
+    "url": "https://www.theguardian.com/film/2026/nov/20/suki-waterhouse-robert-pattinson-britain-hollywood-power-couple",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SHREK",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Green ogre voiced by Mike Myers, heading back to cinemas next summer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steps review – Netflix’s Disney-lite Cinderella rework has enough pep in its step",
+    "url": "https://www.theguardian.com/film/2026/nov/20/steps-netflix-movie-review",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "FOWKE",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "clue": "Winemaking boss who enjoyed riper grapes but does not want it getting any warmer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Gloucestershire nouveau’: UK vineyard uncorks its 2026 answer to beaujolais ",
+    "url": "https://www.theguardian.com/business/2026/nov/20/three-choirs-vineyard-2026-first-release-wine-record-early-harvest-beaujolais-nouveau",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WILCOX",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "Ex-Blackburn winger Jason who now runs football matters at Old Trafford",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino demands say on all big first-team decisions at Manchester United",
+    "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MILK",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "UHT dairy staple bought up alongside tinned food, supermarkets told statisticians",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
+    "url": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RYDSTROM",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Coach who praised 'relationism' on arrival but was heading home after just 16 games",
+   "topic": "sports",
+   "source": {
+    "title": "How the Columbus Crew switched paths en route to the MLS playoffs",
+    "url": "https://www.theguardian.com/football/2026/nov/20/columbus-crew-mls-playoffs",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RYDSTROM"
+    },
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "5D",
+     "guess": "WILCOX"
+    },
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "1D",
+     "guess": "CAT"
+    },
+    {
+     "word": "1A",
+     "guess": "CELLAR"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "5D",
+     "guess": "WILCOX"
+    },
+    {
+     "word": "1A",
+     "guess": "CELLAR"
+    },
+    {
+     "word": "1D",
+     "guess": "CAT"
+    },
+    {
+     "word": "2D",
+     "guess": "LOVELAND"
+    },
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "4A",
+     "guess": "FOWKE"
+    },
+    {
+     "word": "5D",
+     "guess": "WILCOX"
+    },
+    {
+     "word": "3D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "1A",
+     "guess": "CELLAR"
+    },
+    {
+     "word": "1D",
+     "guess": "CAT"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

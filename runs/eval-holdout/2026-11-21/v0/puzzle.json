@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-21",
+ "grid": [
+  "#####B###",
+  "HATCHET##",
+  "#Y#O#R##B",
+  "#A#U#LENO",
+  "#R#G#I##O",
+  "FISHING#N",
+  "###L#G###",
+  "###A#E###",
+  "#MINERS##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BERLINGER",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Documentarian behind Paradise Lost who now examines Falwell, Swaggart and Bakker",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Shakespearean tale of ego, greed and ambition’: the scandalous story of televangelism",
+    "url": "https://www.theguardian.com/film/2026/nov/21/primetime-preachers-documentary-televangelism",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "HATCHET",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Chopper at the centre of a botched peace bid between Reform and Restore",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform UK considers pact with Restore Britain to overcome stalling performance in polls",
+    "url": "https://www.theguardian.com/politics/2026/nov/21/reform-uk-considers-pact-restore-britain-stalling-performance-polls",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AYARI",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Yasin, the Brighton midfielder who scored in the club's first league win away to City",
+   "topic": "sports",
+   "source": {
+    "title": "Brighton are rocking the Premier League elite. But can they mount a title tilt?",
+    "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "COUGHLAN",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "'I Am Helen' leading lady who once got rejected from drama school",
+   "topic": "entertainment",
+   "source": {
+    "title": "From I Am Helen to You Can See Everything: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/21/from-i-am-helen-to-you-can-see-everything-the-week-in-rave-reviews",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BOON",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Moustached former Test batter, now chairing Cricket Australia through the Cummins row",
+   "topic": "sports",
+   "source": {
+    "title": "Pat Cummins to remain Test captain despite intense pressure amid sandpapergate scandal",
+    "url": "https://www.theguardian.com/sport/2026/nov/21/josh-hazlewood-pat-cummins-cricket-australia-sandpapergate",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LENO",
+   "direction": "across",
+   "row": 4,
+   "col": 6,
+   "clue": "Fulham's German keeper, jabbed at by Erling Haaland for a disallowed goal",
+   "topic": "sports",
+   "source": {
+    "title": "Elliot Anderson halts Manchester City’s losing run but boos greet Fulham draw",
+    "url": "https://www.theguardian.com/football/2026/nov/21/manchester-city-fulham-premier-league-match-report",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "FISHING",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Hobby of Mortimer and Whitehouse, whose Christmas show lands early on iPlayer",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘In the office, there was a sharp intake of breath’: why has the BBC decided to celebrate Christmas earlier than ever?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/why-bbc-showing-christmas-shows-earlier-than-ever",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "MINERS",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "What CoreWeave's founders were, digging for crypto, before turning to datacentres",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Little room for error’: what a debt-laden cloud computing company says about the AI boom",
+    "url": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
+    "published_date": "2026-11-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LENO"
+    },
+    {
+     "word": "1D",
+     "guess": "BERLINGER"
+    },
+    {
+     "word": "5D",
+     "guess": "BOON"
+    },
+    {
+     "word": "3D",
+     "guess": "AYARI"
+    },
+    {
+     "word": "2A",
+     "guess": "HATCHET"
+    },
+    {
+     "word": "7A",
+     "guess": "FISHING"
+    },
+    {
+     "word": "8A",
+     "guess": "MINERS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FISHING"
+    },
+    {
+     "word": "6A",
+     "guess": "LENO"
+    },
+    {
+     "word": "3D",
+     "guess": "AYARI"
+    },
+    {
+     "word": "5D",
+     "guess": "BOON"
+    },
+    {
+     "word": "1D",
+     "guess": "BERLINGER"
+    },
+    {
+     "word": "8A",
+     "guess": "MINERS"
+    },
+    {
+     "word": "4D",
+     "guess": "COUGHLAN"
+    },
+    {
+     "word": "2A",
+     "guess": "HATCHET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "MINERS"
+    },
+    {
+     "word": "7A",
+     "guess": "FISHING"
+    },
+    {
+     "word": "6A",
+     "guess": "LENO"
+    },
+    {
+     "word": "2A",
+     "guess": "HATCHET"
+    },
+    {
+     "word": "5D",
+     "guess": "BOON"
+    },
+    {
+     "word": "1D",
+     "guess": "BERLINGER"
+    },
+    {
+     "word": "3D",
+     "guess": "AYARI"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

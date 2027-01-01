@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-21",
+ "grid": [
+  "#BINGHAM#",
+  "##S####A#",
+  "##AMAZON#",
+  "#B#####N#",
+  "WICKLINE#",
+  "#D#####Q#",
+  "LEASH##U#",
+  "#N#####I#",
+  "##KEATING"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BINGHAM",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Town where a newcomer says he cried over what arrived about the lot next door",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘National scandal’: residents in England rally against surge in mega-warehouse developments",
+    "url": "https://www.theguardian.com/politics/2026/nov/21/national-scandal-residents-in-england-rally-against-surge-in-mega-warehouse-developments",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ISA",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Chelsea's 'cultural architect' Willie, who had words with Cole Palmer",
+   "topic": "sports",
+   "source": {
+    "title": "‘Fragile’ Chelsea must toughen up after Leeds humiliation, admits Xabi Alonso",
+    "url": "https://www.theguardian.com/football/2026/nov/21/chelsea-leeds-premier-league-match-report",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MANNEQUIN",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Lifeless clothes model Sunderland's Talbi used Villa's Kamara as, to get his bearings",
+   "topic": "sports",
+   "source": {
+    "title": "Aston Villa held at home as dogged Sunderland battle for Régis Le Bris",
+    "url": "https://www.theguardian.com/football/2026/nov/21/aston-villa-sunderland-premier-league-match-report",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "AMAZON",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Retail giant offering public tours of its robot-filled warehouse near Luton",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘The doom of humanity’: will the quest to make robotic hands render us obsolete?",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BIDEN",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Former president defending his fateful debate night in a new memoir",
+   "topic": "entertainment",
+   "source": {
+    "title": "Promise Me, America by Joe Biden review – former president defends his decisions",
+    "url": "https://www.theguardian.com/books/2026/nov/21/promise-me-america-joe-biden-memoir-review",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "WICKLINE",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Comic left holding Dad's pills while her brother gets back to the stuff he likes",
+   "topic": "entertainment",
+   "source": {
+    "title": "SNL’s skit Sister captures the quiet agony of caregiving for women: ‘I’ve never felt seen like that’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/snl-sister-caregiving",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LEASH",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Dog lead Paul Schrader says he doesn't have for the AI monster he is freeing",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I’m opening the cage of a monster’: Taxi Driver scriptwriter Paul Schrader on unleashing AI at 80",
+    "url": "https://www.theguardian.com/film/2026/nov/21/taxi-driver-scriptwriter-paul-schrader-ai-film-making-martin-scorsese",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KEATING",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Goalkeeper who said 'we had to ride it out' after frustrating the league leaders",
+   "topic": "sports",
+   "source": {
+    "title": "WSL roundup: Chelsea thwarted by Liverpool keeper, London City move to third",
+    "url": "https://www.theguardian.com/football/2026/nov/21/liverpool-chelsea-london-city-lionesses-crystal-palace-wsl",
+    "published_date": "2026-11-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ISA"
+    },
+    {
+     "word": "7A",
+     "guess": "LEASH"
+    },
+    {
+     "word": "8A",
+     "guess": "KEATING"
+    },
+    {
+     "word": "4A",
+     "guess": "AMAZON"
+    },
+    {
+     "word": "3D",
+     "guess": "MANNEQUIN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LEASH"
+    },
+    {
+     "word": "5D",
+     "guess": "BIDEN"
+    },
+    {
+     "word": "4A",
+     "guess": "AMAZON"
+    },
+    {
+     "word": "3D",
+     "guess": "MANNEQUIN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "DISPENSE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LEASH"
+    },
+    {
+     "word": "4A",
+     "guess": "AMAZON"
+    },
+    {
+     "word": "1A",
+     "guess": "BINGHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "MANNEQUIN"
+    },
+    {
+     "word": "5D",
+     "guess": "BIDEN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

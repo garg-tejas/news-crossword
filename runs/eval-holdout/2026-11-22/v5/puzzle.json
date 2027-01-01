@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-22",
+ "grid": [
+  "##FARAGE#",
+  "####O###B",
+  "##DEBINHA",
+  "#T##Y#O#R",
+  "TURIN#O#B",
+  "#R####S#O",
+  "#K####A#U",
+  "TEXAS###R",
+  "#Y#######"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Pint-loving Reform UK leader known for his friendship with the US president",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Just wrong’: British right distances itself from Trump after Putin ‘friend’ post",
+    "url": "https://www.theguardian.com/politics/2026/nov/22/british-right-reform-tory-party-distances-itself-from-trump-putin-friend-post",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ROBYN",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Swedish singer of Dancing On My Own, now delivering euphoria to arenas",
+   "topic": "entertainment",
+   "source": {
+    "title": "Robyn review – Swedish pop goddess delivers perfect euphoria that leaves fans crying on arena dancefloor",
+    "url": "https://www.theguardian.com/music/2026/nov/22/robyn-review-swedish-pop-goddess-delivers-perfect-euphoria-that-leaves-fans-crying-on-arena-dancefloor",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BARBOUR",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Operations boss who says nobody will believe a deal until it has actually happened",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK-EU food deal hailed by British firms: ‘We’re pretty aligned anyway’",
+    "url": "https://www.theguardian.com/business/2026/nov/22/uk-eu-food-sps-deal-brexit-checks",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DEBINHA",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Forward whose breakaway goal sealed a trophy and silenced a partisan, sellout crowd",
+   "topic": "sports",
+   "source": {
+    "title": "Champion’s corner: KC Current win first NWSL Championship with 2-1 stunner over Spirit",
+    "url": "https://www.theguardian.com/football/2026/nov/21/nwsl-championship-washington-spirit-kansas-city-current",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "NOOSA",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Sunshine Coast resort where England's cricketers took a much-discussed Ashes breather",
+   "topic": "sports",
+   "source": {
+    "title": "England aim to avoid Gold Coast traps as Will Jacks heads home with injury",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/england-australia-cricket-t20-gold-coast-will-jacks",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "TURKEY",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Country of Istanbul and Antalya, where climate talks ended without a key deal",
+   "topic": "other",
+   "source": {
+    "title": "Cop31 climate talks break down as key deal rejected",
+    "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TURIN",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Italian city, home of Juventus, where Alcaraz conquered the ATP Finals",
+   "topic": "sports",
+   "source": {
+    "title": "Alcaraz puts Zverev in shade as world’s best beats No 1 for first ATP Finals title",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/carlos-alcaraz-first-atp-finals-title-alexander-zverev-tennis",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TEXAS",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Band that covered an Al Green soul favourite and still plays it now and then",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I do a really good version of AC/DC’s Highway to Hell, which throws people’: Sharleen Spiteri’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/nov/22/sharleen-spiteri-texas-honest-playlist-acdc-elvis-costello",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "7A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "4A",
+     "guess": "DEBINHA"
+    },
+    {
+     "word": "1A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "5D",
+     "guess": "NOOSA"
+    },
+    {
+     "word": "6D",
+     "guess": "TURKEY"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "TEXAS"
+    },
+    {
+     "word": "2D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "7A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "1A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "6D",
+     "guess": "TURKEY"
+    },
+    {
+     "word": "5D",
+     "guess": "NOOSA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "2D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "6D",
+     "guess": "TURKEY"
+    },
+    {
+     "word": "3D",
+     "guess": "BARBOUR"
+    },
+    {
+     "word": "7A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "5D",
+     "guess": "NOOSA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

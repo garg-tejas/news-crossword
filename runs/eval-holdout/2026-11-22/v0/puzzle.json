@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-22",
+ "grid": [
+  "##DEBINHA",
+  "#A##R####",
+  "#N#HIRST#",
+  "#F##T####",
+  "PILATES##",
+  "#E##E#E##",
+  "#LUBNER##",
+  "#D####U##",
+  "##PANAMA#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DEBINHA",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Brazilian forward who scored Kansas City's winner against the Washington Spirit",
+   "topic": "sports",
+   "source": {
+    "title": "Champion’s corner: KC Current win first NWSL Championship with 2-1 stunner over Spirit",
+    "url": "https://www.theguardian.com/football/2026/nov/21/nwsl-championship-washington-spirit-kansas-city-current",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BRITTEN",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Composer whose community spirit inspired a new festive opera in Orford",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hark! Errollyn Wallen’s glittering nativity opera A Christmas Miracle is a credit to Britten’s community vision",
+    "url": "https://www.theguardian.com/music/2026/nov/22/a-christmas-miracle-review-orford-church-suffolk-errollyn-wallen-benjamin-britten",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ANFIELD",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Liverpool's famous home, where the Kop mocked Pochettino",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool hand Pochettino nightmare Manchester United start after Yoro sees red",
+    "url": "https://www.theguardian.com/football/2026/nov/22/liverpool-manchester-united-premier-league-match-report",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HIRST",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Striker sharing a name with artist Damien who scored for Stoke against Birmingham",
+   "topic": "sports",
+   "source": {
+    "title": "Robins ‘aims for the stars’ as Stoke dream of Premier League return",
+    "url": "https://www.theguardian.com/football/2026/nov/22/mark-robins-stoke-birmingham-championship-premier-league-promotion",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "PILATES",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Mat-based fitness method devised by Joseph, now part of Azpilicueta's week",
+   "topic": "sports",
+   "source": {
+    "title": "César Azpilicueta: ‘At Chelsea a draw was a catastrophe – if you can’t perform, you’re out’",
+    "url": "https://www.theguardian.com/football/2026/nov/22/cesar-azpilicueta-at-chelsea-a-draw-was-a-catastrophe-if-you-cant-perform-youre-out",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "SERUM",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Skin liquid containing children's tears that a prankster sells in a wellness spoof",
+   "topic": "entertainment",
+   "source": {
+    "title": "Oobah Butler: Scams for a Better Tomorrow review – these audacious pranks are tell-your-friends funny",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/oobah-butler-scams-for-a-better-tomorrow-review-hbo-max",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LUBNER",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Multimillionaire Gary, bankrolling a course to help Labour MPs counter populism",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour MPs sign up for leadership course to counter rightwing populism",
+    "url": "https://www.theguardian.com/politics/2026/nov/22/labour-mp-leadership-course-rightwing-populism-gary-lubner",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "PANAMA",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Central American country with a famous canal, and a haven for UK money",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK taxpayers held more than £1tn in offshore tax havens, latest HMRC data shows",
+    "url": "https://www.theguardian.com/business/2026/nov/22/uk-taxpayer-funds-held-in-offshore-tax-havens-top-1tn-latest-hmrc-data-shows",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "PANAMA"
+    },
+    {
+     "word": "1A",
+     "guess": "DEBINHA"
+    },
+    {
+     "word": "2D",
+     "guess": "BRITTEN"
+    },
+    {
+     "word": "5A",
+     "guess": "PILATES"
+    },
+    {
+     "word": "4A",
+     "guess": "HIRST"
+    },
+    {
+     "word": "3D",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "6D",
+     "guess": "SERUM"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "PANAMA"
+    },
+    {
+     "word": "6D",
+     "guess": "SERUM"
+    },
+    {
+     "word": "3D",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "5A",
+     "guess": "PILATES"
+    },
+    {
+     "word": "2D",
+     "guess": "BRITTEN"
+    },
+    {
+     "word": "1A",
+     "guess": "DEBINHA"
+    },
+    {
+     "word": "4A",
+     "guess": "HIRST"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LUBNER"
+    },
+    {
+     "word": "2D",
+     "guess": "BRITTEN"
+    },
+    {
+     "word": "3D",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "8A",
+     "guess": "PANAMA"
+    },
+    {
+     "word": "5A",
+     "guess": "PILATES"
+    },
+    {
+     "word": "6D",
+     "guess": "SERUM"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "DEBINHA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

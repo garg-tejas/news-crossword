@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-22",
+ "grid": [
+  "########B",
+  "#C#GWYDIR",
+  "#L#E####E",
+  "PANTRY##X",
+  "#U#H##T#I",
+  "#D#I##U#T",
+  "REINDORF#",
+  "######I##",
+  "##QUEEN##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BREXIT",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "EU departure that Theresa May insists is done and dusted",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Theresa May ‘aghast’ at Andy Burnham’s talk about rejoining EU",
+    "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-aghast-andy-burnham-talk-about-rejoining-eu",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CLAUDE",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "AI software said to have helped prove the Riemann hypothesis",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "GWYDIR",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Street where an ordinary front door hid hand-painted marvels for over 80 years",
+   "topic": "entertainment",
+   "source": {
+    "title": "Exquisitely decorated home of Victorian workman David Parr wins blue plaque",
+    "url": "https://www.theguardian.com/culture/2026/nov/22/exquisitely-decorated-home-of-victorian-workman-david-parr-wins-blue-plaque-cambridge",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GETHIN",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Driver whose hundredth-of-a-second triumph was nearly outdone on a neon-lit night",
+   "topic": "sports",
+   "source": {
+    "title": "Max Verstappen claims dramatic Las Vegas F1 GP win after Ferraris collide",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-touches-perfection-in-dramatic-las-vegas-grand-prix-win",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "PANTRY",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Food cupboard that lends its name to a revived old Los Angeles diner",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The life, death and improbable rebirth of LA’s most beloved diner",
+    "url": "https://www.theguardian.com/us-news/2026/nov/22/original-pantry-cafe-reopening-los-angeles",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TURIN",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Home city of Juventus, where Alcaraz beat Zverev for a tennis title",
+   "topic": "sports",
+   "source": {
+    "title": "Alcaraz puts Zverev in shade as world’s best beats No 1 for first ATP Finals title",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/carlos-alcaraz-first-atp-finals-title-alexander-zverev-tennis",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "REINDORF",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Passenger who feared hackers would make her miss a best friend's son's wedding",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Hacks, AI and conspiracy theories: why are we having so many outages?",
+    "url": "https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "QUEEN",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Freddie Mercury's band, adored by the mother of Texas singer Sharleen Spiteri",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I do a really good version of AC/DC’s Highway to Hell, which throws people’: Sharleen Spiteri’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/nov/22/sharleen-spiteri-texas-honest-playlist-acdc-elvis-costello",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "QUEEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TURIN"
+    },
+    {
+     "word": "1D",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "2D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "3D",
+     "guess": "GETHIN"
+    },
+    {
+     "word": "4A",
+     "guess": "PANTRY"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "QUEEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TURIN"
+    },
+    {
+     "word": "1D",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "3A",
+     "guess": "GWYDIR"
+    },
+    {
+     "word": "4A",
+     "guess": "PANTRY"
+    },
+    {
+     "word": "2D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "QUEEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TURIN"
+    },
+    {
+     "word": "1D",
+     "guess": "BREXIT"
+    },
+    {
+     "word": "2D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "4A",
+     "guess": "PANTRY"
+    },
+    {
+     "word": "6A",
+     "guess": "REINDORF"
+    },
+    {
+     "word": "3D",
+     "guess": "BUTTON"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

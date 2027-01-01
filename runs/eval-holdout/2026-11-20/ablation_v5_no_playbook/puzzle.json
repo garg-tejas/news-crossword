@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-20",
+ "grid": [
+  "BLUEY####",
+  "A####B###",
+  "R##D#O#B#",
+  "D##E#N#R#",
+  "S##L#T#A#",
+  "LOVELAND#",
+  "E###I##Y#",
+  "Y###O####",
+  "#QUINTET#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BLUEY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Hit children's show from Ludo Studio, starring a puppy and her family",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It’s peak Aussie – and it’s fantastic!’ How Australian TV conquered the world",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/20/how-australian-tv-took-over-the-world",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "BARDSLEY",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Former loanee whose goal gave visitors their most recent league win at a ground they dread",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "url": "https://www.theguardian.com/football/2026/nov/20/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BONTA",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Law officer who says a chipmaker's conduct raises bright red flags",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California investigates Nvidia over whether chip exports ended up in China",
+    "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "DELE",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Ex-Spurs star Alli, mixing Twitch broadcasts with a push to return to the pitch",
+   "topic": "sports",
+   "source": {
+    "title": "Training hard and biding his time, Dele Alli has not given up on football yet",
+    "url": "https://www.theguardian.com/football/2026/nov/20/dele-alli-tottenham-mk-dons-england",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BRADY",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Seven-time Super Bowl winning quarterback now eyeing a stake in Chelsea",
+   "topic": "sports",
+   "source": {
+    "title": "Tom Brady in talks over buying Chelsea stake after Birmingham City exit",
+    "url": "https://www.theguardian.com/football/2026/nov/20/tom-brady-chelsea-talks-stake-birmingham-city",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LOVELAND",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Album being toured that has a guest turn from a veteran drummer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Suki Waterhouse and Robert Pattinson to become Britain’s next big Hollywood power couple",
+    "url": "https://www.theguardian.com/film/2026/nov/20/suki-waterhouse-robert-pattinson-britain-hollywood-power-couple",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LION",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Big cat that Nicolas Jackson likened Mauricio Pochettino to, along with a fighter",
+   "topic": "sports",
+   "source": {
+    "title": "Pochettino the connector: will human touch lift Manchester United?",
+    "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-manager-liverpool-premier-league",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "QUINTET",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Band of five musicians that serenaded the UK-EU summit arrivals",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham has agreed EU reset deal with tuition fees issue unresolved, says No 10",
+    "url": "https://www.theguardian.com/politics/2026/nov/20/fallout-over-tuition-fees-may-snag-burnhams-eu-deal-say-insiders",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "3D",
+     "guess": "DELE"
+    },
+    {
+     "word": "6D",
+     "guess": "LION"
+    },
+    {
+     "word": "1A",
+     "guess": "BLUEY"
+    },
+    {
+     "word": "1D",
+     "guess": "BARDSLEY"
+    },
+    {
+     "word": "5A",
+     "guess": "LEVELLED"
+    },
+    {
+     "word": "2D",
+     "guess": "BONTA"
+    },
+    {
+     "word": "7A",
+     "guess": "QUINTET"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "BLUEY"
+    },
+    {
+     "word": "4D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "7A",
+     "guess": "QUINTET"
+    },
+    {
+     "word": "6D",
+     "guess": "LION"
+    },
+    {
+     "word": "3D",
+     "guess": "ALLI"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "QUINTET"
+    },
+    {
+     "word": "2D",
+     "guess": "BONTA"
+    },
+    {
+     "word": "4D",
+     "guess": "BRADY"
+    },
+    {
+     "word": "1A",
+     "guess": "BLUEY"
+    },
+    {
+     "word": "6D",
+     "guess": "LION"
+    },
+    {
+     "word": "3D",
+     "guess": "DELE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,1510 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "SEAGULLS",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: the article says he jabbed at the goalkeeper on a wet pitch, not at a wet ball."
+  },
+  {
+   "answer": "FIELDER",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "The annexe, nose-to-nose and 'for real' details are not in source a19; they come from a02."
+  },
+  {
+   "answer": "BLACKPOOL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the Sky documentary is about Blackpool FC, not the resort."
+  },
+  {
+   "answer": "SCHUMER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HONEY",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Carolyn Martens is not named in source a13; the detail comes from a10."
+  },
+  {
+   "answer": "WICKLINE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BROOK",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter whose quickfire 65 was ended by the faintest of nicks",
+    "2": "Skipper whose 28-ball blitz at the MCG still ended in defeat",
+    "3": "England's white-ball captain, beaten by Australia in a T20 thriller"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 22,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Leader given 'unanimous' backing after a Friday meeting with his bosses",
+    "2": "Bowler who keeps his captaincy despite the sandpaper row flaring again",
+    "3": "Australia's Test cricket captain, standing firm amid 'sandpapergate'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SEAGULLS",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Nickname of a team flying high by buying cheap and selling dear",
+    "2": "Football club nickname: the side that stunned City at the Etihad",
+    "3": "Brighton's squawking nickname, as they soar up the Premier League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "2": "City forward whose clinical touch deserted him against Fulham"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who felt two points slip away and awaited a Sunday scan",
+    "2": "Arsenal boss left fretting over his goalkeeper after a Newcastle draw",
+    "3": "Spanish manager of Arsenal, frowning despite sitting top of the league"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager whose triple substitution swung a five-goal thriller",
+    "2": "Coventry boss who spoiled a rival manager's very first game",
+    "3": "Chelsea midfield great now managing Coventry in the top flight"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PALMER",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer urged to acknowledge the crowd, who seemed not to fancy it",
+    "2": "Chelsea's disgruntled No 10, apparently at odds with a club staffer",
+    "3": "Chelsea playmaker left out of Thomas Tuchel's England squad"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 6,
+    "2": 60,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BRADY",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Investor who sold one football stake to clear the way for another",
+    "2": "Seven-time Super Bowl winner eyeing a slice of Chelsea",
+    "3": "NFL legend quarterback now shopping for shares in a London club"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 93,
+    "3": 88
+   }
+  },
+  {
+   "answer": "COVENTRY",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that won 3-2 when a long throw led to a ricochet into the net",
+    "2": "Football club that left Crystal Palace stuck at the bottom",
+    "3": "Midlands football club managed by Frank Lampard"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FIELDER",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Nathan behind 'The Rehearsal', now probing Elizabeth Holmes on film"
+   },
+   "quality": {
+    "3": 4
+   },
+   "guessable": {
+    "3": 80
+   }
+  },
+  {
+   "answer": "SCHRADER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker, 80, who says he is opening a monster's cage without a leash",
+    "2": "Veteran screenwriter cheerfully embracing AI over Hollywood's objections",
+    "3": "Writer of 'Taxi Driver', now making movies with artificial intelligence"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "COUGHLAN",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress winning rave reviews in the latest of an anthology series",
+    "2": "'I Am Helen' leading lady who once got rejected from drama school",
+    "3": "Irish star of 'Bridgerton' and 'Derry Girls', shining on Channel 4"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MULANEY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian cheerfully advertising a free, live-in carer for Dad",
+    "2": "Funnyman touting 'Sister' in a viral Saturday Night Live spoof",
+    "3": "American stand-up John, pitching a fake product on 'SNL'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Games publisher 'incredibly humbled' by a record-smashing first day",
+    "2": "Video game company boasting $3.8bn of sales within 24 hours",
+    "3": "The studio behind 'Grand Theft Auto', raking in billions"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DENEUVE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen actress whose porcelain poise gets thoroughly ruffled on BBC Four",
+    "2": "French national treasure celebrated with an evening including 'Belle de Jour'",
+    "3": "Grande dame of French cinema, Catherine, honoured by BBC Four"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "IPLAYER",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Service where the mince pies will be served up weeks ahead of schedule",
+    "2": "BBC streaming service unwrapping its festive specials in November",
+    "3": "The BBC's online catch-up platform, jumping the gun on Yuletide"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHRISTMAS",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Season whose 'legendary' double magazine issue faces a new dilemma",
+    "2": "Festival the BBC is starting early by streaming specials in November",
+    "3": "December holiday whose TV treats are arriving a month ahead"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Football club whose fans battled to rid themselves of troublesome owners",
+    "2": "Seaside town hosting a sequin-soaked week of 'Strictly'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 95
+   }
+  },
+  {
+   "answer": "JUNGLE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dance-pop trio who became huge by stealth and are now touring arenas",
+    "2": "Band with a Brit win, taking their 'Sunshine' album on the road",
+    "3": "British dance-pop group named after a dense tropical habitat"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader promising a 10-year plan before the festive season",
+    "2": "Prime minister hailing 'a good day' after striking deals with the EU",
+    "3": "Former Manchester mayor now in Downing Street, courting Europe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where informal 'brainstorming' may put all options on the table",
+    "2": "Capital where a PM may quietly float rejoining the bloc",
+    "3": "Belgian capital and EU headquarters, host to Britain's deal talks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SCHUMER",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "New York senator facing a challenge to lead his party from Van Hollen",
+    "3": "Chuck who has led the Democrats in the US Senate, now under challenge"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party boss urged to bury the hatchet with a former colleague",
+    "2": "Reform leader fretting as a rival outfit nibbles away at his vote",
+    "3": "Nigel of Brexit fame, whose party is stalling in the polls"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NIXON",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Candidate who says a lack of cash was behind a 'missed opportunity'",
+    "2": "Angie, the Democrat who narrowly missed a Florida Senate seat",
+    "3": "Florida Senate hopeful who shares a name with a Watergate president"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BIDEN",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Memoirist who insists one bad debate night should not have ended it all",
+    "2": "Ex-president whose new book 'Promise Me, America' defends his record",
+    "3": "Democrat who stepped aside for Kamala Harris in the 2024 race"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company offering free tours where shelves pirouette like dancers",
+    "2": "Retail giant whose Luton-area warehouse pairs people with robots",
+    "3": "Jeff Bezos's online shopping empire, still needing human hands"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WAREHOUSE",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of building whose arrival next door left a new homeowner in tears",
+    "2": "Giant storage shed that villagers are rallying to keep off their doorstep",
+    "3": "Vast depot for online orders, sprouting across England's countryside"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHINA",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "2": "Nation backing a '35:35' power goal and offering others a hand at Cop31",
+    "3": "World's biggest greenhouse gas emitter, now pushing electrification"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHAUDHARY",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "All-rounder who came on a travel visa, got stuck, and ended up cheered at a vast ground",
+    "2": "India-born all-rounder whose 66 and two wickets sank England at the MCG",
+    "3": "Nikhil, the little-known match-winner in Australia's T20 thriller against England"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25,
+    "3": 30
+   }
+  },
+  {
+   "answer": "VISA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Travel document that brought a future match-winner on a visit he never quite ended",
+    "2": "Travel permit Nikhil Chaudhary held when the pandemic left him in Australia",
+    "3": "Document, here a travel one, that first got cricket's Chaudhary into Australia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Workshop material a former head coach again denied knowing anything about",
+    "2": "Rough material at the heart of an Australian cricket scandal now back in the headlines",
+    "3": "Abrasive sheet used to tamper with the ball in Australia's 2018 cricket scandal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FORUM",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Gathering a skipper vows to attend, expecting a lot of difficult conversations",
+    "2": "Meeting where Pat Cummins says players and staff are keen to have their say",
+    "3": "Discussion event Australia's Test captain backs '100%' as the ball-tampering row returns"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "BOON",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Chairman who sat down in Sydney with his under-fire captain and gave him full backing",
+    "2": "Cricket Australia chair, a David, who rejects any slur on Pat Cummins's integrity",
+    "3": "Moustached former Test batter, now chairing Cricket Australia through the Cummins row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 55
+   }
+  },
+  {
+   "answer": "AYARI",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Bargain midfielder on about £10,000 a week who slotted home against far pricier rivals",
+    "2": "Brighton midfielder, a £3.5m buy, who made the first decisive contribution at Manchester City",
+    "3": "Yasin, the Brighton midfielder who scored in the club's first league win away to City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BARBER",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Cheerful chief executive who speaks with the calm of someone with nowhere else to be",
+    "2": "Brighton boss off the pitch, a Paul, explaining how to compete with richer clubs",
+    "3": "Chief executive of Brighton whose job title might suggest he gives short back and sides"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 4,
+    "2": 40,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MCNEIL",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Luckless footballer the ball struck after a keeper's block, settling a five-goal match",
+    "2": "Crystal Palace player, a Dwight, whose late own goal handed Coventry victory",
+    "3": "Dwight, the ex-Everton winger whose own goal spoiled Thomas Frank's Palace debut"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 55
+   }
+  },
+  {
+   "answer": "KHALAILI",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender restored on the right as a new manager scrapped the old back three",
+    "2": "Right-back Anan, who returned for Thomas Frank's first match in charge of Palace",
+    "3": "Israeli right-back in the Crystal Palace side beaten 3-2 at Coventry"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 25
+   }
+  },
+  {
+   "answer": "PURCELL",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Kit man who got a gentle push from an opposing manager impatient for play to resume",
+    "2": "Sunderland kit man, a Luke, shoved on the touchline by Unai Emery",
+    "3": "Sunderland staff member, sharing his name with an English composer, nudged by Emery"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MANNEQUIN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Shop-window figure a midfielder was likened to while a winger lined up a late shot",
+    "2": "Dummy Boubacar Kamara was compared to as Talbi got his bearings against Villa",
+    "3": "Tailor's dummy, the role a Villa man was cast in as Sunderland nearly won late on"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TALBI",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Winger whose spell-bending strike shaved the post with the clock past 90 minutes",
+    "2": "Sunderland's Moroccan winger, a Chemsdine, who almost won it at Villa Park",
+    "3": "Former Club Brugge winger who nearly snatched Sunderland victory at Aston Villa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 40
+   }
+  },
+  {
+   "answer": "JAISSLE",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach praised by a visiting chairman after a half-time rethink rescued a point",
+    "2": "Newcastle's new German manager, left smiling after the fightback against Arsenal",
+    "3": "Matthias, the successor to Eddie Howe in the St James' Park dugout"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 50
+   }
+  },
+  {
+   "answer": "HORNICEK",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose poor kicking and dithering had his own coach visibly frustrated",
+    "2": "Newcastle's Czech goalkeeper, on whom the jury is still out after Arsenal's visit",
+    "3": "Lukas, the keeper Newcastle signed from Braga, who faced Arsenal at St James' Park"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "PARK",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Place a manager told his teenage debutant to imagine he was playing in, with friends",
+    "2": "Casual setting for a kickabout that De Zerbi urged Williams-Barnett to recreate",
+    "3": "Green space whose carefree football Spurs' boss wanted from his 18-year-old starter"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BUS",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Vehicle on which a debutant was spotted studying clips of great dribblers",
+    "2": "Team transport where Spurs' teenage starter watched Ronaldinho and Hazard videos",
+    "3": "Coach to the stadium, where De Zerbi saw his young star glued to YouTube"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SPIRO",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Lawyer with a billionaire and rap royalty as clients, now shopping for a slice of a club",
+    "2": "Elon Musk's attorney, an Alex, joining Tom Brady in buying into Chelsea",
+    "3": "New York lawyer from Quinn Emanuel who defended Alec Baldwin and eyes a Chelsea stake"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "WYSS",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Philanthropist who stayed on board when his partners sold up at Stamford Bridge",
+    "2": "Swiss billionaire, a Hansjorg, keeping a slice of Chelsea via Clearlake",
+    "3": "Swiss benefactor who joined Todd Boehly's consortium to buy Chelsea"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 65
+   }
+  },
+  {
+   "answer": "EMEGHA",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who marked a full debut with the opener, only for his side to be thrashed",
+    "2": "Chelsea striker, an Emmanuel, who scored first before Leeds hit back with four",
+    "3": "Dutch forward who joined Chelsea from Strasbourg and netted against Leeds"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LENO",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who said an opponent slid into him on a wet pitch and hoped VAR agreed",
+    "2": "Fulham's German keeper, jabbed at by Erling Haaland for a disallowed goal",
+    "3": "Bernd, the former Arsenal keeper in goal as Fulham held Manchester City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KEATING",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who called a goalless afternoon 'a bit stressful' after frustrating the leaders",
+    "2": "Liverpool keeper, a Khiara, who denied Chelsea in the Women's Super League",
+    "3": "England shot-stopper, once of Manchester City, who kept Chelsea scoreless for Liverpool"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "HOLLOWAY",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Eccentric manager among the lively talkers in a film about fans versus owners",
+    "2": "Football boss Ian, who led Blackpool to the top flight, featured in a Sky documentary",
+    "3": "Quotable West Country football manager recalling his Blackpool days on TV tonight"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "OYSTON",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Family of football club owners whom angry supporters finally managed to shift",
+    "2": "Troublesome owners of Blackpool FC, the focus of a new Sky documentary",
+    "3": "Surname shared by Karl and Owen, long the unpopular bosses at Bloomfield Road"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SHEEP",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals a comic traveller tries rounding up between an icy cavern and a composer's home",
+    "2": "Woolly animals Griff Rhys Jones has a go at herding in the Alps",
+    "3": "Flock animals that Griff tries to marshal on his Channel 4 Alpine jaunt"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "HONEY",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Drama a reviewer hailed as heaven-sent food for eastern bloc spy junkies",
+    "2": "Flirty BBC spy series set in 1980s Berlin, a prequel to a hit thriller"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20
+   }
+  },
+  {
+   "answer": "ANNEXE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Side building where a documentary-maker bedded down for weeks to study his subject",
+    "2": "Part of Elizabeth Holmes's home where Nathan Fielder lodged before her prison term",
+    "3": "Building extension Fielder occupied to film the Theranos founder up close"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LEASH",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Restraint a veteran film-maker admits he lacks as he opens a monster's cage",
+    "2": "Dog-walking item Paul Schrader says he doesn't have for the AI beast",
+    "3": "Lead that the Taxi Driver writer says is missing as he lets AI loose on cinema"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TRATTORIA",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Eatery where an 80-year-old film-maker sipped white wine and talked of monsters",
+    "2": "Italian restaurant in Greenwich Village where Paul Schrader discussed using AI",
+    "3": "Casual Italian eating house, setting for a Schrader interview about AI films"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HORSE",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Broken animal an elderly director says he can ride into the sunset",
+    "2": "Western-style mount Paul Schrader, at 80, invokes while embracing AI",
+    "3": "Steed in the Taxi Driver writer's cowboy image for seeing out his career with AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PUPPETEER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Former job of a genial preacher whose folksy shows drew millions by satellite",
+    "2": "Jim Bakker's old line of work before televangelism, recalled in a Netflix film",
+    "3": "String-puller or glove-worker, the early career of a famous fallen TV preacher"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BERLINGER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "True-crime film-maker who expected preachers to give him a break from darker tales",
+    "2": "Director Joe, whose Netflix documentary tackles America's TV evangelists",
+    "3": "Documentarian behind Paradise Lost who now examines Falwell, Swaggart and Bakker"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 60
+   }
+  },
+  {
+   "answer": "SISTER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Relative advertised as a completely free, round-the-clock service in a spoof",
+    "2": "Title of the viral SNL sketch about who ends up looking after ageing dad",
+    "3": "Female sibling whom John Mulaney's character leaves holding the caring duties"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WICKLINE",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedy cast member who hands out dad's pills while her screen brother boasts",
+    "2": "SNL performer Jane, who plays the put-upon carer opposite John Mulaney"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40
+   }
+  },
+  {
+   "answer": "DEADLY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word in tiny capitals inked on a rock singer who leaps about in baggy trousers",
+    "2": "One-word tattoo sported by Grian Chatten of Fontaines DC on stage",
+    "3": "Irish slang for brilliant, worn as a tattoo by the Fontaines DC frontman"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 10,
+    "3": 55
+   }
+  },
+  {
+   "answer": "FISHING",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pastime in a festive special viewers can now catch a month before it hits the telly",
+    "2": "Hobby of Mortimer and Whitehouse, whose Christmas show lands early on iPlayer",
+    "3": "Angling activity at the heart of Bob and Paul's early-arriving BBC festive treat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HUDDLES",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tight groups magazine staff formed to fret over what would become of their double issue",
+    "2": "Worried gatherings at Radio Times after the BBC's early Christmas news",
+    "3": "Close-knit confabs, as held at a TV listings weekly rocked by an iPlayer change"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LETTERBOX",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Household slot through which a new homeowner got news that reduced him to tears",
+    "2": "Where a Bingham father's unwelcome warehouse planning notice landed",
+    "3": "Front-door opening that delivered a megashed application to a worried Notts family"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ASTLEY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Village whose noisy-neighbour battle inspired campaigners facing giant sheds",
+    "2": "Wigan village that held a public inquiry over towering 24-hour warehouses",
+    "3": "Greater Manchester village, namesake of a singer called Rick, fighting megasheds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 60
+   }
+  },
+  {
+   "answer": "CANARY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird a worried father likens pioneering village protesters to, as a warning to others",
+    "2": "Coal-mine bird that Jon Davis compares to Astley's anti-warehouse villagers",
+    "3": "Yellow songbird serving as an early warning in England's megashed revolt"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PYRAMIDS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ancient monuments set beside Roman roads to size up today's tech-boss building spree",
+    "2": "Egyptian structures compared with the vast datacentres of the AI boom",
+    "3": "Giza's great tombs, invoked to introduce a story about CoreWeave's AI building"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MINERS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Former occupation, crypto version, of a band now borrowing billions to sell computing power",
+    "2": "What CoreWeave's founders were, digging for crypto, before turning to datacentres",
+    "3": "Diggers, here of digital coins, who reinvented themselves as AI landlords"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "METEOR",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Space rock a governor invoked, saying 'blue wave' was far too mild for election night",
+    "2": "Ron DeSantis likened the midterms to a strike by this kind of space object",
+    "3": "Fiery visitor from space used to describe the scale of Democrats' midterm wins"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "HATCHET",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tool two feuding party leaders tried, and failed, to bury",
+    "2": "Small axe that Nigel Farage and Rupert Lowe could not quite inter",
+    "3": "Chopper at the centre of a botched peace bid between Reform and Restore"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95,
+    "3": 70
+   }
+  },
+  {
+   "answer": "RASPBERRY",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fruit whose gentle plucking is among the feats that still stump humanoid machines",
+    "2": "Soft red fruit robots struggle to pick, unlike warehouse workers",
+    "3": "Delicate berry cited as a test of whether robot hands can match ours"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 40
+   }
+  },
+  {
+   "answer": "SYMPHONY",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Orchestral work a retailer likens its blend of workers and whirring shelves to",
+    "2": "Musical term Amazon uses for people and technology working together near Luton",
+    "3": "Grand composition Amazon invokes to describe its robot-filled warehouse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TAPE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sticky stuff of which a computer dictates the exact amount to each packer",
+    "2": "Parcel sealer that even gets measured out by software at an Amazon warehouse",
+    "3": "Adhesive strip rationed by machine as Amazon workers close up boxes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 90
+   }
+  }
+ ]
+}

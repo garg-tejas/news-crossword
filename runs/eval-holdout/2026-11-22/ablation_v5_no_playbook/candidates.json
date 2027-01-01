@@ -1,0 +1,1552 @@
+{
+ "proposed": 76,
+ "rejected_by_code": [
+  {
+   "answer": "PANTRY",
+   "why": "duplicate"
+  },
+  {
+   "answer": "DEFENDER",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "MAGUIRE",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: the article text supplied does not show Maguire coming on after about 20 minutes. 3: 'big-headed' is an unsupported jibe."
+  },
+  {
+   "answer": "HULL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general definition of Hull with no tie to the match."
+  },
+  {
+   "answer": "CHELSEA",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RIVALS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general description of the show with no tie to the plagiarism story."
+  },
+  {
+   "answer": "MILIBAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3: old general knowledge with no tie to the article."
+  },
+  {
+   "answer": "BRUSSELS",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general definition that would work any day."
+  },
+  {
+   "answer": "BREXIT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare definition with no tie to the story."
+  },
+  {
+   "answer": "BURNHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general biography with no tie to the article."
+  },
+  {
+   "answer": "CLAUDE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general definition with no tie to the story."
+  },
+  {
+   "answer": "PANAMA",
+   "levels": [
+    "1",
+    "3"
+   ],
+   "why": "1: Jersey is also six letters and listed with Liechtenstein. 3: general knowledge with no tie to the figures."
+  },
+  {
+   "answer": "DEFENDER",
+   "levels": [
+    "3"
+   ],
+   "why": "3: no tie to the court case."
+  },
+  {
+   "answer": "STOOP",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general definition with no tie to the match."
+  },
+  {
+   "answer": "CENTIPEDE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BALLOCH",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "The record shop was 'down the Vale', where they went from Balloch, not in Balloch itself."
+  },
+  {
+   "answer": "WIMHURST",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "REINDEER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BOWHEAD",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a general definition with no tie to the programme."
+  },
+  {
+   "answer": "TEARS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SAUSAGES",
+   "levels": [
+    "1"
+   ],
+   "why": "1: molluscs, also eight letters, are a fresh food regaining the same market on the same date."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "VEGAS",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "City where a race leader's margin once shrank to a thousandth of a second",
+    "2": "Neon-lit city whose Grand Prix saw the lead change hands 34 times",
+    "3": "Nevada gambling city where Max Verstappen won a thrilling Grand Prix"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 70,
+    "3": 88
+   }
+  },
+  {
+   "answer": "FERRARI",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Racing team whose two drivers clashed yet again on a night of 352 overtakes",
+    "2": "Italian racing team whose drivers collided with each other under the neon lights",
+    "3": "Scarlet Formula One team with a prancing horse, whose drivers collided in Nevada"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium where a new head coach was mockingly told he was at the wheel",
+    "2": "Football ground where ten visiting players were thumped 4-0",
+    "3": "Liverpool's home ground, scene of a miserable first match for Pochettino"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MAGUIRE",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Centre-back whom Pochettino dropped in favour of De Ligt, to his cost"
+   },
+   "quality": {
+    "2": 4
+   },
+   "guessable": {
+    "2": 40
+   }
+  },
+  {
+   "answer": "HULL",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "City where a keeper's string of saves set up two goals deep in stoppage time",
+    "2": "Promoted football side, the Tigers, who stunned Brighton at the death"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 80
+   }
+  },
+  {
+   "answer": "STOKE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Club likened to a sea sponge for eight years, now suddenly on the rise",
+    "2": "Championship side whose ten men held firm to topple leaders Birmingham",
+    "3": "Potteries football club dreaming of a return to the Premier League"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Club where, a retired defender recalls, a mere draw was a catastrophe",
+    "3": "Stamford Bridge side whose former skipper Azpilicueta now plays golf"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ALCARAZ",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Champion who conquered with a heavily taped leg and plenty of sly slices",
+    "2": "Tennis star who beat the world No 1 to win his first ATP Finals",
+    "3": "Spanish tennis sensation called Carlos who triumphed in Turin"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TURIN",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "City whose speedy indoor court saw a 14-match winning run completed",
+    "2": "Italian city where the ATP Finals crowned a first-time champion",
+    "3": "Home city of Juventus, where Alcaraz beat Zverev for a tennis title"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KILDUNNE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Full-back who silenced doubters with two tries against her old club",
+    "2": "Rugby star Ellie who made a dazzling Bristol debut at the Stoop",
+    "3": "England's curly-haired World Cup-winning rugby full-back, now playing for Bristol"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 72
+   }
+  },
+  {
+   "answer": "ROBYN",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer first glimpsed as a silhouette behind a white curtain on a strobe-lit night",
+    "2": "Pop star whose Sexistential tour has fans weeping on the dancefloor",
+    "3": "Swedish pop goddess behind the hit Dancing On My Own, back on an arena tour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "COOGAN",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who can imagine a wildly age-gapped romance over his muesli, but wouldn't try it",
+    "2": "Comic actor Steve, eating his way to the Arctic Circle for a new series of The Trip",
+    "3": "Alan Partridge's creator, off on another foodie jaunt with Rob Brydon"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 93,
+    "3": 94
+   }
+  },
+  {
+   "answer": "PARTRIDGE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comic creation called Alan, revisited by an actor between gourmet road trips",
+    "2": "Fictional broadcaster Alan, one of Steve Coogan's recent returns",
+    "3": "Awkward Norwich radio host who cries 'Aha!', recently revived by Steve Coogan"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "IBSEN",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Playwright whose late-life crush on a teenager is chewed over at a hotel breakfast",
+    "2": "Norwegian dramatist discussed by Brydon and Coogan over coffee and compote",
+    "3": "Author of A Doll's House, gossiped about by two comics touring Scandinavia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "QUEEN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band a singer's mum once hailed as holders of a very academic title",
+    "2": "Rock group Sharleen Spiteri's mum called 'doctors of music'",
+    "3": "Freddie Mercury's band, adored by the mother of Texas singer Sharleen Spiteri"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TEXAS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose singer swapped hairdressing for pop stardom",
+    "2": "Scottish band whose frontwoman Sharleen Spiteri reveals her karaoke habits",
+    "3": "Group behind I Don't Want a Lover, sharing a name with the Lone Star State"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ELVIS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Name that made a young record buyer wonder at the cheek of a bespectacled newcomer",
+    "2": "Singer Costello, whose Oliver's Army was Sharleen Spiteri's first single purchase",
+    "3": "Name of the King of Rock 'n' Roll, borrowed by the singer of Oliver's Army"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 92,
+    "3": 94
+   }
+  },
+  {
+   "answer": "MORRIS",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Designer whose grand patterns inspired a labourer's candlelit nights at home",
+    "2": "Arts and Crafts designer William, whose work David Parr painted by day",
+    "3": "Victorian wallpaper maestro whose style fills a newly honoured Cambridge house"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 88,
+    "3": 82
+   }
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Online giant where a prankster once passed off a very unsavoury soft drink",
+    "2": "Web retailer targeted by Oobah Butler in a cheeky Channel 4 'heist'",
+    "3": "Jeff Bezos's delivery empire, once pranked with a bogus bitter lemon"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RIVALS",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV drama whose creator's 1978 romance novel now faces claims of copying",
+    "2": "Racy Disney+ series set in fictional Rutshire, from a Jilly Cooper book"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "MILIBAND",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister who says filling in heaps of forms is the worst of all worlds",
+    "2": "Foreign secretary who argues closer EU ties would give Britain a say"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a Friday summit produced a deal on food, emissions and young travellers",
+    "2": "European city whose decisions Britain could help shape, says Ed Miliband"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75
+   }
+  },
+  {
+   "answer": "BREXIT",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Decision a former prime minister urges her successor to accept and move on from",
+    "2": "EU departure that Theresa May insists is done and dusted"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 94
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader promising 'growth in every postcode' as winter bills loom",
+    "2": "New prime minister Andy, facing regional gaps and a chilly season"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90
+   }
+  },
+  {
+   "answer": "CLAUDE",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Helper that 'flew, and danced, and sparkled' near a mathematical finish line",
+    "2": "AI software said to have helped prove the Riemann hypothesis"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45
+   }
+  },
+  {
+   "answer": "PANAMA",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Central American tax haven where UK taxpayers hold offshore money"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 35
+   }
+  },
+  {
+   "answer": "PANTRY",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Eatery that never needed door locks, now flipping pancakes again",
+    "2": "Beloved Los Angeles diner, the Original one, back from closure",
+    "3": "Food cupboard that lends its name to a revived old Los Angeles diner"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DEFENDER",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vehicle whose boxy lookalike has been barred from EU showrooms by a judge",
+    "2": "Land Rover model that a Chinese carmaker's SUV copied, a Dutch court ruled"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Country where the Cop31 climate talks ended without a key deal",
+    "3": "Country straddling Europe and Asia that hosted the latest UN climate summit"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 30,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SPONGE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Humble creature a club's eight drab years were likened to, as defeats washed over it",
+    "2": "Sea creature Stoke resembled while clinging to the bottom half of the table for years",
+    "3": "Squashy sea dweller, also used in the bath, that Stoke's dreary years were compared with"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BIPLANE",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Vehicle two cheeky tourists borrowed to interrupt their own teammates' batting",
+    "2": "Old-style aircraft from which David Gower buzzed a cricket match in Ashes folklore",
+    "3": "Aircraft with two sets of wings, like the Tiger Moth that Gower used to buzz a cricket match"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "SCHOOLIES",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Week-long festival of revelry that greeted touring cricketers like a possible trap"
+   },
+   "quality": {
+    "1": 4
+   },
+   "guessable": {
+    "1": 40
+   }
+  },
+  {
+   "answer": "NOOSA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Beach resort where a few mid-tour beers got a cricket side unwanted local headlines",
+    "2": "Sunshine Coast town where England's Ashes squad took a much-discussed beery break",
+    "3": "Queensland holiday spot, north of Brisbane, where England's cricketers relaxed mid-Ashes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "OLIMPICO",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Rare species of goal that had beaten opponents begging the referee to check the screen",
+    "2": "Term for a goal straight from a corner, as scored by DiBernardo in the NWSL final",
+    "3": "Spanish-flavoured name, with a nod to the Games, for a goal scored direct from a corner"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "DEBINHA",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose breakaway strike silenced a sellout home crowd and settled a final",
+    "2": "Brazilian star who scored Kansas City's winner in the NWSL Championship game",
+    "3": "Veteran Brazil women's forward, known by a single name, now winning titles in Kansas City"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 25
+   }
+  },
+  {
+   "answer": "TZOLAKIS",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose string of saves let his side snatch victory in stoppage time",
+    "2": "Hull goalkeeper who was the scourge of the Seagulls on a blisteringly cold afternoon",
+    "3": "Greek keeper, signed from Olympiacos, whose heroics for Hull frustrated Brighton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 20
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who bundled one in, then tapped into an empty net two minutes later",
+    "2": "Hull forward whose added-time double stunned ten-man Brighton",
+    "3": "Scottish striker Oli, once of Sheffield United, who struck twice late on for Hull"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 60
+   }
+  },
+  {
+   "answer": "GETHIN",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Driver whose hundredth-of-a-second triumph was nearly outdone on a neon-lit night",
+    "2": "British racing driver who won the 1971 Italian Grand Prix by the tiniest margin in F1",
+    "3": "Peter, the BRM driver who took a famous Monza slipstreaming battle in 1971"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 35
+   }
+  },
+  {
+   "answer": "STOOP",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Ground where a full-back returned five months after a shock exit and ran riot",
+    "2": "Harlequins' home, where Ellie Kildunne came back to haunt her old rugby club"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75
+   }
+  },
+  {
+   "answer": "BERMUDAS",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Garment that has replaced training kit for a relaxed, golf-side retired defender",
+    "2": "Knee-length shorts César Azpilicueta now wears with loafers instead of football kit",
+    "3": "Island-named shorts sported by Azpilicueta as he enjoys life after football"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PILATES",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Exercise class a retired defender fits in between the school run and the golf course",
+    "2": "Core-strengthening workout Azpilicueta does some days now he has hung up his boots",
+    "3": "Mat-and-reformer fitness system that ex-Chelsea captain Azpilicueta has taken up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DANSETTE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Childhood gadget that gave a future singer butterflies over a song about footwear",
+    "2": "Vintage record player Sharleen Spiteri's mum gave her, along with a pile of albums",
+    "3": "Classic British portable record player of the 1960s, fondly recalled by the Texas singer"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CENTIPEDE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Creepy-crawly arcade game near the record shop where Sharleen Spiteri bought her first 45",
+    "3": "Atari classic, named after a many-legged creature, that Spiteri recalls beside Pac-Man"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BALLOCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Village at Loch Lomond's southern tip, where the Texas frontwoman lived as a girl"
+   },
+   "quality": {
+    "3": 3
+   },
+   "guessable": {
+    "3": 55
+   }
+  },
+  {
+   "answer": "FEMBOT",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Song whose arrival turned an arena's clean white lights as red as a siren",
+    "2": "Robyn's 2010 track about a female android, bathed in red light on her tour",
+    "3": "Lady robot, as in Austin Powers, that gives its name to a Robyn song played live"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 50,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SPARROWS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Small birds forming a whole flock among the performers crowding a church",
+    "2": "Birds joining angels, camels and an ox in Errollyn Wallen's nativity opera",
+    "3": "Chirpy little brown birds that flock into a new festive community opera at Orford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MISTLETOE",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Greenery that wrapped a lustrous star in a lavishly designed church show",
+    "2": "Festive plant swathing the star in Ruth Paton's designs for a nativity opera",
+    "3": "Kissing plant used to dress the Christmas star in a new opera at a Suffolk church"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HANDBELLS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ringing instruments that joined fiddlers and west African drums in a church",
+    "2": "Small ringing instruments supplementing Ensemble X in a new Christmas opera",
+    "3": "Instruments chimed by hand, heard in Errollyn Wallen's glittering nativity"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "GWYDIR",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Street where an ordinary front door hid hand-painted marvels for over 80 years",
+    "2": "Cambridge street where decorator David Parr's exquisite terrace house is found",
+    "3": "Welsh-sounding Cambridge street that is home to the David Parr House"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15,
+    "3": 30
+   }
+  },
+  {
+   "answer": "WIMHURST",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Historian who knocked on a pensioner's door and stared at the walls in disbelief",
+    "2": "Social historian Tamsin, who stumbled on David Parr's painted cottage in 2009"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 5
+   }
+  },
+  {
+   "answer": "MUESLI",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Breakfast swallowed while a comic mulls a playwright's love for a teenager",
+    "2": "Oaty breakfast Steve Coogan eats in a Norwegian hotel while filming The Trip",
+    "3": "Swiss cereal on the table as Coogan and Brydon chat over coffee in Scandinavia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BATHROBES",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garments two comedians wear to record a chat about saunas and their physiques",
+    "2": "Fluffy spa wear Coogan and Brydon sit in to record a podcast for The Trip",
+    "3": "Towelling gowns worn by the stars of The Trip in a Norwegian hotel spa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "VALLDAL",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Village where two comics breakfast among mountains and yellowing birches",
+    "2": "Norwegian village where Coogan and Brydon stay while filming the fifth series of The Trip",
+    "3": "Strawberry-growing Norwegian village near the Trollstigen road, visited by The Trip"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 5,
+    "3": 15
+   }
+  },
+  {
+   "answer": "REINDEER",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Antlered animal Coogan and Brydon encounter on their trip to the Arctic Circle",
+    "3": "Arctic deer, famed for pulling a sleigh, featured in the new Scandinavian series of The Trip"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "URCHINS",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sea creatures filmed wearing other animals' cast-off shells as sun hats",
+    "2": "Spiny green creatures in Blue Planet III that put shells on as headgear",
+    "3": "Prickly seabed animals, or ragged street children, shown wearing hats in Blue Planet III"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BOWHEAD",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Giant that uses its own skull to make itself a place to breathe",
+    "2": "Arctic whale shown in Blue Planet III smashing through sea ice"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70
+   }
+  },
+  {
+   "answer": "SHORTS",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment an ex-husband wanted ironed, in a line two novels share almost word for word",
+    "2": "Jockey underwear at the heart of a plagiarism claim against Jilly Cooper"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25
+   }
+  },
+  {
+   "answer": "SHED",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garden structure that became a city's top-rated eatery without serving a dish",
+    "2": "Humble hut Oobah Butler passed off as a top London restaurant on Tripadvisor",
+    "3": "Outbuilding where prankster Oobah Butler set up his famous fake restaurant"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TEARS",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ingredient, 'ethically extracted' of course, that a prankster puts in a skin serum",
+    "3": "Salty drops, supposedly from children, in Oobah Butler's satirical face serum"
+   },
+   "quality": {
+    "1": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RIORDAN",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Businessman who rushed from city hall to work the phones and save his diner",
+    "2": "Former Los Angeles mayor who long owned the Original Pantry restaurant",
+    "3": "Richard, the Republican who ran LA through much of the 1990s and loved his diner"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "PADLOCKS",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hardware fitted to doors that had never needed any way of being fastened",
+    "2": "Metal fasteners heirs put on the Original Pantry's doors when they shut the diner",
+    "3": "Portable locks that closed LA's famous round-the-clock diner"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 70
+   }
+  },
+  {
+   "answer": "PANCAKES",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fabled dish whose switch to a packet mix was the ultimate indignity",
+    "2": "Breakfast stack on the Depression-era menu at LA's Original Pantry",
+    "3": "Flat breakfast treats, often served with syrup, that made an LA diner famous"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROUTER",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Newly fitted box in a small Arkansas city that stranded thousands of travellers",
+    "2": "Faulty piece of network kit that grounded flights right across the United States",
+    "3": "Internet gadget, often with blinking lights, blamed for a nationwide aviation halt"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "REINDORF",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Passenger who feared hackers would make her miss a best friend's son's wedding",
+    "2": "Nicole, the American Airlines flyer stuck on the tarmac in Phoenix during an outage",
+    "3": "Traveller Nicole, 70, whose wedding trip was hit when US flights were grounded"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 1,
+    "2": 3,
+    "3": 2
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal being torn out in a glacial, two-decade upgrade that ended in chaos",
+    "2": "Metal wire that US aviation contractors are replacing with fibre optic cable",
+    "3": "Reddish metal, long used for phone lines, being stripped from US air traffic systems"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOLLUSCS",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Creatures set to regain a foreign market alongside bangers and burgers",
+    "2": "Shellfish group, with sausages, that the UK-EU food deal lets exporters sell again",
+    "3": "Soft-bodied animals such as mussels and oysters, due easier passage to the EU"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARBOUR",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Grower who says nobody will believe in the deal until it has actually happened",
+    "2": "Iain, a Scottish seed potato boss keen to supply his Irish customers again",
+    "3": "Seed potato director who shares his name with a maker of waxed jackets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 5,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SAUSAGES",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Bangers, which British firms can sell fresh to the EU again under a new deal",
+    "3": "Links in a pan, once at the centre of a Brexit trade war, now due back in Europe"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BAILIFFS",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Officials reported to have seized a carmaker's digital records from its offices",
+    "2": "Enforcement officers acting for Jaguar Land Rover who visited BYD",
+    "3": "Court officers, often sent to collect debts, who seized files in a car design row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "AUTOGLASS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Repair firm whose boss's fortune now pays for MPs' awaydays",
+    "2": "Car windscreen company run by Gary Lubner, funder of a Labour leadership course",
+    "3": "Windscreen repairer, known for its jingle, behind a Labour donor's millions"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LEAN",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Programming language used to check a solution to a very old puzzle",
+    "2": "Code in which a mathematician wrote his claimed proof of the Riemann hypothesis",
+    "3": "Proof-checking software language whose name also means thin"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "RIEMANN",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Thinker whose 1859 question an AI is said to have helped settle",
+    "2": "German mathematician whose famous hypothesis about primes may now be proved",
+    "3": "Bernhard, whose hypothesis on prime numbers carries a $1m prize"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "TELESCOPE",
+   "article": "a26",
+   "topic": "other",
+   "clues": {
+    "2": "Jodrell Bank's big dish, the UK's largest of its kind, put at risk by cuts",
+    "3": "Stargazing instrument, such as the Lovell at Jodrell Bank, threatened by savings"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TODDY",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bedtime drink a letter writer's dentist approved, provided brushing followed",
+    "2": "Hot whisky drink that newspaper readers debate for its effect on teeth",
+    "3": "Warming nightcap of spirit, sugar and lemon that worries a dental hygienist"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 85
+   }
+  }
+ ]
+}
