@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-23",
+ "grid": [
+  "CREIGHTON",
+  "R#V######",
+  "E#EMERY##",
+  "A#R######",
+  "S#TROPES#",
+  "E#O#F##A#",
+  "##NIGELLA",
+  "####E##A#",
+  "####M##S#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CREIGHTON",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Sky Sports News host Jess who presented the UK's 2035 World Cup pitch",
+   "topic": "sports",
+   "source": {
+    "title": "‘Celebrate, inspire, unite’: UK confirmed as host of 2035 Women’s World Cup",
+    "url": "https://www.theguardian.com/football/2026/nov/23/uk-confirmed-hosts-2035-womens-world-cup-fifa",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "CREASE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Line you iron into trousers, less visible on Apple's first folding phone",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "EVERTON",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Merseyside team thumped 4-0 at Brentford after their captain saw red",
+   "topic": "sports",
+   "source": {
+    "title": "Lewis-Potter double and Janelt stunner ease Brentford past 10-man Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/23/brentford-everton-premier-league-match-report",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "EMERY",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Spanish coach Unai, a serial Europa League winner, now bound for Turkey",
+   "topic": "sports",
+   "source": {
+    "title": "Emery insists no change of plan for Aston Villa despite Galatasaray surface",
+    "url": "https://www.theguardian.com/football/2026/nov/23/unai-emery-no-change-of-plan-aston-villa-galatasaray-surface",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "TROPES",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Well-worn storytelling devices that Steven Spielberg vows to avoid out west",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steven Spielberg to make a western written by Paul Thomas Anderson",
+    "url": "https://www.theguardian.com/film/2026/nov/23/spielberg-western-paul-thomas-anderson-heart-in-winter",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "OFGEM",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Regulator set to lift its quarterly cap by about a quarter from January",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+    "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "SALAS",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Kike, whose stoppage-time leveller denied Betis victory",
+   "topic": "sports",
+   "source": {
+    "title": "Madness erupts as Sevilla deny Betis in wild end to Spain’s ‘derby of derbies’ ",
+    "url": "https://www.theguardian.com/football/2026/nov/23/sevilla-real-betis-seville-derby-la-liga-kike-salas",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NIGELLA",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Cookery star credited with saving the latest series of a baking contest",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘One area of the tent was known as fart corner’: what it’s really like to be on The Great British Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/one-area-of-the-tent-was-known-as-fart-corner-what-its-really-like-to-be-on-the-great-british-bake-off",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1A",
+     "guess": "CREIGHTON"
+    },
+    {
+     "word": "1D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "2D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "4A",
+     "guess": "TROPES"
+    },
+    {
+     "word": "6D",
+     "guess": "SALAS"
+    },
+    {
+     "word": "5D",
+     "guess": "OFGEM"
+    },
+    {
+     "word": "7A",
+     "guess": "NIGELLA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "4A",
+     "guess": "TROPES"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "2D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "5D",
+     "guess": "OFGEM"
+    },
+    {
+     "word": "1D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "6D",
+     "guess": "SALAS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "OFGEM"
+    },
+    {
+     "word": "3A",
+     "guess": "EMERY"
+    },
+    {
+     "word": "2D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "4A",
+     "guess": "TROPES"
+    },
+    {
+     "word": "7A",
+     "guess": "NIGELLA"
+    },
+    {
+     "word": "6D",
+     "guess": "SALAS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

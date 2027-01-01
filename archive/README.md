@@ -22,7 +22,9 @@ between the rounds of a run; each attempt restarted from its untrained v0.
   80%, but untouched days gave 57%: the trial was luck. The solve model still could not tell a
   reader-only clue that outsiders never get from one they get half the time.
 
-The current engine (attempt 7) is in the main folders. Like-for-like checks of trained creators:
+The shipped engine (attempt 7) is in the main folders. It asks for more reader-only answers, and lets the
+solve model use the guessability rating on a scale that separates "never" from "sometimes". Trained creators
+on days they had not seen:
 
 | test days | version | plays on 5-6 words |
 |---|---|---|
@@ -32,8 +34,8 @@ The current engine (attempt 7) is in the main folders. Like-for-like checks of t
 | 1-6 December | attempt 5 | 67% |
 | 24-29 November | attempt 5 | 70% |
 | 24-29 November | attempt 6 | 57% |
+| 14-23 November | attempt 7 | 91% |
 
-Attempt 5 gives up some accuracy on purpose. A blind judge found that 5% of attempt 4's reader-only clues
-said what kind of answer was wanted, against 100% for attempt 5 (`attempt-5/logs/clue_quality.md`). A clue that
-says "city" or "film" is fairer, but crossing letters then sometimes let an outsider in.
-Attempts 2 and 3 were judged on their training rounds only.
+Attempt 7 was not run on the same days as the others, so compare it with them loosely. Attempt 4 was
+close on accuracy but only 11% of its reader-only clues said what kind of answer was wanted, against 100% for
+attempt 7 (`logs/clue_quality.md`). Attempts 2 and 3 were judged on their training rounds only.

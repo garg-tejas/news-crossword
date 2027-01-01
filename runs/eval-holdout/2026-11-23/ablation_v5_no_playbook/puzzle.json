@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-23",
+ "grid": [
+  "K########",
+  "E######H#",
+  "S###VEGAS",
+  "SAND###I#",
+  "I##U#T#G#",
+  "E##MURPHY",
+  "###B#O###",
+  "#FROSTRUP",
+  "#####T###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "KESSIE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Midfield teammate who stepped up from the spot to ruin a young striker's hat-trick night",
+   "topic": "sports",
+   "source": {
+    "title": "Esposito emulates Vieri with Inter hat-trick but De Ketelaere haunts him again",
+    "url": "https://www.theguardian.com/football/2026/nov/23/pio-esposito-charles-de-ketelaere-inter-hat-trick-atalanta-serie-a",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "HAIGH",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Former transport secretary Louise, now leading a cull of arm's-length bodies",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Scapegoating’: green groups condemn plan to axe Environment Agency and Natural England",
+    "url": "https://www.theguardian.com/politics/2026/nov/23/natural-england-could-be-abolished-quango-cull-louise-haigh",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "VEGAS",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Nevada city where Donny Osmond now croons six months a year",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My name was poison’: Donny Osmond on fame, failure – and his friend Michael Jackson",
+    "url": "https://www.theguardian.com/music/2026/nov/23/donny-osmond-interview-fame-failure-michael-jackson-friendship",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SAND",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Beach material still visible in Galatasaray's troubled hybrid pitch",
+   "topic": "sports",
+   "source": {
+    "title": "Emery insists no change of plan for Aston Villa despite Galatasaray surface",
+    "url": "https://www.theguardian.com/football/2026/nov/23/unai-emery-no-change-of-plan-aston-villa-galatasaray-surface",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DUMBO",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Flying cartoon elephant whose name was flung as an insult on I'm a Celebrity",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The brains of a pea and the mouth of diarrhoea!’ It’s the wildest I’m a Celebrity spats",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/wildest-im-a-celebrity-spats-mariella-frostrup-john-fashanu-lady-colin-campbell",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "TROTT",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Opposition figure who said a minister should clamp down rather than cosy up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lucy Powell to visit China to promote UK education weeks after MI5 warning",
+    "url": "https://www.theguardian.com/politics/2026/nov/23/uk-visit-china-lucy-powell-education-mi5-universities-warning",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MURPHY",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "clue": "Eddie, the 'Beverly Hills Cop' star who plays Prince Akeem",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Reminds me of home’: why Coming to America is my feelgood movie",
+    "url": "https://www.theguardian.com/film/2026/nov/23/coming-to-america-feelgood-movie",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "FROSTRUP",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Campmate summoned to a private hut after a cooking row turned sour",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The brains of a pea and the mouth of diarrhoea!’ It’s the wildest I’m a Celebrity spats",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/wildest-im-a-celebrity-spats-mariella-frostrup-john-fashanu-lady-colin-campbell",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MURPHY"
+    },
+    {
+     "word": "4A",
+     "guess": "SAND"
+    },
+    {
+     "word": "5D",
+     "guess": "DUMBO"
+    },
+    {
+     "word": "1D",
+     "guess": "KESSIE"
+    },
+    {
+     "word": "2D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "6D",
+     "guess": "CRACK"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "FROSTRUP"
+    },
+    {
+     "word": "7A",
+     "guess": "MURPHY"
+    },
+    {
+     "word": "3A",
+     "guess": "VEGAS"
+    },
+    {
+     "word": "2D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "5D",
+     "guess": "DUMBO"
+    },
+    {
+     "word": "4A",
+     "guess": "SAND"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MURPHY"
+    },
+    {
+     "word": "3A",
+     "guess": "VEGAS"
+    },
+    {
+     "word": "4A",
+     "guess": "SAND"
+    },
+    {
+     "word": "2D",
+     "guess": "HAIGH"
+    },
+    {
+     "word": "5D",
+     "guess": "DUMBO"
+    },
+    {
+     "word": "6D",
+     "guess": "TROTT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

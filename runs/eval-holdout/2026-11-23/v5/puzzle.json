@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-23",
+ "grid": [
+  "##V##JOBE",
+  "URE####E#",
+  "##NAPOLI#",
+  "##I##S#J#",
+  "##C##M#I#",
+  "##ECHO#N#",
+  "#####N#G#",
+  "##ODUDU##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "VENICE",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "City of gondolas where Lucy Worsley pokes around the Doge's Palace",
+   "topic": "entertainment",
+   "source": {
+    "title": "Lucy Worsley’s Keys to the Castle review – heavenly TV that instantly brightens up your day",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/lucy-worsleys-keys-to-the-castle-review",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "JOBE",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Dortmund youngster, recently called up by England alongside his older brother",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya’s shoulder injury ‘not too serious’ and no surgery needed for Arsenal goalkeeper",
+    "url": "https://www.theguardian.com/football/2026/nov/23/david-raya-shoulder-injury-arsenal-surgery-mikel-arteta",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BEIJING",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Home of the Forbidden City, next stop for Education Secretary Lucy Powell",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lucy Powell to visit China to promote UK education weeks after MI5 warning",
+    "url": "https://www.theguardian.com/politics/2026/nov/23/uk-visit-china-lucy-powell-education-mi5-universities-warning",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "URE",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Forward whose right arm pumped like a puppet drummer after a team-mate's shot crept in",
+   "topic": "sports",
+   "source": {
+    "title": "Madness erupts as Sevilla deny Betis in wild end to Spain’s ‘derby of derbies’ ",
+    "url": "https://www.theguardian.com/football/2026/nov/23/sevilla-real-betis-seville-derby-la-liga-kike-salas",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "NAPOLI",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Serie A side De Bruyne joined after ten years at Manchester City",
+   "topic": "sports",
+   "source": {
+    "title": "‘This is my club’: De Bruyne insists he is proud of Manchester City achievements",
+    "url": "https://www.theguardian.com/football/2026/nov/23/this-is-my-club-de-bruyne-insists-he-is-proud-of-manchester-city-achievements",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "OSMOND",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "Puppy Love singer looking back on screaming fans and years in the wilderness",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My name was poison’: Donny Osmond on fame, failure – and his friend Michael Jackson",
+    "url": "https://www.theguardian.com/music/2026/nov/23/donny-osmond-interview-fame-failure-michael-jackson-friendship",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ECHO",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Law firm warning a million travellers that its official notice is not a scam",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Up to 1.1m people eligible to join class action against Jetstar over alleged failure to refund Covid flights",
+    "url": "https://www.theguardian.com/business/2026/nov/23/up-to-11m-people-eligible-to-join-class-action-against-jetstar-over-alleged-failure-to-refund-covid-flights-ntwnfb",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ODUDU",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "clue": "Latecomer to camp whose offer to help with dinner ended in tears and a row",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The brains of a pea and the mouth of diarrhoea!’ It’s the wildest I’m a Celebrity spats",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/wildest-im-a-celebrity-spats-mariella-frostrup-john-fashanu-lady-colin-campbell",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "JOBE"
+    },
+    {
+     "word": "4A",
+     "guess": "URE"
+    },
+    {
+     "word": "5A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "1D",
+     "guess": "VENICE"
+    },
+    {
+     "word": "6D",
+     "guess": "OSMOND"
+    },
+    {
+     "word": "3D",
+     "guess": "BEIJING"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ODUDU"
+    },
+    {
+     "word": "2A",
+     "guess": "JOBE"
+    },
+    {
+     "word": "1D",
+     "guess": "VENICE"
+    },
+    {
+     "word": "5A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "6D",
+     "guess": "OSMOND"
+    },
+    {
+     "word": "3D",
+     "guess": "BEIJING"
+    },
+    {
+     "word": "7A",
+     "guess": "ECHO"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ECHO"
+    },
+    {
+     "word": "2A",
+     "guess": "JOBE"
+    },
+    {
+     "word": "5A",
+     "guess": "NAPOLI"
+    },
+    {
+     "word": "1D",
+     "guess": "VENICE"
+    },
+    {
+     "word": "3D",
+     "guess": "BEIJING"
+    },
+    {
+     "word": "6D",
+     "guess": "OSMOND"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

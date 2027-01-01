@@ -3,7 +3,7 @@
 A creator builds a 9x9, 8-word crossword from one day's news. A frozen player solves it as three
 readers. The creator learns only from how they solved it. Python 3.13, standard library only.
 
-**Result:** on six unseen days, 2% of plays landed on the 5-6 word target before training and 67%
+**Result:** on ten unseen days, 12% of plays landed on the 5-6 word target before training and 91%
 after ([comparison](logs/evaluation.md), [clue quality](logs/clue_quality.md),
 [improvement log](logs/improvement_log.md), [write-up](WRITEUP.md)). Earlier versions of the engine are in [archive/](archive/README.md).
 
