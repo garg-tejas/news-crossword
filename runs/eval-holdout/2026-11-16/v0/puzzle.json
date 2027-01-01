@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-16",
+ "grid": [
+  "#SCOTLAND",
+  "####R###O",
+  "PATTINSON",
+  "#R##B###K",
+  "#M##U#M#E",
+  "MADONNA#Y",
+  "#D##E#I##",
+  "#A####N##",
+  "##TUCHEL#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "SCOTLAND",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Tartan Army's team, now giving new boss Pocognoli a headache",
+   "topic": "sports",
+   "source": {
+    "title": "Switzerland roll over sorry Scotland to increase the pressure on Pocognoli",
+    "url": "https://www.theguardian.com/football/2026/nov/16/switzerland-scotland-nations-league-match-report",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TRIBUNE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Left-wing magazine, once linked with Orwell, in a free speech row with the Home Office",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Home Office accused of trying to cancel online talk by Andreas Malm",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/home-office-andreas-malm-climate-academic-online-talk",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "DONKEY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Beast of burden from a folk tune that protesters turned against Franco",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A songbook for protest movements’: how did this secret mission to smuggle antifascist music out of Spain ever get forgotten?",
+    "url": "https://www.theguardian.com/film/2026/nov/16/antifascist-music-spain-the-drunkmens-marseillaise-la-marsellesa-de-los-borachos",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "PATTINSON",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Star who played Cedric Diggory, now handed cinema's most famous tuxedo",
+   "topic": "entertainment",
+   "source": {
+    "title": "New James Bond announced ... and the name’s Pattinson, Robert Pattinson",
+    "url": "https://www.theguardian.com/film/2026/nov/16/new-james-bond-announced-and-the-names-pattinson-robert-pattinson",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ARMADA",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Naval force used as a playful image for Spain's footballers, beaten by England",
+   "topic": "sports",
+   "source": {
+    "title": "Tuchel and England must learn lessons of history, Seville and Southgateism ",
+    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-tuchel-england-must-learn-lessons-history-seville-gareth-southgate",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MAINE",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "New England state famed for lobsters, bracing for a pricey winter",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Americans relying on heating oil brace for harsh winter: ‘We’re often cold in our own home’ ",
+    "url": "https://www.theguardian.com/business/2026/nov/16/heating-oil-price-increase-winter",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MADONNA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "'Like a Virgin' superstar back in the Grammy race with 'Confessions II'",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grammys 2027: Raye, Rosalía and Olivia Rodrigo lead female-heavy nominations",
+    "url": "https://www.theguardian.com/music/2026/nov/16/grammy-nominations-2027-female-artists",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TUCHEL",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Football boss who hailed a 3-2 win over the world champions as a real statement",
+   "topic": "sports",
+   "source": {
+    "title": "‘We want to win it’: Tuchel says Nations League can set up England for Euro 2028 glory",
+    "url": "https://www.theguardian.com/football/2026/nov/16/england-winning-nations-league-euro-2028-thomas-tuchel",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "TUCHEL"
+    },
+    {
+     "word": "4A",
+     "guess": "PATTINSON"
+    },
+    {
+     "word": "1A",
+     "guess": "SCOTLAND"
+    },
+    {
+     "word": "5D",
+     "guess": "ARMADA"
+    },
+    {
+     "word": "6D",
+     "guess": "MAINE"
+    },
+    {
+     "word": "2D",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "3D",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "7A",
+     "guess": "MADONNA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "PATTINSON"
+    },
+    {
+     "word": "5D",
+     "guess": "ARMADA"
+    },
+    {
+     "word": "1A",
+     "guess": "SCOTLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "MADONNA"
+    },
+    {
+     "word": "2D",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "3D",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "6D",
+     "guess": "MAINE"
+    },
+    {
+     "word": "8A",
+     "guess": "TUCHEL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "MAINE"
+    },
+    {
+     "word": "4A",
+     "guess": "PATTINSON"
+    },
+    {
+     "word": "1A",
+     "guess": "SCOTLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "MADONNA"
+    },
+    {
+     "word": "2D",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "3D",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "5D",
+     "guess": "ARMADA"
+    },
+    {
+     "word": "8A",
+     "guess": "TUCHEL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

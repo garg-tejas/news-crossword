@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-17",
+ "grid": [
+  "KNIGHTLEY",
+  "R########",
+  "E#N####S#",
+  "SLOP#D#I#",
+  "S#R#BEACH",
+  "##W##P#H#",
+  "DIALLO#E#",
+  "##Y##T#L#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KNIGHTLEY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Pirates of the Caribbean actress starring in Waitrose's festive ad",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "KRESS",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Stand-in chief who assured investors it was 'business as usual'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
+    "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NORWAY",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Erling Haaland's country, snatching a Nations League quarter-final spot",
+   "topic": "sports",
+   "source": {
+    "title": "Nations League roundup: Devenny’s divine strike lifts Northern Ireland to top tier",
+    "url": "https://www.theguardian.com/football/2026/nov/17/nations-league-northern-ireland-hungary-norway-denmark",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SICHEL",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Centenarian interviewee nicknamed by a woman at synagogue after a fictional agent",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Last Spy review – a riveting tale of CIA meddling, espionage gossip and Blue Nun wine",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/17/the-last-spy-review-a-riveting-tale-of-cia-meddling-espionage-gossip-and-blue-nun-wine",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SLOP",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Unflattering word, also pig food, for AI music that UK labels want taken down",
+   "topic": "entertainment",
+   "source": {
+    "title": "UK music industry hits record high of £8.4bn – but are working musicians being left behind?",
+    "url": "https://www.theguardian.com/music/2026/nov/17/uk-music-industry-hits-record-high-of-84bn-this-is-music-report",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DEPOT",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Trains rest here; a transport lobby wants more such capacity for Europe links",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Invest in international rail services to boost UK-EU reset, Burnham urged",
+    "url": "https://www.theguardian.com/business/2026/nov/17/invest-international-rail-services-boost-uk-eu-reset-andy-burnham",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BEACH",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Goalkeeper who trailed a leg to keep out a penalty, only to see it buried anyway",
+   "topic": "sports",
+   "source": {
+    "title": "Sloppy Socceroos given a reality check as Jordan dominate in friendly win",
+    "url": "https://www.theguardian.com/football/2026/nov/17/australia-jordan-scocceroos-international-friendly",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DIALLO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Philippe, Uefa's unanimous choice to take on the Fifa president",
+   "topic": "sports",
+   "source": {
+    "title": "‘I’m entering to win’: Philippe Diallo launches campaign to topple Gianni Infantino",
+    "url": "https://www.theguardian.com/football/2026/nov/17/im-entering-to-win-philippe-diallo-launches-campaign-to-topple-gianni-infantino",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "7A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "6A",
+     "guess": "BEACH"
+    },
+    {
+     "word": "4A",
+     "guess": "SLOP"
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "5D",
+     "guess": "DEPOT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "SICHEL"
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "7A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "4A",
+     "guess": "SLOP"
+    },
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "5D",
+     "guess": "DEPOT"
+    },
+    {
+     "word": "1D",
+     "guess": "KRESS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "SLOP"
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "1D",
+     "guess": "KRESS"
+    },
+    {
+     "word": "7A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "2D",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "5D",
+     "guess": "DEPOT"
+    },
+    {
+     "word": "6A",
+     "guess": "NEUER"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

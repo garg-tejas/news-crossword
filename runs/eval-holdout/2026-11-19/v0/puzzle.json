@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-19",
+ "grid": [
+  "###B#R###",
+  "##DROID##",
+  "###O#M#S#",
+  "#CANSINO#",
+  "#H#T#N#S#",
+  "VEGA#I###",
+  "#E#N#####",
+  "OSEARY###",
+  "#E#X#####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BRONTANAX",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Uncrewed combat plane BAE showed off at Farnborough, its name ending in X",
+   "topic": "current_affairs",
+   "source": {
+    "title": "BAE to slash 1,000 jobs across head office and air business ",
+    "url": "https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RIMINI",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Adriatic beach resort, Fellini's birthplace, whose clubs shaped Lorenzo Senni",
+   "topic": "entertainment",
+   "source": {
+    "title": "Is Lorenzo Senni’s All Ages the year’s wildest electronic album?",
+    "url": "https://www.theguardian.com/music/2026/nov/19/lorenzo-senni-all-ages-review-warp-milan-producer",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "DROID",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Robot such as C-3PO, now chatting in Welsh at a Cardiff premiere",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Welsh can tell any story’: Cymraeg dub of Star Wars premieres in Cardiff",
+    "url": "https://www.theguardian.com/film/2026/nov/19/welsh-cymraeg-dub-star-wars-cardiff",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SOS",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Emergency signal from Palace that brought Thomas Frank back to work",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank admits he has a point to prove after taking reins at Crystal Palace ",
+    "url": "https://www.theguardian.com/football/2026/nov/19/thomas-frank-crystal-palace-premier-league",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CANSINO",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Original family name of screen siren Rita, a relative of Gonzalo García",
+   "topic": "sports",
+   "source": {
+    "title": "Gonzalo García: ‘I love Craven Cottage – the fans can reach out and touch you’",
+    "url": "https://www.theguardian.com/football/2026/nov/19/gonzalo-garcia-fulham-spain-premier-leaue-interview",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CHEESE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Cheddar, for one, which an EU-UK agreement would free from Brexit paperwork",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What is at stake at the EU-UK summit in Brussels?",
+    "url": "https://www.theguardian.com/politics/2026/nov/19/eu-uk-summit-explainer-burnham-brexit-brussels",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "VEGA",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Swiss former Tottenham defender whose bid to challenge Infantino stalled",
+   "topic": "sports",
+   "source": {
+    "title": "Race for the Fifa presidency: lineup revealed to challenge Gianni Infantino",
+    "url": "https://www.theguardian.com/football/2026/nov/19/fifa-president-election-philippe-diallo-kozo-tashima-challenge-gianni-infantino",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "OSEARY",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Madonna's manager, co-founder of Sound Ventures with Ashton Kutcher",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who are Anthropic’s seven co-founders, now worth $180bn?",
+    "url": "https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "VEGA"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "4D",
+     "guess": "SOS"
+    },
+    {
+     "word": "3A",
+     "guess": "DROID"
+    },
+    {
+     "word": "5A",
+     "guess": "CANSINO"
+    },
+    {
+     "word": "5D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "7A",
+     "guess": "OSEARY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SOS"
+    },
+    {
+     "word": "3A",
+     "guess": "DROID"
+    },
+    {
+     "word": "7A",
+     "guess": "OSEARY"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "5D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "5A",
+     "guess": "CANSINO"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "OSEARY"
+    },
+    {
+     "word": "1D",
+     "guess": "BRONTANAX"
+    },
+    {
+     "word": "3A",
+     "guess": "DROID"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "5A",
+     "guess": "CANSINO"
+    },
+    {
+     "word": "5D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "4D",
+     "guess": "SOS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

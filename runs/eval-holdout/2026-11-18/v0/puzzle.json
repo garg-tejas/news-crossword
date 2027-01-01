@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-18",
+ "grid": [
+  "###M#CHER",
+  "###U#H###",
+  "BEASLEY##",
+  "E##H#L###",
+  "R##R#S#P#",
+  "E##O#E#A#",
+  "T#HOBART#",
+  "S##M###E#",
+  "####CELLO"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MUSHROOM",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Fungus that stands in for liver in a Soho chef's cruelty-free 'faux gras'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ministers to drop foie gras imports ban to help seal EU food trade deal",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/labour-drops-foie-gras-import-ban-eu-food-trade-deal",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "CHER",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "clue": "Believe singer heading to Worthy Farm as Glastonbury's Sunday legend",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century",
+    "url": "https://www.theguardian.com/music/2026/nov/18/sam-fender-harry-styles-and-billie-eilish-to-be-youngest-glastonbury-headliners-of-21st-century",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CHELSEA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Women's team that squeezed past PSG to sit top of the Champions League table",
+   "topic": "sports",
+   "source": {
+    "title": "Veerle Buurman scrambles late WCL winner to push blunt Chelsea past PSG",
+    "url": "https://www.theguardian.com/football/2026/nov/18/chelsea-paris-saint-germain-womens-champions-league-match-report",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BEASLEY",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "American once loaned to City who teased United's new head coach on TV",
+   "topic": "sports",
+   "source": {
+    "title": "‘An honour’: Pochettino up for challenge of leading Manchester United revival",
+    "url": "https://www.theguardian.com/football/2026/nov/18/mauricio-pochettino-arrives-manchester-united-head-coach-premier-league",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BERETS",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Blue hats that an MP would rather not see again on pro-EU marches",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The leave campaign has been resurrected, so how should Burnham respond? ",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/pro-brexit-stay-out-same-playbook-analysis",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "PATEL",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Vipin, the London newsagent who tipped Pattinson for 007 after Batman",
+   "topic": "entertainment",
+   "source": {
+    "title": "The first truly weird Bond: 13 things to know about Robert Pattinson – from heavy saliva to dead clowns",
+    "url": "https://www.theguardian.com/film/2026/nov/18/first-truly-weird-bond-13-things-robert-pattinson-from-heavy-saliva-to-dead-clowns",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HOBART",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Tasmania's capital, where Ben Duckett struck a match-winning ton",
+   "topic": "sports",
+   "source": {
+    "title": "Duckett’s bold 133 steers England to ODI series win as sandpapergate latest rocks Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/ben-duckett-steers-england-odi-cricket-series-win-sandpapergate-australia",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CELLO",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Amplified string instrument made of ice at a Huddersfield festival",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sublime and ridiculous, but I love the wild experiments of Huddersfield’s contemporary music festival ",
+    "url": "https://www.theguardian.com/music/2026/nov/18/huddersfield-contemporary-music-festival-glass-osborne",
+    "published_date": "2026-11-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "5A",
+     "guess": "HOBART"
+    },
+    {
+     "word": "3A",
+     "guess": "BEASLEY"
+    },
+    {
+     "word": "2A",
+     "guess": "CHER"
+    },
+    {
+     "word": "1D",
+     "guess": "MUSHROOM"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "CELLO"
+    },
+    {
+     "word": "4D",
+     "guess": "VITAL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CHER"
+    },
+    {
+     "word": "2D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "4D",
+     "guess": "PATEL"
+    },
+    {
+     "word": "5A",
+     "guess": "HOBART"
+    },
+    {
+     "word": "6A",
+     "guess": "CELLO"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BERETS"
+    },
+    {
+     "word": "1D",
+     "guess": "MUSHROOM"
+    },
+    {
+     "word": "2D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2A",
+     "guess": "CHER"
+    },
+    {
+     "word": "5A",
+     "guess": "HOBART"
+    },
+    {
+     "word": "6A",
+     "guess": "CELLO"
+    },
+    {
+     "word": "4D",
+     "guess": "PATEL"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

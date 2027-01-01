@@ -1,0 +1,1489 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "KRAFTWERK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "ALLIGATOR",
+   "why": "duplicate"
+  },
+  {
+   "answer": "DUCKETT",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "KHAWAJA",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the acrimony was in Australian cricket generally, not in a dressing room."
+  },
+  {
+   "answer": "CHER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TWILIGHT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic description of Twilight, not tied to the story."
+  },
+  {
+   "answer": "PARKER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: he joked the award would end the jokes that Tame Impala is one guy, not prove it."
+  },
+  {
+   "answer": "FARAGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic biography that would work any day, with no link to the council cuts story."
+  },
+  {
+   "answer": "RUBIO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: generic biography with no link to the tech outages story."
+  },
+  {
+   "answer": "GEESE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: fits DUCKS just as well as GEESE (both five letters)."
+  },
+  {
+   "answer": "CAJUN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Charles claimed Cajun identity, not a spicy style of cookery and music."
+  },
+  {
+   "answer": "TUXEDO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TELEMUNDO",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BANTON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BETHUNE",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the free-kick sent the Current to the championship match; the article does not say it clinched a title."
+  },
+  {
+   "answer": "CURRY",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "CHELSEA",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Football side that did everything but score until a scramble at the near post",
+    "2": "Women's team that squeezed past PSG to sit top of the Champions League table",
+    "3": "London club whose women left it late to beat Paris Saint-Germain"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 50,
+    "3": 72
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium where a newly arrived head coach faces his first challenge on Sunday",
+    "2": "Ground where Manchester United's new boss takes charge for the first time",
+    "3": "Liverpool's home, awaiting Pochettino's debut as Manchester United boss"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 28,
+    "3": 65
+   }
+  },
+  {
+   "answer": "HAYES",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach who says helping to pick a counterpart doesn't feel unusual at all",
+    "2": "Women's national coach asked to help find Pochettino's successor",
+    "3": "Former Chelsea boss Emma, now helping the US choose a men's coach"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DUCKETT",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter given a life on 29 who made the fielders pay with a big hundred",
+    "2": "England opener whose 133 sealed a one-day series under lights",
+    "3": "Ben, the left-hander whose century sank Australia in Hobart"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BANCROFT",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Former opener whose 4,000-word essay says the whole team was in the know",
+    "2": "Banned batter who has blown the lid off the sandpaper affair again",
+    "3": "Cameron, the Australian cricketer caught using sandpaper on the ball in 2018"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "KHAWAJA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricketer whose book Sabr reopened the sandpaper saga",
+    "3": "Usman, the Australian opener whose memoir has caused a ball-tampering storm"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HOBART",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "City where a deciding one-day match was settled under the lights",
+    "2": "Tasmanian venue where England clinched their series against Australia",
+    "3": "Tasmania's capital, where Ben Duckett struck a match-winning ton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Host nation where compulsory drinks stoppages are being left off next year",
+    "2": "Country staging the 2027 Women's World Cup, minus mandatory hydration breaks",
+    "3": "South American football giant hosting next year's Women's World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 92,
+    "3": 93
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Bidder that one rights buyer reckons will pay whatever it takes",
+    "2": "Streaming service tipped to snatch the 2030 World Cup from Fox in America",
+    "3": "Home of Stranger Things, now hot favourite to screen a World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SCOTLAND",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Side that swung 75 places in the rankings, climbing in under three years",
+    "2": "Home nation that went from 88th in Fifa's rankings to 13th by 2007",
+    "3": "Tartan Army's team, once down at 88th in the world football rankings"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHER",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop veteran who will fill Glastonbury's legends slot next summer",
+    "3": "Believe singer heading to Worthy Farm as Glastonbury's Sunday legend"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 88
+   }
+  },
+  {
+   "answer": "EILISH",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer returning to top a festival bill at the ripe old age of 25",
+    "2": "American pop star closing Glastonbury's Sunday night for a second time",
+    "3": "Billie, the Bad Guy singer, back to headline Glastonbury"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "STYLES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Headliner who last enjoyed the festival as an ordinary punter",
+    "2": "Former boyband star topping Glastonbury's Saturday bill",
+    "3": "Harry of One Direction fame, now set to headline the Pyramid stage"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 96
+   }
+  },
+  {
+   "answer": "KRAFTWERK",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band making a first festival visit to top the bill on a second stage",
+    "2": "Group making its Glastonbury debut as West Holts headliners",
+    "3": "German electronic pioneers of Autobahn, finally booked for Glastonbury"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 93
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who overcame a director's bias against famous faces in a screen test",
+    "2": "Twilight star who beat the field to become the next 007",
+    "3": "Robert, the Batman actor about to order his Martini shaken"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BEZOS",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Billionaire who says he spent a Friday poring over five finalists' tests",
+    "2": "Tycoon who says he was heavily involved in choosing the new 007",
+    "3": "Amazon founder Jeff, now with a say in who plays James Bond"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film franchise that made a reluctant heart-throb of a former paperboy",
+    "2": "Sparkly vampire saga that turned the new 007 into a household name"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 93
+   }
+  },
+  {
+   "answer": "PARKER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Tame Impala mastermind who swept up seven Aria awards",
+    "3": "Kevin, the Australian behind Tame Impala, enjoying a big awards night"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ALLIGATOR",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Unusual pet kept by a reclusive songwriter who shunned stardom",
+    "2": "Reptile that Bobby Charles sang goodbye to in his early hit",
+    "3": "Snappy swamp reptile told 'See you later' in a rock'n'roll favourite"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader told by diplomats not to come back until he knows what he wants",
+    "2": "Prime minister whom the EU wants to make up his mind about Brexit",
+    "3": "Former Manchester mayor Andy, now facing Europe from No 10"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a 72-paragraph draft is due to be signed off on Friday",
+    "2": "EU capital hosting the summit on Britain's 'relationship reset'",
+    "3": "Belgian capital where Burnham heads to patch things up with Europe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "CHEESE",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food whose imports share a leaked agenda with pet passports",
+    "2": "Dairy product featuring in the draft UK-EU reset deal",
+    "3": "Brie or cheddar, say, now on the menu in Britain's talks with the EU"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader said to be so wired for a row she would argue with herself",
+    "2": "Tory chief yet to land a blow on Burnham at question time",
+    "3": "Kemi, the Conservative who faces the PM across the despatch box"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHATGPT",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital helper the PM jokingly credited for his list of morning meetings",
+    "2": "AI chatbot behind a Commons joke after an adviser was caught on a train",
+    "3": "OpenAI's chatbot, which got an unlikely mention at PMQs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who promised Musk-style cuts that researchers say never arrived",
+    "2": "Reform boss who urged his councillors to copy America's Doge drive"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company ringing the opening bell with a three-letter insect-like ticker",
+    "2": "AI firm pricing its shares at $83 for a giant stock market debut",
+    "3": "Maker of the Claude chatbot, heading for the Nasdaq exchange"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "DIESEL",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Product whose price hit 199.5p, the highest in records back to 1996",
+    "2": "Fuel up 7p a litre in a month, helping push UK inflation to 3.6%",
+    "3": "Pump fuel, petrol's rival, now costing British drivers a record sum"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RUBIO",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who sees zero evidence that a run of tech glitches is linked",
+    "2": "US secretary of state insisting outages are not a coordinated attack"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85
+   }
+  },
+  {
+   "answer": "BUFFET",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Meal a diplomat invoked to warn that nibbling at a dish or two can't go on for ever",
+    "2": "Self-service spread a diplomat likened to Britain's piecemeal deal-making with Europe",
+    "3": "Help-yourself meal an EU envoy used as a picture of Britain picking at closer ties"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SUBSTACK",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Website where an ex-minister posted his case that a halfway house is a 'non-starter'",
+    "2": "Newsletter platform where Peter Kyle set out his plea for a vote on rejoining",
+    "3": "Online publishing platform hosting a Labour MP's blog call to rejoin the EU"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BERETS",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Headgear one MP hopes a fresh campaign can manage without when taking to the streets",
+    "2": "Blue hats that an MP would rather not see again on pro-EU marches",
+    "3": "Flat French-style caps, in blue, recalled from People's Vote rallies against Brexit"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PANTS",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Garment a campaign veteran fears his side is still pulling on as rivals race away",
+    "2": "Item of clothing in a quip about pro-EU campaigners being caught unready by Stay Out",
+    "3": "Underwear a Remainer says his side is still 'putting on' as Brexiteers are off to the races"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 70
+   }
+  },
+  {
+   "answer": "GEESE",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that, along with ducks, are at the heart of a ministerial U-turn on a delicacy",
+    "3": "Honking birds reared for foie gras, which Britain will now go on importing"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GAUTHIER",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chef who went from serving a rich delicacy by the plateful to selling a mushroom mimic",
+    "2": "Vegan Soho chef, once a foie gras champion, who calls the U-turn 'terrible news'",
+    "3": "French-born London chef Alexis, whose 'faux gras' has tempted Paul McCartney"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 20
+   }
+  },
+  {
+   "answer": "PASSPORTS",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Documents for animals that share a headline with cheese and young people's travel",
+    "2": "Travel papers, the pet variety, covered in the leaked UK-EU reset draft",
+    "3": "Booklets that dogs and cats may get as Britain and Brussels redraw travel rules"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MUSHROOM",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ingredient a London restaurant whips into a parfait to spare some birds",
+    "2": "Fungus that stands in for liver in a Soho chef's cruelty-free 'faux gras'",
+    "3": "Edible fungus offered by vegan-minded chefs as an alternative to foie gras"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 78,
+    "3": 55
+   }
+  },
+  {
+   "answer": "DIVAN",
+   "article": "a19",
+   "topic": "other",
+   "clues": {
+    "2": "Turkish-style council of ministers, also a word for a couch, held at a climate summit",
+    "3": "Word for a sofa that also named a Cop31 huddle on fossil fuel sticking points"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CRUMBS",
+   "article": "a19",
+   "topic": "other",
+   "clues": {
+    "2": "Tiny bits of bread used to mock rich countries' pledges at a climate summit",
+    "3": "Scraps: all that poorer nations are being offered to adapt to wild weather, says critic"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NAVARRO",
+   "article": "a19",
+   "topic": "other",
+   "clues": {
+    "2": "Panama's environment chief, who blasted the 'petroleum mafia' at a summit",
+    "3": "Juan Carlos, the Panamanian minister railing against Big Oil at Cop31"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 8,
+    "3": 25
+   }
+  },
+  {
+   "answer": "ATWICK",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Storage site near Hornsea that may shut unless ministers ride to the rescue",
+    "2": "East Yorkshire village site where SSE keeps gas, now threatened with closure",
+    "3": "SSE's coastal gas store holding about a day and a half of Britain's supply"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 12,
+    "3": 8
+   }
+  },
+  {
+   "answer": "ENQUEST",
+   "article": "a11",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Oil company swapping an uncertain home basin for better returns in Asia",
+    "2": "Independent North Sea oil firm selling all its UK fields after 16 years",
+    "3": "North Sea producer offloading its British oilfields to Neo Next+ for up to $960m"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 20
+   }
+  },
+  {
+   "answer": "HELPLINE",
+   "article": "a20",
+   "topic": "other",
+   "clues": {
+    "2": "Phone service, open 24/7, pledged as a single point of contact for patients",
+    "3": "Number to ring, day or night, under Yvette Cooper's new care team plan"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TOPPING",
+   "article": "a40",
+   "topic": "other",
+   "clues": {
+    "2": "Climate adviser Nigel, who says weaker electric car rules would cost households",
+    "3": "Chair of the Climate Change Committee, urging ministers to hold firm on EV sales"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 25,
+    "3": 25
+   }
+  },
+  {
+   "answer": "BOURKE",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "2": "Outback town in New South Wales, near scrub a professor says will never be forest",
+    "3": "Famously remote Australian town at the centre of a row over tree-growing offsets"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 70,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ANT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tiny insect that doubles as the trading code of a blockbuster stock market newcomer"
+   },
+   "quality": {
+    "1": 4
+   },
+   "guessable": {
+    "1": 80
+   }
+  },
+  {
+   "answer": "DOBBY",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Musician who warned that letting Australia be the weak link would let the world down",
+    "2": "Rapper, named like a house-elf, who took the stage to defend artists from AI",
+    "3": "Australian rapper who warned AI firms would help themselves to the Beatles too"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 10
+   }
+  },
+  {
+   "answer": "HORDERN",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pavilion that wore a campaign slogan on a billboard for a big music night",
+    "2": "Sydney pavilion where Elton John's surprise message about AI was aired",
+    "3": "Moore Park venue in Sydney that hosted the 2026 Aria awards"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "DRACULA",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fanged title that carried off a song of the year trophy",
+    "2": "Tame Impala hit, named for a vampire, crowned best song at the Arias",
+    "3": "Count whose name is the title of Kevin Parker's award-winning song"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DEADBEAT",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Album whose maker says it nearly finished him and ruffled more fans than ever",
+    "2": "Kevin Parker record with a layabout's title that won him best solo artist",
+    "3": "Tame Impala album that helped sweep the 2026 Aria awards"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 40
+   }
+  },
+  {
+   "answer": "VANDAL",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Breakthrough performer who thanked everyone who had ever told her no",
+    "2": "Punk-rap star Ecca, winner of four Arias including best cover art",
+    "3": "Australian singer, named like a wrecker, behind Looking For People to Unfollow"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "FALLOW",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of year a festival takes so that a farm can recover",
+    "2": "Farming word for the restful gap Glastonbury took in 2026",
+    "3": "Adjective for unsown land, and for Glastonbury's year off"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DAPHNE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pet who kept getting up to inspect an interviewer and was told 'non!'",
+    "2": "Actor Charlotte Gainsbourg's nosy bull terrier, scolded in French",
+    "3": "Dog with a nymph's name at Charlotte Gainsbourg's feet during a hotel chat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 5,
+    "3": 55
+   }
+  },
+  {
+   "answer": "HALIMI",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Campaigning lawyer brought to the screen in Women on Trial",
+    "2": "French feminist lawyer Gisèle, played by Charlotte Gainsbourg in a new film",
+    "3": "Lawyer who fought the Bobigny case that helped change French law in the 1970s"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 35
+   }
+  },
+  {
+   "answer": "CAJUN",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Heritage a teenage singer offered a startled record boss as 'close enough'",
+    "2": "French-speaking Louisiana folk to whom songwriter Bobby Charles belonged"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 92
+   }
+  },
+  {
+   "answer": "GUIDRY",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Original family name of the teenager who sang a hit down the phone to a label boss",
+    "2": "Robert, the Louisiana songwriter who was renamed Bobby Charles",
+    "3": "Cajun writer of See You Later, Alligator, as he was born in Abbeville"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 20
+   }
+  },
+  {
+   "answer": "PAPERBOY",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Early job in which a future screen spy braved a very bad storm",
+    "2": "Teenage job Robert Pattinson did diligently for a Barnes newsagent",
+    "3": "Youngster doing the morning news round, as the new 007 once did"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PASTA",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food a film star tried to make holdable in a lockdown experiment",
+    "2": "Italian staple Robert Pattinson attempted to turn into a handheld snack",
+    "3": "Spaghetti or penne, subject of the new Bond's odd lockdown invention"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PATEL",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Newsagent who foresaw that his old delivery lad simply had to play a famous spy",
+    "2": "Barnes shop owner Vipin, who gave Robert Pattinson his first job",
+    "3": "Vipin, the London newsagent who tipped Pattinson for 007 after Batman"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 15
+   }
+  },
+  {
+   "answer": "TUXEDO",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Dinner jacket outfit awaiting Robert Pattinson as the new 007",
+    "3": "Black-tie suit associated with James Bond, soon to be worn by a Twilight star"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BELLONI",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Newsletter writer who called the casting right and revealed who walked away",
+    "2": "Puck reporter Matthew, who says Josh O'Connor quit the race to be Bond",
+    "3": "Hollywood journalist who correctly forecast Pattinson as the next 007"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 8
+   }
+  },
+  {
+   "answer": "BUURMAN",
+   "article": "a03",
+   "topic": "sports",
+   "clues": {
+    "1": "Young defender who squeezed in a late winner at the near post",
+    "2": "Chelsea's Veerle, whose scrambled goal sank Paris Saint-Germain",
+    "3": "Dutch defender who sent Chelsea top of their Champions League table"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 20
+   }
+  },
+  {
+   "answer": "TELEMUNDO",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Broadcaster that shared in an advertising boon from mid-half drinks stops",
+    "2": "Spanish-language US network that paid $600m to show the 2026 World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85
+   }
+  },
+  {
+   "answer": "BEASLEY",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Pundit who told a new boss his adopted city 'always will be blue'",
+    "2": "Ex-US winger DaMarcus, who needled Pochettino about Manchester City",
+    "3": "American once loaned to City who teased United's new head coach on TV"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "2": "England's Tom, whose brisk 44 gave the Hobart innings a launchpad",
+    "3": "Somerset-reared England opener who partnered Ben Duckett against Australia"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 40
+   }
+  },
+  {
+   "answer": "EDWARDS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Rookie all-rounder who let slip that a scandal 'takes the heat off us'",
+    "2": "Australia's Jack, sent to face reporters after a heavy defeat in Hobart",
+    "3": "Young New South Wales all-rounder handed an awkward press conference by Australia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 10
+   }
+  },
+  {
+   "answer": "SABR",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Life story whose claims brought painful memories flooding back for a batter",
+    "2": "Usman Khawaja's memoir that reignited the ball-tampering row",
+    "3": "Short-titled cricket autobiography that reopened the Sandpapergate affair"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 40
+   }
+  },
+  {
+   "answer": "BOON",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Interim chair who called for a 'circuit breaker' beside a children's playground",
+    "2": "Cricket Australia's David, announcing a safe forum for players' stories",
+    "3": "Moustachioed Tasmanian batting great now chairing Australian cricket for a spell"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARTLETT",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Psychologist who argued that no two cover drives are ever quite the same",
+    "2": "1930s English memory researcher Frederic, who reached for a cricket analogy",
+    "3": "Author of the 1932 classic Remembering, cited in the sandpaper memory row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BETHUNE",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "US player Croix, a match-winner for the Kansas City Current",
+    "3": "Young American midfielder, seven caps, named by Emma Hayes for qualifiers"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 30,
+    "3": 10
+   }
+  },
+  {
+   "answer": "KUWAIT",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Nation whose football team slid a whopping 165 places down the rankings",
+    "2": "Gulf state once 24th in Fifa's list but languishing at 189th by 2017",
+    "3": "Small oil-rich country whose footballers won the 1998 Gulf Cup in style"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CELLO",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument that Seth Parker Woods plays in a distinctly frozen form",
+    "2": "Amplified string instrument made of ice at a Huddersfield festival",
+    "3": "Large bowed instrument, here frozen, on the new-music bill in Yorkshire"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CURRY",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dinner that famous composers might have debated where best to find",
+    "2": "Spicy meal to chat over with composers at a Huddersfield festival"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-15",
+ "grid": [
+  "R#G######",
+  "O#R#GREIG",
+  "T#A#L####",
+  "H#N#O####",
+  "E#D#ROUSE",
+  "R#I#I###A",
+  "H#SOAP##R",
+  "A#O#####P",
+  "MINIDISCS"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ROTHERHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Town where jobseekers face a sixfold gap compared with a rural idyll",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bad jobs or benefits? Milburn should force employers to help the young",
+    "url": "https://www.theguardian.com/business/2026/nov/15/firms-labour-youth-employment-push",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "GRANDISON",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Retired oil tycoon, Stretton, said to be living quietly in the countryside",
+   "topic": "entertainment",
+   "source": {
+    "title": "I’m glad my ‘Join Lesbians United’ graffiti was a pleasing sight",
+    "url": "https://www.theguardian.com/artanddesign/2026/nov/15/im-glad-my-join-lesbians-united-graffiti-was-a-pleasing-sight",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "GREIG",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Tamsin of Green Wing fame, declared sensational in Cranford",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tamsin Greig is sensational in a Cranford where comedy and pain are in perfect balance",
+    "url": "https://www.theguardian.com/stage/2026/nov/15/cranford-review-orange-tree-theatre-tamsin-greig",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GLORIA",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Singer Gaynor, who lends her name to Poundland's restocking operation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundland pins rescue hopes on Yorkshire Tea, Pot Noodle and Gloria Gaynor",
+    "url": "https://www.theguardian.com/business/2026/nov/15/poundland-pins-rescue-hopes-on-yorkshire-tea-pot-noodle-and-gloria-gaynor",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ROUSE",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Unlucky player off whom a cross caromed into her own net",
+   "topic": "sports",
+   "source": {
+    "title": "Hopkins’ late stunner sends Kansas City past Gotham and into NWSL final",
+    "url": "https://www.theguardian.com/football/2026/nov/15/kansas-city-current-gotham-fc-nwsl-semi-final-haley-hopkins",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "EARPS",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Former England No 1, Mary by name, who left the Gunners frustrated",
+   "topic": "sports",
+   "source": {
+    "title": "Mary Earps frustrates Arsenal as London City Lionesses earn battling draw",
+    "url": "https://www.theguardian.com/football/2026/nov/15/arsenal-london-city-lionesses-womens-super-league-wsl-match-report",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SOAP",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Bathroom item that names the melodrama genre Australia's cricket row resembles",
+   "topic": "sports",
+   "source": {
+    "title": "Banton’s century leads England to emphatic win in second ODI amid Australian soap opera",
+    "url": "https://www.theguardian.com/sport/2026/nov/15/tom-banton-century-england-win-second-mens-cricket-odi-australia",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MINIDISCS",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Small recordable music format recalled in an Ocean Colour Scene review",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ocean Colour Scene review – no other band of their era can do it like this",
+    "url": "https://www.theguardian.com/music/2026/nov/15/ocean-colour-scene-review-ulster-hall-moseley-shoals",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "3A",
+     "guess": "GREIG"
+    },
+    {
+     "word": "3D",
+     "guess": "GLORIA"
+    },
+    {
+     "word": "4A",
+     "guess": "ROUSE"
+    },
+    {
+     "word": "7A",
+     "guess": "CASSETTES"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "GREIG"
+    },
+    {
+     "word": "7A",
+     "guess": "MINIDISCS"
+    },
+    {
+     "word": "3D",
+     "guess": "GLORIA"
+    },
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "6A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "3A",
+     "guess": "GREIG"
+    },
+    {
+     "word": "3D",
+     "guess": "GLORIA"
+    },
+    {
+     "word": "6A",
+     "guess": "SOAP"
+    },
+    {
+     "word": "1D",
+     "guess": "ROTHERHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "MINIDISCS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

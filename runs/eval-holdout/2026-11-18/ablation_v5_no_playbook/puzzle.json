@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-18",
+ "grid": [
+  "#S##DOBBY",
+  "#U#N##R##",
+  "#B#E##E##",
+  "#S#T#SABR",
+  "#T#F##K##",
+  "#A#L##E##",
+  "#CHIMERA#",
+  "#K#X###N#",
+  "####PASTA"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SUBSTACK",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Website where an ex-minister posted his case for a clear 'in or out' choice",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham should fight next election on promise to rejoin EU, says Peter Kyle",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/david-lammy-andy-burnham-campaign-rejoining-eu-election-brexit",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "DOBBY",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Musician who warned that Beyoncé's and the Beatles' work would be handed over too",
+   "topic": "entertainment",
+   "source": {
+    "title": "Elton John backs Australian artists in fight against AI in surprise Aria awards appearance",
+    "url": "https://www.theguardian.com/music/2026/nov/18/elton-john-ai-campaign-australia-artists-aria-awards-copyright",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BREAKER",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Circuit ___: what officials hope will stop the revived ball-tampering saga",
+   "topic": "sports",
+   "source": {
+    "title": "‘Time for a circuit breaker’: Cricket Australia creates forum for players to air views on sandpapergate",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/cricket-australia-sandpapergate-ball-tampering-warner-khawaja-ntwnfb",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NETFLIX",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Streaming giant behind Stranger Things, now chasing football's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Netflix, Fox and the $2bn bid for the 2030 World Cup that could reshape live sports",
+    "url": "https://www.theguardian.com/football/2026/nov/18/netflix-fox-2030-world-cup-television-rights",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SABR",
+   "direction": "across",
+   "row": 4,
+   "col": 6,
+   "clue": "Four-letter book title that brought many memories back to the surface for a batter",
+   "topic": "sports",
+   "source": {
+    "title": "Bancroft throws Cummins’ future into doubt after blowing lid off Australia sandpaper scandal",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/cameron-bancroft-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CHIMERA",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Indie movie starring Josh O'Connor, titled after a fire-breathing hybrid creature",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bond role was ‘Josh O’Connor’s to lose’ but actor pulled out of the running, report suggests",
+    "url": "https://www.theguardian.com/film/2026/nov/18/james-bond-josh-oconnor-robert-pattinson-denis-villeneuve",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "ANT",
+   "direction": "down",
+   "row": 7,
+   "col": 8,
+   "clue": "Three-letter insect serving as the stock ticker for Claude's maker",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic sets share price at $83 for stock market debut, above expected range",
+    "url": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "PASTA",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Spaghetti or penne, the food at the heart of a new Bond's odd kitchen venture",
+   "topic": "entertainment",
+   "source": {
+    "title": "The first truly weird Bond: 13 things to know about Robert Pattinson – from heavy saliva to dead clowns",
+    "url": "https://www.theguardian.com/film/2026/nov/18/first-truly-weird-bond-13-things-robert-pattinson-from-heavy-saliva-to-dead-clowns",
+    "published_date": "2026-11-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "ANT"
+    },
+    {
+     "word": "3D",
+     "guess": "BREAKER"
+    },
+    {
+     "word": "5A",
+     "guess": "SABR"
+    },
+    {
+     "word": "4D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIMERA"
+    },
+    {
+     "word": "8A",
+     "guess": "PASTA"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "SUBSTACK"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "ANT"
+    },
+    {
+     "word": "2A",
+     "guess": "DOBBY"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIMERA"
+    },
+    {
+     "word": "3D",
+     "guess": "BREAKER"
+    },
+    {
+     "word": "4D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "8A",
+     "guess": "PASTA"
+    },
+    {
+     "word": "1D",
+     "guess": "SUBSTACK"
+    },
+    {
+     "word": "5A",
+     "guess": "SHRI"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7D",
+     "guess": "ANT"
+    },
+    {
+     "word": "2A",
+     "guess": "ELTON"
+    },
+    {
+     "word": "3D",
+     "guess": "BREAKER"
+    },
+    {
+     "word": "4D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "1D",
+     "guess": "SUBSTACK"
+    },
+    {
+     "word": "6A",
+     "guess": "CHIMERA"
+    },
+    {
+     "word": "8A",
+     "guess": "PASTA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

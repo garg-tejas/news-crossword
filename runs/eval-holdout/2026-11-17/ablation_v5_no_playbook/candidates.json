@@ -1,0 +1,1467 @@
+{
+ "proposed": 74,
+ "rejected_by_code": [
+  {
+   "answer": "CELLO",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MINCE",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "BEACH",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article text shown does not establish that Beach conceded both goals."
+  },
+  {
+   "answer": "EVIAN",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GATEAU",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the preview is for patisserie week, with the final still to come, not a preview of a final."
+  },
+  {
+   "answer": "TANKER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RICE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder whose new deal runs to 2031, after what he called an 'average' summer",
+    "2": "Midfielder, fresh from his 82nd cap, agreeing a pay rise to about £300,000 a week",
+    "3": "England midfielder signing a bumper new contract with champions Arsenal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 62,
+    "2": 68,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SAKA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Player whose pay packet a team-mate's new contract is poised to match",
+    "2": "Forward who shares top-earner status at his club once a midfielder signs",
+    "3": "England winger whose Arsenal wages Declan Rice is set to equal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 72,
+    "2": 76,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Club keen to tie down its stars, though its captain says talks haven't begun",
+    "2": "Champion football club handing a midfielder a new five-year contract",
+    "3": "North London club paying to keep Declan Rice after ending a 22-year title wait"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who insisted a nervy finish was no repeat of a semi-final",
+    "2": "Manager whose defensive substitutions held on for a 3-2 thriller in Madrid",
+    "3": "England's German boss, relieved after his ten men held off Spain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 30,
+    "3": 96
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who called it one of the crazier football years after a late show",
+    "2": "Goal machine whose 96th-minute penalty sealed a comeback from 2-0 down",
+    "3": "Manchester City striker who fired Norway into the Nations League last eight"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 82,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NORWAY",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that squeezed past level-pointed rivals despite a worse goal difference",
+    "2": "National side that came from two goals down to pip Denmark to a quarter-final",
+    "3": "Erling Haaland's country, snatching a Nations League quarter-final spot"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RONALDO",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Legend whose old shirt number now has a line struck through it",
+    "2": "Superstar forward whose national side has just won its first game without him",
+    "3": "Portuguese great whose famous No 7 shirt has passed to Carlos Forbs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 72,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WIEGMAN",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach who thought four years was a long time, and may now serve eight",
+    "2": "Head coach staying until 2029 and handing a striker a first senior call-up",
+    "3": "Dutch boss of the Lionesses, signing on for yet another Euros"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "President accused by a challenger of 'solitary governance'",
+    "2": "Football chief facing a French rival as he seeks a fourth term",
+    "3": "Fifa boss whom Europe's candidate Philippe Diallo hopes to topple"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 82,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SOCCEROOS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that managed just one effort on target on a sloppy night in Doha",
+    "2": "National football side in green and gold, given a reality check by Jordan",
+    "3": "Australia's men's football team, beaten 2-0 in a friendly"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 82,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who was sitting in a horror film screening when his big news broke",
+    "2": "Star who got just 24 hours' notice that he had landed a famous spy role",
+    "3": "Twilight heart-throb newly announced as the next James Bond"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25,
+    "3": 55
+   }
+  },
+  {
+   "answer": "LAZENBY",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor welcoming a newcomer to 'the most exclusive club in the world'",
+    "2": "One-film screen spy who posted friendly advice to his latest successor",
+    "3": "Australian who played 007 just once, in On Her Majesty's Secret Service"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PITT",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star who winked at the camera while angling for a job as a baddie",
+    "2": "Actor promoting a Cliff Booth film who fancies playing a Bond villain",
+    "3": "Once Upon a Time in Hollywood Oscar winner cheering the new 007 choice"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 82,
+    "3": 80
+   }
+  },
+  {
+   "answer": "OASIS",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose big tour helped an industry add £8.4bn to the economy",
+    "2": "Rock group whose stadium shows helped UK music hit a record high",
+    "3": "Gallagher brothers' band, whose reunion gigs helped fill the music coffers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ADELE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who would only buy a house if a boxing statue stayed put",
+    "2": "Chart-topping singer who moved into Sylvester Stallone's old mansion",
+    "3": "'Someone Like You' singer, keeper of a Rocky statue with her new home"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DRAKE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star who snapped up a pop singer's estate before it could be advertised",
+    "2": "Rapper who quietly bought Robbie Williams' Beverly Crest mansion",
+    "3": "'Hotline Bling' rapper, a celebrity buying a home from another celebrity"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "STALLONE",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Writer who dashed off a famous screenplay in just three and a half days",
+    "2": "Actor whose struggle to get a boxing film made now has its own movie",
+    "3": "Rambo star whose fight to make Rocky inspires the film I Play Rocky"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ROCKY",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film once dismissed by a newspaper as a 'sentimental little slum movie'",
+    "2": "Boxing drama, made for $1m, now celebrating its 50th birthday",
+    "3": "Sylvester Stallone classic that has Philadelphia tourists running up steps"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "KNIGHTLEY",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Star who helped 2.3 million people make a date with a six-minute advert",
+    "2": "Actress fronting a supermarket's much-watched Christmas commercial",
+    "3": "Pirates of the Caribbean actress starring in Waitrose's festive ad"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TIKTOK",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Place where 11 mimed seconds helped bring a forgotten band back to life",
+    "2": "Video app that gave a long-split Glasgow indie group a new audience",
+    "3": "Short-clip phone app where Beabadoobee sparked a cult band's revival"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "APPLE",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that blamed an internal update for a morning of disruption",
+    "2": "Tech giant whose iCloud and App Store services stumbled on Tuesday",
+    "3": "iPhone maker whose customers found its payment service playing up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that doubled its revenue while ruling out a return for its old boss",
+    "2": "Chip giant, newly without its co-founder, beating Wall Street forecasts",
+    "3": "AI chipmaker that says Jensen Huang will not be getting his job back"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer whose staff gadgets can suggest which wine suits your dinner",
+    "2": "Supermarket with a hit podcast called Dish and ambitions to broadcast more",
+    "3": "Upmarket John Lewis grocer whose Christmas ad stars Keira Knightley"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 88,
+    "3": 99
+   }
+  },
+  {
+   "answer": "EUROSTAR",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Operator backing a plea to revive stops it has called unviable",
+    "2": "Train company signing a letter urging ministers to boost rail links abroad",
+    "3": "Channel tunnel passenger service that may soon face new rivals"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MINCE",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food that a supermarket boss says is flying out at every retailer",
+    "2": "Cheap meat that cost-conscious Australian families are turning to",
+    "3": "Ground beef, keeping spaghetti bolognese on the table as prices bite"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CELLO",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Instrument for a grade 8 exam, with a university pianist playing along",
+    "2": "Stringed instrument of a star pupil, one of seven gifted siblings",
+    "3": "Sheku Kanneh-Mason's instrument, once nurtured in Nottingham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MILBURN",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Former health secretary with a 278-page plan to get young people working",
+    "3": "Ex-Blair minister Alan, whose review tackles Britain's youth jobs crisis"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GOOGLE",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company insisting it saw no sign of the trouble users were reporting",
+    "2": "Tech firm that disputed claims of a widespread email service disruption",
+    "3": "Search giant and Gmail owner, caught up in a day of reported glitches"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BEACH",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper who trailed a leg to keep out a penalty, only to see it buried anyway",
+    "2": "Socceroos goalkeeper, a sandy sort, who was kept busy by Jordan in Doha"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 70
+   }
+  },
+  {
+   "answer": "TIMBER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Defensive regular offered fresh terms after a groin problem cost him a summer tournament",
+    "2": "Arsenal's Dutchman, woody by name, who is getting a contract extension",
+    "3": "Jurriën, the ex-Ajax player whose Arsenal stay is being extended along with Rice's"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose stoppage-time double stop spared his head coach a roasting",
+    "2": "England goalkeeper whose late double save in Madrid preserved a 3-2 win",
+    "3": "James, the keeper who denied Spain a late equaliser against Tuchel's England"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BURN",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Tall-order substitute sent on late, though not as part of a back five this time",
+    "2": "England defender, hot by name, thrown on to help ten men hang on against Spain",
+    "3": "Dan, the defender Tuchel brought on near the end of England's win in Madrid"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "POCKET",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Part of a defender's outfit figuratively 'picked' just before a team-mate saw red",
+    "2": "Where Yamal figuratively picked Quansah, starting the trouble for England",
+    "3": "A thief might pick this: Yamal did so to England's Quansah, figuratively"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DIALLO",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Challenger who says a woman at the FA was first to nudge him into the race",
+    "2": "French football chief launching a bid in Paris to unseat Infantino",
+    "3": "Philippe, Uefa's unanimous choice to take on the Fifa president"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TASHIMA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Rival candidate whom a late entrant hopes to persuade to 'join forces'",
+    "2": "Japanese football figure already standing against the Fifa president",
+    "3": "Kozo, the Japan FA's honorary president who is taking on Infantino"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 45
+   }
+  },
+  {
+   "answer": "DEVENNY",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Volleying midfield hero whose goal sent his side up moments after a team-mate hit the post",
+    "2": "Stoke player whose volley in Hungary won Northern Ireland promotion",
+    "3": "Justin, scorer of the wonder strike that put Northern Ireland in the top tier"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 55
+   }
+  },
+  {
+   "answer": "GOODWIN",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Newcomer striker praised for heading and pace after a terrific finish at the Emirates",
+    "2": "London City Lionesses striker handed a first England call-up by Wiegman",
+    "3": "Isobel, the uncapped forward joining England's squad to face Ukraine"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 50
+   }
+  },
+  {
+   "answer": "FORBS",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Substitute who wove a winner while wearing a shirt number with a cross through it",
+    "2": "Portugal's new No 7, whose late run and finish sank Wales",
+    "3": "Carlos, the forward who scored the winner for Portugal after Ronaldo's era"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CAROUSEL",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "The only working airport contraption, leaving a football squad waiting for ages",
+    "2": "Baggage machine that tested South Africa's women on arrival in Lagos",
+    "3": "Luggage belt, one of which was working when Van Wyk's team reached Nigeria"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 94
+   }
+  },
+  {
+   "answer": "PAVEMENT",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Spot where some cranky footballers took up residence while awaiting a bus",
+    "2": "Walkway where South African players camped outside Lagos airport",
+    "3": "Kerbside surface where Van Wyk's weary team-mates sat before the 2006 finals"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SLOP",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Messy nickname in an industry report for machine-made tracks that mimic real acts",
+    "2": "Unflattering word, also pig food, for AI music that UK labels want taken down",
+    "3": "Term for low-grade AI output, a growing worry for British musicians"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EVIAN",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brand of bottle found taped under a writer's sink, posing as plumbing",
+    "2": "French water whose empty bottle was serving as a pipe in a new home"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85
+   }
+  },
+  {
+   "answer": "STATUE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Object a singer insisted on keeping as a condition of buying an action star's house",
+    "2": "Rocky likeness that Adele wanted left behind at Stallone's old home",
+    "3": "Sculpted figure that was part of Adele's house deal with Sylvester Stallone"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 88
+   }
+  },
+  {
+   "answer": "ZOOPLA",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Property website the stars avoid, lest every casual browser peeps into their homes",
+    "2": "Online house-hunting site that celebrity sellers bypass with private deals",
+    "3": "British rival to Rightmove, shunned by discreet A-list home sellers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "RABBIT",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal too self-respecting to tolerate a warren as cluttered as a critic's flat",
+    "2": "Burrowing animal invoked to show how packed Robert Christgau's home is",
+    "3": "Hopping animal whose warren is likened to a music critic's crammed flat"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MEDINA",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Moroccan old quarter whose twistiest bits resemble a reviewer's cluttered home",
+    "2": "Maze-like Arab town quarter likened to Christgau's CD-stuffed apartment",
+    "3": "Walled old town, likened to a rock critic's New York flat in a film write-up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 70,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ROCHES",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Group given an A+ that left a young reader puzzling over Queen's C-",
+    "2": "Sisterly folk act that critic Christgau rated far above Billy Joel",
+    "3": "Trio of singing sisters, top marks in Robert Christgau's Consumer Guide"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 35
+   }
+  },
+  {
+   "answer": "CUPBOARD",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cramped space serving as a dressing room for a nervous band before its comeback",
+    "2": "Tiny storage spot where Life Without Buildings huddled before a Glasgow gig",
+    "3": "Poky closet in which a reunited Scottish cult band waited to go on stage"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TOMPKINS",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer likening pre-gig nerves to the top of a rollercoaster before the drop",
+    "2": "Life Without Buildings vocalist, famed for a joyful flood of babble",
+    "3": "Sue, frontwoman of the reunited Glasgow band that TikTok rediscovered"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 45
+   }
+  },
+  {
+   "answer": "WRENCH",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tool an actor says is lodged in his heart, so loyal is he to the previous 007",
+    "2": "Spanner-like object Ralph Fiennes feels inside as Daniel Craig is replaced",
+    "3": "Painful tug, or a US spanner, mentioned by Fiennes over the new James Bond"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SCREENING",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Event a star was sitting in when the world learned of his big new job",
+    "2": "Showing of Werwulf that Robert Pattinson attended as his Bond news broke",
+    "3": "Private film show, where the new 007 was when the announcement went out"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ASPLEY",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Deprived neighbourhood whose Catholic school punched above its weight in music",
+    "2": "Nottingham district where the Kanneh-Mason children's school stands",
+    "3": "Area of Nottingham, home to Trinity Catholic School, praised for its music"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "NUN",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Holy woman, coloured blue, on a wine label linked to a tale of spycraft",
+    "2": "Sister in Blue ___, the wine in a review of a film about a CIA man",
+    "3": "Convent dweller who lends her habit to a German wine brand in a spy story"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 95,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SICHEL",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Centenarian interviewee nicknamed by a woman at synagogue after a fictional agent",
+    "2": "Wine family refugee turned CIA man, the subject of The Last Spy",
+    "3": "Peter, the CIA's first Berlin station chief, who tells his story on film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25,
+    "3": 35
+   }
+  },
+  {
+   "answer": "GATEAU",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "French cake used as a pun in a TV tip for Bake Off's patisserie week",
+    "3": "Rich cream cake, fit for the bakers nearing the Great British Bake Off final"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "IPPOLITO",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Little-known actor stepping into a star's shoes in a tearjerker about an underdog",
+    "2": "Anthony, who plays Sylvester Stallone in Peter Farrelly's new film",
+    "3": "Actor cast as the young Stallone in I Play Rocky"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ROSIE",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital helper that flashes a shelf light and suggests wine to match dinner",
+    "2": "Waitrose's AI system for staff, with a woman's name and a cheery hue",
+    "3": "Name of the supermarket assistant tool Waitrose staff carry on handhelds"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 10
+   }
+  },
+  {
+   "answer": "DISH",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food podcast that went live and sold thousands of seats at an opera house",
+    "2": "Waitrose's hit podcast, hosted by a DJ and a chef, named like a plate",
+    "3": "Show with Nick Grimshaw and Angela Hartnett that a grocer is building on"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 80
+   }
+  },
+  {
+   "answer": "GILETS",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Garments of the banking set, contrasted with what newly rich house-hunters wear",
+    "2": "Sleeveless jackets that London's tech millionaires shun in favour of hoodies",
+    "3": "Padded bodywarmers, a City uniform in a tale of Anthropic's new rich"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HOODIES",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Casual tops that lead posh agents to take rich buyers for one-bed renters",
+    "2": "Hooded tops worn by tech millionaires shopping for London mansions",
+    "3": "Sweatshirts with head coverings, the tech bro uniform in a property story"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SEWING",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chief executive, a needlework name, said to have chased 'sensitive' clients",
+    "2": "Deutsche Bank boss whose growth strategy faces scrutiny after a leak",
+    "3": "Christian, head of Germany's biggest bank amid a new document leak"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TANKER",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Gas-carrying lorry driven by the Toll worker sacked over smartglasses",
+    "3": "Road or sea carrier of liquids, here loaded with LPG in a Victorian sacking case"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GLASSES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Smart eyewear whose snaps at a gas terminal got a truck driver sacked",
+    "2": "Spectacles with a camera at the heart of an Australian unfair sacking case",
+    "3": "Specs, here the clever kind, behind a first-of-its-kind dismissal in Australia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 93,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Datacentre firm in south-east Asia that bought chips and leased them onward",
+    "2": "Fast-sounding company tied to the affair that toppled Nvidia's boss",
+    "3": "Singapore-linked chip buyer at the centre of the Jensen Huang scandal"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 25,
+    "3": 35
+   }
+  },
+  {
+   "answer": "KRESS",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Stand-in chief who assured investors it was 'business as usual'",
+    "2": "Nvidia finance chief now running the company on an interim basis",
+    "3": "Colette, temporary successor to Jensen Huang at the chipmaker"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "HILCO",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Main financier with its own representatives inside stores marked for closure",
+    "2": "Lender holding the reins in the collapse of retailer David Jones",
+    "3": "Restructuring firm that is top secured creditor of an Australian department chain"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 15
+   }
+  },
+  {
+   "answer": "ASHFORD",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Station town in Kent where campaigners want continental trains to call again",
+    "2": "Kent town whose Eurostar stop, like Ebbsfleet's, campaigners want back",
+    "3": "Kent market town with an international station left unused by Eurostar"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 92,
+    "2": 95,
+    "3": 94
+   }
+  },
+  {
+   "answer": "EBBSFLEET",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Station deemed unviable by a train operator that still signed a letter about it",
+    "2": "North Kent international station that rail campaigners want reopened",
+    "3": "Kent rail stop near Dartford where Eurostar trains no longer call"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DEPOT",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Train storage facility that needs more room if tunnel traffic is to double",
+    "2": "Rail yard that campaigners want expanded to support more Eurostar-style services",
+    "3": "Trains rest here; a transport lobby wants more such capacity for Europe links"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BOWMAN",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Rory, a Project Search graduate who now works as a personal trainer",
+    "3": "Young worker, named like an archer, who opposes cutting Pip for Neets"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 30
+   }
+  },
+  {
+   "answer": "KRASNER",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Prosecutor who bluntly says the hard-up get the worst of it, then repeats it",
+    "2": "Philadelphia district attorney featured in a PBS series on punishment",
+    "3": "Larry, the self-described progressive prosecutor in Lynn Novick's film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 50
+   }
+  },
+  {
+   "answer": "REPLICA",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Digital copy that performers must approve and be paid for before it is used",
+    "2": "AI double of an actor, covered by Equity's new deal with producers",
+    "3": "Exact copy; the digital kind is worrying British actors"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 92
+   }
+  }
+ ]
+}

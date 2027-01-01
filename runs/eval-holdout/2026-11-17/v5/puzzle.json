@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-17",
+ "grid": [
+  "WISHNOW##",
+  "###I#####",
+  "BELLAMY#L",
+  "#Q#C#O##A",
+  "#U#O#N##Z",
+  "#I##ROSIE",
+  "#T######N",
+  "#YAMAL##B",
+  "########Y"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "WISHNOW",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Film director whose teenage puzzle was why one band got a C- and another an A+",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Mick Jagger should fold up his penis and go home’: the caustic genius of music critic Robert Christgau",
+    "url": "https://www.theguardian.com/film/2026/nov/17/music-critic-robert-christgau-documentary",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "HILCO",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Financier with its own people in the stores marked for closure",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones: what went wrong and what happens next? Five takeaways from first creditors meeting",
+    "url": "https://www.theguardian.com/business/2026/nov/17/david-jones-creditors-meeting-debt-administrators",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "BELLAMY",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "'How good am I?' asks this manager, mocking how quickly verdicts on him flip",
+   "topic": "sports",
+   "source": {
+    "title": "Portugal’s new No 7 Forbs channels Ronaldo for winner as Wales are denied",
+    "url": "https://www.theguardian.com/football/2026/nov/17/wales-portugal-nations-league-match-report",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "EQUITY",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Performers' union that has won rights over the use of AI body doubles",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Actors in UK to get more rights over their ‘digital replicas’ in deal on AI protections",
+    "url": "https://www.theguardian.com/technology/2026/nov/17/actors-uk-rights-digital-replicas-ai-protections",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MONO",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "Opposite of stereo, and a Glasgow spot for a cult band's secret reunion",
+   "topic": "entertainment",
+   "source": {
+    "title": "They’re one of the UK’s greatest cult bands – who swore they’d never reunite. What brought Life Without Buildings back together?",
+    "url": "https://www.theguardian.com/music/2026/nov/17/post-punk-life-without-buildings-reformed",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LAZENBY",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Australian who played 007 just once, in On Her Majesty's Secret Service",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Sorry, I’m still in love with Daniel Craig’: Ralph Fiennes, Brad Pitt and more react to Robert Pattinson as James Bond",
+    "url": "https://www.theguardian.com/film/2026/nov/17/brad-pitt-ralph-fiennes-react-to-robert-pattinson-as-james-bond",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROSIE",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "Supermarket AI helper that shares its name with a famous wartime riveter",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "YAMAL",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Barcelona's young wing wizard, who caused England trouble for Spain",
+   "topic": "sports",
+   "source": {
+    "title": "Echoes of Azteca but not like Argentina: fearless England start afresh in Madrid",
+    "url": "https://www.theguardian.com/football/2026/nov/17/azteca-argentina-fearless-england-start-afresh-spain",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "6D",
+     "guess": "LAZENBY"
+    },
+    {
+     "word": "3A",
+     "guess": "BELLAMY"
+    },
+    {
+     "word": "5D",
+     "guess": "MONO"
+    },
+    {
+     "word": "4D",
+     "guess": "EQUITY"
+    },
+    {
+     "word": "7A",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "LAZENBY"
+    },
+    {
+     "word": "1A",
+     "guess": "WISHNOW"
+    },
+    {
+     "word": "8A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "4D",
+     "guess": "EQUITY"
+    },
+    {
+     "word": "5D",
+     "guess": "MONO"
+    },
+    {
+     "word": "7A",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "2D",
+     "guess": "HILCO"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "HILCO"
+    },
+    {
+     "word": "6D",
+     "guess": "LAZENBY"
+    },
+    {
+     "word": "8A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "4D",
+     "guess": "EQUITY"
+    },
+    {
+     "word": "7A",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "5D",
+     "guess": "MONO"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

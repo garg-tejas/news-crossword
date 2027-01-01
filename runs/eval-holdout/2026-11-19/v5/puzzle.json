@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-19",
+ "grid": [
+  "#########",
+  "CLEVERLY#",
+  "O####I##P",
+  "L#ANEMOIA",
+  "T####I##L",
+  "##H##N##A",
+  "#GARCIA#C",
+  "##A#####E",
+  "##SORKIN#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CLEVERLY",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Former foreign secretary now among the Tories seeking to be London's mayor",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jimmy Dimly is back and we should treasure him while we can",
+    "url": "https://www.theguardian.com/politics/2026/nov/19/james-cleverly-london-mayor-john-crace-sketch",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "COLT",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Male foal, the racing analogy England's white-ball coach uses for a rising star",
+   "topic": "sports",
+   "source": {
+    "title": "England’s ‘fresh’ rookies roll on to Australia T20s as Test stars depart early",
+    "url": "https://www.theguardian.com/sport/2026/nov/19/brendon-mccullum-backs-england-rookies-australia-t20s-test-stars-depart-cricket",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RIMINI",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Fellini's home town, where producer Lorenzo Senni studied the club scene",
+   "topic": "entertainment",
+   "source": {
+    "title": "Is Lorenzo Senni’s All Ages the year’s wildest electronic album?",
+    "url": "https://www.theguardian.com/music/2026/nov/19/lorenzo-senni-all-ages-review-warp-milan-producer",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PALACE",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Selhurst Park side, the Eagles, now hoping a new boss can steer them clear of relegation",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank admits he has a point to prove after taking reins at Crystal Palace ",
+    "url": "https://www.theguardian.com/football/2026/nov/19/thomas-frank-crystal-palace-premier-league",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ANEMOIA",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Seventh album that left a band stuck with a dozen versions of every song",
+   "topic": "entertainment",
+   "source": {
+    "title": "Electronic heavy metal, anyone? Northlane’s bold new album might be their most divisive yet",
+    "url": "https://www.theguardian.com/music/2026/nov/20/electronic-heavy-metal-anyone-northlanes-bold-new-album-might-be-their-most-divisive-yet",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "HAAS",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "clue": "Rene who heads the Cambridge chip designer Arm",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
+    "url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GARCIA",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Polite young striker who apologises for lateness even when he is not late",
+   "topic": "sports",
+   "source": {
+    "title": "Gonzalo García: ‘I love Craven Cottage – the fans can reach out and touch you’",
+    "url": "https://www.theguardian.com/football/2026/nov/19/gonzalo-garcia-fulham-spain-premier-leaue-interview",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SORKIN",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Columnist who drew from a tycoon on a video link that he felt 'pretty foolish'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Elon Musk claims ‘I’m not Maga’ and says he regrets vast sums to back Republicans",
+    "url": "https://www.theguardian.com/us-news/2026/nov/18/elon-musk-maga-trump",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GARCIA"
+    },
+    {
+     "word": "1D",
+     "guess": "COLT"
+    },
+    {
+     "word": "3D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "5D",
+     "guess": "HAAS"
+    },
+    {
+     "word": "1A",
+     "guess": "CLEVERLY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "COLT"
+    },
+    {
+     "word": "3D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "5D",
+     "guess": "HAAS"
+    },
+    {
+     "word": "4A",
+     "guess": "ANEMOIA"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "1A",
+     "guess": "CLEVERLY"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SORKIN"
+    },
+    {
+     "word": "1A",
+     "guess": "CLEVERLY"
+    },
+    {
+     "word": "1D",
+     "guess": "COLT"
+    },
+    {
+     "word": "5D",
+     "guess": "HAAS"
+    },
+    {
+     "word": "2D",
+     "guess": "RIMINI"
+    },
+    {
+     "word": "3D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

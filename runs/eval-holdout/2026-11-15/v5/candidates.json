@@ -1,0 +1,1452 @@
+{
+ "proposed": 76,
+ "rejected_by_code": [
+  {
+   "answer": "CEDAR",
+   "why": "duplicate"
+  },
+  {
+   "answer": "MINIDISC",
+   "why": "not in article text"
+  },
+  {
+   "answer": "CRANFORD",
+   "why": "duplicate"
+  },
+  {
+   "answer": "TRAFFORD",
+   "why": "duplicate"
+  },
+  {
+   "answer": "EARPS",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "RIPLEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CONCLAVE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GLORIA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SISTER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PIRATE",
+   "levels": [
+    "1"
+   ],
+   "why": "Clue 1: the article has no actor saying the pirate role preceded a drop in big parts; Ortiz only describes a general industry shift. The clue is also vague."
+  },
+  {
+   "answer": "ONIONS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ROBERTSON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Skipper who has routinely paid for squad nights out from his own pocket",
+    "2": "Left-back once of Queen's Park who is marching to the top of a national cap list",
+    "3": "Scotland captain and long-time Liverpool left-back setting a new caps record"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DALGLISH",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose tally of 102 international appearances is finally being overtaken",
+    "2": "Scottish forward and Anfield hero whose long-standing cap record is falling",
+    "3": "Liverpool legend nicknamed 'King', whose Scotland caps record Andy Robertson is passing"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 88,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BUTCHER",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Centre-back answering readers' questions in the week he collects a legacy cap",
+    "2": "Old England defender who says he has learned to live with a Maradona goal",
+    "3": "Ex-England and Ipswich defender recalling Maradona's 'Hand of God' in 1986"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who crept to the touchline beside his boss until an official sent him back",
+    "2": "Striker and skipper urging on team-mates from the sidelines as Spain stormed back",
+    "3": "England's captain and record goalscorer, roaring his side home against Spain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who reckons thirty minutes of hanging on felt more like three hours",
+    "2": "German boss calling a 3-2 triumph in Madrid the best display of his reign",
+    "3": "England football manager hailing a statement win over world champions Spain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose stoppage-time double stop had his manager purring",
+    "2": "Leeds keeper whose late heroics push his claim to wear the No 1 jersey",
+    "3": "England keeper picked ahead of Jordan Pickford who made a double save in Spain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 60
+   }
+  },
+  {
+   "answer": "YAMAL",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Attacker who pickpocketed the last defender and sparked a dramatic comeback",
+    "2": "Spanish forward who sprinkled his magic and set up a goal against England",
+    "3": "Barcelona wonderkid who tormented England as Spain fought back in Madrid"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EARPS",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper named player of the match after repeatedly thwarting the home side",
+    "2": "Former England keeper whose string of saves left Arsenal frustrated",
+    "3": "Ex-Lioness keeper, once BBC Sports Personality of the Year, starring for London City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club left frustrated by a fifth draw in five home league games",
+    "2": "North London women's side held 1-1 despite an early goal from Maanum",
+    "3": "Club nicknamed the Gunners, pegged back by London City Lionesses"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WIMBLEDON",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose own supporters feel the pinch after a big investment bid fell through",
+    "2": "Fan-owned League One side that beat Blackpool to end a barren run",
+    "3": "Fan-owned football club that shares its name with a famous tennis championship"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "HOBART",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "City staging Wednesday's decider with a series locked at one apiece",
+    "2": "Island state capital where England's cricketers chase a series win",
+    "3": "Tasmanian capital hosting the final one-day cricket clash of England and Australia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 88,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MULANEY",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comic who loves a seventh stint because it feels like there's 'no host'",
+    "2": "Stand-up and former sketch writer back yet again to front Saturday Night Live",
+    "3": "'Kid Gorgeous' stand-up returning to host SNL and mock tech billionaires"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MIRREN",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor using dark contacts, a wig and a vanishing neck to become a prickly writer",
+    "2": "Screen dame playing a famously rude crime novelist in a new film",
+    "3": "Oscar-winning star of 'The Queen' now portraying author Patricia Highsmith"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HITCHCOCK",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film director who gave a first-time novelist's sales a welcome boost",
+    "2": "Suspense maestro whose screen version helped make a young author's debut a hit",
+    "3": "'Vertigo' director whose film of 'Strangers on a Train' boosted the book"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Literary antihero, 'talented' in one title, whose creator is now a film subject",
+    "3": "Patricia Highsmith's talented Mr, a smooth-talking impostor of page and screen"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GREIG",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor hailed for balancing gawky comedy and yearning as an obedient sister",
+    "2": "'Green Wing' favourite who is sensational in a festive Elizabeth Gaskell play",
+    "3": "'Friday Night Dinner' mum now winning raves on stage in Cranford"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CRANFORD",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stage town where a circle of chairs turns women into card-playing gossips",
+    "2": "Elizabeth Gaskell title revived in the round at the Orange Tree theatre",
+    "3": "Gaskell novel once a Judi Dench TV hit, now a festive stage treat"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CONCLAVE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Edward Berger's twisty Vatican drama, chosen as the night's film on Netflix",
+    "3": "Papal election thriller from a Robert Harris novel, now streaming on Netflix"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FIENNES",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor headlining the night's film choice as organiser of a secretive gathering",
+    "2": "Star playing Cardinal Lawrence in a twisty drama about picking a pope",
+    "3": "'The Grand Budapest Hotel' actor now leading a papal thriller on Netflix"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Former mayor drawn by Obama's portrait artist for a Big Issue cover",
+    "3": "Prime minister, once mayor of Greater Manchester, vowing to end rough sleeping"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer that named its emergency restocking drive after a disco anthem's singer",
+    "2": "Struggling discount chain rushing Yorkshire Tea and Pot Noodles to its shelves",
+    "3": "High street bargain chain, named for a coin, fighting to stay in business"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GIBRALTAR",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Destination of a lorry held nine hours over a wrongly dated pasta form",
+    "2": "British territory where shoppers await Morrisons pies delayed in Calais",
+    "3": "The Rock, a British outpost on Spain's tip, getting food trucked from London"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader who has lost two key advisers after undercover reporting",
+    "2": "Politician under scrutiny over a £5m present from a crypto billionaire",
+    "3": "Reform UK leader and Brexit champion whose party is slipping in the polls"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader whose revival has the prime minister telling his troops to 'rearm'",
+    "2": "Opposition boss whose party appears to be overtaking Reform in the polls",
+    "3": "Conservative leader enjoying a Tory bounce as Nigel Farage's party dips"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company where the ex-boss's son, daughter and son-in-law hold prominent jobs",
+    "2": "Chipmaking giant whose founder has quit after admitting an affair",
+    "3": "World's most valuable AI chip firm, suddenly without boss Jensen Huang"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PALANTIR",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Software firm whose 22-point manifesto an MP likened to a supervillain's ramblings",
+    "2": "US data company whose tools may be crunching Australians' welfare records",
+    "3": "Peter Thiel's data analytics firm, named after Tolkien's seeing stones"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MILIBAND",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician whose old jibe about 'climate vandalism' could now prove awkward",
+    "2": "Foreign secretary in a tight spot if the Rosebank oilfield gets the nod",
+    "3": "Former Labour leader, brother of David, caught up in a North Sea oil row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 97
+   }
+  },
+  {
+   "answer": "UGANDA",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "African nation where Meera Sodha's father makes an emotional homecoming",
+    "3": "Home of Kampala and Entebbe airport, where a food writer traces family roots"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CEDAR",
+   "article": "a14",
+   "topic": "other",
+   "clues": {
+    "2": "Tree in Japan beneath which a Dutch enthusiast proposed to his girlfriend",
+    "3": "Conifer on Lebanon's flag, a Japanese one of which hosted a marriage proposal"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 20,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TABARD",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Seller's sleeveless top worn by Burnham in Shepard Fairey's cover portrait",
+    "3": "Sleeveless vendor's garment the PM sports on a Big Issue cover"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GLORIA",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Codename for Poundland's restock, borrowed from a disco-era singer",
+    "3": "Poundland's operation name, saluting the singer of 'I Will Survive'"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "NOODLES",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Snack food filmed riding pallets back to the shelves in a defiant video",
+    "2": "Food in pots that Poundland showed off, restocked to a survival anthem",
+    "3": "Instant Pot snack Poundland paraded alongside Yorkshire Tea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PEPCO",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retail group that let a struggling chain go for a single pound",
+    "2": "Polish retail firm that sold Poundland to Gordon Brothers",
+    "3": "European company that parted with Poundland for a nominal £1"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ROTHERHAM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town where young job hunters get a fraction of the chances found in rural hills",
+    "2": "Yorkshire town where job openings for the young trail the Cotswolds sixfold",
+    "3": "South Yorkshire town cited for its young people's scarce job openings"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 30
+   }
+  },
+  {
+   "answer": "COTSWOLDS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Area offering young job seekers six times the opportunity of a northern town",
+    "2": "Rural English hills where jobs for the young are far easier to find than in Rotherham",
+    "3": "Honey-stone hill region held up as a land of plenty for young jobseekers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPINACH",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leafy filling of the pasta stuck at a border post over a wrong date",
+    "2": "Green vegetable, paired with ricotta, in cannelloni held up at Calais",
+    "3": "Popeye's favourite vegetable, detained in pasta by post-Brexit paperwork"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "COLESLAW",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Side dish riding a marathon lorry trip to shoppers on a famous Rock",
+    "2": "Cabbage salad from Northern Ireland on a truck bound for Gibraltar",
+    "3": "Shredded cabbage salad caught up in a Brexit border check at Calais"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CRAIGAVON",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town whose food firm has a salad aboard a lorry stuck at a border check",
+    "2": "Northern Irish town that made the coleslaw heading for Gibraltar",
+    "3": "County Armagh new town named in a tale of post-Brexit food checks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CHAPATI",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "Flatbread a food writer's father once usually had to share as a boy",
+    "3": "Round Indian flatbread recalled in Meera Sodha's family story from Uganda"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BISCUIT",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "Teatime treat that Meera Sodha's dad will halve to share with you",
+    "3": "Dunkable treat a food writer's father never keeps all to himself"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "ENTEBBE",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "Lakeside airport town where Meera Sodha and her dad began a homecoming",
+    "3": "Ugandan airport town where a food writer's dad landed back home"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Smaller drilling field some MPs grudgingly backed before baulking at a giant one",
+    "2": "Bird-named North Sea field that Labour rebels contrast with Rosebank",
+    "3": "Gas field sharing its name with a small grey-headed crow"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Oilfield that has dozens of backbenchers signing a private letter to the PM",
+    "2": "Flowery-sounding Scottish oilfield splitting Labour's cabinet",
+    "3": "Contested oil development west of Shetland that Miliband once attacked"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ACORN",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Community union whose members pushed water firms to the negotiating table",
+    "2": "Nutty-named direct action group taking on bailiffs, banks and water bills",
+    "3": "Campaigning community union that shares its name with the seed of an oak"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DALZELL",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Plate mill struggling to pay bills despite a big order for warship metal",
+    "2": "Motherwell steelworks whose troubles cloud a Royal Navy shipbuilding deal",
+    "3": "Liberty Steel's Scottish plate mill, due to supply three naval ships"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "NAVANTIA",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Shipbuilder that may shop elsewhere if a troubled mill cannot deliver metal",
+    "2": "Spanish state-owned firm building three Royal Navy supply ships",
+    "3": "Madrid-owned shipbuilder that now runs on Harland & Wolff's historic turf"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "NEOFACE",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Algorithm that compares a police phone snap with custody mugshots",
+    "2": "Facial recognition software used by South Wales officers on smartphones",
+    "3": "Police face-matching system whose name suggests a brand new visage"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 45
+   }
+  },
+  {
+   "answer": "HONEYPOT",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sweet-sounding spy trap that a tech firm holds staff training to resist",
+    "2": "Romantic espionage lure said to have snared the boss of Nvidia",
+    "3": "Seduction trap for secrets, named like a jar Winnie-the-Pooh would love"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 88,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SISTER",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Female relative advertised in an SNL sketch as care for ageing parents",
+    "3": "Sibling that a Saturday Night Live mock advert sells to sons as a carer"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 65
+   }
+  },
+  {
+   "answer": "VENN",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of diagram an agent uses to show tech bosses two groups never overlap",
+    "2": "Overlapping-circles chart wielded in an SNL lesson on seductive spies",
+    "3": "Logician whose circle diagram gets a laugh in an SNL opening sketch"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 95,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MONICA",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Drama whose lead expected a flood of offers, only for the phone to go quiet",
+    "2": "Film title role that earned Trace Lysette an Independent Spirit nomination",
+    "3": "Lysette's acclaimed film, sharing its name with a Geller in 'Friends'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PIRATE",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Swashbuckling sea robber Vico Ortiz played in 'Our Flag Means Death'",
+    "3": "Jolly Roger flyer, the role for which non-binary actor Ortiz is best known"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SICKIES",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dodgy days off that headlines predict will sweep offices this November",
+    "2": "Bogus absences from work expected when a long-awaited video game lands",
+    "3": "Slang for skiving days that GTA VI is tipped to trigger"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "OMBUDSMAN",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Official who took to Instagram to say a game is no grounds for unpaid leave",
+    "2": "Fair work watchdog who warned Australian staff about skipping work to play",
+    "3": "Complaints official who weighed in on time off for Grand Theft Auto VI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GARLANDS",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Flowery headgear worn by fans swaying to a song they had never heard",
+    "2": "Floral rings in the hair of the crowd at a Paris Paloma show",
+    "3": "Wreaths of blooms sported by an alt-pop singer's devoted audience"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 45
+   }
+  },
+  {
+   "answer": "ONIONS",
+   "article": "a18",
+   "topic": "entertainment",
+   "clues": {
+    "2": "'Green ___', the instrumental that brings Ocean Colour Scene on stage",
+    "3": "Tearful vegetables in the Booker T. tune that opens a Britpop-era gig"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHIMNEY",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Route a troubled schoolgirl climbs to reach a rooftop land of monsters",
+    "2": "Fireplace passage that is the portal in Glyndebourne's youth opera",
+    "3": "Santa's way in, which is a young heroine's way up in the opera 'Spark'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CELESTA",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Keyboard instrument adding magic dust to an opera full of furry monsters",
+    "2": "Bell-toned keyboard heard with harp and glockenspiel in 'Spark'",
+    "3": "Sugar Plum Fairy's keyboard, twinkling in a new Glyndebourne opera"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TROUT",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fish said to be dark, and with luck a bit orangey, in a TV angling show",
+    "2": "River fish Bob and Paul are after in the Tees on 'Gone Fishing'",
+    "3": "Speckled freshwater fish sought by comedians Mortimer and Whitehouse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SWAN",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Black-necked bird that squares up to a sea creature in a nature series",
+    "2": "Elegant water bird duelling a sea lion in 'Blue Planet III'",
+    "3": "Long-necked bird of ballet fame, facing a sea lion on BBC One tonight"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "PENZLER",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bookseller who gave a famously prickly author a six-book deal",
+    "2": "Mysterious Bookshop owner who recalls Patricia Highsmith's frosty visit",
+    "3": "New York crime-fiction bookseller who launched an imprint for Highsmith"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 20
+   }
+  },
+  {
+   "answer": "JILLAROOS",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Team that brought the storm with six first-half tries to keep a crown",
+    "2": "Nickname of the rugby league side that thumped the Kiwi Ferns in a final",
+    "3": "Australia's women's rugby league team, world champions once again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BULIKULA",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Side that led the eventual champions 8-0 and showed they could be hurt",
+    "2": "Fijian women's rugby league team that gave Australia a World Cup scare",
+    "3": "Nickname of Fiji's women in the Rugby League World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "SOUTHWELL",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Young understudy handed a start when a gun half was axed on matchday",
+    "2": "Jesse, the 21-year-old halfback who stepped in for the Jillaroos' final",
+    "3": "Jillaroos playmaker, 21, promoted for the Women's World Cup decider"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 15
+   }
+  },
+  {
+   "answer": "CHAPMAN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Speedy winger whose first-half treble set a tournament try record",
+    "2": "Jillaroos flyer Jaime, who ran in three tries in the World Cup final",
+    "3": "Record-breaking Australian women's rugby league winger of the World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 10
+   }
+  },
+  {
+   "answer": "CROSSBAR",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Woodwork that a last-gasp volley kissed on its way in to end a treble dream",
+    "2": "Goal frame part Haley Hopkins hit en route to sinking Gotham",
+    "3": "Top of the goal, struck by Kansas City's dramatic NWSL semi-final winner"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ICAHN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Small stadium that became a refuge for a semi-final over a poor pitch",
+    "2": "Randall's Island ground where Gotham FC had to play their semi-final",
+    "3": "New York athletics stadium sharing its name with investor Carl"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SCRIMMAGE",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Glorified practice game that delayed holidays and ended eight against eight",
+    "2": "Word for a mere practice match, mocking the Red Bulls' fiery friendly",
+    "3": "Informal practice game, a jibe at New York's post-season 'friendly'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BILLBOARD",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Blue roadside sign proclaiming that supporters own their football club",
+    "2": "Large advert near Plough Lane boasting of AFC Wimbledon's fan ownership",
+    "3": "Big hoarding that greets Wimbledon fans walking to their ground"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "SAYERS",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who says a happy debut series is forever overshadowed by a plot",
+    "2": "Ex-Test bowler Chadd, backing Khawaja's account of sandpapergate",
+    "3": "Australian seamer who says everyone in the 2018 side knew of the tampering"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter who shook off a blow to the helmet area to hit a sublime hundred",
+    "2": "England's Tom, whose 121 from 99 balls levelled the one-day series",
+    "3": "Somerset batter whose century sank Australia in the second ODI"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 75
+   }
+  }
+ ]
+}

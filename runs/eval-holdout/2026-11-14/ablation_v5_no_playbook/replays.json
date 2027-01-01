@@ -332,5 +332,172 @@
    "gave_up": false,
    "words_solved": 5
   }
+ ],
+ [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "KOI",
+     "pattern": "___",
+     "correct": true
+    },
+    {
+     "word": "1D",
+     "guess": "ERIE",
+     "pattern": "____",
+     "correct": true
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO",
+     "pattern": "____O",
+     "correct": true
+    },
+    {
+     "word": "8A",
+     "guess": "SABR",
+     "pattern": "____",
+     "correct": true
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER",
+     "pattern": "_____ER",
+     "correct": true
+    },
+    {
+     "word": "4A",
+     "guess": "SCROOGE",
+     "pattern": "_C____E",
+     "correct": true
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "pattern": "__O__",
+     "correct": false
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "pattern": "___A",
+     "correct": false
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ERIVO",
+     "pattern": "_____",
+     "correct": true
+    },
+    {
+     "word": "1D",
+     "guess": "ERIE",
+     "pattern": "____",
+     "correct": true
+    },
+    {
+     "word": "2D",
+     "guess": "FJORD",
+     "pattern": "_____",
+     "correct": true
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER",
+     "pattern": "_____E_",
+     "correct": true
+    },
+    {
+     "word": "6D",
+     "guess": "KOI",
+     "pattern": "_O_",
+     "correct": true
+    },
+    {
+     "word": "4A",
+     "guess": "SCROOGE",
+     "pattern": "_C__O_E",
+     "correct": true
+    },
+    {
+     "word": "5D",
+     "guess": "CHER",
+     "pattern": "____",
+     "correct": false
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "pattern": "___R",
+     "correct": false
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "SCROOGE",
+     "pattern": "_______",
+     "correct": true
+    },
+    {
+     "word": "1D",
+     "guess": "ERIE",
+     "pattern": "___E",
+     "correct": true
+    },
+    {
+     "word": "6D",
+     "guess": "KOI",
+     "pattern": "___",
+     "correct": true
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER",
+     "pattern": "_C_____",
+     "correct": true
+    },
+    {
+     "word": "7A",
+     "guess": "ERIVO",
+     "pattern": "E___O",
+     "correct": true
+    },
+    {
+     "word": "8A",
+     "guess": "",
+     "pattern": "___R",
+     "correct": false
+    },
+    {
+     "word": "2D",
+     "guess": "",
+     "pattern": "__O__",
+     "correct": false
+    },
+    {
+     "word": "5D",
+     "guess": "",
+     "pattern": "____",
+     "correct": false
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
  ]
 ]

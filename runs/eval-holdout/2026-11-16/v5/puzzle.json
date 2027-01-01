@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-16",
+ "grid": [
+  "TRIBUNE##",
+  "U##R###C#",
+  "X#DIALLO#",
+  "E##C###C#",
+  "DONKEY#H#",
+  "O######R#",
+  "#SURELEAF",
+  "#######N#",
+  "#CHALAMET"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "TRIBUNE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Socialist publication at the centre of a free speech row with the Home Office",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Home Office accused of trying to cancel online talk by Andreas Malm",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/home-office-andreas-malm-climate-academic-online-talk",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "TUXEDO",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Dinner jacket outfit that is a trademark of 007, newly worn by Pattinson",
+   "topic": "entertainment",
+   "source": {
+    "title": "New James Bond announced ... and the name’s Pattinson, Robert Pattinson",
+    "url": "https://www.theguardian.com/film/2026/nov/16/new-james-bond-announced-and-the-names-pattinson-robert-pattinson",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BRICK",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Clay building block that Kate Nash figuratively lobbed at a music streaming giant",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I have to sell my bum on OnlyFans to go on tour’: Kate Nash on fame, feminism and fighting the music business",
+    "url": "https://www.theguardian.com/music/2026/nov/16/kate-nash-interview-cailin-spotify-bum-onlyfans",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "COCHRANE",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Assistant expected to follow his old colleague to a bottom-placed club",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking",
+    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-frank-confirmed-crystal-palace-manager-pierre-sage",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DIALLO",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Philippe, head of French football, now running for the Fifa presidency",
+   "topic": "sports",
+   "source": {
+    "title": "French football head Philippe Diallo to fight Infantino for Fifa presidency",
+    "url": "https://www.theguardian.com/football/2026/nov/16/philippe-diallo-fifa-gianni-infantino-president-french-football-federation",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "DONKEY",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Animal relative of the horse, star of a folk song reworked by Franco's opponents",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A songbook for protest movements’: how did this secret mission to smuggle antifascist music out of Spain ever get forgotten?",
+    "url": "https://www.theguardian.com/film/2026/nov/16/antifascist-music-spain-the-drunkmens-marseillaise-la-marsellesa-de-los-borachos",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SURELEAF",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "New online service whose reassuringly botanical name fronts a pharmacy first",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Boots to begin prescribing medical cannabis in UK",
+    "url": "https://www.theguardian.com/business/2026/nov/16/boots-pharmacy-begin-prescribing-medical-cannabis-uk",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CHALAMET",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Actor still on his feet, circling his table, as a ceremony waited to begin",
+   "topic": "entertainment",
+   "source": {
+    "title": "Glenn Close cries! John Malkovich weeps! But it’s Nathan Fielder everyone wants to talk to at the honorary Oscars",
+    "url": "https://www.theguardian.com/film/2026/nov/16/governers-awards-honorary-oscars",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "3D",
+     "guess": "COCHRANE"
+    },
+    {
+     "word": "2D",
+     "guess": "BRICK"
+    },
+    {
+     "word": "1D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "5A",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "1A",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CHALAMET"
+    },
+    {
+     "word": "1D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "4A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "2D",
+     "guess": "BRICK"
+    },
+    {
+     "word": "5A",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "1A",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "TRIBUNE"
+    },
+    {
+     "word": "4A",
+     "guess": "DIALLO"
+    },
+    {
+     "word": "6A",
+     "guess": "SURELEAF"
+    },
+    {
+     "word": "1D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "2D",
+     "guess": "BRICK"
+    },
+    {
+     "word": "5A",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "STANDING"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

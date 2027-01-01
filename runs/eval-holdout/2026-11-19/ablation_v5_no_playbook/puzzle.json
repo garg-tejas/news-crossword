@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-19",
+ "grid": [
+  "##J######",
+  "##E#D####",
+  "##TRIPOLI",
+  "#P##C####",
+  "#A#WELSH#",
+  "#L#####O#",
+  "#A#K###U#",
+  "#CLEVERLY",
+  "#E#Y###T#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "JET",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Aircraft that whisked Pochettino overnight to his Manchester United job",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino calls for Manchester United to show no fear against Liverpool",
+    "url": "https://www.theguardian.com/football/2026/nov/19/manchester-united-mauricio-pochettino-liverpool-anfield-no-fear",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DICE",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Spotted cubes a charity likens Royal Mail's hit-and-miss delivery to rolling",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Pot luck service’: Royal Mail on course to miss delivery targets for fourth year in a row",
+    "url": "https://www.theguardian.com/business/2026/nov/19/royal-mail-to-miss-delivery-targets-fourth-year-in-row",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TRIPOLI",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Collector who says her special box of merch is now worth thousands",
+   "topic": "entertainment",
+   "source": {
+    "title": "Jeff Buckley was a 90s indie darling. Now gen Z think he’s the ‘yearner final boss’",
+    "url": "https://www.theguardian.com/music/2026/nov/19/jeff-buckley-gen-z-nostalgia",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "PALACE",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Football club whose SOS call reached a manager while he was visiting family and friends",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank admits he has a point to prove after taking reins at Crystal Palace ",
+    "url": "https://www.theguardian.com/football/2026/nov/19/thomas-frank-crystal-palace-premier-league",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "WELSH",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Celtic language, known to its speakers as Cymraeg, now spoken by Darth Vader",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Welsh can tell any story’: Cymraeg dub of Star Wars premieres in Cardiff",
+    "url": "https://www.theguardian.com/film/2026/nov/19/welsh-cymraeg-dub-star-wars-cardiff",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "HOULT",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "'About a Boy' child star who missed out on both Superman and Bond",
+   "topic": "entertainment",
+   "source": {
+    "title": "Robert Pattinson to apply for 90,000 more jobs? UK government trolls James Bond actor",
+    "url": "https://www.theguardian.com/film/2026/nov/19/robert-pattinson-james-bond-uk-government-youth-employment-scheme",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "KEY",
+   "direction": "down",
+   "row": 7,
+   "col": 4,
+   "clue": "Lock opener that doubles as a prepayment token for gas and electricity",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EDF snaps up 1.3m more customers after Utilita takeover",
+    "url": "https://www.theguardian.com/business/2026/nov/19/edf-takeover-utilita-energy-suppliers-energy-bills",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CLEVERLY",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Politician a sketch writer fondly says is always several sentences behind",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jimmy Dimly is back and we should treasure him while we can",
+    "url": "https://www.theguardian.com/politics/2026/nov/19/james-cleverly-london-mayor-john-crace-sketch",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "WELSH"
+    },
+    {
+     "word": "1D",
+     "guess": "JET"
+    },
+    {
+     "word": "4D",
+     "guess": "PALACE"
+    },
+    {
+     "word": "6D",
+     "guess": "HOULT"
+    },
+    {
+     "word": "7D",
+     "guess": "KEY"
+    },
+    {
+     "word": "2D",
+     "guess": "DICE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "WELSH"
+    },
+    {
+     "word": "3A",
+     "guess": "TRIPOLI"
+    },
+    {
+     "word": "6D",
+     "guess": "HOULT"
+    },
+    {
+     "word": "1D",
+     "guess": "JET"
+    },
+    {
+     "word": "7D",
+     "guess": "KEY"
+    },
+    {
+     "word": "2D",
+     "guess": "DICE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "WELSH"
+    },
+    {
+     "word": "6D",
+     "guess": "HOULT"
+    },
+    {
+     "word": "7D",
+     "guess": "KEY"
+    },
+    {
+     "word": "2D",
+     "guess": "DICE"
+    },
+    {
+     "word": "8A",
+     "guess": "CLEVERLY"
+    },
+    {
+     "word": "1D",
+     "guess": "JET"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

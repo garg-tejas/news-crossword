@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-17",
+ "grid": [
+  "KNIGHTLEY",
+  "O####R#V#",
+  "N###OASIS",
+  "Y####F#A#",
+  "A#M##F#N#",
+  "#HILCO###",
+  "##N##RICE",
+  "##C##D###",
+  "##E######"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KNIGHTLEY",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Pirates of the Caribbean star now helping a supermarket sell Christmas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "KONYA",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Sister of cellist Sheku who shares her name with a Turkish city",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mother of renowned musicians ‘devastated’ by closure of department at Nottingham University",
+    "url": "https://www.theguardian.com/music/2026/nov/17/nottingham-university-music-department-closure-kadiatu-kanneh-mason",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TRAFFORD",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "England keeper, a James, whose late double save preserved a 3-2 win over Spain",
+   "topic": "sports",
+   "source": {
+    "title": "Echoes of Azteca but not like Argentina: fearless England start afresh in Madrid",
+    "url": "https://www.theguardian.com/football/2026/nov/17/azteca-argentina-fearless-england-start-afresh-spain",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "EVIAN",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "French mineral water label found serving as a kitchen drain under a sink",
+   "topic": "entertainment",
+   "source": {
+    "title": "Call my (estate) agent! Why celebrities are always buying each other’s homes",
+    "url": "https://www.theguardian.com/film/2026/nov/17/celebrities-buying-each-others-homes-brad-pitt-sylvester-stallone-joe-pesci",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "OASIS",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "The Gallagher brothers' band, filling stadiums and the nation's coffers",
+   "topic": "entertainment",
+   "source": {
+    "title": "UK music industry hits record high of £8.4bn – but are working musicians being left behind?",
+    "url": "https://www.theguardian.com/music/2026/nov/17/uk-music-industry-hits-record-high-of-84bn-this-is-music-report",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MINCE",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "clue": "Budget meat keeping Australia's spaghetti bolognese alive",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RBA board members who voted against rate hike warned of ‘materially sharper downturn’",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/17/myefo-mid-year-budget-update-australia-treasurer-jim-chalmers",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HILCO",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Main lender holding the whip hand in the David Jones administration",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones: what went wrong and what happens next? Five takeaways from first creditors meeting",
+    "url": "https://www.theguardian.com/business/2026/nov/17/david-jones-creditors-meeting-debt-administrators",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RICE",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "England midfielder who left West Ham for Arsenal, now due a big pay rise",
+   "topic": "sports",
+   "source": {
+    "title": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
+    "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "7A",
+     "guess": "RICE"
+    },
+    {
+     "word": "4A",
+     "guess": "OASIS"
+    },
+    {
+     "word": "3D",
+     "guess": "EVIAN"
+    },
+    {
+     "word": "5D",
+     "guess": "MINCE"
+    },
+    {
+     "word": "1D",
+     "guess": "AISHA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RICE"
+    },
+    {
+     "word": "4A",
+     "guess": "OASIS"
+    },
+    {
+     "word": "2D",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "3D",
+     "guess": "EVIAN"
+    },
+    {
+     "word": "5D",
+     "guess": "MINCE"
+    },
+    {
+     "word": "1D",
+     "guess": "KONYA"
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RICE"
+    },
+    {
+     "word": "2D",
+     "guess": "PICKFORD"
+    },
+    {
+     "word": "1A",
+     "guess": "KNIGHTLEY"
+    },
+    {
+     "word": "2D",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "6A",
+     "guess": "HILCO"
+    },
+    {
+     "word": "4A",
+     "guess": "OASIS"
+    },
+    {
+     "word": "1D",
+     "guess": "KONYA"
+    },
+    {
+     "word": "5D",
+     "guess": "MINCE"
+    },
+    {
+     "word": "3D",
+     "guess": "EVIAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

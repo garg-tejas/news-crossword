@@ -1,0 +1,1510 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "HAMILTON",
+   "why": "duplicate"
+  },
+  {
+   "answer": "POSTBOX",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "FULHAM",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a bare fact that would work on any day."
+  },
+  {
+   "answer": "ARSENAL",
+   "levels": [
+    "1"
+   ],
+   "why": "The 12-to-1 shot count was for the first half only, but 1 presents it as the whole night."
+  },
+  {
+   "answer": "ARCHER",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "VADER",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FINCH",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COTTAGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3 is a dictionary definition plus a standing fact, not tied to this story."
+  },
+  {
+   "answer": "DIMLY",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BELL",
+   "levels": [
+    "3"
+   ],
+   "why": "A 'clanger' means a blunder, not a bell, so 3 misleads."
+  },
+  {
+   "answer": "KEY",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "CUMMINS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain whose manager urges critics to reread a long interview transcript",
+    "2": "Cricket captain standing by his story after fresh sandpaper claims",
+    "3": "Australia's Test skipper, under pressure over the sandpaper saga"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WARNER",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter glad to see his mate 'Bangers' get things off his chest",
+    "2": "Once-banned opening batter now backing Bancroft's sandpaper account",
+    "3": "Australian cricket opener, banned in 2018, who now says Bancroft told the truth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Ground where a new head coach wants his players to be brave protagonists",
+    "2": "Stadium awaiting Pochettino's first match as Manchester United boss",
+    "3": "Liverpool's home ground, where Manchester United head on Sunday"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose record signing is juggling a business degree with goal hunting",
+    "2": "London club that made Gonzalo García its most expensive signing"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40
+   }
+  },
+  {
+   "answer": "HAYWORTH",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Screen star whose great-nephew admits he isn't one for old films",
+    "2": "Hollywood actress related to a polite young striker, Gonzalo García",
+    "3": "Star of 'Gilda', revealed as great-aunt to a Spanish footballer"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose SOS call reached a manager while he was visiting family",
+    "2": "Bottom-placed football club that has turned to Thomas Frank for rescue",
+    "3": "South London side nicknamed the Eagles, now managed by Thomas Frank"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HODGSON",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Veteran manager who said the worrying never, ever goes away",
+    "2": "Former England boss whose brains Thomas Frank plans to pick",
+    "3": "Croydon-born football manager Roy, a wise old head at Crystal Palace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "President whose unopposed stroll to another term has just been spoiled",
+    "2": "Football chief now facing challengers from France and Japan",
+    "3": "Fifa boss Gianni, suddenly with an election fight on his hands"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ZURICH",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "City hosting an extraordinary congress while a tax row simmers",
+    "2": "Swiss city where the UK's Women's World Cup bid is due for approval",
+    "3": "Fifa's home city, set to rubber-stamp a British World Cup on Monday"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Women's football team beaten 2-0 at Meadow Park by OL Lyonnes",
+    "3": "The Gunners, whose women saw their top-four European hopes dashed"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ARCHER",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Fast bowler leaving England's tour early to rest before the Tests",
+    "3": "England's speedster Jofra, skipping the Twenty20s in Australia"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor the government joked would apply for 90,000 youth jobs",
+    "2": "Film star accused by countless memes of pinching everyone's job",
+    "3": "Twilight heart-throb who has landed the role of 007"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film series an actor joked he'd revisit to play 17 again",
+    "2": "Vampire movie franchise recalled in a resurfaced lie detector chat",
+    "3": "Saga that made Robert Pattinson a teen idol, now back in the memes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FIENNES",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who suggested a TV villain role might go to a certain job-taker",
+    "2": "Screen Voldemort who confessed he is still in love with Daniel Craig",
+    "3": "Ralph, star of 'Conclave', who joined in the Bond casting banter"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "VADER",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Villain now speaking with the accent of north-east Wales",
+    "3": "Star Wars baddie who has just learned to breathe heavily in Welsh"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CARDIFF",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City that rolled out the red carpet for a very old film with new voices",
+    "2": "Capital city hosting the first Cymraeg screening of Star Wars",
+    "3": "Welsh capital where Luke Skywalker found a new tongue"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BELFAST",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Home town an actor proudly calls the best city in the world",
+    "2": "City where Anthony Boyle grew up wary of being typecast",
+    "3": "Northern Irish capital hailed by a rising screen star"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GARNER",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress playing the half of a maths-loving couple who set the romantic terms",
+    "2": "Star cast as Caroline Ellison in a chaotic cryptocurrency drama",
+    "3": "Julia of 'Ozark', now lighting up a series about the FTX collapse"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stage hit whose creator doubts anyone could top the live capture",
+    "2": "Record-breaking musical that Lin-Manuel Miranda won't remake as a movie",
+    "3": "Rap musical about a US founding father, staying off the film set"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MONKEES",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose comic-loving member helped get a punk-filled film made",
+    "2": "Sixties pop group that Repo Man backer Michael Nesmith belonged to",
+    "3": "Made-for-TV band of 'I'm a Believer', recalled by director Alex Cox"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Big spender who wishes he could rewind the clock on his generosity",
+    "2": "Tycoon who now says he feels 'pretty foolish' about funding Republicans",
+    "3": "World's richest man, boss of SpaceX, insisting he's not Maga"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a long-awaited gathering could free up cheese and flowers",
+    "2": "Belgian capital hosting a summit to trim post-Brexit red tape",
+    "3": "EU headquarters city where Andy Burnham is heading for talks"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 93,
+    "3": 93
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose headhunters have been ringing a Cambridge boss",
+    "2": "Chip giant searching for a successor to Jensen Huang",
+    "3": "World-leading AI chipmaker that says its old chief isn't coming back"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Newcomer to the market whose chief rang the opening bell",
+    "2": "AI firm whose record-breaking share sale raised $81bn",
+    "3": "Maker of the Claude chatbot, now trading on the stock market"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TYPHOON",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Aircraft whose uncertain order book is linked to 1,000 job cuts",
+    "2": "Eurofighter jet that a union wants ministers to order more of",
+    "3": "RAF jet named after a tropical storm, built by BAE in Lancashire"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PANAMA",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Central American nation threatening to block the Cop31 climate deal",
+    "3": "Canal nation shaking up the climate talks in Turkey"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "POSTBOX",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Street fixture where using it shouldn't feel like rolling a dice",
+    "2": "Where a letter starts its uncertain Royal Mail journey",
+    "3": "Red roadside receptacle at the centre of a delivery-delay grumble"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "OCTOPUS",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sea-creature-named firm that keeps growing while big rivals shrink",
+    "2": "Britain's largest energy supplier, still gaining market share",
+    "3": "Energy company with an eight-armed name, outpacing EDF and British Gas"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLEVERLY",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician whom a sketch writer says disaster follows like a needy cockapoo",
+    "2": "Former foreign secretary now seeking to be Tory candidate for London mayor",
+    "3": "Senior Tory James, once home secretary, eyeing Sadiq Khan's job"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DICE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Objects a charity boss says posting a letter shouldn't resemble rolling",
+    "2": "Gaming cubes a charity likens to the gamble of relying on the post",
+    "3": "Cubes invoked by Citizens Advice to mock Royal Mail's hit-and-miss deliveries"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DEPOP",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "App where a collector says once-impossible-to-find shirts are suddenly everywhere",
+    "2": "Resale app now awash with Jeff Buckley T-shirts, says one devoted fan",
+    "3": "Secondhand fashion app where gen Z shoppers can now snap up Jeff Buckley tees"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BOMBSHELL",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Explosive noun a tabloid paired alliteratively with a cricketer's name in its headline",
+    "2": "Word for a shock revelation that the Daily Express pinned on Bancroft",
+    "3": "Explosive term the Express used for Bancroft's claim that the whole team knew about sandpaper"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "GLASSES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Item whose swap-in for a final car ride gives a reviewer a poignant moment",
+    "2": "Eyewear a fraudster switches to, from contacts, on her way to prison in a new film",
+    "3": "Eyewear Elizabeth Holmes puts on for her ride to prison in Nathan Fielder's documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CAGE",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Word before 'fighting', the unlikely pastime a coaching favourite took up during years away",
+    "2": "Enclosure where a former cricket captain went fighting before returning to the game",
+    "3": "Enclosure in the combat sport Adam Hollioake tried during his long break from cricket"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach set to take his first top job, replacing a man promoted to Mumbai",
+    "3": "Aaron, the former Australia one-day skipper lined up to coach MI London"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FUTSAL",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Indoor game whose occasional tournaments were all some women players had for six years",
+    "2": "Five-a-side sport that offered rare competition while Syria's women's football stalled",
+    "3": "Indoor cousin of football, a lone outlet for Syrian women players in the lost years"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BUS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Vehicle a youth team boarded at midnight, abandoning a title decider",
+    "2": "Road vehicle that whisked Syria's under-18 footballers from Jordan back to Damascus",
+    "3": "Vehicle that finally carried stranded Syrian girl footballers home from Damascus airport"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GOTHIC",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Adjective a billionaire once added, after 'dark', to describe his brand of loyalty",
+    "2": "Architectural style Elon Musk claimed for his version of Maga at a 2024 rally",
+    "3": "Style word in Musk's 'I'm dark, ___ Maga' boast, now replaced by 'I'm not Maga'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "HOULT",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whom social media users console for losing yet another big role",
+    "2": "Late addition to a spy-role shortlist, Nicholas, who lost out to Pattinson",
+    "3": "Star of The Great who, meme-makers lament, missed out on playing James Bond"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "VOYEUR",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Self-styled label of a producer who watched the dancefloor like an anthropologist",
+    "2": "Sort of secret watcher Lorenzo Senni says he was at Italian raves",
+    "3": "French-derived word for a watcher, which a sober punk kid attached to 'rave'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RIMINI",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seaside town whose hardcore clubs a teetotal teen studied like an anthropologist",
+    "2": "Italian Adriatic resort where young Lorenzo Senni observed gabber nights",
+    "3": "Adriatic beach resort, Fellini's birthplace, whose clubs shaped Lorenzo Senni"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "JELLY",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wobbly food that follows 'Quantum' in the title of a beatless 2012 album",
+    "2": "Wobbly dessert in the name of an early record by producer Lorenzo Senni",
+    "3": "Fruity spread or dessert completing Senni's album title 'Quantum ___'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 40
+   }
+  },
+  {
+   "answer": "CHEESE",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Food listed between meats and wine as set to cross a border with less red tape",
+    "2": "Dairy food that a planned summit deal should make easier to trade with Europe",
+    "3": "Cheddar, for one, which an EU-UK agreement would free from Brexit paperwork"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SURGEON",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Profession of a young striker's grandfather, which others in the family followed",
+    "2": "Medical job held by the grandfather of Fulham forward Gonzalo García",
+    "3": "Operating-theatre job of the grandad of a Fulham striker related to Rita Hayworth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COTTAGE",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Homely half of a ground's name, where a newcomer says fans can touch you",
+    "2": "Craven ___, the riverside ground a Spanish striker says he loves"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "CANSINO",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Name a Hollywood great was born with, great-aunt to a polite young striker",
+    "2": "Original family name of screen siren Rita, a relative of Gonzalo García",
+    "3": "Rita Hayworth's birth name, part of a Fulham forward's family tale"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SNOOZE",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Verb for dozing that opens a fund chief's warning about being left behind",
+    "2": "Short sleep the IMF head warns countries against: do it and you lose",
+    "3": "Forty winks, as in Kristalina Georgieva's 'you ___, you lose' advice on AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TEMPEST",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Next-generation fighter jet whose production is to be led alongside two partner nations",
+    "2": "Stormy name of the future fighter BAE is building with Italy and Japan",
+    "3": "Shakespeare play that shares its name with BAE's sixth-generation jet"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRONTANAX",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Exotically named pilotless aircraft that a defence firm unveiled at a summer airshow",
+    "2": "Uncrewed combat plane BAE showed off at Farnborough, its name ending in X",
+    "3": "BAE's new drone wingman, with a name that sounds like a dinosaur"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 4,
+    "3": 3
+   }
+  },
+  {
+   "answer": "UTILITA",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Prepay firm with a Southampton-area base that is being snapped up with 1.3m accounts",
+    "2": "Pay-as-you-go energy supplier that EDF is taking over",
+    "3": "Energy company, a smart meter pioneer, whose name sounds like a useful service"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 50
+   }
+  },
+  {
+   "answer": "VEGANISM",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Diet that helps two young traders bond, along with maths and professor parents",
+    "2": "Animal-free lifestyle shared by the crypto couple in a new TV drama",
+    "3": "Plant-only way of life embraced by Sam Bankman-Fried, as seen in The Altruists"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OSEARY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Pop manager whose fund with an actor holds a stake worth billions after a float",
+    "2": "Guy who manages Madonna and made a fortune backing Anthropic early",
+    "3": "Madonna's manager, co-founder of Sound Ventures with Ashton Kutcher"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 30,
+    "3": 45
+   }
+  },
+  {
+   "answer": "FISH",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Producer who rescued a band drowning in a dozen versions of every song",
+    "2": "Jordan, the ex-Bring Me the Horizon man with a swimming creature's name",
+    "3": "Aquatic-sounding Jordan who helped Northlane finish their trance-metal album"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ALIEN",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Award-winning 2019 album on which a band first dabbled with electronic ideas",
+    "2": "Northlane's Aria-winning record, named after a visitor from another world",
+    "3": "Ridley Scott film title shared by Northlane's 2019 album"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "TURNIP",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Vegetable a columnist reckons would have out-polled a party's last mayoral pick",
+    "2": "Root vegetable said to make a better London candidate than Susan Hall",
+    "3": "Humble root a sketch writer says the Tories should have run for mayor instead"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 35
+   }
+  },
+  {
+   "answer": "COCKAPOO",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ultra-needy pet that disaster resembles as it follows a politician around",
+    "2": "Crossbreed dog a sketch writer likens to James Cleverly's clinging bad luck",
+    "3": "Cocker spaniel-poodle cross invoked to describe a Tory's trailing misfortune"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DIMLY",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Unflattering nickname for a mayoral hopeful who seems several sentences behind",
+    "2": "A columnist's 'Jimmy', the not-so-bright alter ego of James Cleverly"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35
+   }
+  },
+  {
+   "answer": "BOAR",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Giant beast from a late-night film that gave one questioner nightmares",
+    "2": "Wild pig at the heart of Razorback, which a director can't recall",
+    "3": "Outsized wild swine that haunted a Moviedrome viewer who quizzed Alex Cox"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PROPANE",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Gas in a can that Hollywood pals egged a troubled writer to shoot in the garden",
+    "2": "Fuel Hunter S Thompson was goaded into blasting out the back",
+    "3": "Barbecue fuel that stars urged the Fear and Loathing author to shoot at"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "NESMITH",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Producer who wanted varied music but came round to punk, song by song",
+    "2": "Michael, the comic-loving Monkee who helped Repo Man get made",
+    "3": "Monkee in the woolly hat who executive produced Alex Cox's cult debut hit"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BANGERS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Matey nickname an opener uses while backing a teammate to get things off his chest",
+    "2": "Sausage-like nickname David Warner gives whistleblowing batter Bancroft",
+    "3": "Slang for sausages, and Warner's pet name for Cameron Bancroft"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "VANILLA",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Flavour a batter uses to describe ordinary methods, such as shining the ball",
+    "2": "Ice-cream flavour Cameron Bancroft borrows for tamer ways of working a ball",
+    "3": "Plain-as-ice-cream word in Bancroft's account of legal ball care"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ETISALAT",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Telecoms sponsor that calls a commission's verdict 'entirely false and defamatory'",
+    "2": "Abu Dhabi phone company backing Manchester City and eyeing legal action",
+    "3": "Gulf telecoms giant, a City sponsor, angered by the Premier League ruling"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "HAAS",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Chip boss being sounded out to fill a tech giant's suddenly empty top job",
+    "2": "Rene, the Arm chief whom Nvidia's headhunters have approached",
+    "3": "Arm's chief executive, seen as favourite to succeed Jensen Huang"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 35
+   }
+  },
+  {
+   "answer": "BELL",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Object a chief executive rang on the day his firm's shares began trading",
+    "2": "Ringing object Dario Amodei sounded to open the Nasdaq"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92
+   }
+  },
+  {
+   "answer": "VEGA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Ex-defender who kept saying he'd stand for president but missed the threshold",
+    "2": "Ramon, the former Spurs player who fell short in the Fifa race",
+    "3": "Swiss former Tottenham defender whose bid to challenge Infantino stalled"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 20
+   }
+  },
+  {
+   "answer": "TASHIMA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Challenger who declared first, defying his own region's confederation",
+    "2": "Japan's football elder, Kozo, taking on Gianni Infantino",
+    "3": "Japanese candidate for Fifa president in March's election"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 20,
+    "3": 10
+   }
+  },
+  {
+   "answer": "COLT",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Young horse a coach likens an injured all-rounder to: only good ones get hurt",
+    "2": "Frisky animal Brendon McCullum compares Jacob Bethell to",
+    "3": "Young male horse in McCullum's racing analogy for an England prospect"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MAUS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Graphic novel listed among popular works that may never reach the screen",
+    "2": "Art Spiegelman's comic book, unlikely ever to be adapted",
+    "3": "Pulitzer-winning Spiegelman graphic novel with a German animal title"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DROID",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of character voiced by the brother of a film's absent stand-in Jedi",
+    "2": "Robot such as C-3PO, now chatting in Welsh at a Cardiff premiere",
+    "3": "Star Wars word for a robot, one of which now speaks Cymraeg"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SOS",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Distress call a manager says reached him while visiting friends and family",
+    "2": "Emergency signal from Palace that brought Thomas Frank back to work",
+    "3": "Three-letter plea for help sent by a struggling Premier League club to Frank"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SKELETONS",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bony parts of a crowd that a guitarist saw rattling with each pulse of strobe light",
+    "2": "Frames of bone shaking at an Evian Christ show that inspired a metal album",
+    "3": "Sets of bones rattled at the Melbourne rave that sparked Northlane's new sound"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "KEY",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Plastic item, like a card, once taken to a corner shop to load with credit",
+    "3": "Small object, usually for locks, once used to top up gas and electric meters"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "3": 80
+   }
+  }
+ ]
+}

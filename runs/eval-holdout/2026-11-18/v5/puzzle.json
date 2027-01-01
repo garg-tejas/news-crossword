@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-18",
+ "grid": [
+  "#D#######",
+  "#R####M#M",
+  "#A####U#I",
+  "#C#DIESEL",
+  "TUYA##K#F",
+  "#L#P####O",
+  "#A#H#CHER",
+  "###N####D",
+  "#CHELSEA#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "DRACULA",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Song that helped a one-man band sweep the board with seven trophies",
+   "topic": "entertainment",
+   "source": {
+    "title": "Aria awards 2026: Tame Impala dominates with seven wins including album and song of the year",
+    "url": "https://www.theguardian.com/music/2026/nov/18/aria-awards-winners-2026-tame-impala-dominates",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MUSK",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "World's richest man, whose cost-cutting style Reform vowed to copy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘In the end, nothing happened’: how Reform’s Doge-style crackdown fell flat",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/reform-doge-style-crackdown-fell-flat",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MILFORD",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Press chief at a party who used to speak for one of its high-profile recruits",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ex-Tory MPs barred from shaping Reform UK’s immigration policy, says Zia Yusuf",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/ex-tory-defectors-barred-from-shaping-reform-uks-immigration-policy-says-yusuf",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "DIESEL",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "clue": "Pump fuel, petrol's partner, now dearer than ever for British drivers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK inflation rises to 3.6% after petrol and diesel prices hit record high",
+    "url": "https://www.theguardian.com/business/2026/nov/18/uk-inflation-rises-energy-prices-iran-war-oil",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "DAPHNE",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "clue": "Nymph's name borne by the pet terrier of the star of Women on Trial",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The aesthetics in my family were so high, I felt ugly’: Charlotte Gainsbourg on extremism, abortion and her mother, Jane Birkin",
+    "url": "https://www.theguardian.com/culture/2026/nov/18/charlotte-gainsbourg-aesthetics-family-high-i-felt-ugly-extremism-abortion-jane-birkin",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "TUYA",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Silvia, strength and conditioning coach rejoining Pochettino at Old Trafford",
+   "topic": "sports",
+   "source": {
+    "title": "‘An honour’: Pochettino up for challenge of leading Manchester United revival",
+    "url": "https://www.theguardian.com/football/2026/nov/18/mauricio-pochettino-arrives-manchester-united-head-coach-premier-league",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CHER",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "'Believe' diva set to dazzle in the Sunday legends slot at Glastonbury",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century",
+    "url": "https://www.theguardian.com/music/2026/nov/18/sam-fender-harry-styles-and-billie-eilish-to-be-youngest-glastonbury-headliners-of-21st-century",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CHELSEA",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "London football club, the Blues, that edged past PSG in the Champions League",
+   "topic": "sports",
+   "source": {
+    "title": "Veerle Buurman scrambles late WCL winner to push blunt Chelsea past PSG",
+    "url": "https://www.theguardian.com/football/2026/nov/18/chelsea-paris-saint-germain-womens-champions-league-match-report",
+    "published_date": "2026-11-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "5A",
+     "guess": "TUYA"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "6A",
+     "guess": "CHER"
+    },
+    {
+     "word": "4A",
+     "guess": "DIESEL"
+    },
+    {
+     "word": "4D",
+     "guess": "DAPHNE"
+    },
+    {
+     "word": "1D",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CHER"
+    },
+    {
+     "word": "7A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4D",
+     "guess": "DAPHNE"
+    },
+    {
+     "word": "4A",
+     "guess": "DIESEL"
+    },
+    {
+     "word": "1D",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "DIESEL"
+    },
+    {
+     "word": "7A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "6A",
+     "guess": "CHER"
+    },
+    {
+     "word": "4D",
+     "guess": "DAPHNE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "MILFORD"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

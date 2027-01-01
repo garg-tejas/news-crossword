@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-15",
+ "grid": [
+  "#PIRATE##",
+  "#A######J",
+  "#L#H####A",
+  "YAMAL###C",
+  "#N#K##W#K",
+  "#TRAFFORD",
+  "#I####L#A",
+  "GREIG#F#W",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "PIRATE",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Buccaneer character Vico Ortiz played in Our Flag Means Death",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘No one wants us any more’: how Hollywood turned its back on trans actors",
+    "url": "https://www.theguardian.com/culture/2026/nov/15/hollywood-trans-actors",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "PALANTIR",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Tech firm co-founded by Peter Thiel, named after a seeing stone in Tolkien",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How sensitive data from Centrelink and other Australian agencies may have been fed to Palantir software",
+    "url": "https://www.theguardian.com/technology/2026/nov/16/personal-data-centrelink-ato-ndis-palantir",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "JACKDAW",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Small grey-naped crow that shares its name with a North Sea field",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour rebellion over Rosebank oilfield expected to top 100 MPs",
+    "url": "https://www.theguardian.com/business/2026/nov/15/rosebank-oilfield-mps-rebellion",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HAKA",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Maori challenge performed by the Kiwi Ferns before losing a World Cup final",
+   "topic": "sports",
+   "source": {
+    "title": "First-half blitz secures Australia’s fourth straight Women’s Rugby League World Cup title ",
+    "url": "https://www.theguardian.com/sport/2026/nov/15/australia-jillaroos-new-zealand-kiwi-ferns-womens-rugby-league-world-cup-final-match-report",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "YAMAL",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Barcelona's teenage sensation who tormented England with a penalty won and an assist",
+   "topic": "sports",
+   "source": {
+    "title": "England fend off fiery Spain fightback after Anderson’s red to top Nations League group ",
+    "url": "https://www.theguardian.com/football/2026/nov/15/spain-england-nations-league-match-report",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WOLF",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Predator of 'Wall Street' that Liam Byrne likened Poundland's US owners to",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundland pins rescue hopes on Yorkshire Tea, Pot Noodle and Gloria Gaynor",
+    "url": "https://www.theguardian.com/business/2026/nov/15/poundland-pins-rescue-hopes-on-yorkshire-tea-pot-noodle-and-gloria-gaynor",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TRAFFORD",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Leeds shot-stopper picked ahead of Pickford for England's clash with Spain",
+   "topic": "sports",
+   "source": {
+    "title": "Tuchel hails England’s statement win over Spain as ‘complete performance’",
+    "url": "https://www.theguardian.com/football/2026/nov/15/thomas-tuchel-england-spain-nations-league",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "GREIG",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Star hailed as sensational as Matty Jenkyns in a new staging of a Gaskell novel",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tamsin Greig is sensational in a Cranford where comedy and pain are in perfect balance",
+    "url": "https://www.theguardian.com/stage/2026/nov/15/cranford-review-orange-tree-theatre-tamsin-greig",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "6A",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "5D",
+     "guess": "WOLF"
+    },
+    {
+     "word": "3D",
+     "guess": "HAKA"
+    },
+    {
+     "word": "2D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "1D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "GREIG"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "7A",
+     "guess": "GREIG"
+    },
+    {
+     "word": "1D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "6A",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "5D",
+     "guess": "WOLF"
+    },
+    {
+     "word": "3D",
+     "guess": "HAKA"
+    },
+    {
+     "word": "2D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "YAMAL"
+    },
+    {
+     "word": "5D",
+     "guess": "WOLF"
+    },
+    {
+     "word": "3D",
+     "guess": "HAKA"
+    },
+    {
+     "word": "7A",
+     "guess": "GREIG"
+    },
+    {
+     "word": "2D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "1D",
+     "guess": "PALANTIR"
+    },
+    {
+     "word": "6A",
+     "guess": "TRAFFORD"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

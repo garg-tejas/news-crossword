@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-16",
+ "grid": [
+  "#WIGMORE#",
+  "######A#V",
+  "###T##S#A",
+  "##BURNHAM",
+  "#F#X##I#P",
+  "#R#E##D#I",
+  "GANDA###R",
+  "#N#O#RAYE",
+  "#K#######"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "WIGMORE",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Campaigner who promises there will be no split camps in the sequel to a referendum",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Leave.EU and Vote Leave veterans launch rival campaigns to defend Brexit",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/people-behind-vote-leave-eu-launch-new-incarnations-brexit",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RASHID",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Yorkshire spinner Adil, hailed by captain Harry Brook as a magician",
+   "topic": "sports",
+   "source": {
+    "title": "Moeen Ali warns England ‘cannot win the World Cup’ by sidelining Adil Rashid",
+    "url": "https://www.theguardian.com/sport/2026/nov/16/moeen-ali-warns-england-world-cup-sidelining-adil-rashid",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "VAMPIRE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Bloodsucking creature that made Robert Pattinson a teen pin-up before Bond",
+   "topic": "entertainment",
+   "source": {
+    "title": "Robert Pattinson’s journey from Harry Potter and Twilight to James Bond: ‘The honour of a lifetime’",
+    "url": "https://www.theguardian.com/film/2026/nov/16/robert-pattinson-james-bond-career",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "TUXEDO",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Dinner jacket outfit, as sported by Robert Pattinson in his debut as a secret agent",
+   "topic": "entertainment",
+   "source": {
+    "title": "New James Bond announced ... and the name’s Pattinson, Robert Pattinson",
+    "url": "https://www.theguardian.com/film/2026/nov/16/new-james-bond-announced-and-the-names-pattinson-robert-pattinson",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "BURNHAM",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Former Greater Manchester mayor Andy, now in Number 10",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Andy Burnham to say Brexit ‘has not worked’ and he will sign new deal with EU",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/andy-burnham-brexit-has-not-worked-sign-new-deal-with-eu",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "FRANK",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "clue": "Manager who turned a club down in summer for a break, then said yes in the autumn",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking",
+    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-frank-confirmed-crystal-palace-manager-pierre-sage",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "GANDA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Jury spokesperson who vanished from screens while handing out 12 points",
+   "topic": "entertainment",
+   "source": {
+    "title": "Eurovision organisers criticise Malaysian removal of LGBT+ footage in first Asian contest",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/16/eurovision-organisers-malaysia-removal-lgbt-footage-first-asian-contest",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "RAYE",
+   "direction": "across",
+   "row": 8,
+   "col": 6,
+   "clue": "'Where Is My Husband!' star who tops this year's Grammy shortlist",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grammys 2027: Raye, Rosalía and Olivia Rodrigo lead female-heavy nominations",
+    "url": "https://www.theguardian.com/music/2026/nov/16/grammy-nominations-2027-female-artists",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RAYE"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "VAMPIRE"
+    },
+    {
+     "word": "6D",
+     "guess": "FRANK"
+    },
+    {
+     "word": "2D",
+     "guess": "RASHID"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RAYE"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "7A",
+     "guess": "GANDA"
+    },
+    {
+     "word": "3D",
+     "guess": "VAMPIRE"
+    },
+    {
+     "word": "2D",
+     "guess": "RASHID"
+    },
+    {
+     "word": "4D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RAYE"
+    },
+    {
+     "word": "1A",
+     "guess": "WIGMORE"
+    },
+    {
+     "word": "5A",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "RASHID"
+    },
+    {
+     "word": "3D",
+     "guess": "VAMPIRE"
+    },
+    {
+     "word": "4D",
+     "guess": "TUXEDO"
+    },
+    {
+     "word": "6D",
+     "guess": "FRANK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

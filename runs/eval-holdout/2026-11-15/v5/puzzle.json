@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-15",
+ "grid": [
+  "FIENNES##",
+  "######P##",
+  "S##MONICA",
+  "A#B###N##",
+  "Y#A###A#Y",
+  "E#N###C#A",
+  "ROTHERHAM",
+  "S#O#####A",
+  "#ONIONS#L"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "FIENNES",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "'The Grand Budapest Hotel' actor now leading a papal thriller on Netflix",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: a tough look inside Crowborough asylum camp",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/15/tv-tonight-a-tough-look-inside-crowborough-asylum-camp",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SPINACH",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Popeye's favourite vegetable, detained in pasta by post-Brexit paperwork",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pasta, pies and paperwork errors: the reality of Brexit food checks",
+    "url": "https://www.theguardian.com/politics/2026/nov/15/drivers-delays-brexit-food-checks",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SAYERS",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Bowler who says a happy debut series is forever overshadowed by a plot",
+   "topic": "sports",
+   "source": {
+    "title": "Cricket Australia admits it is ‘very unlikely’ players will ever reach agreement on sandpapergate",
+    "url": "https://www.theguardian.com/sport/2026/nov/15/chadd-sayers-rejects-pat-cummins-view-on-sandpapergate-ntwnfb",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MONICA",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Drama whose lead expected a flood of offers, only for the phone to go quiet",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘No one wants us any more’: how Hollywood turned its back on trans actors",
+    "url": "https://www.theguardian.com/culture/2026/nov/15/hollywood-trans-actors",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BANTON",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Somerset batter whose century sank Australia in the second ODI",
+   "topic": "sports",
+   "source": {
+    "title": "Banton’s century leads England to emphatic win in second ODI amid Australian soap opera",
+    "url": "https://www.theguardian.com/sport/2026/nov/15/tom-banton-century-england-win-second-mens-cricket-odi-australia",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "YAMAL",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "clue": "Attacker who pickpocketed the last defender and sparked a dramatic comeback",
+   "topic": "sports",
+   "source": {
+    "title": "England fend off fiery Spain fightback after Anderson’s red to top Nations League group ",
+    "url": "https://www.theguardian.com/football/2026/nov/15/spain-england-nations-league-match-report",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROTHERHAM",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Town where young job hunters get a fraction of the chances found in rural hills",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bad jobs or benefits? Milburn should force employers to help the young",
+    "url": "https://www.theguardian.com/business/2026/nov/15/firms-labour-youth-employment-push",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ONIONS",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Tearful vegetables in the Booker T. tune that opens a Britpop-era gig",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ocean Colour Scene review – no other band of their era can do it like this",
+    "url": "https://www.theguardian.com/music/2026/nov/15/ocean-colour-scene-review-ulster-hall-moseley-shoals",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ONIONS"
+    },
+    {
+     "word": "5D",
+     "guess": "BANTON"
+    },
+    {
+     "word": "2D",
+     "guess": "SPINACH"
+    },
+    {
+     "word": "1A",
+     "guess": "FIENNES"
+    },
+    {
+     "word": "3D",
+     "guess": "SAYERS"
+    },
+    {
+     "word": "7A",
+     "guess": "ROTHERHAM"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "FIENNES"
+    },
+    {
+     "word": "8A",
+     "guess": "ONIONS"
+    },
+    {
+     "word": "2D",
+     "guess": "SPINACH"
+    },
+    {
+     "word": "4A",
+     "guess": "MONICA"
+    },
+    {
+     "word": "5D",
+     "guess": "BANTON"
+    },
+    {
+     "word": "6D",
+     "guess": "FODEN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "SPINACH"
+    },
+    {
+     "word": "8A",
+     "guess": "ONIONS"
+    },
+    {
+     "word": "5D",
+     "guess": "BANTON"
+    },
+    {
+     "word": "1A",
+     "guess": "FIENNES"
+    },
+    {
+     "word": "7A",
+     "guess": "ROTHERHAM"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
