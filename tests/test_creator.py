@@ -2,8 +2,9 @@ import random
 import unittest
 
 from crossword import config, creator, learner, model, news
+from crossword.llm import LLMError
 
-from .stubs import CANDIDATES, FIXTURE
+from .stubs import CANDIDATES, FIXTURE, Canned
 
 
 def cand(answer, article="a01", clues=None):
@@ -11,28 +12,30 @@ def cand(answer, article="a01", clues=None):
 
 
 class RaterTests(unittest.TestCase):
-    def test_ratings_are_clamped_and_missing_ones_are_neutral(self):
-        class Rater:
-            def call_json(self, *args):
-                return {"ratings": [{"i": 0, "guessable": 140}, {"i": 1, "guessable": "high"}]}
+    def test_a_partial_or_absurd_rating_is_asked_for_again(self):
+        llm = Canned({"ratings": [{"i": 0, "guessable": 140}, {"i": 1, "guessable": 30}]},
+                     {"ratings": [{"i": 0, "guessable": 90}, {"i": 1, "guessable": 30}, {"i": 2, "guessable": 5}]})
         c = [cand("WICKET", clues={"1": "a", "2": "b", "3": "c"})]
-        creator.rate(Rater(), c)
-        self.assertEqual({"1": 100, "2": 50, "3": 50}, c[0]["guessable"])
+        creator.rate(llm, c)
+        self.assertEqual({"1": 90, "2": 30, "3": 5}, c[0]["guessable"])
+        self.assertIn("missing or malformed: [0, 2]", llm.prompts[1])
 
 
-class ThinClueTests(unittest.TestCase):
-    def test_short_and_low_scored_clues_are_dropped(self):
-        edition = news.load_edition("2026-01-01", None, FIXTURE)
-        fine = "Fielder's prize after a very long wait"
-        kept, _ = creator.validate([cand("WICKET", clues={"1": "Marwood took one", "2": fine})], edition)
-        self.assertEqual({"2": fine}, kept[0]["clues"])
+class VerifierTests(unittest.TestCase):
+    def setUp(self):
+        self.edition = news.load_edition("2026-01-01", None, FIXTURE)
+        self.cands = [cand("WICKET", clues={"1": "thin", "2": "fine"})]
 
-        class Verifier:
-            def call_json(self, *args):
-                return {"results": [{"i": 0, "bad_clues": [], "scores": {"1": 2, "2": 4}}]}
-        kept, dropped = creator.verify(Verifier(), edition, [cand("WICKET", clues={"1": "thin", "2": fine})])
-        self.assertEqual(({"2": fine}, {"2": 4}), (kept[0]["clues"], kept[0]["quality"]))
+    def test_low_scored_clues_are_dropped_and_recorded(self):
+        llm = Canned({"results": [{"i": 0, "bad_clues": [], "scores": {"1": 2, "2": 4}}]})
+        kept, dropped = creator.verify(llm, self.edition, self.cands)
+        self.assertEqual(({"2": "fine"}, {"2": 4}), (kept[0]["clues"], kept[0]["quality"]))
         self.assertEqual(["1"], dropped[0]["levels"])
+
+    def test_an_unscored_clue_never_passes(self):
+        partial = {"results": [{"i": 0, "bad_clues": [], "scores": {"2": 4}}]}
+        with self.assertRaises(LLMError):
+            creator.verify(Canned(partial, partial, partial), self.edition, self.cands)
 
 
 class NobodyReadsOtherTests(unittest.TestCase):
@@ -66,14 +69,24 @@ class ValidatorTests(unittest.TestCase):
         _, rejected = creator.validate([cand("WICKET"), cand("WICKET")], self.edition)
         self.assertEqual("duplicate", rejected[0]["why"])
 
-    def test_clue_leaks_and_cap(self):
+    def test_clue_leaks(self):
         self.assertTrue(creator.clue_leaks("The last wicket fell", "WICKET"))
         self.assertTrue(creator.clue_leaks("Thick etiquette", "KETI"))     # across words
         self.assertTrue(creator.clue_leaks("Bowling side", "BOWLER"))      # stem
         self.assertFalse(creator.clue_leaks("Stumps and bails", "WICKET"))
-        kept, _ = creator.validate([cand("WICKET", clues={"1": "x" * 200, "2": "Wickets", "3": "It fell to a very late appeal"})],
-                                   self.edition)
-        self.assertEqual({"3": "It fell to a very late appeal"}, kept[0]["clues"])
+
+    def test_rule_breaking_clues_are_recorded_and_never_trimmed(self):
+        fine = "It fell to a very late appeal"
+        long = "A clue that runs on and on " * 10
+        kept, rejected = creator.validate([cand("WICKET", clues={"1": long, "2": "Marwood took one", "3": fine})],
+                                          self.edition)
+        self.assertEqual({"3": fine}, kept[0]["clues"])
+        self.assertEqual([("1", long, "too long"), ("2", "Marwood took one", "too short")],
+                         [(r["level"], r["clue"], r["why"]) for r in rejected])
+
+    def test_letters_outside_ascii_are_spelt_out(self):
+        self.assertTrue(creator.appears("ODEGAARD", "Martin Ødegaard’s pass"))
+        self.assertTrue(creator.clue_leaks("Arsenal's Ødegaard", "ODEGAARD"))
 
 
 class SelectionTests(unittest.TestCase):
@@ -81,11 +94,12 @@ class SelectionTests(unittest.TestCase):
         edition = news.load_edition("2026-01-01", None, FIXTURE)
         topics = {a["id"]: a["topic"] for a in edition["articles"]}
         pool = [{"answer": a, "article": art, "topic": topics[art], "quality": {"1": 3, "2": 3, "3": 3},
+                 "guessable": {"1": 50, "2": 50, "3": 50},
                  "clues": {"1": "one", "2": "two", "3": "three"}} for a, art in CANDIDATES]
         state = learner.initial_state()
         weights = [state["model"]["mean"][n] for n in model.NAMES]
         weights[model.NAMES.index("intercept")] = -4.0  # everything looks hard: pull to level 3
-        chosen = creator.select(edition, pool, weights, None, random.Random(1), seconds=2, limit=50)
+        chosen = creator.select(edition, pool, weights, None, random.Random(1), attempts=300)
         used = list(chosen["levels"].values())
         self.assertEqual(config.MAX_SAME_LEVEL, used.count("3"))
         self.assertTrue(all(used.count(lv) <= config.MAX_SAME_LEVEL for lv in "123"))
@@ -113,8 +127,14 @@ class PlaybookGuardTests(unittest.TestCase):
                                           ["WICKET"], 2)
         self.assertIn("WICKET", rejected[0]["rejected"])
         self.assertEqual("Rule 0", state["playbook"][0]["text"])
-        _, rejected = learner.apply_edits(state, [edit("remove", id="R77"), {"op": "hack"}], [], 2)
-        self.assertEqual(2, len(rejected))
+        _, rejected = learner.apply_edits(state, [edit("remove", id="R77")], [], 2)
+        self.assertEqual("no such rule", rejected[0]["rejected"])
+
+    def test_a_long_rule_goes_back_for_rewording(self):
+        problem = learner.malformed_edits({"edits": [edit(), edit(text="x" * 251), edit("hack")]})
+        self.assertIn("edit 2 has 251 characters; reword it", problem)
+        self.assertIn("edit 3 needs an op", problem)
+        self.assertIsNone(learner.malformed_edits({"edits": [edit(), {"op": "remove", "id": "R1", "reason": "r"}]}))
 
     def test_remove_frees_a_slot_before_add(self):
         state = learner.initial_state()

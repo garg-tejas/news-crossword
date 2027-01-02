@@ -25,19 +25,20 @@ NAMES = tuple(PRIOR)
 
 
 def log_odds(percent):
-    """Rating 1-99 on a log-odds scale (50 is 0). The gap between 2 and 20 matters as much as that
-    between 80 and 98; on a plain scale the model could not tell a closed clue from a leaky one."""
-    p = min(98, max(1, percent)) / 100
+    """Rating 0-100 on a log-odds scale where 50 is 0, so that 2 against 20 counts as much as 80
+    against 98. The two ends are infinite there, so 0 and 100 are read as 1 and 99."""
+    p = min(99, max(1, percent)) / 100
     return math.log(p / (1 - p)) / 2
 
 
 def vector(persona, own_topic, headline_self, headline_other, clue_overlap, directness, length,
-           crossings, guessable=50):
+           crossings, guessable):
     values = {
         "intercept": 1.0, "own_topic": float(own_topic), "headline_self": float(headline_self),
         "headline_other": float(headline_other), "own_x_headline": float(own_topic and headline_self),
         "clue_overlap": clue_overlap, "directness": directness - 2.0,
-        "off_x_directness": 0.0 if own_topic else directness - 2.0, "guessable": 0.0 if own_topic else log_odds(guessable),
+        "off_x_directness": 0.0 if own_topic else directness - 2.0,
+        "guessable": 0.0 if own_topic else log_odds(guessable),
         "length": (length - 6) / 3,
         "crossings": (crossings - 2) / 2,
         **{f"is_{p}": float(p == persona) for p in config.PERSONAS},
@@ -59,9 +60,9 @@ def predict(weights, x, cov=None):
     return sigmoid(z)
 
 
-def prior_cov(prior=PRIOR):
-    return [[sd ** 2 if i == j else 0.0 for j in range(len(prior))]
-            for i, (_, sd) in enumerate(prior.values())]
+def prior_cov():
+    return [[sd ** 2 if i == j else 0.0 for j in range(len(PRIOR))]
+            for i, (_, sd) in enumerate(PRIOR.values())]
 
 
 def invert(matrix):
@@ -79,13 +80,12 @@ def invert(matrix):
     return [row[n:] for row in a]
 
 
-def fit(observations, prior=PRIOR, iterations=50):
+def fit(observations):
     """MAP estimate by Newton's method. observations: (x, y, weight). Returns (mean, covariance),
     the covariance from the Laplace approximation."""
-    names = list(prior)
-    mu = [prior[n][0] for n in names]
-    precision = [1 / prior[n][1] ** 2 for n in names]
-    k = len(names)
+    mu = [mean for mean, _ in PRIOR.values()]
+    precision = [1 / sd ** 2 for _, sd in PRIOR.values()]
+    k = len(PRIOR)
 
     def objective(w):
         total = -sum(p * (a - m) ** 2 / 2 for a, m, p in zip(w, mu, precision))
@@ -107,7 +107,7 @@ def fit(observations, prior=PRIOR, iterations=50):
         return grad, hess
 
     w = list(mu)
-    for _ in range(iterations):
+    for _ in range(100):  # concave, so it settles, usually in under ten steps
         grad, hess = derivatives(w)
         inverse = invert(hess)
         step = [sum(inverse[i][j] * grad[j] for j in range(k)) for i in range(k)]
@@ -116,8 +116,8 @@ def fit(observations, prior=PRIOR, iterations=50):
             size /= 2
         w = [a + size * s for a, s in zip(w, step)]
         if max(abs(size * s) for s in step) < 1e-7:
-            break
-    return w, invert(derivatives(w)[1])
+            return w, invert(derivatives(w)[1])
+    raise ArithmeticError("the solve model did not converge")
 
 
 def poisson_binomial(probs):
@@ -128,5 +128,6 @@ def poisson_binomial(probs):
     return dist
 
 
-def p_in_band(probs, band=config.TARGET_BAND):
-    return sum(poisson_binomial(probs)[band[0]:band[1] + 1])
+def p_in_band(probs):
+    low, high = config.TARGET_BAND
+    return sum(poisson_binomial(probs)[low:high + 1])

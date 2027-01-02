@@ -1,6 +1,4 @@
 """Pure-algorithm layout: 8 connected words on 9x9 with no unintended runs."""
-import time
-
 SIZE, WORDS = 9, 8
 
 
@@ -74,17 +72,14 @@ def _build(pool, weights, rng):
     return placed
 
 
-def generate(pool, rng, seconds=5.0, limit=2000, weights=None):
-    """Many distinct valid layouts with varied word subsets."""
-    weights = weights or [1.0] * len(pool)
-    seen, layouts = set(), []
-    deadline = time.monotonic() + seconds
-    while len(layouts) < limit and time.monotonic() < deadline and len(pool) >= WORDS:
+def generate(pool, rng, attempts, weights):
+    """The distinct valid layouts found in this many random attempts, with varied word subsets."""
+    layouts = {}
+    for _ in range(attempts):
         layout = _build(pool, weights, rng)
-        if layout and frozenset(layout) not in seen:
-            seen.add(frozenset(layout))
-            layouts.append(layout)
-    return layouts
+        if layout:
+            layouts.setdefault(frozenset(layout), layout)
+    return list(layouts.values())
 
 
 def crossing_counts(layout):

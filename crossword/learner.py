@@ -4,7 +4,6 @@ import json
 import re
 
 from . import config, model
-from .llm import LLMError
 
 REFLECTOR = """You improve a crossword CREATOR. Its puzzles are solved by three fixed reader personas (sports, entertainment, current affairs fans; each reads full articles only on their topic; they give up after 3, 4 and 6 misses in a row). Success: every persona solves exactly 5 or 6 of 8 words. Fewer means too hard, more means too easy.
 
@@ -18,7 +17,7 @@ Fixed requirement you cannot relax: every clue, at every level, is about that da
 
 Division of labour: the solve model alone controls difficulty by choosing among the candidates, and it needs a varied pool to choose from. So never write a rule that sets quotas or shares of the pool (headline words, topics, clue levels). The playbook is only for FAIRNESS and FUN: a clue that admits a rival answer, gives nothing to work with, hides what it is asking for, leaks its answer by accident, or is dull; and answers not worth proposing. If a puzzle was too easy or too hard overall, say so in the diagnosis and leave it to the model, which has already been refitted on it. Never add or revise a rule in order to make puzzles harder or easier, never blur the three levels (a level 1 clue must stay fair to article readers and closed to everyone else, naming the kind of thing wanted but no fact that singles out the answer), and state each expectation as a fairness outcome, not a solve count.
 
-Rules must be general (about kinds of words and clues). Never mention any answer or story from a particular day in "text" or "expectation", or code discards the edit ("evidence" may cite them). At most {cap} rules; each text under 250 characters.
+Rules must be general (about kinds of words and clues). Never mention any answer or story from a particular day in "text" or "expectation", or code discards the edit ("evidence" may cite them). At most {cap} rules; each text at most {rule_chars} characters, as a complete sentence or two.
 
 Reply with JSON only:
 {{"diagnosis": "3-6 sentences", "edits": [
@@ -27,6 +26,7 @@ Reply with JSON only:
  {{"op": "remove", "id": "R2", "reason": "..."}}]}}"""
 
 FIELDS = ("text", "reason", "evidence", "expectation")
+OPS = ("remove", "revise", "add")  # applied in this order, so that a removal frees a slot for an addition
 
 
 def initial_state():
@@ -52,8 +52,7 @@ def observations(prediction_words, plays):
 
 
 def refit(state, new_rows, round_no):
-    """Refit on every play so far. Older rounds count less, because each playbook edit changes what
-    a clue level means, so old plays describe clues the writer no longer produces."""
+    """Refit on every play so far, older rounds counting less (ROUND_DECAY)."""
     state["observations"] += [{**r, "round": round_no} for r in new_rows]
     mean, cov = model.fit([(r["x"], r["y"], r["w"] * config.ROUND_DECAY ** (round_no - r["round"]))
                                  for r in state["observations"]])
@@ -74,43 +73,52 @@ def names_answer(text, answers):
     return None
 
 
+def malformed_edits(reply):
+    """What the reflector must put right before its edits can be used, or None."""
+    if not isinstance(reply["edits"], list):
+        return "edits is not a list"
+    problems = []
+    for n, edit in enumerate(reply["edits"], 1):
+        if not isinstance(edit, dict) or edit.get("op") not in OPS:
+            problems.append(f"edit {n} needs an op out of {', '.join(OPS)}")
+            continue
+        wanted = ("reason",) if edit["op"] == "remove" else FIELDS
+        if not all(isinstance(edit.get(f), str) and edit[f].strip() for f in wanted):
+            problems.append(f"edit {n} needs {', '.join(wanted)}")
+        elif edit["op"] != "remove" and len(edit["text"]) > config.RULE_MAX_CHARS:
+            problems.append(f"the text of edit {n} has {len(edit['text'])} characters; reword it to fit "
+                            f"{config.RULE_MAX_CHARS} without losing its point")
+    return "; ".join(problems) or None
+
+
 def apply_edits(state, edits, answers, round_no):
     """Guarded playbook edits. Returns (applied, rejected) records."""
     applied, rejected = [], []
     rules = state["playbook"]
-    order = {"remove": 0, "revise": 1, "add": 2}
-    edits = [e for e in edits if isinstance(e, dict)] if isinstance(edits, list) else []
-    for edit in sorted(edits, key=lambda e: order.get(e.get("op"), 3)):
-        op = edit.get("op")
+    for edit in sorted(edits, key=lambda e: OPS.index(e["op"])):
+        op = edit["op"]
         old = next((r for r in rules if r["id"] == edit.get("id")), None)
         why = None
-        if op not in order:
-            why = "unknown op"
-        elif op != "add" and not old:
+        if op != "add" and not old:
             why = "no such rule"
-        elif op != "remove":
-            if not all(str(edit.get(f, "")).strip() for f in FIELDS):
-                why = "missing field"
-            elif len(edit["text"]) > 300:
-                why = "rule too long"
-            elif hit := names_answer(f"{edit['text']} {edit['expectation']}", answers):
-                why = f"mentions the puzzle answer {hit}"
-            elif op == "add" and len(rules) >= config.MAX_RULES:
-                why = f"playbook already has {config.MAX_RULES} rules"
+        elif op != "remove" and (hit := names_answer(f"{edit['text']} {edit['expectation']}", answers)):
+            why = f"mentions the puzzle answer {hit}"
+        elif op == "add" and len(rules) >= config.MAX_RULES:
+            why = f"playbook already has {config.MAX_RULES} rules"
         if why:
             rejected.append({**edit, "rejected": why})
             continue
         if op == "remove":
             rules.remove(old)
             applied.append({"op": op, "id": old["id"], "text": old["text"],
-                            "reason": str(edit.get("reason", ""))})
+                            "reason": edit["reason"]})
         elif op == "revise":
             before = old["text"]
-            old.update({f: str(edit[f]).strip() for f in FIELDS}, revised_round=round_no)
+            old.update({f: edit[f].strip() for f in FIELDS}, revised_round=round_no)
             applied.append({"op": op, "id": old["id"], "before": before, **{f: old[f] for f in FIELDS}})
         else:
             rule = {"id": f"R{state['next_rule_id']}", "added_round": round_no,
-                    **{f: str(edit[f]).strip() for f in FIELDS}}
+                    **{f: edit[f].strip() for f in FIELDS}}
             state["next_rule_id"] += 1
             rules.append(rule)
             applied.append({"op": op, "id": rule["id"], **{f: rule[f] for f in FIELDS}})
@@ -155,7 +163,7 @@ def reflection_input(state, edition, puzzle, prediction, plays, before, this_rou
 
 
 def learn(llm, state, edition, puzzle, prediction, plays, round_no):
-    """Returns (new state, log entry). The model refit happens even if the reflector fails."""
+    """Returns (new state, log entry)."""
     new = copy.deepcopy(state)
     before = copy.deepcopy(state["model"])
     refit(new, observations(prediction["words"], plays), round_no)
@@ -164,16 +172,11 @@ def learn(llm, state, edition, puzzle, prediction, plays, round_no):
         "solved": {p["persona"]: p["words_solved"] for p in plays},
         "predicted": {k: v["expected_solved"] for k, v in prediction["prediction"].items()},
     }
-    diagnosis, applied, rejected, error = "", [], [], None
-    try:
-        system = REFLECTOR.format(cap=config.MAX_RULES, same=config.MAX_SAME_LEVEL)
-        user = reflection_input(new, edition, puzzle, prediction, plays, before, this_round)
-        reply = llm.call_json("reflector", system, user, "edits")
-        diagnosis = str(reply.get("diagnosis", ""))
-        answers = [w["answer"] for w in puzzle["words"]]
-        applied, rejected = apply_edits(new, reply["edits"], answers, round_no)
-    except LLMError as exc:
-        error = str(exc)
+    system = REFLECTOR.format(cap=config.MAX_RULES, rule_chars=config.RULE_MAX_CHARS,
+                              same=config.MAX_SAME_LEVEL)
+    user = reflection_input(new, edition, puzzle, prediction, plays, before, this_round)
+    reply = llm.call_json("reflector", system, user, ("diagnosis", "edits"), malformed_edits)
+    applied, rejected = apply_edits(new, reply["edits"], [w["answer"] for w in puzzle["words"]], round_no)
     new["version"] = state["version"] + 1
     new["history"].append(this_round)
     low, high = config.TARGET_BAND
@@ -184,7 +187,7 @@ def learn(llm, state, edition, puzzle, prediction, plays, round_no):
         "gave_up": {p["persona"]: p["gave_up"] for p in plays},
         "p_in_band_predicted": {k: v["p_in_band"] for k, v in prediction["prediction"].items()},
         "clue_levels_used": sorted(w["level"] for w in prediction["words"]),
-        "diagnosis": diagnosis, "reflector_error": error,
+        "diagnosis": reply["diagnosis"],
         "weights": {n: [before["mean"][n], new["model"]["mean"][n], new["model"]["sd"][n]]
                     for n in model.NAMES},
         "rule_changes": applied, "rejected_edits": rejected, "playbook_size": len(new["playbook"]),
@@ -205,9 +208,7 @@ def render_log(entries, synthetic=False):
             out.append(f"| {p} | {e['solved'][p]} | {e['predicted'][p]} | {e['p_in_band_predicted'][p]} "
                        f"| {'yes' if e['in_band'][p] else 'no'} | {'yes' if e['gave_up'][p] else 'no'} |")
         out += ["", f"Clue levels used (1 readers only, 3 open to all): {' '.join(e['clue_levels_used'])}", "",
-                f"**Diagnosis:** {e['diagnosis'] or '(none)'}"]
-        if e["reflector_error"]:
-            out += ["", f"**Reflector failed; only the solve model was updated:** {e['reflector_error']}"]
+                f"**Diagnosis:** {e['diagnosis']}"]
         out += ["", "**Solve model weights** (before -> after, posterior sd):", ""]
         for name, (a, b, sd) in e["weights"].items():
             unsure = "  (still uncertain)" if abs(b) < 2 * sd else ""
@@ -222,7 +223,7 @@ def render_log(entries, synthetic=False):
                 out.append(f"- {verb} {c['id']}: \"{c['text']}\"{was}. Reason: {c['reason']} "
                            f"Evidence: {c['evidence']} Expectation: {c['expectation']}")
         for c in e["rejected_edits"]:
-            out.append(f"- REJECTED by code ({c['rejected']}): {c.get('text', c.get('id'))}")
+            out.append(f"- REJECTED by code ({c['rejected']}): {c.get('text') or c['id']}")
         if not e["rule_changes"] and not e["rejected_edits"]:
             out.append("- none")
     out += ["", "## Summary", "",

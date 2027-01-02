@@ -7,8 +7,8 @@ from pathlib import Path
 from . import config, pipeline, render
 
 
-def dates(text):
-    return [d.strip() for d in text.split(",") if d.strip()]
+def comma_list(text):
+    return [part.strip() for part in text.split(",")]
 
 
 def main(argv=None):
@@ -20,20 +20,20 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("train", parents=[common], help="run the self-improvement loop from v0")
-    p.add_argument("--dates", type=dates, required=True, help="one news day per round, comma separated")
+    p.add_argument("--dates", type=comma_list, required=True, help="one news day per round, comma separated")
     p.add_argument("--run-name", default="train")
     p.add_argument("--resume", action="store_true")
 
     p = sub.add_parser("final", parents=[common], help="puzzles from the trained creator")
-    p.add_argument("--dates", type=dates, help="three days, for final-1..3")
+    p.add_argument("--dates", type=comma_list, help="three days, for final-1..3")
     p.add_argument("--only", type=int, choices=[1, 2, 3])
     p.add_argument("--date")
     p.add_argument("--state")
     p.add_argument("--force", action="store_true")
 
     p = sub.add_parser("evaluate", parents=[common], help="compare creator versions on the same days")
-    p.add_argument("--dates", type=dates, required=True)
-    p.add_argument("--states", type=dates, default=["v0", "v5"])
+    p.add_argument("--dates", type=comma_list, required=True)
+    p.add_argument("--states", type=comma_list, default=["v0", "v5"])
     p.add_argument("--replays", type=int, default=3)
     p.add_argument("--run-name", help="name it to be able to --resume")
     p.add_argument("--resume", action="store_true")

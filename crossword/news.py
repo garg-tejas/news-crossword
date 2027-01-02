@@ -15,11 +15,12 @@ SECTION_TOPIC = {
     **dict.fromkeys(["science", "environment", "education", "society", "travel", "food",
                      "lifeandstyle"], "other"),
 }
-SKIP_HEADLINE = ("quiz", "crossword", "| letters", "obituary", "corrections and clarifications",
-                 "as it happened", "- live", "– live", "in pictures", "briefing:", "first thing:")
+# quizzes, letters, live blogs and round-ups: nothing in them is one story of the day
+SKIP_HEADLINE = re.compile(r"\b(quiz|crossword|obituary|corrections and clarifications|as it happened|"
+                           r"in pictures)\b|\| letters|[-–] live|\bbriefing:|\bfirst thing:", re.I)
 # the sections the assignment names for each reader come before the rest of that topic
 CORE_SECTIONS = {"football", "film", "music", "tv-and-radio", "politics", "business", "technology"}
-MIN_BODY_WORDS = 150
+MIN_BODY_WORDS = 150  # shorter pieces are captions and teasers
 
 
 def _get(params, tries=5):
@@ -42,7 +43,7 @@ def _get(params, tries=5):
         time.sleep(2 ** (attempt + 1))
 
 
-def fetch_raw(day, max_pages=12):
+def fetch_raw(day):
     params = {"from-date": day, "to-date": day,
               "use-date": "published", "show-fields": "bodyText,trailText,headline",
               "show-tags": "keyword,tone", "page-size": 50, "order-by": "oldest"}
@@ -50,7 +51,7 @@ def fetch_raw(day, max_pages=12):
     while True:
         response = _get({**params, "page": page})
         results += response["results"]
-        if page >= min(response.get("pages", 1), max_pages):
+        if page >= response["pages"]:
             return results
         page += 1
         time.sleep(1.1)
@@ -64,12 +65,12 @@ def to_article(item, day):
     words = fields.get("bodyText", "").split()
     if (item.get("type") != "article" or not topic or len(words) < MIN_BODY_WORDS
             or item.get("webPublicationDate", "")[:10] != day
-            or any(s in headline.lower() for s in SKIP_HEADLINE)):
+            or SKIP_HEADLINE.search(headline)):
         return None
     tags = {t.get("id") for t in item.get("tags", [])}
     return {"topic": topic, "section": item["sectionId"], "headline": headline,
             "trail": html.unescape(re.sub(r"<[^>]+>", "", fields.get("trailText", ""))),
-            "body": " ".join(words[:config.BODY_WORDS]), "length": len(words),
+            "body": " ".join(words), "length": len(words),
             "url": item["webUrl"], "published_date": day,
             "core": item["sectionId"] in CORE_SECTIONS or "sport/cricket" in tags,
             "is_news": bool(tags & {"tone/news", "tone/matchreports"})}
@@ -100,8 +101,11 @@ def load_edition(day, data_dir, fixture=None):
         return json.loads(path.read_text(encoding="utf-8"))
     if day >= datetime.now(timezone.utc).date().isoformat():
         raise ValueError(f"{day} is not over yet (UTC); its edition would be incomplete")
-    articles = balance([a for a in (to_article(r, day) for r in fetch_raw(day)) if a])
-    if len(articles) < 16:
+    raw = fetch_raw(day)
+    usable = [a for a in (to_article(r, day) for r in raw) if a]
+    articles = balance(usable)
+    print(f"{day}: {len(raw)} items published, {len(usable)} usable stories, {len(articles)} in the edition")
+    if len(articles) < config.MIN_ARTICLES:
         raise ValueError(f"only {len(articles)} usable articles for {day}")
     edition = {"date": day, "synthetic": False, "articles": articles}
     path.parent.mkdir(parents=True, exist_ok=True)

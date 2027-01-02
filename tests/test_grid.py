@@ -23,10 +23,14 @@ class GridTests(unittest.TestCase):
     def test_layouts_pass_official_checker_over_many_seeds(self):
         total = 0
         for seed in range(40):
-            for layout in grid.generate(POOL, random.Random(seed), seconds=5, limit=10):
+            for layout in grid.generate(POOL, random.Random(seed), 20, [1.0] * len(POOL)):
                 self.assertEqual([], checker.check(as_puzzle(layout)))
                 total += 1
         self.assertGreater(total, 300)
+
+    def test_the_same_seed_gives_the_same_layouts(self):
+        first, second = (grid.generate(POOL, random.Random(7), 50, [1.0] * len(POOL)) for _ in range(2))
+        self.assertEqual(first, second)
 
     def test_numbering_is_standard(self):
         layout = [("CAT", 0, 0, "across"), ("COW", 0, 0, "down"), ("TEN", 0, 2, "down")]

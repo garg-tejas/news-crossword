@@ -3,23 +3,21 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from crossword import config, pipeline, player, render
-from crossword.llm import LLMError, extract_json
+from crossword import config, learner, pipeline, player, render
+from crossword.llm import LLMError
 
 from .stubs import FIXTURE, StubLLM
 
 
-class Failing(StubLLM):
-    def call_json(self, role, system, user, key):
-        if role == "reflector":
-            raise LLMError("boom")
-        return super().call_json(role, system, user, key)
+class NoReflector(StubLLM):
+    def reflector(self, user):
+        raise LLMError("boom")
 
 
 class EndToEndTests(unittest.TestCase):
     def test_train_final_evaluate(self):
         with tempfile.TemporaryDirectory() as tmp:
-            ctx = pipeline.Context(tmp, FIXTURE, llm=StubLLM(), layout_seconds=0.3)
+            ctx = pipeline.Context(tmp, FIXTURE, llm=StubLLM(), layout_attempts=200)
             v0 = (config.PROJECT / "state" / "creator_v0.json").read_bytes()
             entries = pipeline.train(ctx, ["2026-01-01", "2026-01-02"])
             self.assertEqual([1, 2], [e["round"] for e in entries])
@@ -78,21 +76,24 @@ class EndToEndTests(unittest.TestCase):
             self.assertEqual(v0, (config.PROJECT / "state" / "creator_v0.json").read_bytes())
             self.assertIn("Synthetic", render.render(json.loads(paths[0].read_text())))
 
-    def test_reflector_failure_still_refits(self):
+    def test_a_failed_reflection_stops_the_run_and_resume_learns_from_the_same_play(self):
         with tempfile.TemporaryDirectory() as tmp:
-            ctx = pipeline.Context(tmp, FIXTURE, llm=Failing(), layout_seconds=0.3)
-            entry = pipeline.train(ctx, ["2026-01-01"])[0]
-            self.assertEqual("boom", entry["reflector_error"])
+            with self.assertRaises(LLMError):
+                pipeline.train(pipeline.Context(tmp, FIXTURE, llm=NoReflector(), layout_attempts=200), ["2026-01-01"])
+            self.assertFalse((Path(tmp) / "state" / "creator_v1.json").exists())
+            ctx = pipeline.Context(tmp, FIXTURE, llm=StubLLM(), layout_attempts=200)
+            pipeline.train(ctx, ["2026-01-01"], resume=True)
+            self.assertEqual(["reflector"], [role for role, _, _ in ctx._llm.calls])
             self.assertEqual(24, len(ctx.state("v1")["observations"]))
 
     def test_fixture_cannot_write_into_project(self):
         with self.assertRaises(SystemExit):
             pipeline.Context(config.PROJECT, FIXTURE)
 
-    def test_json_extraction_and_fingerprint(self):
-        self.assertEqual({"a": {"b": 1}}, extract_json('Sure {oops}\n```json\n{"a": {"b": 1}}\n```'))
-        self.assertIsNone(extract_json("no"))
-        self.assertEqual(player.fingerprint(), player.fingerprint())
+    def test_committed_states_match_the_code(self):
+        states = config.PROJECT / "state"
+        self.assertEqual(learner.initial_state(), pipeline.read(states / "creator_v0.json"))
+        self.assertEqual(player.fingerprint(), pipeline.read(states / "creator_v5.json")["player_hash"])
 
 
 if __name__ == "__main__":

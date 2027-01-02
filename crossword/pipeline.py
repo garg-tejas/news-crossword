@@ -35,12 +35,12 @@ class Context:
     """Where things live, and which news and LLM to use."""
 
     def __init__(self, root=config.PROJECT, fixture=None, backend="auto", llm=None,
-                 layout_seconds=config.LAYOUT_SECONDS):
+                 layout_attempts=config.LAYOUT_ATTEMPTS):
         self.root = Path(root).resolve()
         if fixture and (self.root == config.PROJECT or config.PROJECT in self.root.parents):
             raise SystemExit("synthetic fixture runs need --root pointing outside the project")
         self.fixture, self.backend, self._llm = fixture, backend, llm
-        self.layout_seconds = layout_seconds
+        self.layout_attempts = layout_attempts
 
     def llm(self, run_dir):
         return self._llm or LLM(self.backend, log_path=Path(run_dir) / "calls.jsonl")
@@ -72,7 +72,7 @@ class Context:
 
 def one_puzzle(ctx, llm, state, edition, puzzle_id, out):
     """Create, play once, verify with the official checker, save."""
-    puzzle, artefacts = creator.make_puzzle(llm, state, edition, puzzle_id, ctx.layout_seconds)
+    puzzle, artefacts = creator.make_puzzle(llm, state, edition, puzzle_id, ctx.layout_attempts)
     plays = player.play_all(puzzle, edition, llm)
     puzzle["plays"] = [{"persona": p["persona"],
                         "attempts": [{"word": a["word"], "guess": a["guess"]} for a in p["attempts"]],

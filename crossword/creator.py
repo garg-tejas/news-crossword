@@ -3,13 +3,12 @@ import hashlib
 import itertools
 import random
 import re
-import threading
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 
 from . import config, grid, model
-
-SEARCH_LOCK = threading.Lock()
+from .llm import incomplete
+from .player import PERSONAS
 
 WRITER = """You set the clues for a small daily news crossword. Readers are three different people: a sports fan, an entertainment fan and a current affairs fan. Each reads full articles only on their own topic and just headlines for the rest.
 
@@ -21,6 +20,7 @@ Rules for every candidate:
   "1" readers only: someone who read the article can be sure of it from a concrete detail of the story; someone who did not read it cannot settle it without crossings, because the clue gives no team, nationality, first name, famous work or everyday association that singles out the answer. Wordplay is welcome.
   "2" in between: says plainly what sort of thing the answer is plus a story detail; a non-reader can get it with some crossing letters.
   "3" open to all: a well-informed person gets it without having read the article.
+- nobody reads the articles marked (other) in full, so for those write only clues "2" and "3".
 - every clue, at every level, must name the kind of thing wanted in plain words ("midfielder", "sitcom", "animal", "retailer"), not just "he", "it" or "one", and must read as a complete, vivid little scene on its own: who or what did what, and the odd or telling detail. At least {min_words} words. Someone who has not read the story should understand what is being asked and be curious about it, even when they cannot answer. Too thin: "He says he missed it." Better: "Goalkeeper who slept through his own transfer announcement".
 - house style: as in any newspaper crossword, a surname alone is a normal answer, so describe the person and never write "surname", "by surname" or "first name" in a clue. Vary how clues open.
 - every clue, at every level, must be about this story: say what the answer is or does in the news. A dictionary definition that would work on any day is not allowed.
@@ -44,17 +44,23 @@ Reply with JSON only:
 RATER = """You estimate how guessable crossword clues are for the general public. For each numbered item you see an answer and one clue. Imagine 100 well-informed adults who have NOT read the news story behind it. They see only the clue and the number of letters. How many would write this exact answer? Think about how well known the answer is, how strongly the clue points to it, and which other answers fit equally well. Use the whole range from 0 to 100.
 Reply with JSON only: {"ratings": [{"i": 0, "guessable": 40}]}"""
 
+LEVELS = ("1", "2", "3")
 STOPWORDS = set("the a an of to in on at for and or with from by is was are be as that this its his her "
                 "their it he she they who what which after before over under new one".split())
 
 
+# letters that Unicode does not split into a base letter plus an accent
+UNSPLIT = str.maketrans({"ø": "o", "Ø": "O", "ł": "l", "Ł": "L", "đ": "d", "Đ": "D", "ı": "i",
+                         "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "ß": "ss"})
+
+
 def ascii_fold(text):
-    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return unicodedata.normalize("NFKD", text.translate(UNSPLIT)).encode("ascii", "ignore").decode()
 
 
 def tokens(text):
     text = re.sub(r"['’]s\b", " ", text)
-    return [t for t in re.sub(r"[^A-Z ]", " ", re.sub(r"['’]", "", ascii_fold(text).upper())).split()]
+    return re.sub(r"[^A-Z]", " ", ascii_fold(re.sub(r"['’]", "", text)).upper()).split()
 
 
 def appears(answer, text, span=3):
@@ -77,7 +83,7 @@ def clue_leaks(clue, answer):
         return True
     stem = max(4, len(a) - 2)
     for word in (t.lower() for t in tokens(clue)):
-        if len(word) >= stem and len(a) >= 4 and word[:stem] == a[:stem]:
+        if word[:stem] == a[:stem]:
             return True
         if len(word) >= 4 and a.startswith(word) and len(word) >= len(a) - 3:
             return True
@@ -88,17 +94,28 @@ def article_text(article):
     return f"{article['headline']}\n{article['trail']}\n{article['body']}"
 
 
+def clue_problem(clue, level, answer, topic):
+    """Which of the rules the writer was given this clue breaks, or None."""
+    if level == "1" and topic == "other":
+        return "readers-only clue from an article nobody reads in full"
+    if len(clue.split()) < config.CLUE_MIN_WORDS:
+        return "too short"
+    if len(clue) > config.CLUE_MAX_CHARS:
+        return "too long"
+    if clue_leaks(clue, answer):
+        return "gives away the answer"
+    return None
+
+
 def validate(raw, edition):
-    """Code checks on the writer's proposals. Returns (kept candidates, rejections)."""
+    """Code checks on the writer's proposals. Returns (kept candidates, rejections). A clue that
+    breaks a rule is rejected whole and recorded, never trimmed to fit."""
     articles = {a["id"]: a for a in edition["articles"]}
     lo, hi = config.ANSWER_LEN
     kept, rejected, seen = [], [], set()
     for item in raw:
-        if not isinstance(item, dict):
-            continue
-        answer = re.sub(r"[^A-Z]", "", ascii_fold(str(item.get("answer", ""))).upper())
-        article = articles.get(item.get("article"))
-        clues = item.get("clues") if isinstance(item.get("clues"), dict) else {}
+        answer = re.sub(r"[^A-Z]", "", ascii_fold(item["answer"]).upper())
+        article = articles.get(item["article"])
         why = None
         if not lo <= len(answer) <= hi:
             why = "length"
@@ -108,22 +125,31 @@ def validate(raw, edition):
             why = "unknown article"
         elif not appears(answer, article_text(article)):
             why = "not in article text"
-        good = {}
-        # nobody reads "other" articles in full, so a readers-only clue from one is unfair to everyone
-        for level in "23" if article and article["topic"] == "other" else "123":
-            clue = str(clues.get(level, "")).strip()
-            if (len(clue.split()) >= config.CLUE_MIN_WORDS and len(clue) <= config.CLUE_MAX_CHARS
-                    and not clue_leaks(clue, answer)):
-                good[level] = clue
-        if not why and not good:
-            why = "no clue survived (leak or length)"
         if why:
             rejected.append({"answer": answer, "why": why})
             continue
-        seen.add(answer)
-        kept.append({"answer": answer, "article": article["id"], "topic": article["topic"],
-                     "clues": good})
+        good = {}
+        for level, clue in item["clues"].items():
+            if problem := clue_problem(clue, level, answer, article["topic"]):
+                rejected.append({"answer": answer, "level": level, "clue": clue, "why": problem})
+            else:
+                good[level] = clue
+        if good:
+            seen.add(answer)
+            kept.append({"answer": answer, "article": article["id"], "topic": article["topic"],
+                         "clues": good})
     return kept, rejected
+
+
+def malformed_candidates(reply):
+    def fine(c):
+        return (isinstance(c, dict) and isinstance(c.get("answer"), str) and isinstance(c.get("article"), str)
+                and isinstance(c.get("clues"), dict) and c["clues"]
+                and all(k in LEVELS and isinstance(v, str) for k, v in c["clues"].items()))
+    if not isinstance(reply["candidates"], list):
+        return "candidates is not a list"
+    bad = [n for n, c in enumerate(reply["candidates"], 1) if not fine(c)]
+    return f"candidates number {bad} do not have the fields asked for" if bad else None
 
 
 def write_candidates(llm, edition, playbook):
@@ -137,7 +163,7 @@ def write_candidates(llm, edition, playbook):
         system = WRITER.format(n=config.CANDIDATES_WANTED[name], lo=config.ANSWER_LEN[0],
                                hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
                                min_words=config.CLUE_MIN_WORDS, focus=FOCUS[name], playbook=rules)
-        return llm.call_json("writer", system, user, "candidates")["candidates"]
+        return llm.call_json("writer", system, user, ("candidates",), malformed_candidates)["candidates"]
 
     with ThreadPoolExecutor(len(FOCUS)) as pool:
         return [c for found in pool.map(batch, FOCUS) for c in found]
@@ -150,23 +176,25 @@ def verify(llm, edition, candidates):
     user += "\n\nCANDIDATES\n" + "\n".join(
         f"{i}. {c['answer']} (article {c['article']}) " +
         " | ".join(f"{k}: {v}" for k, v in c["clues"].items()) for i, c in enumerate(candidates))
-    results = llm.call_json("verifier", VERIFIER, user, "results")["results"]
-    verdicts = {r.get("i"): r for r in results if isinstance(r, dict)}
+
+    def scored(row):
+        wanted = candidates[row["i"]]["clues"] if row["i"] in range(len(candidates)) else {}
+        scores = row.get("scores")
+        return (isinstance(row.get("bad_clues"), list) and isinstance(scores, dict)
+                and all(scores.get(level) in range(1, 6) for level in wanted))
+
+    reply = llm.call_json("verifier", VERIFIER, user, ("results",),
+                          lambda r: incomplete(r["results"], len(candidates), scored))
+    verdicts = {r["i"]: r for r in reply["results"]}
     kept, dropped = [], []
     for i, cand in enumerate(candidates):
-        verdict = verdicts.get(i)
-        if not verdict:
-            dropped.append({"answer": cand["answer"], "why": "verifier gave no verdict"})
-            continue
-        given = verdict.get("scores") if isinstance(verdict.get("scores"), dict) else {}
-        scores = {k: min(5, max(1, given[k])) if isinstance(given.get(k), (int, float)) else 3
-                  for k in cand["clues"]}
-        bad = {str(x) for x in verdict.get("bad_clues") or []}
+        scores = {k: verdicts[i]["scores"][k] for k in cand["clues"]}
+        bad = {str(level) for level in verdicts[i]["bad_clues"]}
         bad |= {k for k, v in scores.items() if v < config.MIN_CLUE_SCORE}
         clues = {k: v for k, v in cand["clues"].items() if k not in bad}
         if bad:
             dropped.append({"answer": cand["answer"], "levels": sorted(bad),
-                            "why": verdict.get("reason", "")})
+                            "why": verdicts[i].get("reason", "")})
         if clues:
             kept.append({**cand, "clues": clues, "quality": {k: scores[k] for k in clues}})
     return kept, dropped
@@ -178,21 +206,23 @@ def rate(llm, candidates):
     items = [(c, level) for c in candidates for level in c["clues"]]
     user = "\n".join(f"{i}. {c['answer']} ({len(c['answer'])}): {c['clues'][level]}"
                      for i, (c, level) in enumerate(items))
-    ratings = {r.get("i"): r.get("guessable") for r in
-               llm.call_json("rater", RATER, user, "ratings")["ratings"] if isinstance(r, dict)}
+
+    def rated(row):
+        return isinstance(row.get("guessable"), (int, float)) and 0 <= row["guessable"] <= 100
+
+    reply = llm.call_json("rater", RATER, user, ("ratings",),
+                          lambda r: incomplete(r["ratings"], len(items), rated))
+    ratings = {r["i"]: r["guessable"] for r in reply["ratings"]}
     for i, (c, level) in enumerate(items):
-        value = ratings.get(i)
-        value = min(100, max(0, value)) if isinstance(value, (int, float)) else 50
-        c.setdefault("guessable", {})[level] = value
+        c.setdefault("guessable", {})[level] = ratings[i]
     return candidates
 
 
 def features(edition, cand, level, persona, crossings):
     """Feature vector for one (candidate, clue variant, persona)."""
-    from .player import PERSONAS
     articles = {a["id"]: a for a in edition["articles"]}
     head = articles[cand["article"]]["headline"]
-    head_words = {t[:5] for t in tokens(head)}
+    head_words = {t[:5] for t in tokens(head)}  # the first five letters match "manager" to "managed"
     content = [t for t in tokens(cand["clues"][level]) if len(t) > 2 and t.lower() not in STOPWORDS]
     overlap = sum(t[:5] in head_words for t in content) / len(content) if content else 0.0
     return model.vector(
@@ -201,7 +231,7 @@ def features(edition, cand, level, persona, crossings):
         headline_other=any(appears(cand["answer"], a["headline"]) for a in edition["articles"]
                            if a["id"] != cand["article"]),
         clue_overlap=overlap, directness=int(level), length=len(cand["answer"]), crossings=crossings,
-        guessable=cand.get("guessable", {}).get(level, 50))
+        guessable=cand["guessable"][level])
 
 
 def spread_ok(cands):
@@ -255,11 +285,10 @@ def search_levels(words, options, score):
     return current, levels
 
 
-def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS,
-           limit=config.MAX_LAYOUTS):
+def select(edition, candidates, weights, cov, rng, attempts):
     """Pick layout and clue variants maximising the summed P(each persona solves 5 or 6)."""
     by_answer = {c["answer"]: c for c in candidates}
-    layouts = grid.generate(list(by_answer), rng, seconds, limit,
+    layouts = grid.generate(list(by_answer), rng, attempts,
                             [max(c["quality"].values()) ** 2 for c in by_answer.values()])
     if not layouts:
         raise RuntimeError(f"no 8-word layout from {len(by_answer)} candidates")
@@ -283,6 +312,7 @@ def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS
                           if not any(appears(o, clue) for o in words if o != a)]
         if not all(options.values()):
             continue
+        # eight connected words need 7 crossings; reward up to 4 more
         bonus = (config.W_CROSSINGS * min(1.0, (sum(crossings.values()) / 2 - 7) / 4)
                  - config.W_SAME_ARTICLE * (8 - len({by_answer[a]["article"] for a in words})))
 
@@ -312,7 +342,7 @@ def select(edition, candidates, weights, cov, rng, seconds=config.LAYOUT_SECONDS
             "topic_spread_met": bool(spread)}
 
 
-def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
+def make_puzzle(llm, state, edition, puzzle_id, attempts):
     """Full creator pipeline. Returns (puzzle without plays, artefacts for learning and review)."""
     proposed = write_candidates(llm, edition, state["playbook"])
     valid, rejected = validate(proposed, edition)
@@ -320,8 +350,7 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
     rate(llm, candidates)
     seed = hashlib.sha256(f"{edition['date']}|{state['version']}|{puzzle_id}".encode()).hexdigest()
     weights = [state["model"]["mean"][n] for n in model.NAMES]
-    with SEARCH_LOCK:  # one timed search at a time, so each gets its full CPU budget
-        chosen = select(edition, candidates, weights, state["model"]["cov"], random.Random(seed), seconds)
+    chosen = select(edition, candidates, weights, state["model"]["cov"], random.Random(seed), attempts)
     by_answer = {c["answer"]: c for c in candidates}
     articles = {a["id"]: a for a in edition["articles"]}
     rows, entries = grid.number(chosen["layout"])
@@ -333,7 +362,8 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
                       "clue": cand["clues"][level], "topic": cand["topic"],
                       "source": {"title": article["headline"], "url": article["url"],
                                  "published_date": article["published_date"]}})
-        detail.append({"id": wid, "answer": answer, "level": level, "quality": cand["quality"][level], "guessable": cand["guessable"][level],
+        detail.append({"id": wid, "answer": answer, "level": level,
+                       "quality": cand["quality"][level], "guessable": cand["guessable"][level],
                        "crossings": chosen["crossings"][answer], "p": chosen["word_probs"][answer],
                        "x": {p: features(edition, cand, level, p, chosen["crossings"][answer])
                              for p in config.PERSONAS}})

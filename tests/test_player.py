@@ -1,9 +1,9 @@
-import json
 import unittest
 
 from crossword import news, player
+from crossword.llm import LLMError
 
-from .stubs import FIXTURE, StubLLM
+from .stubs import FIXTURE, Canned, StubLLM
 
 PUZZLE = {"words": [
     {"id": "1A", "answer": "CAT", "direction": "across", "row": 1, "col": 1, "clue": "pet",
@@ -20,17 +20,8 @@ def check(word, guess):
     return ANSWERS[word] == guess
 
 
-class Scripted:
-    def __init__(self, *replies):
-        self.replies, self.prompts = list(replies), []
-
-    def call(self, role, system, user):
-        self.prompts.append(user)
-        return self.replies.pop(0)
-
-
 def reply(word, guess):
-    return json.dumps({"word": word, "guess": guess})
+    return {"word": word, "guess": guess}
 
 
 class PlayerTests(unittest.TestCase):
@@ -45,13 +36,13 @@ class PlayerTests(unittest.TestCase):
         for persona, limit in (("sports_fan", 3), ("entertainment_fan", 4)):
             words = player.public_view({"words": [dict(PUZZLE["words"][0], id=f"{i}A", row=i)
                                                   for i in range(1, 7)]})
-            llm = Scripted(*[reply(f"{i}A", "") for i in range(1, 7)])
+            llm = Canned(*[reply(f"{i}A", "") for i in range(1, 7)])
             result = player.play(persona, words, lambda w, g: False, self.edition, llm)
             self.assertTrue(result["gave_up"])
             self.assertEqual(limit, len(result["attempts"]))
 
     def test_retry_only_after_pattern_changes(self):
-        llm = Scripted(reply("1D", "CUB"), reply("1A", "CAT"), reply("1D", "COW"), reply("2D", "TEN"))
+        llm = Canned(reply("1D", "CUB"), reply("1A", "CAT"), reply("1D", "COW"), reply("2D", "TEN"))
         result = self.run_persona(llm)
         self.assertNotIn("1D [", llm.prompts[1])          # same pattern: not offered again
         self.assertIn("1D [3 letters] C__", llm.prompts[2])
@@ -59,24 +50,30 @@ class PlayerTests(unittest.TestCase):
         self.assertEqual((3, False), (result["words_solved"], result["gave_up"]))
 
     def test_stops_when_nothing_is_eligible(self):
-        result = self.run_persona(Scripted(reply("1A", ""), reply("1D", ""), reply("2D", "")),
+        result = self.run_persona(Canned(reply("1A", ""), reply("1D", ""), reply("2D", "")),
                                   "current_affairs_fan")
         self.assertEqual((3, False), (len(result["attempts"]), result["gave_up"]))
 
-    def test_wrong_length_is_a_miss_and_garbage_becomes_blank(self):
-        llm = Scripted(reply("1A", "CATS"), "nonsense", reply("9Z", "X"), reply("2D", "t-e n!"),
-                       reply("1A", "cat"), reply("1D", "cow"))
+    def test_wrong_length_is_a_miss(self):
+        result = self.run_persona(Canned(reply("1A", "CATS"), reply("1D", "cow"), reply("1A", "c-a t!"),
+                                         reply("2D", "ten")))
+        self.assertEqual([("CATS", False), ("COW", True), ("CAT", True), ("TEN", True)],
+                         [(a["guess"], a["correct"]) for a in result["attempts"]])
+
+    def test_an_unreadable_reply_is_asked_again_and_never_counted_as_a_miss(self):
+        llm = Canned("nonsense", reply("9Z", "X"), reply("1A", "CAT"), reply("1D", "COW"), reply("2D", "TEN"))
         result = self.run_persona(llm)
-        self.assertEqual(["CATS", "", "TEN"], [a["guess"] for a in result["attempts"][:3]])
-        self.assertEqual("1D", result["attempts"][1]["word"])
-        self.assertFalse(result["attempts"][0]["correct"])
+        self.assertEqual(3, len(result["attempts"]))
+        self.assertIn('"word" must be one of 1A, 1D, 2D', llm.prompts[2])
+        with self.assertRaises(LLMError):
+            self.run_persona(Canned("nonsense", "nonsense", "nonsense"))
 
     def test_word_spelt_by_crossings_counts(self):
         words = player.public_view({"words": [
             dict(PUZZLE["words"][0], id="1A"),
             {"id": "X", "answer": "C", "direction": "down", "row": 1, "col": 1, "clue": "letter"}]})
         result = player.play("sports_fan", words, lambda w, g: g in ("CAT", "C"), self.edition,
-                             Scripted(reply("1A", "CAT")))
+                             Canned(reply("1A", "CAT")))
         self.assertEqual(2, result["words_solved"])
 
     def test_nothing_secret_reaches_the_player(self):

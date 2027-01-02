@@ -7,7 +7,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from . import config
-from .llm import extract_json
 
 PERSONAS = {
     "sports_fan": {"who": "a keen sports fan who follows cricket, football and other sport",
@@ -103,12 +102,14 @@ def _turn(llm, system, open_words, pattern, solved, wrong):
     if solved:
         lines.append("Already solved: " + ", ".join(f"{k} {v}" for k, v in solved.items()))
     by_id = {w.id: w for w in open_words}
-    for _ in range(2):
-        data = extract_json(llm.call("player", system, "\n".join(lines)))
-        if isinstance(data, dict) and str(data.get("word", "")).upper() in by_id:
-            guess = re.sub(r"[^A-Z]", "", str(data.get("guess") or "").upper())
-            return by_id[str(data["word"]).upper()], guess
-    return open_words[0], ""
+
+    def problem_with(reply):
+        if reply["word"] not in by_id or not isinstance(reply["guess"], str):
+            return f'"word" must be one of {", ".join(by_id)} and "guess" a string (empty to pass)'
+        return None
+
+    reply = llm.call_json("player", system, "\n".join(lines), ("word", "guess"), problem_with)
+    return by_id[reply["word"]], re.sub(r"[^A-Z]", "", reply["guess"].upper())
 
 
 def play_all(puzzle, edition, llm):

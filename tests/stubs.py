@@ -3,6 +3,8 @@ import json
 import re
 from pathlib import Path
 
+from crossword.llm import LLM
+
 FIXTURE = Path(__file__).parent / "fixtures" / "synthetic_edition.json"
 
 # (answer, article id); each answer really occurs in that fixture article
@@ -19,37 +21,53 @@ CANDIDATES = [
 ]
 
 
-class StubLLM:
-    """Writer/verifier/reflector replies, and a player that knows nothing but `knows`."""
+class Canned(LLM):
+    """The real LLM class with scripted replies in place of the model, one per call."""
 
-    def __init__(self, knows=None, edits=None):
-        self.knows, self.edits, self.calls = knows or {}, edits, []
+    def __init__(self, *replies):
+        super().__init__("cli")
+        self.replies, self.prompts = list(replies), []
+
+    def call(self, role, system, user):
+        self.prompts.append(user)
+        reply = self.replies.pop(0)
+        return reply if isinstance(reply, str) else json.dumps(reply)
+
+
+class StubLLM(LLM):
+    """Writer/verifier/rater/reflector replies, and a player that knows nothing but `knows`."""
+
+    def __init__(self, knows=None):
+        super().__init__("cli")
+        self.knows, self.calls = knows or {}, []
 
     def call(self, role, system, user):
         self.calls.append((role, system, user))
-        if role == "player":
-            ids = re.findall(r"^(\d+[AD]) \[\d+ letters\] \S+  (.*?)(?:  \(you already.*)?$", user, re.M)
-            for wid, clue in ids:
-                if clue in self.knows:
-                    return json.dumps({"word": wid, "guess": self.knows[clue]})
-            return json.dumps({"word": ids[0][0], "guess": ""})
-        return json.dumps(self.call_json(role, system, user, None))
+        return json.dumps(getattr(self, role)(user))
 
-    def call_json(self, role, system, user, key):
-        if role != "player":
-            self.calls.append((role, system, user))
-        if role == "writer":
-            return {"candidates": [
-                {"answer": a, "article": art, "clues": {
-                    "1": f"Oblique hint that has number {i}", "2": f"Medium hint that has number {i}",
-                    "3": f"Direct hint that has number {i}"}} for i, (a, art) in enumerate(CANDIDATES)]}
-        if role == "verifier":
-            n = len(re.findall(r"^\d+\. ", user, re.M))
-            return {"results": [{"i": i, "bad_clues": [], "scores": {k: 3 + i % 3 for k in "123"}} for i in range(n)]}
-        if role == "rater":
-            n = len(re.findall(r"^\d+\. ", user, re.M))
-            return {"ratings": [{"i": i, "guessable": i % 101} for i in range(n)]}
-        edits = self.edits if self.edits is not None else [
+    def player(self, user):
+        ids = re.findall(r"^(\d+[AD]) \[\d+ letters\] \S+  (.*?)(?:  \(you already.*)?$", user, re.M)
+        known = next(((wid, self.knows[clue]) for wid, clue in ids if clue in self.knows), (ids[0][0], ""))
+        return dict(zip(("word", "guess"), known))
+
+    def writer(self, user):
+        return {"candidates": [
+            {"answer": a, "article": art, "clues": {
+                "1": f"Oblique hint that has number {i}", "2": f"Medium hint that has number {i}",
+                "3": f"Direct hint that has number {i}"}} for i, (a, art) in enumerate(CANDIDATES)]}
+
+    def verifier(self, user):
+        return {"results": [{"i": i, "bad_clues": [], "scores": {k: 3 + i % 3 for k in "123"}}
+                            for i in range(self.items(user))]}
+
+    def rater(self, user):
+        return {"ratings": [{"i": i, "guessable": i % 101} for i in range(self.items(user))]}
+
+    def reflector(self, user):
+        return {"diagnosis": "stub diagnosis", "edits": [
             {"op": "add", "text": "Prefer names that appear in headlines.", "reason": "r",
-             "evidence": "e", "expectation": "x"}]
-        return {"diagnosis": "stub diagnosis", "edits": edits}
+             "evidence": "e", "expectation": "x"}]}
+
+    @staticmethod
+    def items(user):
+        return len(re.findall(r"^\d+\. ", user, re.M))

@@ -8,7 +8,7 @@ from crossword import model
 class ModelTests(unittest.TestCase):
     def test_recent_rounds_outweigh_old_ones(self):
         from crossword import learner
-        x = model.vector("sports_fan", False, False, False, 0.0, 1, 6, 2)
+        x = model.vector("sports_fan", False, False, False, 0.0, 1, 6, 2, 50)
         state = learner.initial_state()
         learner.refit(state, [{"x": x, "y": 1, "w": 1.0}] * 8, 1)
         learner.refit(state, [{"x": x, "y": 0, "w": 1.0}] * 8, 2)
@@ -31,7 +31,7 @@ class ModelTests(unittest.TestCase):
         for _ in range(4000):
             x = model.vector(rng.choice(("sports_fan", "entertainment_fan", "current_affairs_fan")),
                              rng.random() < .4, rng.random() < .3, rng.random() < .2, rng.random(),
-                             rng.choice((1, 2, 3)), rng.randint(3, 9), rng.randint(1, 4))
+                             rng.choice((1, 2, 3)), rng.randint(3, 9), rng.randint(1, 4), 50)
             data.append((x, int(rng.random() < model.predict(true_w, x)), 1.0))
         mean, cov = model.fit(data)
         sd = [cov[i][i] ** 0.5 for i in range(len(mean))]
