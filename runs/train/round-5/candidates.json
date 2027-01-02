@@ -1,0 +1,1528 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "BURNHAM",
+   "level": "1",
+   "clue": "Leader who found £20bn for council homes but set no overall building goal",
+   "why": "readers-only clue from an article nobody reads in full"
+  },
+  {
+   "answer": "DUCK",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "CAICEDO",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BECKHAM",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the company's suit blames the fragrance distributor for selling in Poundland, not the shop itself."
+  },
+  {
+   "answer": "ROGEN",
+   "levels": [
+    "1"
+   ],
+   "why": "1: fits Olivia Wilde equally well (also an actor, also five letters, the other half of the screen couple)."
+  },
+  {
+   "answer": "MONET",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ODYSSEY",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BREADBIN",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BRUSHES",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "COWS",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who skipped down the inside-left channel to turn creator for his captain",
+    "2": "Manchester United forward who scored after two minutes against Sunderland, then set up another",
+    "3": "Forward and free school meals campaigner who struck early as Manchester United beat Sunderland"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose young striker heard of his big debut in what his boss called 'the casual way'",
+    "2": "London club that won 4-0 at Portman Road, with a midfielder scoring twice",
+    "3": "Stamford Bridge club whose 4-0 romp left Ipswich bottom of the Premier League"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea midfielder who scored twice in a thumping win at Ipswich",
+    "3": "Ecuador midfielder, a £100m-plus signing from Brighton, who struck twice at Ipswich"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 60
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Club called a 'hot mess' with bits falling off, yet still somehow the one to catch",
+    "2": "London champions who came from behind at Fulham to stay six points clear",
+    "3": "Club nicknamed the Gunners that recovered from a goal down to win at Craven Cottage"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose travelling fans were cycling through Christmas songs by the final whistle",
+    "2": "Club that hit five at Aston Villa, with one substitute scoring with his first touch",
+    "3": "Anfield club that roared back from two goals down to thrash Aston Villa"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "New head coach whose first match in charge is a Friday date with West Ham",
+    "2": "Former midfielder who has left Oxford United to try to keep Bristol City up",
+    "3": "Welsh ex-Arsenal midfielder handed the job of saving Bristol City from relegation"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 65
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who complained that the human side of video refereeing is having a bad time",
+    "2": "Coventry manager left fuming after a penalty and a red card went against his side",
+    "3": "Chelsea's record goalscorer, now a manager, who raged at VAR as Coventry lost"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOLINEUX",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain whose appointment raised eyebrows before she ended the year holding a trophy",
+    "2": "Australian cricket captain who lifted a World Cup and topped her side's wicket-taking",
+    "3": "Australia's cup-winning cricket skipper, who shares a name with the home ground of Wolves"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 5,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DUCK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Bird that co-hosted a national lottery draw and launched its own range of hats",
+    "2": "Bird called Merlín that won fame strolling among Mexico's jubilant football fans",
+    "3": "Bird in a Mexico shirt that waddled to World Cup fame and met the president"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Boss who urged critical journalists to take a moment to reflect, meditate and pray",
+    "2": "Football chief who attacked World Cup reporters in a 15-page Instagram post",
+    "3": "Fifa president who fired off a lengthy broadside at journalists after the World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BECKHAM",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Ex-footballer whose brand is suing after his fragrance turned up in Poundland",
+    "3": "Former England football captain upset to find his scent on sale at Poundland"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV show whose players work their own interview cameras while producers hide next door",
+    "2": "BBC reality game whose paranoia and fibbing Hannah Fry put under the microscope",
+    "3": "Claudia Winkleman's castle game show, now picked apart by a mathematician"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose old album has percussion seemingly made of crystal martini glasses",
+    "2": "Pop star whose Confessions II sent a writer digging back through her older records",
+    "3": "Queen of Pop whose 1992 album Erotica has belatedly bowled over a music critic"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Comedy actor whose looks in The Invite got a savaging from Joyce Carol Oates",
+    "3": "Canadian star of Knocked Up whose mum took on a famous novelist over his looks"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HOCKNEY",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Artist whose big show, planned with him, is all about love and friendship",
+    "2": "Painter getting a Tate Britain show in 2027, while another Tate honours his opera designs",
+    "3": "Bradford-born painter of A Bigger Splash, star of a major Tate Britain show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "French impressionist getting a show about time and modern life at Tate Modern",
+    "3": "Water lily painter whose whole career is to be surveyed at Tate Modern"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "REMBRANDT",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Artist who, a critic suggests, may have been even better at printing than painting",
+    "2": "Dutch master whose inky etchings are heading to the Royal Academy",
+    "3": "Painter of The Night Watch, billed as a radical printmaker in a London show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company unsure whether subscribers will watch its big releases after their cinema run",
+    "2": "Streaming giant sending a Narnia film into cinemas for an extended run",
+    "3": "Home of Stranger Things, now called a friend by a cinema chain boss"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film named alongside Toy Story 5 as helping cinema tills towards a bumper year",
+    "3": "Christopher Nolan's take on Homer, a big draw in British cinemas' £1bn year"
+   },
+   "quality": {
+    "1": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CANNES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Festival where, an actor jokes, the craziness is contagious and shoes cause tantrums",
+    "2": "Film festival where Virginie Efira shared the best actress prize",
+    "3": "French Riviera film festival where a Japanese director's drama won its stars an award"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion house whose long-serving staff were reportedly blamed for its troubles at a town hall",
+    "2": "Luxury label whose parent firm's shares slid after a boss's leaked remarks",
+    "3": "Italian fashion house whose chief said its biggest spenders are milked like cows"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer that sold 78% more goose fat roast potatoes from its posh range this Christmas",
+    "2": "Discount supermarket whose festive sales stood still despite a record 65m transactions",
+    "3": "German-owned grocer, Lidl's great rival, whose Christmas takings failed to grow"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LANDLINE",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of phone service that over a third of those with a handset say they never use",
+    "2": "Home phone connection whose stragglers may be put on emergency backups by BT",
+    "3": "Old-fashioned home telephone service, now going digital as BT retires its ageing network"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Metal that will still carry 'lifeboat' services until 2030 at the very latest",
+    "2": "Metal in the ageing phone wires that Openreach has been moving customers off",
+    "3": "Reddish metal of old pennies, and of the phone network BT is switching off"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "other",
+   "clues": {
+    "2": "Prime minister accused of lowering his sights on building new homes",
+    "3": "Former Greater Manchester mayor, now in No 10, under fire over housebuilding"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 25,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon who, a court heard, threw a lavish party in a haunted mansion",
+    "2": "Billionaire whose courtroom clash with Sam Altman was an AI lowlight of the year",
+    "3": "Tesla boss whose legal showdown with the head of OpenAI exposed a petty side of AI"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "UBER",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose AI Solutions tool offers its contractors a new kind of side job",
+    "2": "Ride-hailing firm now giving its gig workers tasks that help train artificial intelligence",
+    "3": "App famous for summoning cabs, now offering its drivers AI work too"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Boss whose business began in a portable building and now takes in £4bn a year",
+    "2": "Bet365 tycoon whose pay and dividends have taken her lifetime earnings past £3bn",
+    "3": "Britain's richest businesswoman, whose Stoke betting empire has paid her another fortune"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BADGER",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Animal whose hole, not a fox's, was blamed for a club captain missing a match",
+    "2": "Burrowing animal with a striped face whose hole kept captain Cav Miley out of a Chelmsford game",
+    "3": "Black-and-white burrower whose hole a Chelmsford manager blamed for his captain's absence"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CASSOCK",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Garment worn up a ladder by a banned coach, until his side conceded a goal",
+    "2": "Priest's robe that served as an Italian football coach's disguise to dodge a touchline ban",
+    "3": "Long clerical robe an Italian coach wore to pose as a priest and sneak round his ban"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "EMPANADAS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Snack a goalkeeper ate at home, phone untouched, after throwing the ball into his own net",
+    "2": "Filled pastries that comforted an Argentine keeper after his viral own-goal throw",
+    "3": "Latin American pasties that consoled an Argentine goalkeeper after a viral blunder"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TOUPEE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Accessory a boxer flung into the crowd, declaring afterwards that he felt liberated",
+    "2": "Hairpiece that came loose mid-fight at Madison Square Garden before its owner won",
+    "3": "Man's hairpiece that heavyweight Jarrell Miller tossed to fans during a winning bout"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MONKEY",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Animal spotted in the stands a day before droppings twice halted a badminton match",
+    "2": "Primate that turned spectator at India's big badminton tournament",
+    "3": "Banana-loving primate seen watching from the seats at badminton's India Open"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GOATS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Animals put to work munching greenery after wild boar wrecked a famous stretch of cobbles",
+    "2": "Horned grazers brought in to tidy a Paris-Roubaix cycling sector after boar damage",
+    "3": "Bearded farm animals enlisted to help repair the Paris-Roubaix cycling route"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WHALE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Sort of animal a club mascot was dressed as when it toppled into a river at a ground opening",
+    "2": "Giant sea creature, as mascot of Nagoya's football club, that fell into a river",
+    "3": "Moby Dick was one, and so is the Japanese football mascot that needed rescuing from a river"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MOOSE",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Antlered mascot costume that helped police in Peru get close to a suspect unnoticed",
+    "2": "Large deer that a Peruvian officer dressed as, beside a bald eagle, for a World Cup-themed raid",
+    "3": "Canada's antlered emblem, copied by Peruvian police as a World Cup disguise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Retailer whose shelves allegedly damaged a famous man's name for excellence and refinement",
+    "2": "Discount chain at the centre of David Beckham's brand lawsuit over his fragrance",
+    "3": "British budget shop where Beckham's company objects to his scent being sold"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PAXTON",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Victorian whose giant bust hid old coins and a betting tip for whoever found them",
+    "2": "Sir Joseph, whose statue head concealed a note that led a site manager to a 7-1 winner",
+    "3": "Designer of the Crystal Palace, beneath whose bust workers found a racing tip from 1964"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MARZIPAN",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Sweet stuff of a forgotten figurine that a glum football manager was likened to",
+    "2": "Almond paste evoked to describe how lifeless Fulham's Arbeloa seemed after a Brighton defeat",
+    "3": "Christmas cake layer used to mock Fulham boss Arbeloa's listless press conference"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BREADBIN",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Kitchen container behind which a writer imagined a manager-like figurine lying forgotten",
+    "3": "Home for a loaf that cropped up in an unflattering picture of Fulham's manager after defeat"
+   },
+   "quality": {
+    "1": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "3": 60
+   }
+  },
+  {
+   "answer": "RAYA",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose flat, skimming round-arm throw set up a winner in two passes",
+    "2": "Arsenal keeper whose long throw to Havertz launched the goal that beat Fulham",
+    "3": "Spain's David, Arsenal's last line of defence, who started a winning break at Fulham"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 88,
+    "3": 80
+   }
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Official and ex-chemistry professor who was told she referees like a man",
+    "2": "Assistant referee Kathryn, part of the first all-female American crew at a men's World Cup",
+    "3": "American match official who made men's World Cup history in Qatar and again in 2026"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 25
+   }
+  },
+  {
+   "answer": "CHIESA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Substitute with more league goals than starts after scoring with his very first touch",
+    "2": "Italian forward whose instant strike off the bench capped Liverpool's comeback at Villa",
+    "3": "Euro 2020 winner with Italy who came off Liverpool's bench to score in a 5-2 fightback"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MACPHEE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Dead-ball guru tipped for a festive bonus after a tenth league goal from his routines",
+    "2": "Austin, the set-piece coach enjoying another triumph as Chelsea won 4-0 at Ipswich",
+    "3": "Scottish set-piece specialist, ex-Villa, now plotting Chelsea's corner goals"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 35
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Shape of a rainbow pin that vanished from a student quizzer's outfit before broadcast",
+    "2": "Bird's plume, worn as a rainbow badge, that the BBC edited out of University Challenge",
+    "3": "Item from a bird's coat, as a rainbow badge, digitally wiped from a BBC quiz show"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CANCEL",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Title of a coming series in which a chatshow host is exposed by a journalist",
+    "2": "Disney's French drama, titled with a verb for shunning, starring Virginie Efira",
+    "3": "Word before 'culture' that names Virginie Efira's new series about a disgraced TV host"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EFIRA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who mastered a new language in two months inside her 'Virginia Woolf room'",
+    "2": "Belgian-born star of All of a Sudden, who once hosted France's Pop Idol",
+    "3": "Virginie, the Benedetta star who shared the Cannes best actress prize for All of a Sudden"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MICROWAVE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kitchen appliance whose actual pings feature on a Japanese idol's techno-flavoured track",
+    "2": "Oven that lends its name and beeps to a Koizumi Kyoko song from 1989",
+    "3": "Quick-heating oven heard pinging on a rediscovered Japanese pop track"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ROOSTER",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bird told off in a lilting song for not visiting the chicken shack as much as before",
+    "2": "Crowing farm bird that stars in the lyrics of a Taj Mahal tune a critic loves",
+    "3": "Cockerel serenaded on a 1976 Taj Mahal record that a writer discovered in 2026"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BRUSHES",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Drumming tools whipped out on holiday to play along with a jazz guitarist",
+    "2": "Soft bristled sticks a drummer used to accompany a Django Reinhardt record"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "BOOKSHOP",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Workplace where a writer now regularly plays gypsy jazz as perfect company",
+    "2": "Store full of novels where a critic keeps Django Reinhardt on the stereo",
+    "3": "Waterstones is one: the kind of workplace where a critic plays Django Reinhardt"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRUT",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Aftershave that hung in the air and ran down the walls of a sweaty nightclub",
+    "2": "Cheap splash-on scent that takes a fan straight back to the Wigan Casino",
+    "3": "Fragrance advertised by Henry Cooper, still recalled by northern soul all-nighter fans"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PIZZA",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food that DJs stopped off for at a family restaurant before their all-nighters",
+    "2": "Italian dish Russ Winstanley ate at Roberto's before spinning northern soul",
+    "3": "Margherita, for one: the pre-gig meal of Wigan Casino's star DJs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SANDY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Social media user who was mistaken for a random poster until her family tie emerged",
+    "2": "Seth Rogen's mum, whose online telling-off drew an apology from Joyce Carol Oates",
+    "3": "Beach-like name of the Rogen who told novelist Joyce Carol Oates she was not nice"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "RECLINER",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Type of leather seat that a cinema boss jokes is now the worst in the house",
+    "2": "Lean-back chair that Vue has installed by the tens of thousands to win back filmgoers",
+    "3": "Tip-back armchair, rolled out in Vue cinemas as the industry chases a comeback"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COCOON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Snug 'private' thing that a cinema chain likens its new suite pods to",
+    "2": "Silky-case word Odeon uses to market its luxury seating pods for filmgoers",
+    "3": "Caterpillar's casing, borrowed by Odeon to sell its plush new cinema pods"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LOBSTER",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crustacean whose telephone form an art critic hopes a new show won't overdo",
+    "2": "Shellfish linked to surrealism's sillier side, as Tate Liverpool plans its reopening show",
+    "3": "Creature Dalí put on a telephone, mentioned in a preview of Tate's surrealism show"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLOAK",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Garment a comedian was allowed to don, in what a critic calls a franchise blunder",
+    "2": "Traitors costume that James Acaster wore, as recalled in a review of Hannah Fry's show",
+    "3": "Hooded cape worn on The Traitors, cited in a grumpy review of its spin-off documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "COWS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Farm animals a luxury boss compared his biggest spenders to, in a leaked video",
+    "2": "Dairy herd image that landed Gucci's parent company boss in hot water"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 60
+   }
+  },
+  {
+   "answer": "CRAZIES",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Insult-like label for big spenders that a boss insisted he liked a lot",
+    "2": "Slang for mad people, used by a luxury chief about Gucci's richest clients",
+    "3": "Wild word for Gucci's VIP shoppers that left its parent company apologising"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 45,
+    "3": 50
+   }
+  },
+  {
+   "answer": "SIPHON",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Draining device that a tech chief said AI could become, hollowing out society",
+    "2": "Fuel-draining tube used as a metaphor in Meta AI chief Alexandr Wang's leaked talk",
+    "3": "Tube for drawing off liquid, Meta's AI boss's image for what AI may do to society"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "LIFEBOAT",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rescue vessel that lends its name to stopgap phone services with only basic features",
+    "2": "Nickname for the backup keeping BT laggards connected after the copper switch-off",
+    "3": "RNLI craft whose name describes emergency fixes for landlines as BT ditches copper"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HOCKEY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sport whose stick shape describes an expected late surge in phone switchovers",
+    "2": "Stick-and-ball game invoked to picture the rush before BT's copper network deadline",
+    "3": "Olympic team game whose stick an Openreach boss used to describe a late rush"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HANDSET",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gadget most people simply replug into the back of a router in a big upgrade",
+    "2": "Home phone piece that 36% of owners in a survey admit they never use",
+    "3": "The part of a phone you hold, still plugged in at home as BT retires copper lines"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHARK",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Predator a professor likened a classified ads site to, as it never had to evolve",
+    "2": "Sea hunter used to explain why Craigslist will probably survive the AI age",
+    "3": "Jaws is one: an academic's image for plain old Craigslist in AI-mad San Francisco"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHOIR",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Group of singers a reporter joined at a Catholic mass as a paid side gig",
+    "2": "Church vocal ensemble that gave a job-hunting San Francisco journalist some work",
+    "3": "Gareth Malone's sort of group, one of the odd Craigslist gigs of a tech reporter"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 90,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MAKEUP",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Beauty job a robot was to do for $50, until a software update made it glitch",
+    "2": "Cosmetics a reporter signed up to have a machine apply, before it was cancelled",
+    "3": "Lipstick and mascara, which a San Francisco robot was booked to apply for $50"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TOWEL",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bathroom item whose folding robots can't learn from any library",
+    "2": "Cloth cited as a task that humans must demonstrate so robots can copy it",
+    "3": "Bath linen whose folding is among chores robots are being taught by gig workers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MANSION",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Haunted property where a billionaire threw a party, as a courtroom drama revealed",
+    "2": "Grand house with ghosts that Elon Musk was said to have bought, heard at the OpenAI trial",
+    "3": "Large stately home, a spooky one of which featured in the Musk v Altman trial"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SNEAKERS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Woolly footwear a company gave up on to go chasing computer chips",
+    "2": "Trainers that Allbirds stopped making when it made its odd pivot to AI",
+    "3": "American word for trainers, dropped by Allbirds in favour of artificial intelligence"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DIARY",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Personal journal that revealed a tech co-founder's wish to be making billions",
+    "2": "Private daily record of OpenAI's Greg Brockman, aired in Musk's court battle",
+    "3": "The sort of book Pepys kept, whose pages embarrassed an OpenAI founder in court"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "TODDLER",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Young child with superpowers, an image for bots newly let loose on the world",
+    "2": "Tiny tot that newly autonomous AI agents were likened to in a year-end roundup",
+    "3": "Child at the terrible-twos stage, a comparison for AI's clumsiest bots of 2026"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GOOSE",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird whose fat on roast potatoes helped sales of that dish jump 78%",
+    "2": "Honking bird whose fat flavoured a big-selling Aldi Christmas side",
+    "3": "Dickensian festive bird whose fat coated Aldi's fast-selling roasties"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 90,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "PIGS",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Animals in bedding, 47 million of which went through one grocer's tills",
+    "2": "Farmyard oinkers 'in blankets' that Aldi shoppers snapped up before Christmas",
+    "3": "Animals that go 'in blankets' on festive plates, a big Aldi seller despite flat takings"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 98,
+    "3": 99
+   }
+  }
+ ]
+}

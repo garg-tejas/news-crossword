@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "##I#PILOT",
+  "P#N#L####",
+  "A#F#OCEAN",
+  "SPAIN####",
+  "T#N#K##G#",
+  "Y#T#E##R#",
+  "##I#R##A#",
+  "##N####S#",
+  "#COYOTES#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "INFANTINO",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Football chief under fire from Europe over lawyers' fees for an abandoned plan",
+   "topic": "sports",
+   "source": {
+    "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "PILOT",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Local ale maker finally poured at a nearby pub thanks to a rule about guests",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PLONKER",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Insult whose repetition an arts-centre theatre troupe solemnly finds problematic",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PASTY",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Cornwall's famous snack, eaten by a voter in Burnham's seat while discussing bills",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "OCEAN",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "'Blonde' singer Frank, who has surprised fans with his first new song in six years",
+   "topic": "entertainment",
+   "source": {
+    "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+    "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SPAIN",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Nation that beat Argentina in the final to win the 2026 World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+    "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "GRASS",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Browning souvenir that a reporter keeps in little labelled bags on a dresser",
+   "topic": "sports",
+   "source": {
+    "title": " In the US, the 2026 World Cup already feels like little more than a moment in time",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "COYOTES",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Wile E's species, prowling the Austin of Lucas Schaefer's debut novel",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+    "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "4A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "PASTY"
+    },
+    {
+     "word": "1D",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "6D",
+     "guess": "GRASS"
+    },
+    {
+     "word": "7A",
+     "guess": "COYOTES"
+    },
+    {
+     "word": "2A",
+     "guess": "MICRO"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "PASTY"
+    },
+    {
+     "word": "2D",
+     "guess": "PLONKER"
+    },
+    {
+     "word": "7A",
+     "guess": "COYOTES"
+    },
+    {
+     "word": "5A",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "1D",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "CASES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "PILOT"
+    },
+    {
+     "word": "4A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "PASTY"
+    },
+    {
+     "word": "5A",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "7A",
+     "guess": "COYOTES"
+    },
+    {
+     "word": "1D",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "2D",
+     "guess": "PLONKER"
+    },
+    {
+     "word": "6D",
+     "guess": "CASES"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

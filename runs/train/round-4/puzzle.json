@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "J##RIPLEY",
+  "A#B##U###",
+  "C#RULLI##",
+  "A#I##P###",
+  "RUGBY####",
+  "A#H######",
+  "N#TORCH##",
+  "D#O######",
+  "A#NUNS###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "JACARANDA",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Queensland journal named after a purple-flowering tree that dropped an author's work",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "RIPLEY",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Town where a veteran bank worker now greets her old customers at a shared hub",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+    "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "PULP",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Band whose live album soundtracked a teenage fan's year of five gigs",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+    "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BRIGHTON",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Seaside club nicknamed the Seagulls that held Spurs to a 1-1 draw",
+   "topic": "sports",
+   "source": {
+    "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+    "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "RULLI",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Backup keeper whose 'sweeper' style earns trust as a teammate's blunders pile up",
+   "topic": "sports",
+   "source": {
+    "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "RUGBY",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Town that gave a handling sport its name, now a magnet for city leavers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TORCH",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "The Statue of Liberty holds one; UK advice says stock one, but says nothing of books",
+   "topic": "entertainment",
+   "source": {
+    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "NUNS",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Whoopi Goldberg hid among them in Sister Act; a troupe of them 'sainted' Derek Jarman",
+   "topic": "entertainment",
+   "source": {
+    "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+    "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "RULLI"
+    },
+    {
+     "word": "4D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "7A",
+     "guess": "TORCH"
+    },
+    {
+     "word": "8A",
+     "guess": "NUNS"
+    },
+    {
+     "word": "6A",
+     "guess": "RUGBY"
+    },
+    {
+     "word": "1D",
+     "guess": "JACARANDA"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "NUNS"
+    },
+    {
+     "word": "7A",
+     "guess": "TORCH"
+    },
+    {
+     "word": "6A",
+     "guess": "RUGBY"
+    },
+    {
+     "word": "4D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "3D",
+     "guess": "PULP"
+    },
+    {
+     "word": "1D",
+     "guess": "JACARANDA"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "RIPLEY"
+    },
+    {
+     "word": "8A",
+     "guess": "NUNS"
+    },
+    {
+     "word": "6A",
+     "guess": "RUGBY"
+    },
+    {
+     "word": "1D",
+     "guess": "JACARANDA"
+    },
+    {
+     "word": "4D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "7A",
+     "guess": "TORCH"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "PULP"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

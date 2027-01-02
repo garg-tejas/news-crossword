@@ -1,0 +1,1529 @@
+{
+ "proposed": 77,
+ "rejected_by_code": [
+  {
+   "answer": "ROSEBANK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "YIPS",
+   "why": "duplicate"
+  },
+  {
+   "answer": "COMET",
+   "why": "not in article text"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "POIROT",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GOOGLE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "FOOTBALLS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the supplier is not described as worried (expects little impact), and Poundland has already been rescued."
+  },
+  {
+   "answer": "AERIAL",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the freestyle skiing event is 'aerials', not 'aerial'."
+  },
+  {
+   "answer": "FURPHY",
+   "levels": [
+    "1"
+   ],
+   "why": "1: wording says the $15,000 winner is doing the checking; it is the prize committee."
+  },
+  {
+   "answer": "EGG",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the character who dislikes egg is Glinda, not the green witch."
+  },
+  {
+   "answer": "CAULDRON",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARTETA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who says a teenager must 'feel important' to play at his very best",
+    "2": "Football manager promising a bigger role for a record-breaking 16-year-old forward",
+    "3": "Spanish boss of Arsenal, who hints that young Max Dowman will play more"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose captain called a players' meeting, and whose boos then turned to applause",
+    "2": "Football club that held Manchester City goalless to ease the heat on its manager",
+    "3": "Merseyside club managed by David Moyes that frustrated Manchester City in a 0-0 draw"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose acrobatic volley was headed off the line by the opposing captain",
+    "2": "Manchester City striker denied by a goal-line header in a goalless night",
+    "3": "Towering Norwegian goal machine who drew a blank for Manchester City at Everton"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose fans spent a half singing songs they hope to take abroad next season",
+    "2": "Football club that hit five past Hull to march up to fourth in the table",
+    "3": "Yorkshire club from Elland Road that crushed Hull to climb into the top four"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BRIGHTON",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that scored from a quick free-kick while opponents argued about the whistle",
+    "2": "Football club whose teenage Greek forward earned a draw away at Tottenham",
+    "3": "Seaside club nicknamed the Seagulls that held Spurs to a 1-1 draw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler who says he isn't at his best, yet left rival batters bewitched",
+    "2": "South African fast bowler whose fiery new-ball spell left England three down for 15",
+    "3": "South Africa's pace spearhead Kagiso, who helped skittle England at Centurion"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "YIPS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Case of sporting jitters that has a prized shot-stopper gifting goals to strikers",
+    "2": "Nervy sporting jitters blamed for a Manchester City goalkeeper's costly blunders",
+    "3": "Jitters dreaded by golfers, now apparently gripping City keeper Donnarumma"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ISAK",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose head coach wants sharper finishing after five tries brought no goal",
+    "2": "Liverpool forward whose 'inexplicable' Boxing Day miss extended a barren run",
+    "3": "Swedish striker bought for £125m who somehow fluffed an open chance at Hull"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Host country where an 18-year-old attacking midfielder hopes to shine on home turf",
+    "2": "Country staging the Women's World Cup, with teenage sensation Kaylane in its squad",
+    "3": "Samba-loving South American nation welcoming the Women's World Cup this summer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MELBOURNE",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "City where helpers handed out icy poles while sports fans sweltered",
+    "2": "Australian city where a Test match carried on despite heat topping 40C",
+    "3": "Australian city whose giant MCG sizzled as the Boxing Day Test played on"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NIGELLA",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New judge whose talk of a squirting sponge had a presenter turning to the camera",
+    "2": "TV cook turned Bake Off judge whose description of a baba raised eyebrows",
+    "3": "'Domestic Goddess' cook whose first Bake Off stint served up a saucy sponge remark"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROONEY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV pundit who summed up a star-packed half-time show in five blunt words",
+    "2": "Ex-footballer who panned a World Cup half-time show featuring Madonna and BTS",
+    "3": "England great Wayne, distinctly unimpressed by the Muppets at the World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GODZILLA",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Movie beast booked for a spring showdown likened to a wrestling spectacular",
+    "2": "Giant film monster squaring up to King Kong again in a spring blockbuster",
+    "3": "Japan's colossal screen reptile, back to lock horns with King Kong"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NARNIA",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fantasy franchise returning after enthusiasm waned, with a star director in the chair",
+    "2": "Magical land back in cinemas, with Greta Gerwig filming the story of its creation",
+    "3": "Land beyond the wardrobe that Greta Gerwig is bringing to the big screen"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GOSLING",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star playing a rogue pilot forced into a painful reckoning with the past",
+    "2": "Film star taking the controls as a rogue pilot in a standalone Star Wars movie",
+    "3": "'Barbie' movie's Ken, now flying through a galaxy far, far away"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ZELDA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Video game title whose long-awaited film would cause a total shock by flopping",
+    "2": "Nintendo game series whose film is expected to coin it as Mario's did",
+    "3": "Princess of Hyrule whose legendary game series is finally heading to cinemas"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MINECRAFT",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Game whose kid-friendly film spin helped print a lifetime's supply of extra lives",
+    "2": "Building-block game whose screen version made a fortune, like Sonic's",
+    "3": "Blocky video game world of Creepers that struck box office gold as a movie"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TOSCA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Opera whose 1955 television broadcast several stations refused to screen",
+    "2": "Puccini opera that gave a young soprano a pioneering TV role in 1955",
+    "3": "Puccini's tale of a jealous diva, a TV milestone for Leontyne Price"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PULP",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose live album soundtracked a teenage fan's year of five gigs",
+    "2": "Britpop band whose London O2 recording is one reader's album of the year",
+    "3": "Jarvis Cocker's band, whose live set has a fan raving about 'Disco 2000'"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 96
+   }
+  },
+  {
+   "answer": "GORILLAZ",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Band whose album, sung in four languages, took a lifelong fan on a journey to hope",
+    "2": "Virtual band whose album The Mountain carries a heavy Indian influence",
+    "3": "Damon Albarn's cartoon band, cheered by a reader for climbing The Mountain"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "POIROT",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Fictional sleuth whose fans may prize people over puzzles, a study suggests",
+    "3": "Agatha Christie's moustachioed Belgian, cited in a study of why crime books grip"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author whose nocturnal adventures are laid bare in a three-part television series",
+    "2": "Victorian novelist whose shadowy double life is explored on BBC Two",
+    "3": "'Oliver Twist' author whose secret side gets a TV documentary going-over"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer praised for being vocal with suppliers while it hunted for a buyer",
+    "2": "Budget chain rescued at the 11th hour, as a struggling rival now hopes to be",
+    "3": "High street chain famed for £1 bargains, lately snapped up by a Blackburn businessman"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TESCO",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company named as a possible buyer for a wine merchant going under the hammer",
+    "2": "Supermarket giant tipped as a potential purchaser of Majestic Wine",
+    "3": "Britain's Clubcard supermarket, now linked with buying a wine retailer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Undeveloped site splitting a governing party as ministers weigh whether to drill",
+    "2": "Big North Sea oilfield awaiting a yes or no from the government",
+    "3": "UK's largest untapped oilfield, off Shetland, whose fate has Labour MPs at odds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who raided a carbon capture budget to pay for greener council homes",
+    "2": "Prime minister whose 10-year plan has one economist declaring net zero sunk",
+    "3": "Ex-mayor of Manchester, now in No 10, whose spending shake-up worries green critics"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LONDON",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City left with spare two-bed flats as families hunt for roomier homes elsewhere",
+    "2": "Capital city that has lost a net 1.8 million residents to the rest of its country",
+    "3": "Home of Big Ben, seeing locals pack their bags over sky-high housing costs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GOOGLE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Tech giant whose Gemini AI code was copied in a cyber-attack",
+    "3": "Alphabet's search giant, which says hackers made off with some of its AI code"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company admitting its fraud-prevention test cast the net wider than needed",
+    "2": "AI firm that switched off a tool found quietly scanning some users' computers",
+    "3": "Maker of the Claude chatbot, under fire over a test that peeked at desktops"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FREEVIEW",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Service whose on-screen programme guide may pack up on many sets in 2038",
+    "2": "Aerial-based TV service facing trouble from a Y2K-style bug",
+    "3": "Britain's subscription-less digital telly service, with its own millennium bug looming"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AUSTEN",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Novelist whose relatives run a writing contest now caught up in an AI row",
+    "2": "Classic author linked to a story prize won by a suspected chatbot-written entry",
+    "3": "'Pride and Prejudice' author whose kin's writing prize is mired in an AI storm"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 25,
+    "3": 98
+   }
+  },
+  {
+   "answer": "FOOTBALLS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Sporting goods that John Leisure supplies to Poundstretcher as it hunts for a buyer",
+    "3": "Items kicked at every World Cup, also supplied to the troubled Poundstretcher chain"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FORTRESS",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Investment firm that offered to wipe a budget chain's debt slate clean to tempt a buyer",
+    "2": "US private equity owner of Poundstretcher, named like a stronghold",
+    "3": "Castle-like name of the American investor behind Poundstretcher and Majestic Wine"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BLACKBURN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Home town of the businessman who swooped to rescue a budget chain at the eleventh hour",
+    "2": "Lancashire town that is home to Salim Patel, Poundland's new buyer",
+    "3": "Town whose Rovers won the 1995 title, home of Poundland's rescuer Salim Patel"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird-named gasfield waved through in October, before a bigger North Sea verdict",
+    "2": "North Sea gasfield, named after a small crow, that ministers approved before Rosebank",
+    "3": "Gasfield approved in October that shares its name with a thieving member of the crow family"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RUGBY",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town praised for good trains and new homes as it draws people leaving big cities",
+    "2": "Warwickshire town, named like a sport, pulling in movers from London",
+    "3": "Town that gave a handling sport its name, now a magnet for city leavers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MOJO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Magical quality an economist says the capital must rediscover to stop holding others back",
+    "2": "Lucky charm of a word for the spark Jim O'Neill wants London to get back",
+    "3": "Austin Powers lost his; now an economist says London needs to find its own"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CORNWALL",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "County that netted 101,000 newcomers from elsewhere in the UK in under two decades",
+    "2": "Surfing county that gained many residents as Londoners headed for the coast",
+    "3": "County of pasties and Land's End that has soaked up people leaving big cities"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "HYDROGEN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Element lending its name to one of two AI models whose code was copied over Christmas",
+    "2": "Gemini 4 model, named after the lightest element, whose code hackers took",
+    "3": "First element of the periodic table, also the name of a hacked Google AI model"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARTEX",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Hacking system that an expert likened to a robot suit for aspiring basketball players",
+    "2": "AI tool flagged by the FBI, sharing its name with a textured ceiling coating",
+    "3": "Swirly ceiling finish of old British homes, and an AI system the FBI says hackers use"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "REED",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Recruitment company whose boss says work is being literally devoured by technology",
+    "2": "Job-advertising firm, named like a marsh plant, that saw graduate adverts plunge",
+    "3": "Marsh grass that names Britain's biggest recruiter, now warning about AI and jobs"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RIPLEY",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town where a veteran bank worker now greets her old customers at a shared hub",
+    "2": "Derbyshire town piloting a beefed-up banking hub, and sharing a name with an Alien heroine",
+    "3": "Sigourney Weaver's Alien role shares its name with this Derbyshire banking-hub town"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PRINTER",
+   "article": "a20",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Office machine so rare at shared bank sites that customers trek to libraries",
+    "2": "Device missing from most banking hubs, leaving people unable to get paper statements",
+    "3": "Machine that turns files into paper, which fewer than 20 banking hubs have"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird half-naming a secretive fraud test that went rummaging on users' computers",
+    "2": "Songbird in the codename of the scrapped Anthropic tool: Umber ...",
+    "3": "Small seed-eating bird, like those Darwin studied, in the name of a scrapped Anthropic tool"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BUCKET",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Container a cybersecurity boss invoked to show how fast trust can be lost",
+    "2": "Vessel in George Kurtz's jibe at Anthropic: trust is earned in drips, lost in this",
+    "3": "Pail that a CrowdStrike chief said Anthropic had just filled with lost trust"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "AERIAL",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rooftop gadget that feeds sets facing a guide-wrecking date bug in 2038",
+    "2": "Antenna that beams Freeview into homes, where some TVs may falter in 2038"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 96
+   }
+  },
+  {
+   "answer": "GANESH",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Deity whose steel likeness was unveiled at a champagne launch for a now-empty mill",
+    "2": "Elephant-headed god sculpted in steel to bring Sanjeev Gupta's Welsh plant good luck",
+    "3": "Hindu remover of obstacles, whose statue failed to save Gupta's Newport steelworks"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MAGPIES",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that form a union in a prize-winning tale now suspected of being machine-written",
+    "2": "Black-and-white birds in the title of a disputed $15,000 Australian story",
+    "3": "Newcastle United's nickname, and the birds in a story at the centre of an AI row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JACARANDA",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Literary journal, proudly human-made, that pulled two pieces after an AI probe",
+    "2": "Queensland journal named after a purple-flowering tree that dropped an author's work",
+    "3": "Tree famous for purple blossom, and a journal caught up in an Australian AI writing row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FURPHY",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Australian story prize, its name also local slang for a rumour, probing an AI claim",
+    "3": "Aussie slang for a tall tale, and a writing prize now investigating its winner"
+   },
+   "quality": {
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CEEFAX",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Retro information service an intergalactic candidate pledged to bring back",
+    "2": "BBC teletext service that Count Binface promised to revive in his election bid",
+    "3": "The BBC's blocky pre-internet text pages, revived only as a Binface campaign promise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MEWS",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Type of house a reality star scornfully compared with her own mansion",
+    "2": "Converted-stables home that Amanda was mocked for owning on Real Housewives",
+    "3": "Former stable street, as found in Belgravia, that featured in a Real Housewives put-down"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SANDERO",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Car model that prompted a regional newsreader's cheeky quip about seeking an escort",
+    "2": "Budget Dacia hatchback behind Peter Levy's on-air joke on Look North",
+    "3": "Dacia's cheap hatchback, a Top Gear running joke, that set off a Look North quip"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DRYER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Washroom appliance a bin-headed candidate vowed to move away from a urinal",
+    "2": "Hand-blowing gadget in an Uxbridge pub that Count Binface pledged to relocate",
+    "3": "Hot-air machine for wet hands or laundry, which featured in a Binface manifesto"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EGG",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Breakfast item that Glinda dislikes in a Saturday Night Live UK skit",
+    "3": "Humpty Dumpty's form, and the food in a catchy Saturday Night Live UK line"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BEAVERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals hunted by the hundred in a slapstick film with a video-game style shop",
+    "2": "Dam-building animals numbering in the hundreds in the title of a game-like comedy",
+    "3": "Dam builders that star, by the hundred, in a retro comedy borrowing from video games"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NUNS",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Habit-wearing order that declared a film director a saint on a Kent beach",
+    "2": "Gay male Sisters who canonised Derek Jarman: what kind of religious women do they play?",
+    "3": "Whoopi Goldberg hid among them in Sister Act; a troupe of them 'sainted' Derek Jarman"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "MINEHEAD",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seaside town that produced a reader's favourite duo, makers of Massive Champion",
+    "2": "Somerset resort town, home of the dance act Getdown Services",
+    "3": "Somerset seaside town with a Butlin's, and home to the duo Getdown Services"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MARGATE",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Resort where a hot basement gig won over a 63-year-old who'd never heard of the band",
+    "2": "Kent seaside town where a reader discovered the Tara Clerkin Trio",
+    "3": "Kent resort of Turner and Tracey Emin, where a reader found a favourite new trio"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SAWMILL",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Timber workplace where the father of a soon-to-be-100 soprano earned his living",
+    "2": "Wood-cutting works in Mississippi where Leontyne Price's father had his job",
+    "3": "Place where logs become planks, and where opera great Leontyne Price's dad worked"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NANNY",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Household employee a rich Copenhagen widower plans to marry, secrets and all",
+    "2": "Childminder with a possible hidden past in the Danish drama Woman Unknown",
+    "3": "Job of Mary Poppins, and of the mystery bride-to-be in the film Woman Unknown"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TORCH",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Emergency-kit item listed by a government campaign that forgot about books",
+    "2": "Handheld light that a crime fiction researcher saw advised, while novels were left out",
+    "3": "The Statue of Liberty holds one; UK advice says stock one, but says nothing of books"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55,
+    "3": 99
+   }
+  },
+  {
+   "answer": "RULLI",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Backup keeper whose 'sweeper' style earns trust as a teammate's blunders pile up",
+    "2": "Argentine goalkeeper taking Donnarumma's place at Manchester City",
+    "3": "City's stand-in keeper, who once beat David De Gea in a Europa League final shootout"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "FALSTAFF",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Comic knight a cricket writer imagined crashing a tomb, to sum up a batter's brief fun",
+    "2": "Shakespeare's fat jester, likened to Harry Brook's ill-timed cameo in Centurion",
+    "3": "Bawdy knight of Henry IV, invoked to mock England's batting against South Africa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GENIUS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Label a captain used to defend a batter who got out trying to launch a ball into orbit",
+    "2": "Flattering word Joe Root used for Harry Brook after a heavy Test defeat",
+    "3": "What Einstein was, and what Joe Root insists Harry Brook is despite a poor series"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TRIBE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter whose eye operation left England shuffling their order and calling for cover",
+    "2": "England's Asa, ruled out of the South Africa series, whose name also means a clan",
+    "3": "Word for a clan, and the England batter Asa who needed eye surgery on tour"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 92,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FROGS",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Red amphibians by name, handing out icy poles to sweltering cricket fans",
+    "2": "Red ... Australia: volunteers who kept Boxing Day Test crowds watered in 40C heat",
+    "3": "Kermit's kind, whose red namesakes handed water to fans at a roasting MCG"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CAULDRON",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "2": "Bubbling pot used to describe the MCG as temperatures topped 40C",
+    "3": "Macbeth's witches stir one; Australia's batters were stuck in the sizzling MCG version"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TIGERS",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "1": "Big-cat nickname of a side whose proud unbeaten home run ended five-nil",
+    "2": "Striped nickname of Hull, thrashed at home by Leeds",
+    "3": "Big cats whose name Hull City wear, mauled 5-0 by Leeds"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 97,
+    "3": 99
+   }
+  },
+  {
+   "answer": "CROSSBAR",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Piece of woodwork a forward somehow struck with the goal gaping after half-time",
+    "2": "Horizontal part of the goal that Marmoush hit when Spurs should have scored again",
+    "3": "Goalframe beam that denied Tottenham's Omar Marmoush a second against Brighton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 94
+   }
+  },
+  {
+   "answer": "MALAWI",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Nation nicknamed the Scorchers, heading to a first World Cup with two star sisters",
+    "2": "African country of the Chawinga sisters and midfielder Rose Kadzere",
+    "3": "Lake-filled African nation set for its debut at the Women's World Cup in Brazil"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BYLINE",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Pitch marking a teenage winger reached before failing to pick out a teammate",
+    "2": "Goal line that Max Dowman dribbled to against Palace, says Mikel Arteta",
+    "3": "Reporter's name credit, or the line Arsenal's Max Dowman raced to against Palace"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COTTAGE",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of Kent bolt-hole where a film invents a hug between two estranged men",
+    "2": "Prospect ..., the Dungeness home where Elsinore stages a reconciliation",
+    "3": "Small country house like Anne Hathaway's; Derek Jarman's in Dungeness appears in Elsinore"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BLOWTORCH",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Fiery tool that Australian cricket is said to be under as its men's team struggles",
+    "2": "Flame-throwing workshop tool describing the heat of scrutiny on Australia's Test side",
+    "3": "Plumber's flame tool, a metaphor for pressure on Australian cricket during the Ashes-free summer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  }
+ ]
+}

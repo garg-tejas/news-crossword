@@ -1,0 +1,117 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.8,
+  "entertainment_fan": 5.74,
+  "current_affairs_fan": 5.87
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.78,
+  "entertainment_fan": 0.768,
+  "current_affairs_fan": 0.766
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports and entertainment fans landed in the band with 6 of 8, close to the predicted 5.8 and 5.74. The current affairs fan solved 7 against a predicted 5.87, so the puzzle was slightly too easy for that reader, which is a matter for the refitted solve model. All the misses were on level 1 clues outside the reader's own topic: PULP (sports fan at __L_), RIPLEY (sports fan at ______, entertainment fan at __P___) and RULLI (entertainment and current affairs fans at R__L_). Each of those was solved by the fan of its topic, RIPLEY and RULLI with no crossing letters, so level 1 worked as intended. The level 1 clues named their category (town, band, keeper) and no reader entered a wrong answer, which fits R3. All four level 3 answers (BRIGHTON, RUGBY, TORCH, NUNS) were solved by every reader, which fits R1, while R2 was not tested because no personal or pet name appeared at level 2 or 3. The news half of the TORCH clue ('UK advice says stock one, but says nothing of books') is cryptic because it never says what the advice is about, but everyone solved it, so one clue is not enough to justify a new rule and I am leaving the playbook unchanged.",
+ "weights": {
+  "intercept": [
+   0.584,
+   0.7391,
+   0.4936
+  ],
+  "own_topic": [
+   2.0945,
+   2.1359,
+   0.7335
+  ],
+  "headline_self": [
+   0.8326,
+   0.7078,
+   0.8231
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0391,
+   0.0364,
+   0.6889
+  ],
+  "clue_overlap": [
+   0.0065,
+   0.044,
+   0.6903
+  ],
+  "directness": [
+   0.5052,
+   0.4998,
+   0.5429
+  ],
+  "off_x_directness": [
+   0.3887,
+   0.3782,
+   0.726
+  ],
+  "guessable": [
+   1.2032,
+   1.2665,
+   0.5783
+  ],
+  "length": [
+   0.3645,
+   0.2538,
+   0.4351
+  ],
+  "crossings": [
+   0.0923,
+   0.0596,
+   0.4591
+  ],
+  "is_sports_fan": [
+   0.1178,
+   0.0656,
+   0.4362
+  ],
+  "is_entertainment_fan": [
+   0.0563,
+   0.0225,
+   0.435
+  ],
+  "is_current_affairs_fan": [
+   -0.0281,
+   0.0967,
+   0.4366
+  ]
+ },
+ "rule_changes": [],
+ "rejected_edits": [],
+ "playbook_size": 3
+}

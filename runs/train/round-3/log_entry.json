@@ -1,0 +1,126 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.93,
+  "entertainment_fan": 5.77,
+  "current_affairs_fan": 5.61
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.727,
+  "entertainment_fan": 0.754,
+  "current_affairs_fan": 0.739
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports and entertainment fans landed in band at 6 each. The current affairs fan reached 7 against a predicted 5.61, so the puzzle ran slightly easy for that reader, partly because they got the off-topic PLONKER from P_ON___. That is a difficulty matter for the refitted solve model, not the playbook. The level 3 clues worked as R1 intends: OCEAN, SPAIN, PASTY and COYOTES were solved by all three readers, often with no letters in place. The one fairness flaw was GRASS, where the entertainment and current affairs fans both entered CASES at ____S. Its clue called the answer only a 'browning souvenir', which never says what sort of thing is wanted, and the capitalised opening word may also have suggested the Browning gun name. By contrast, 'Insult' for PLONKER and 'ale maker' for PILOT named the category plainly. R2 was barely tested, as no answer was a name known only from one story, so both existing rules stay as they are.",
+ "weights": {
+  "intercept": [
+   0.4353,
+   0.584,
+   0.4869
+  ],
+  "own_topic": [
+   2.0276,
+   2.0945,
+   0.7399
+  ],
+  "headline_self": [
+   0.7821,
+   0.8326,
+   0.8012
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0246,
+   0.0391,
+   0.6881
+  ],
+  "clue_overlap": [
+   0.0347,
+   0.0065,
+   0.6899
+  ],
+  "directness": [
+   0.5152,
+   0.5052,
+   0.5465
+  ],
+  "off_x_directness": [
+   0.3513,
+   0.3887,
+   0.7117
+  ],
+  "guessable": [
+   1.1682,
+   1.2032,
+   0.605
+  ],
+  "length": [
+   0.3247,
+   0.3645,
+   0.4437
+  ],
+  "crossings": [
+   0.0298,
+   0.0923,
+   0.4601
+  ],
+  "is_sports_fan": [
+   0.2018,
+   0.1178,
+   0.437
+  ],
+  "is_entertainment_fan": [
+   0.1045,
+   0.0563,
+   0.4371
+  ],
+  "is_current_affairs_fan": [
+   -0.1975,
+   -0.0281,
+   0.436
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "At level 1, name what kind of thing the answer is, such as a plant, an insult or a company, and not only the part it plays in the story. A loose role word like souvenir or item hides what is being asked and lets unrelated answers fit.",
+   "reason": "A level 1 clue may be closed to people who missed the article, but it should still tell them what sort of word is wanted, so that a miss feels fair and a wrong entry is not equally defensible.",
+   "evidence": "GRASS (level 1, 'Browning souvenir that a reporter keeps in little labelled bags on a dresser') drew the same wrong answer, CASES, from both the entertainment and current affairs fans at ____S. PLONKER ('Insult whose repetition...') and PILOT ('Local ale maker...') stated their category, and neither drew a shared wrong answer.",
+   "expectation": "Wrong guesses at level 1 clues will belong to the category the clue names, and no two readers will enter the same wrong answer from a different category."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 3
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "###COPPER",
+  "######O##",
+  "M####MUSK",
+  "A#####N##",
+  "C##SANDY#",
+  "P#A###L##",
+  "H#LAMPARD",
+  "E#D###N##",
+  "EFIRA#D##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "COPPER",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Reddish metal of old pennies, and of the phone network BT is switching off",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
+    "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "POUNDLAND",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "British budget shop where Beckham's company objects to his scent being sold",
+   "topic": "sports",
+   "source": {
+    "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MACPHEE",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Dead-ball guru tipped for a festive bonus after a tenth league goal from his routines",
+   "topic": "sports",
+   "source": {
+    "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+    "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MUSK",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Tycoon who, a court heard, threw a lavish party in a haunted mansion",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SANDY",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Social media user who was mistaken for a random poster until her family tie emerged",
+   "topic": "entertainment",
+   "source": {
+    "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+    "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ALDI",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "clue": "German-owned grocer, Lidl's great rival, whose Christmas takings failed to grow",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LAMPARD",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Chelsea's record goalscorer, now a manager, who raged at VAR as Coventry lost",
+   "topic": "sports",
+   "source": {
+    "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "EFIRA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Actor who mastered a new language in two months inside her 'Virginia Woolf room'",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+    "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "6D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "7A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "3D",
+     "guess": "MACPHEE"
+    },
+    {
+     "word": "8A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "8A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "7A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "6D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "4A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3D",
+     "guess": "ROUTINE"
+    },
+    {
+     "word": "5A",
+     "guess": "SANDY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "4A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "6D",
+     "guess": "ALDI"
+    },
+    {
+     "word": "8A",
+     "guess": "EFIRA"
+    },
+    {
+     "word": "7A",
+     "guess": "LAMPARD"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
