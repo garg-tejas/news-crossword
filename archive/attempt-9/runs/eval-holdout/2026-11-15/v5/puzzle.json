@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-15",
+ "grid": [
+  "##M######",
+  "CHIMNEY##",
+  "O#R######",
+  "L#R######",
+  "E#E#KANE#",
+  "S#N##C#A#",
+  "L####OKRA",
+  "ARMOUR#P#",
+  "W####N#S#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MIRREN",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Star who uses dark lenses, a wig and a seemingly vanishing neck to become a novelist",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘She was a monster’: the real Patricia Highsmith, by the people who knew her",
+    "url": "https://www.theguardian.com/books/2026/nov/15/she-was-a-monster-the-real-patricia-highsmith-by-the-people-who-knew-her",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "CHIMNEY",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Santa's way in, and a girl's way up to another world in a new Glyndebourne opera",
+   "topic": "entertainment",
+   "source": {
+    "title": "Spark review – Glyndebourne Youth Opera light up a terrific new show of monsters and magic",
+    "url": "https://www.theguardian.com/music/2026/nov/15/spark-review-glyndebourne-youth-opera-lucy-armstrong",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "COLESLAW",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Salad from Craigavon riding in a lorry stuck for nine hours",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pasta, pies and paperwork errors: the reality of Brexit food checks",
+    "url": "https://www.theguardian.com/politics/2026/nov/15/drivers-delays-brexit-food-checks",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Captain who crept back to the touchline after an official sent him to the bench",
+   "topic": "sports",
+   "source": {
+    "title": "Three Lions’ win over Spain comes in two acts: the first superb, the second heroic",
+    "url": "https://www.theguardian.com/football/2026/nov/15/england-superb-heroic-spain-nations-league",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ACORN",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Community union that marched water bosses to the negotiating table",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Nobody else is going to save us’: the direct action group taking on the UK’s banks, bailiffs and water firms",
+    "url": "https://www.theguardian.com/business/2026/nov/15/acorn-union-direct-action-uk-banks-bailiffs-water-firms",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "EARPS",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Former England number one whose saves for London City Lionesses foiled Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "Mary Earps frustrates Arsenal as London City Lionesses earn battling draw",
+    "url": "https://www.theguardian.com/football/2026/nov/15/arsenal-london-city-lionesses-womens-super-league-wsl-match-report",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "OKRA",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "Vegetable also called ladies' fingers, savoured on a food writer's trip to Uganda",
+   "topic": "other",
+   "source": {
+    "title": "‘Like many men of his generation, he tends to push his feelings down from his heart to his toes’: Meera Sodha on her father’s homecoming",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/nov/15/meera-sodha-father-homecoming-uganda",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ARMOUR",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Metal suit of knights, its shine questioned as Wimbledon's £87m deal collapsed",
+   "topic": "sports",
+   "source": {
+    "title": "AFC Wimbledon, a failed £87m investment bid and the challenge for fan ownership",
+    "url": "https://www.theguardian.com/football/2026/nov/15/afc-wimbledon-a-failed-87m-investment-bid-and-the-challenge-for-fan-ownership",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ARMOUR"
+    },
+    {
+     "word": "6A",
+     "guess": "OKRA"
+    },
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "2A",
+     "guess": "CHIMNEY"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "COLESLAW"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "2A",
+     "guess": "CHIMNEY"
+    },
+    {
+     "word": "6A",
+     "guess": "OKRA"
+    },
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "7A",
+     "guess": "ARMOUR"
+    },
+    {
+     "word": "3A",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "COLESLAW"
+    },
+    {
+     "word": "4D",
+     "guess": "ACORN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "COLESLAW"
+    },
+    {
+     "word": "6A",
+     "guess": "OKRA"
+    },
+    {
+     "word": "4D",
+     "guess": "ACORN"
+    },
+    {
+     "word": "5D",
+     "guess": "EARPS"
+    },
+    {
+     "word": "2A",
+     "guess": "CHIMNEY"
+    },
+    {
+     "word": "7A",
+     "guess": "ARMOUR"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

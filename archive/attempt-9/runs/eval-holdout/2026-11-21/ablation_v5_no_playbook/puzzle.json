@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-21",
+ "grid": [
+  "####S#F##",
+  "##A#I#I##",
+  "#BRUSSELS",
+  "##T#T#L#C",
+  "TEE#E#D#H",
+  "E#T#R#E#U",
+  "S#A###R#M",
+  "L#######E",
+  "A###GREER"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SISTER",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Family member who gives her name to SNL's viral sketch about looking after Dad",
+   "topic": "entertainment",
+   "source": {
+    "title": "SNL’s skit Sister captures the quiet agony of caregiving for women: ‘I’ve never felt seen like that’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/snl-sister-caregiving",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FIELDER",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Film-maker who chose long, nose-to-nose stares over examining any evidence",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything’s vibes-check approach is an insult to objective truth",
+    "url": "https://www.theguardian.com/film/2026/nov/21/you-can-see-everything-vibes-truth-elizabeth-holmes-nathan-fielder",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ARTETA",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Arsenal boss sweating on his goalkeeper's fitness after a Tyneside draw",
+   "topic": "sports",
+   "source": {
+    "title": "‘Obviously it’s not good’: Arteta sweating over David Raya’s fitness after injury",
+    "url": "https://www.theguardian.com/football/2026/nov/21/david-raya-shoulder-injury-arsenal-newcastle-mikel-arteta",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BRUSSELS",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "City where 'brainstorming' chats could explore putting rejoining on the table",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rejoining EU ‘on the table’ as UK makes deals on trade and young people",
+    "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SCHUMER",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Veteran who sees it as his job to 'keep the left' onside with a key ally",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Race to lead Senate Democrats the latest battlefield in party’s tussle over Israel",
+    "url": "https://www.theguardian.com/us-news/2026/nov/21/senate-democrats-chuck-schumer-chris-van-hollen",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TEE",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Small ball support at the centre of a Filipino drama about privilege on the fairways",
+   "topic": "entertainment",
+   "source": {
+    "title": "From You Can See Everything to Take That: your complete entertainment guide to the week ahead",
+    "url": "https://www.theguardian.com/culture/2026/nov/21/going-out-staying-in-entertainment-guide-week-ahead-you-can-see-everything-take-that",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "TESLA",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "Elon Musk's car firm, whose boss says robot makers must crack the hand",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘The doom of humanity’: will the quest to make robotic hands render us obsolete?",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "GREER",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Former defender who plots each recruit's development while the club is still signing him",
+   "topic": "sports",
+   "source": {
+    "title": "Brighton are rocking the Premier League elite. But can they mount a title tilt?",
+    "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge",
+    "published_date": "2026-11-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "SISTER"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "7A",
+     "guess": "GREER"
+    },
+    {
+     "word": "6D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "6A",
+     "guess": "TEE"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "5D",
+     "guess": "SWEEPER"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": "SISTER"
+    },
+    {
+     "word": "6A",
+     "guess": "TEE"
+    },
+    {
+     "word": "2D",
+     "guess": "FIELDER"
+    },
+    {
+     "word": "6D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "6D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "6A",
+     "guess": "TEE"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1D",
+     "guess": "SISTER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

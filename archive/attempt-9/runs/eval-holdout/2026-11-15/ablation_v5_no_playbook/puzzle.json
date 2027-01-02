@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-15",
+ "grid": [
+  "####M####",
+  "MIRREN###",
+  "A#A#G###L",
+  "R#N#A#I#Y",
+  "A#K#S#C#S",
+  "D#I#PLATE",
+  "O#N#E#H#T",
+  "N##VENN#T",
+  "A###D###E"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MEGASPEED",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Fast-sounding datacentre firm that escaped a national security blacklist",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Jensen Huang lost his mind’: how AI’s smartest man fell for the world’s oldest trick",
+    "url": "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "MIRREN",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Oscar winner for The Queen, now playing a prickly author with a tank of snails",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘She was a monster’: the real Patricia Highsmith, by the people who knew her",
+    "url": "https://www.theguardian.com/books/2026/nov/15/she-was-a-monster-the-real-patricia-highsmith-by-the-people-who-knew-her",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MARADONA",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Argentine great whose 'Hand of God' goal still rankles with an old England defender",
+   "topic": "sports",
+   "source": {
+    "title": "Terry Butcher: ‘I’ve learned to live with the Hand of God goal better’",
+    "url": "https://www.theguardian.com/football/2026/nov/15/terry-butcher-ive-learned-to-live-with-the-hand-of-god-goal-better",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RANKIN",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Senior pro who scolded a young defender for ignoring orders, even though he had just scored",
+   "topic": "sports",
+   "source": {
+    "title": "Record-breaking Andy Robertson is Scotland’s finest captain",
+    "url": "https://www.theguardian.com/football/2026/nov/15/record-breaking-andy-robertson-is-scotlands-finest-captain",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "LYSETTE",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Actor who expected a series regular role and a house, but found the phone stopped ringing",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘No one wants us any more’: how Hollywood turned its back on trans actors",
+    "url": "https://www.theguardian.com/culture/2026/nov/15/hollywood-trans-actors",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ICAHN",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "Little stadium likened to an 1890s ground dropped beneath a New York bridge",
+   "topic": "sports",
+   "source": {
+    "title": "Hopkins’ late stunner sends Kansas City past Gotham and into NWSL final",
+    "url": "https://www.theguardian.com/football/2026/nov/15/kansas-city-current-gotham-fc-nwsl-semi-final-haley-hopkins",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PLATE",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "clue": "Thick sheet metal at the heart of doubts over British steel for warships",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Troubled Scottish steel supplier raises questions over Royal Navy contracts",
+    "url": "https://www.theguardian.com/business/2026/nov/15/liberty-steel-dalzell-scotland-royal-navy-contracts-warships",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "VENN",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Logician whose circle diagrams popped up in John Mulaney's latest SNL episode",
+   "topic": "entertainment",
+   "source": {
+    "title": "Saturday Night Live: is John Mulaney the best modern host we have?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/15/saturday-night-live-john-mulaney-host",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "VENN"
+    },
+    {
+     "word": "2D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "2A",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "5D",
+     "guess": "ICAHN"
+    },
+    {
+     "word": "3D",
+     "guess": "RANKIN"
+    },
+    {
+     "word": "6A",
+     "guess": "PLATE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "VENN"
+    },
+    {
+     "word": "2A",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "2D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "4D",
+     "guess": "LYSETTE"
+    },
+    {
+     "word": "6A",
+     "guess": "PLATE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "VENN"
+    },
+    {
+     "word": "2D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "2A",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "6A",
+     "guess": "PLATE"
+    },
+    {
+     "word": "1D",
+     "guess": "MEGASPEED"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "REBUKE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

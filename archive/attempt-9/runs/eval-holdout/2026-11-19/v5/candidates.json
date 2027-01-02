@@ -1,0 +1,1426 @@
+{
+ "proposed": 74,
+ "rejected_by_code": [
+  {
+   "answer": "SANDPAPER",
+   "why": "duplicate"
+  },
+  {
+   "answer": "BROOK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "SEYFRIED",
+   "why": "duplicate"
+  },
+  {
+   "answer": "PANAMA",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "ARSENAL",
+   "levels": [
+    "1"
+   ],
+   "why": "1: 'left needing West Ham next' is garbled and misstates the situation; West Ham is simply the next fixture."
+  },
+  {
+   "answer": "EGO",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Frank did not say everyone in his job has an ego; the article only has 'you've all got an ego'."
+  },
+  {
+   "answer": "DEPOP",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Depop was founded in Italy, not Britain; it later based itself in London. The article does not support 'British-founded'."
+  },
+  {
+   "answer": "CYMRAEG",
+   "levels": [
+    "1"
+   ],
+   "why": "1: it was actor Llŷr Ifans, not the droid, who called Welsh the best language."
+  },
+  {
+   "answer": "DICE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: dice are not 'board-game throwers'; the definition is wrong and confusing."
+  },
+  {
+   "answer": "BELL",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARSENAL",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "London club whose women had one shot to their French visitors' 12 in a first half",
+    "3": "Club nicknamed the Gunners, beaten 2-0 at home in the Women's Champions League"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FULHAM",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose record signing says the fans are close enough to reach out and touch him",
+    "2": "London club where a young striker is staying calm through a long wait for another goal",
+    "3": "Club at Craven Cottage that paid a record fee to prise a striker from Real Madrid"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PALACE",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club that sent an SOS to a globe-trotting pundit while he was visiting family",
+    "2": "Bottom-of-the-table club that has turned to a former Brentford boss to stop leaking goals",
+    "3": "Selhurst Park club, the Eagles, now being managed by Thomas Frank"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium where a new head coach wants his players to be 'protagonists' on his first outing",
+    "2": "Ground where Manchester United's new boss will make his debut, urging players to show no fear",
+    "3": "Liverpool's famous home, where Mauricio Pochettino begins life as Manchester United manager"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 35,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricketer whose manager urges doubters to go back and read the interview transcript",
+    "2": "Test captain who insists his story has not changed since a scandal in Cape Town",
+    "3": "Australian fast-bowling skipper under fresh pressure over the 'sandpapergate' affair"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 10,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Item that one tabloid offered readers 'an idiot's guide' to using, in a row that won't go away",
+    "2": "Rough material at the heart of a cricket cheating saga that British papers are relishing",
+    "3": "Abrasive sheet Cameron Bancroft was caught using to tamper with a cricket ball"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BROOK",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain praised as smarter than people think, even in a series where his bat stayed quiet",
+    "2": "England's white-ball skipper, whose tactical brain wowed his coach as the runs dried up",
+    "3": "Harry who leads England's one-day cricketers, fresh from turning over the world champions"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SURREY",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "County club lining up a former cage fighter for its top coaching job",
+    "2": "Cricket county hoping a former captain will come home to the Oval as head coach",
+    "3": "Oval-based county that has signed Jimmy Anderson and wants Adam Hollioake back"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SYRIA",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Country whose young women footballers were once stranded for days at an airport",
+    "2": "Nation where girls' football is reviving after 14 years of upheaval, with youth titles to show",
+    "3": "Country, capital Damascus, where women's football is rebuilding after the fall of Assad"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FIFA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Organisation that wants currency fees waived, though it sits on billions in reserves",
+    "2": "Sports body at odds with ministers over tax breaks for a 2035 tournament in the UK",
+    "3": "Football's world governing body, led by Gianni Infantino, seeking a tax-free Women's World Cup"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor accused in a wave of jokes of coming for everybody's job, even 90,000 new ones",
+    "2": "Film star the government teased online after his late swoop for a coveted spy role",
+    "3": "Twilight heart-throb who has landed the role of the new 007"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BUCKLEY",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose old T-shirts have become pricey treasures for a new crowd of lovesick young fans",
+    "2": "Nineties singer-songwriter that gen Z has crowned the 'yearner final boss' on TikTok",
+    "3": "Jeff who sang a much-loved Hallelujah and made the album Grace, now a hit with gen Z"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress phoned by film-makers to act out the scenes they had been unable to shoot",
+    "2": "Star of the miniseries The Dropout who pops up in a documentary about the woman she played",
+    "3": "Mamma Mia! actress roped into Nathan Fielder's new film about a convicted fraudster"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 65,
+    "3": 60
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film subject who flinches at clips of an actress yet sits stony-faced through a comedy classic",
+    "2": "Convicted fraudster who let a comedian film her in the weeks before she went to prison",
+    "3": "Theranos founder, famed for a bogus blood-testing box, now starring in a documentary"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GARNER",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress playing a maths whizz whose on-off romance runs entirely on her own open terms",
+    "2": "Screen star who plays Caroline Ellison in a breakneck drama about a crypto collapse",
+    "3": "Julia of Ozark fame, now starring in the FTX drama The Altruists"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Musical whose creator doubts anyone could top the filmed stage version we already have",
+    "2": "Record-breaking stage show that its composer refuses to turn into a proper movie",
+    "3": "Lin-Manuel Miranda's rapping hit about a US founding father, ruled out for a film remake"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 55,
+    "3": 98
+   }
+  },
+  {
+   "answer": "VADER",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen villain who now speaks with the accent of the Wrexham area",
+    "2": "Helmeted baddie voiced by Mark Lewis Jones at a red-carpet premiere in Cardiff",
+    "3": "Star Wars villain in black who now breathes heavily and threatens rebels in Cymraeg"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "WELSH",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Language that an actor says gives a dark lord ancient, poetic authority",
+    "2": "Language in which a droid now chatters for a Christmas Day television treat",
+    "3": "Language of Cymru, into which the original Star Wars film has just been dubbed"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 40,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BELFAST",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a young actor once played a knight on a chessboard in an oddball Shakespeare show",
+    "2": "Home city that a rising star of The Altruists calls the best in the world",
+    "3": "Northern Ireland's capital, which shaped actor Anthony Boyle and his storytelling"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon who says he feels 'pretty foolish' and would spend less if he could rewind the clock",
+    "2": "Billionaire who now denies being Maga after pouring a fortune into Republican campaigns",
+    "3": "Tesla and SpaceX boss who says his huge midterm election splurge had 'failed'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose headhunters have been ringing the boss of a Cambridge chip designer",
+    "2": "Chip giant hunting for a new chief after its co-founder's dramatic exit",
+    "3": "AI chipmaking colossus that has ruled out bringing Jensen Huang back as boss"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANTHROPIC",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose boss rang an opening bell as its shares leapt, then slid back by the close",
+    "2": "AI firm whose record-breaking stock market debut valued it at over a trillion dollars",
+    "3": "Maker of the Claude chatbot, now trading on the US stock market"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where leaders hope to make it easier to trade cheese, wine and flowers",
+    "2": "European city hosting a long-awaited summit on easing Brexit red tape",
+    "3": "Belgian capital where Andy Burnham is meeting Ursula von der Leyen for talks"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "STAMP",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Small purchase that went up by 10p in April, to the grumbles of customers",
+    "2": "Sticky item now costing £1.80 for first class, though the post often arrives late",
+    "3": "Thing you lick or peel for an envelope, pricier despite Royal Mail missing its targets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TYPHOON",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Aircraft that a union wants ordered at once to keep Lancashire's factories busy",
+    "2": "Fighter jet that Turkey is buying, though the order may not stop job cuts at its maker",
+    "3": "Eurofighter jet, named after a violent tropical storm, that BAE builds in Britain"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLEVERLY",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who 'struggled with his hearing' when a reporter mentioned the B-word",
+    "2": "Former foreign secretary who has just won his party's race to be mayoral candidate",
+    "3": "James, the ex-home secretary now bidding to take Sadiq Khan's job as London mayor"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PANAMA",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Country threatening to block any climate deal, complaining of endless speeches",
+    "3": "Central American nation, famous for its canal, taking a tough stand at Cop31"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 10,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CAMDEN",
+   "article": "a17",
+   "topic": "other",
+   "clues": {
+    "2": "London borough whose special school has won a World's Best School prize",
+    "3": "North London borough, home of a famous market, running a prize-winning Swiss Cottage school"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BANGERS",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Sausage-like nickname used by an old teammate glad to see him get things off his chest",
+    "2": "Nickname David Warner uses for the player whose 4,000-word account has rocked cricket",
+    "3": "David Warner's nickname for Cameron Bancroft, also what Britons serve with mash"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 75
+   }
+  },
+  {
+   "answer": "VANILLA",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Flavour used to describe the ordinary methods of ball care that 'weren't cutting it'",
+    "2": "Ice-cream flavour Bancroft used for plain old ball-shining, which wasn't working",
+    "3": "Plain ice-cream flavour Bancroft borrowed to describe legal ways of shining a cricket ball"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SABR",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Four-letter title of a book whose claim that 'all of us' were to blame reopened an old saga",
+    "2": "Title of the Usman Khawaja autobiography that reignited the ball-tampering row",
+    "3": "Usman Khawaja's book, its short title one letter away from a cavalry sword"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 45
+   }
+  },
+  {
+   "answer": "COLT",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Young animal a coach likened an injured prospect to, saying only the good ones break down",
+    "2": "Young horse that Brendon McCullum compared Jacob Bethell to, needing careful handling",
+    "3": "Young male horse England's white-ball coach invoked to describe the injured Jacob Bethell"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FINCH",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Rookie head coach, feathered by name, stepping into a job vacated by a promoted big hitter",
+    "2": "Former Australian one-day captain, bird by name, set to coach MI London",
+    "3": "Aaron, the ex-Australia cricket captain lined up to replace Kieron Pollard at MI London"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 93
+   }
+  },
+  {
+   "answer": "HOLLIOAKE",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Former skipper and one-time cage fighter who may be 'coming home' to the top coaching job",
+    "2": "Ex-England all-rounder, once Surrey captain, tipped to return as the county's head coach",
+    "3": "Adam who captained Surrey to titles and led Kent to promotion, now wanted back at the Oval"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COTTAGE",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Humble dwelling, in name, where a young forward loves how fans can reach out and touch him",
+    "2": "Small house in the name of the riverside ground where Gonzalo García now plays",
+    "3": "Craven ___, Fulham's home, where García netted a Carabao Cup beauty"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90,
+    "3": 99
+   }
+  },
+  {
+   "answer": "ARBELOA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who told a young striker the project would take time but that he needed him",
+    "2": "Former Real Madrid coach under pressure at Fulham, who brought García with him",
+    "3": "Álvaro, the ex-Liverpool and Spain full-back now managing Fulham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "EGO",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Part of the personality a new manager says everyone has, though some control it better",
+    "2": "Sense of self-importance Thomas Frank admits we all have, as he seeks to prove a point"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92
+   }
+  },
+  {
+   "answer": "SOS",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Distress signal, in effect, that reached a travelling pundit as he visited friends and family",
+    "2": "Emergency call, in three letters, that Crystal Palace sent to Thomas Frank",
+    "3": "Three-letter distress call Palace made to Frank after slumping to the foot of the league"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "VEGA",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Would-be candidate, starry by name, who kept saying he'd stand but lacked the backers",
+    "2": "Ex-Spurs defender who failed to make the ballot for the Fifa presidency",
+    "3": "Ramon, the Swiss defender whose bid to challenge Gianni Infantino fell short"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 50
+   }
+  },
+  {
+   "answer": "YEARNER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Type of person, a longing sort, whose 'final boss' a 90s singer has been crowned",
+    "2": "Word for a wistful pining type that gen Z now attaches to Jeff Buckley",
+    "3": "Person who aches with unrequited desire, the kind Jeff Buckley's new young fans celebrate"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BODEGA",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Type of shop where a singer would throw himself over the counter to hug a cute cat",
+    "2": "New York corner shop where Jeff Buckley's ex recalls him lunging to cuddle a cat",
+    "3": "Spanish-derived word for a New York corner store, scene of a Jeff Buckley cat story"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "DEPOP",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Resale app where shirts that were once impossible to find are now everywhere",
+    "2": "Secondhand fashion app now awash with Jeff Buckley T-shirts, one collector says"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80
+   }
+  },
+  {
+   "answer": "FIELDER",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter who gets a fraudster into an Olympic stare-out contest before she goes to prison",
+    "2": "Nathan behind The Rehearsal, whose new film studies Elizabeth Holmes up close",
+    "3": "Comic who trained as a pilot for a TV show, and could also be a cricketer at slip"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 75
+   }
+  },
+  {
+   "answer": "THERANOS",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company that promised big things from a little box, with Henry Kissinger on its board",
+    "2": "Elizabeth Holmes's disgraced biotech firm, revisited in a new documentary",
+    "3": "Silicon Valley blood-testing firm whose founder was convicted of fraud"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HOULT",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whom social media users are consoling after a late addition to a shortlist came to nothing",
+    "2": "Nicholas, pitied online for losing the James Bond role to Robert Pattinson",
+    "3": "The Great star, once the child in About a Boy, who missed out on playing 007"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GABBER",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Music genre, sounding like a chatterbox, whose clubs a sober punk visited just to observe",
+    "2": "Hard, fast Dutch-born dance style that Lorenzo Senni watched in Rimini as a 'rave voyeur'",
+    "3": "Frantic Rotterdam strain of hardcore techno that helped shape a new album by Lorenzo Senni"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ANEMOIA",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Album title meaning nostalgia for something you never actually experienced yourself",
+    "2": "Northlane's trance-infused metal album, named for a longing for times never lived",
+    "3": "Australian band Northlane's new record, its name a word for second-hand nostalgia"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 30,
+    "3": 30
+   }
+  },
+  {
+   "answer": "FLOW",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animated film a cult director watched three times in a row, calling it the only recent good one",
+    "2": "Latvian cartoon about a cat after humans vanish, adored by director Alex Cox",
+    "3": "Oscar-winning Latvian animation whose title is what a river does, praised by Alex Cox"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CYMRAEG",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Native name of the language Darth Vader now speaks in a Cardiff premiere",
+    "3": "What the Welsh call their own language, now heard in a galaxy far, far away"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GRYM",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Welsh word for the Force, as heard in the new dub of Star Wars",
+    "3": "In 'A boed i'r ___ gyda chi', the Welsh term for the Jedi's mystical power"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 8,
+    "3": 10
+   }
+  },
+  {
+   "answer": "MAUS",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Graphic novel its creator says is 'more intimate' on the page, so studios are refused",
+    "2": "Art Spiegelman's Pulitzer-winning comic that will not be adapted for the screen",
+    "3": "Spiegelman's comic in which people wear animal faces, its title German for a rodent"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TURNIP",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Root vegetable a sketch writer reckons would have outpolled a past mayoral candidate",
+    "2": "Vegetable John Crace says the Tories should have run instead of Susan Hall",
+    "3": "Humble root veg said to be a better bet for London mayor than the Tories' 2024 choice"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 25,
+    "3": 40
+   }
+  },
+  {
+   "answer": "COCKAPOO",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Crossbreed dog, ultra-needy, to which the disaster trailing a politician is compared",
+    "2": "Designer dog that calamity resembles as it follows James Cleverly around",
+    "3": "Spaniel-poodle cross John Crace uses to picture James Cleverly's clinging bad luck"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DIMLY",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Unflattering nickname for a candidate said to live several sentences behind every chat",
+    "2": "'Jimmy ___', a sketch writer's mocking name for the Tory mayoral hopeful",
+    "3": "John Crace's jibe name for James Cleverly, the opposite of what his real one suggests"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GOTHIC",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Architectural style a billionaire once claimed, along with 'dark', for his political brand",
+    "2": "'I'm dark, ___ Maga': Elon Musk's old boast, now replaced by a denial",
+    "3": "Style of Notre-Dame that Elon Musk once attached to his support for Donald Trump"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SNOOZE",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Short sleep a finance chief warns countries against, because that way they'll lose",
+    "2": "Nap the IMF boss says nations can't afford if they want to be ready for AI",
+    "3": "Alarm-clock button word in Kristalina Georgieva's blunt warning about the AI race"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRONTANAX",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Dinosaur-sounding name for a pilotless combat aircraft unveiled at an airshow",
+    "2": "BAE's new uncrewed warplane, shown off at Farnborough",
+    "3": "Name BAE gave the drone wingman that Unite wants ministers to order"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 8,
+    "3": 5
+   }
+  },
+  {
+   "answer": "TEMPEST",
+   "article": "a16",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Stormy name of a next-generation aircraft to be built in a three-nation alliance",
+    "2": "Sixth-generation fighter BAE is developing with Italy and Japan as it cuts jobs",
+    "3": "Future RAF jet sharing its name with a Shakespeare play, to be led by BAE"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 98
+   }
+  },
+  {
+   "answer": "UTILITA",
+   "article": "a18",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Pay-as-you-go company that pioneered top-ups by app and is being snapped up",
+    "2": "Prepay energy supplier near Southampton being bought by EDF",
+    "3": "Smart prepayment firm whose 1.3m customer accounts will join France's EDF"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TRUSTS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Legal arrangements, with loans, that new rules on overseas political donations must cover",
+    "3": "Legal vehicles for holding assets that complicate a planned cap on donations from abroad"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DICE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gaming cubes a charity boss says posting a letter shouldn't resemble",
+    "3": "Cubes rolled in Monopoly, likened to the gamble of first-class post arriving on time"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PANTS",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Underwear, in British English, found in the name of a denim shop now in administration",
+    "2": "General ___ Co, an Australian youth fashion chain in financial trouble",
+    "3": "Word for trousers in Australia that's also in the name of a struggling Sydney-born retailer"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DENIM",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fabric a George Street store specialised in back in 1972, before it grew into a chain",
+    "2": "Jeans fabric that General Pants Co started out selling in Sydney",
+    "3": "Hard-wearing cloth of jeans, first stock-in-trade of a troubled Australian retailer"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARM",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Limb-named company whose boss is being courted to fill a suddenly vacant top job",
+    "2": "Cambridge chip designer whose chief, Rene Haas, is wanted by Nvidia",
+    "3": "British chip firm, named like a limb, that designs the processors in most smartphones"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BELL",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Noisy object a chief executive sounded to open trading on his company's big day"
+   },
+   "quality": {
+    "1": 3
+   },
+   "guessable": {
+    "1": 92
+   }
+  },
+  {
+   "answer": "GHOST",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Spooky kind of summit campaigners fear Cop31 will be, with nothing to show",
+    "3": "Phantom label for a climate summit whose draft drops all mention of fossil fuels"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "SAND",
+   "article": "a32",
+   "topic": "other",
+   "clues": {
+    "2": "Gritty stuff an expert says a science delay would throw into the climate gears",
+    "3": "Beach material invoked as a warning that an IPCC row could jam climate progress"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FLOWERS",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Blooming goods listed with meats, cheese and wine as due to lose red tape",
+    "2": "Bouquet contents that should be easier to trade after the EU-UK summit",
+    "3": "Florists' stock set to cross the Channel more easily under a post-Brexit deal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ERASMUS",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Student exchange scheme the UK may rejoin for longer, as discussed around the Brussels summit",
+    "3": "Dutch scholar who lends his name to the EU study programme Britain is returning to"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FOOT",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Body part an economist says may already be planted in a downturn after shock job figures",
+    "2": "Lower limb Australia's economy may already have in recession, an economist warns",
+    "3": "'One ___ in recession': the verdict as Australian unemployment jumps to 4.9%"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75,
+    "3": 97
+   }
+  }
+ ]
+}

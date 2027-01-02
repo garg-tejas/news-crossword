@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-22",
+ "grid": [
+  "###R#P###",
+  "#TZOLAKIS",
+  "###B#R###",
+  "#B#Y#T#V#",
+  "LUBNER#E#",
+  "#S###I#G#",
+  "##CHEDDAR",
+  "#####G#S#",
+  "#ELSIE###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ROBYN",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Swedish pop star whose Sexistential tour had fans weeping on the dancefloor",
+   "topic": "entertainment",
+   "source": {
+    "title": "Robyn review – Swedish pop goddess delivers perfect euphoria that leaves fans crying on arena dancefloor",
+    "url": "https://www.theguardian.com/music/2026/nov/22/robyn-review-swedish-pop-goddess-delivers-perfect-euphoria-that-leaves-fans-crying-on-arena-dancefloor",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PARTRIDGE",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Norwich's most awkward TV host, a creation of one of the stars of The Trip",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘He’s open and affable – I avoid being recognised like the plague’: Steve Coogan and Rob Brydon on celebrity, friendship and their trip to the Arctic circle",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/the-trip-northern-lights-steve-coogan-rob-brydon-interview",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "TZOLAKIS",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "Goalkeeper who kept a newly promoted side afloat, once with his foot, before a late win",
+   "topic": "sports",
+   "source": {
+    "title": "McBurnie’s added-time double snatches win for Hull to shock 10-man Brighton",
+    "url": "https://www.theguardian.com/football/2026/nov/22/hull-brighton-premier-league-match-report",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BUS",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Vehicle a club captain paid for, petrol and all, when his employer's money was locked",
+   "topic": "sports",
+   "source": {
+    "title": "César Azpilicueta: ‘At Chelsea a draw was a catastrophe – if you can’t perform, you’re out’",
+    "url": "https://www.theguardian.com/football/2026/nov/22/cesar-azpilicueta-at-chelsea-a-draw-was-a-catastrophe-if-you-cant-perform-youre-out",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "VEGAS",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Casino city where Max Verstappen held off the McLarens to win, for short",
+   "topic": "sports",
+   "source": {
+    "title": "Max Verstappen claims dramatic Las Vegas F1 GP win after Ferraris collide",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-touches-perfection-in-dramatic-las-vegas-grand-prix-win",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LUBNER",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Donor whose car-glass fortune is paying for MPs to learn leadership",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour MPs sign up for leadership course to counter rightwing populism",
+    "url": "https://www.theguardian.com/politics/2026/nov/22/labour-mp-leadership-course-rightwing-populism-gary-lubner",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CHEDDAR",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Gorge-ous West Country cheese set to benefit from the new EU food deal",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK-EU food deal hailed by British firms: ‘We’re pretty aligned anyway’",
+    "url": "https://www.theguardian.com/business/2026/nov/22/uk-eu-food-sps-deal-brexit-checks",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ELSIE",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Granddaughter, 93, who answered her door and revealed century-old painted walls",
+   "topic": "entertainment",
+   "source": {
+    "title": "Exquisitely decorated home of Victorian workman David Parr wins blue plaque",
+    "url": "https://www.theguardian.com/culture/2026/nov/22/exquisitely-decorated-home-of-victorian-workman-david-parr-wins-blue-plaque-cambridge",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "5D",
+     "guess": "VEGAS"
+    },
+    {
+     "word": "7A",
+     "guess": "CHEDDAR"
+    },
+    {
+     "word": "4D",
+     "guess": "BUS"
+    },
+    {
+     "word": "2D",
+     "guess": "PARTRIDGE"
+    },
+    {
+     "word": "3A",
+     "guess": "TZOLAKIS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "2D",
+     "guess": "PARTRIDGE"
+    },
+    {
+     "word": "5D",
+     "guess": "VEGAS"
+    },
+    {
+     "word": "8A",
+     "guess": "ELSIE"
+    },
+    {
+     "word": "7A",
+     "guess": "CHEDDAR"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LUBNER"
+    },
+    {
+     "word": "1D",
+     "guess": "ROBYN"
+    },
+    {
+     "word": "7A",
+     "guess": "CHEDDAR"
+    },
+    {
+     "word": "5D",
+     "guess": "VEGAS"
+    },
+    {
+     "word": "4D",
+     "guess": "BUS"
+    },
+    {
+     "word": "2D",
+     "guess": "PARTRIDGE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

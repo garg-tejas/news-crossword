@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-22",
+ "grid": [
+  "######H##",
+  "AUTOGLASS",
+  "##Z###Z##",
+  "#BOWHEAD#",
+  "##L###R##",
+  "#WALL#D##",
+  "##K#E##N#",
+  "#SINATRA#",
+  "##S#N##P#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HAZARD",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Belgian winger that César Azpilicueta names as tougher to face than Messi",
+   "topic": "sports",
+   "source": {
+    "title": "César Azpilicueta: ‘At Chelsea a draw was a catastrophe – if you can’t perform, you’re out’",
+    "url": "https://www.theguardian.com/football/2026/nov/22/cesar-azpilicueta-at-chelsea-a-draw-was-a-catastrophe-if-you-cant-perform-youre-out",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "AUTOGLASS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Car window specialist whose former boss bankrolls a course for Labour MPs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour MPs sign up for leadership course to counter rightwing populism",
+    "url": "https://www.theguardian.com/politics/2026/nov/22/labour-mp-leadership-course-rightwing-populism-gary-lubner",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "TZOLAKIS",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Greek goalkeeper whose string of saves helped Hull stun Brighton",
+   "topic": "sports",
+   "source": {
+    "title": "McBurnie’s added-time double snatches win for Hull to shock 10-man Brighton",
+    "url": "https://www.theguardian.com/football/2026/nov/22/hull-brighton-premier-league-match-report",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BOWHEAD",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Polar whale with a huge skull starring in the BBC's ocean series",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Michael Socha stars in a spooky Welsh drama",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/tv-tonight-michael-socha-stars-in-a-spooky-welsh-drama",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "WALL",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Defensive barrier Manchester United botched before Szoboszlai's free-kick",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool hand Pochettino nightmare Manchester United start after Yoro sees red",
+    "url": "https://www.theguardian.com/football/2026/nov/22/liverpool-manchester-united-premier-league-match-report",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LEAN",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Code language, also meaning thin, that backed a Claude-assisted proof",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "NAP",
+   "direction": "down",
+   "row": 7,
+   "col": 8,
+   "clue": "Short snooze Steve Coogan likes to take in the back of a Mercedes",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘He’s open and affable – I avoid being recognised like the plague’: Steve Coogan and Rob Brydon on celebrity, friendship and their trip to the Arctic circle",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/the-trip-northern-lights-steve-coogan-rob-brydon-interview",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SINATRA",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Nancy, whose boots were made for walking, adored by the Texas frontwoman",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I do a really good version of AC/DC’s Highway to Hell, which throws people’: Sharleen Spiteri’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/nov/22/sharleen-spiteri-texas-honest-playlist-acdc-elvis-costello",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SINATRA"
+    },
+    {
+     "word": "1D",
+     "guess": "HAZARD"
+    },
+    {
+     "word": "5A",
+     "guess": "WALL"
+    },
+    {
+     "word": "3D",
+     "guess": "TZOLAKIS"
+    },
+    {
+     "word": "2A",
+     "guess": "AUTOGLASS"
+    },
+    {
+     "word": "7D",
+     "guess": "NAP"
+    },
+    {
+     "word": "4A",
+     "guess": "BOWHEAD"
+    },
+    {
+     "word": "6D",
+     "guess": "LEAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SINATRA"
+    },
+    {
+     "word": "4A",
+     "guess": "BOWHEAD"
+    },
+    {
+     "word": "1D",
+     "guess": "HAZARD"
+    },
+    {
+     "word": "7D",
+     "guess": "NAP"
+    },
+    {
+     "word": "5A",
+     "guess": "WALL"
+    },
+    {
+     "word": "6D",
+     "guess": "LEAN"
+    },
+    {
+     "word": "2A",
+     "guess": "AUTOGLASS"
+    },
+    {
+     "word": "3D",
+     "guess": "TZOLAKIS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "AUTOGLASS"
+    },
+    {
+     "word": "6D",
+     "guess": "LEAN"
+    },
+    {
+     "word": "5A",
+     "guess": "WALL"
+    },
+    {
+     "word": "1D",
+     "guess": "HAZARD"
+    },
+    {
+     "word": "4A",
+     "guess": "NARWHAL"
+    },
+    {
+     "word": "7D",
+     "guess": "NAP"
+    },
+    {
+     "word": "8A",
+     "guess": "SINATRA"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

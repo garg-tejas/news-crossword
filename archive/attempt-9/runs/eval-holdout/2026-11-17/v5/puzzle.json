@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-17",
+ "grid": [
+  "#D##FORBS",
+  "#I#####E#",
+  "#SAKA##A#",
+  "#H##D##C#",
+  "##WRENCH#",
+  "####L#A##",
+  "##KRESS##",
+  "######S##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "DISH",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Plate of food, and the title of Waitrose's chart-friendly podcast",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "FORBS",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Portugal's new No 7 after Ronaldo, who sounds like a business magazine with a letter missing",
+   "topic": "sports",
+   "source": {
+    "title": "Portugal’s new No 7 Forbs channels Ronaldo for winner as Wales are denied",
+    "url": "https://www.theguardian.com/football/2026/nov/17/wales-portugal-nations-league-match-report",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BEACH",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Goalkeeper who saved a penalty with a trailing leg, only to be beaten three minutes later",
+   "topic": "sports",
+   "source": {
+    "title": "Sloppy Socceroos given a reality check as Jordan dominate in friendly win",
+    "url": "https://www.theguardian.com/football/2026/nov/17/australia-jordan-scocceroos-international-friendly",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SAKA",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "clue": "England winger, a product of Arsenal's academy, whose top salary Declan Rice will now match",
+   "topic": "sports",
+   "source": {
+    "title": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
+    "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ADELE",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Singer who would only buy a mansion if a statue stayed put",
+   "topic": "entertainment",
+   "source": {
+    "title": "Call my (estate) agent! Why celebrities are always buying each other’s homes",
+    "url": "https://www.theguardian.com/film/2026/nov/17/celebrities-buying-each-others-homes-brad-pitt-sylvester-stallone-joe-pesci",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "WRENCH",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Tool an actor says is lodged in his heart because he is still devoted to the last 007",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Sorry, I’m still in love with Daniel Craig’: Ralph Fiennes, Brad Pitt and more react to Robert Pattinson as James Bond",
+    "url": "https://www.theguardian.com/film/2026/nov/17/brad-pitt-ralph-fiennes-react-to-robert-pattinson-as-james-bond",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "CASS",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Hilary, whose review led to a puberty blocker ban, now at odds with a draft law",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Expert behind NHS children’s gender services review says she cannot back conversion practices ban ",
+    "url": "https://www.theguardian.com/politics/2026/nov/17/expert-nhs-gender-review-cannot-back-conversion-practices-ban",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KRESS",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Finance chief turned stand-in boss who told investors it was business as usual",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
+    "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "2A",
+     "guess": "FORBS"
+    },
+    {
+     "word": "3D",
+     "guess": "BEACH"
+    },
+    {
+     "word": "1D",
+     "guess": "DISH"
+    },
+    {
+     "word": "7D",
+     "guess": "CASS"
+    },
+    {
+     "word": "8A",
+     "guess": "KRESS"
+    },
+    {
+     "word": "5D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "6A",
+     "guess": "WRENCH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "WRENCH"
+    },
+    {
+     "word": "4A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "2A",
+     "guess": "FORBS"
+    },
+    {
+     "word": "8A",
+     "guess": "KRESS"
+    },
+    {
+     "word": "5D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "7D",
+     "guess": "CASS"
+    },
+    {
+     "word": "1D",
+     "guess": "DISH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KRESS"
+    },
+    {
+     "word": "7D",
+     "guess": "CASS"
+    },
+    {
+     "word": "4A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "1D",
+     "guess": "DISH"
+    },
+    {
+     "word": "2A",
+     "guess": "FORBS"
+    },
+    {
+     "word": "5D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "PIERCE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

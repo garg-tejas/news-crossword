@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-20",
+ "grid": [
+  "########K",
+  "#P##DIMON",
+  "#R#W##A#I",
+  "DELE##D#G",
+  "#P#I##D#H",
+  "#P#R##E#T",
+  "#E#DRONE#",
+  "#R#O###G#",
+  "#S#####G#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "KNIGHT",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Chess piece shaped like a horse, and hero of an exiled film-maker's parable",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My body started consuming itself. I was a millimetre from death’: Andrey Zvyagintsev on Covid, Putin and life in exile",
+    "url": "https://www.theguardian.com/film/2026/nov/20/andrey-zvyagintsev-covid-putin-russia-life-in-exile",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PREPPERS",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Survival-minded shoppers who hoard supplies, boosting British retail in October",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
+    "url": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "DIMON",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "clue": "Wall Street's best-known banker, grumbling about the UK chancellor's 'unfair' levy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "JP Morgan boss says he will find ways to offset ‘unfair’ rise in UK tax on banks",
+    "url": "https://www.theguardian.com/business/2026/nov/20/jp-morgan-jamie-dimon-uk-tax-hike-bank-surcharge",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MADDEN",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Gridiron coach turned commentator who shunned planes and toured America by bus",
+   "topic": "entertainment",
+   "source": {
+    "title": "NFL legend John Madden’s unlikely, unfiltered brilliance: ‘Coach was indeed animated’",
+    "url": "https://www.theguardian.com/film/2026/nov/20/john-madden-nfl-football-biopic",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "WEIRDO",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Oddball label Suki Waterhouse fondly gives the next 007",
+   "topic": "entertainment",
+   "source": {
+    "title": "Suki Waterhouse and Robert Pattinson to become Britain’s next big Hollywood power couple",
+    "url": "https://www.theguardian.com/film/2026/nov/20/suki-waterhouse-robert-pattinson-britain-hollywood-power-couple",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "DELE",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Ex-England playmaker, once Tottenham's boy wonder, now plotting a football comeback",
+   "topic": "sports",
+   "source": {
+    "title": "Training hard and biding his time, Dele Alli has not given up on football yet",
+    "url": "https://www.theguardian.com/football/2026/nov/20/dele-alli-tottenham-mk-dons-england",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DRONE",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Airborne camera that filmed Mauricio Pochettino's first United training",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino demands say on all big first-team decisions at Manchester United",
+    "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "8D",
+   "answer": "EGG",
+   "direction": "down",
+   "row": 7,
+   "col": 8,
+   "clue": "Oval nickname of the Brussels council building where Burnham was received",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham seals trade and youth mobility deals in biggest step towards EU since Brexit",
+    "url": "https://www.theguardian.com/politics/2026/nov/20/burnham-trade-youth-mobility-deals-biggest-step-towards-eu-since-brexit",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "DRONE"
+    },
+    {
+     "word": "6A",
+     "guess": "DELE"
+    },
+    {
+     "word": "2D",
+     "guess": "PREPPERS"
+    },
+    {
+     "word": "3A",
+     "guess": "DIMON"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    },
+    {
+     "word": "1D",
+     "guess": "KNIGHT"
+    },
+    {
+     "word": "8D",
+     "guess": "EGG"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "KNIGHT"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    },
+    {
+     "word": "3A",
+     "guess": "DIMON"
+    },
+    {
+     "word": "7A",
+     "guess": "DRONE"
+    },
+    {
+     "word": "6A",
+     "guess": "ALLI"
+    },
+    {
+     "word": "8D",
+     "guess": "EGG"
+    },
+    {
+     "word": "5D",
+     "guess": "WEIRDO"
+    },
+    {
+     "word": "6A",
+     "guess": "DELE"
+    },
+    {
+     "word": "2D",
+     "guess": "PREPPERS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DIMON"
+    },
+    {
+     "word": "8D",
+     "guess": "EGG"
+    },
+    {
+     "word": "4D",
+     "guess": "MADDEN"
+    },
+    {
+     "word": "7A",
+     "guess": "DRONE"
+    },
+    {
+     "word": "6A",
+     "guess": "ALLI"
+    },
+    {
+     "word": "2D",
+     "guess": "PREPPERS"
+    },
+    {
+     "word": "6A",
+     "guess": "DELE"
+    },
+    {
+     "word": "1D",
+     "guess": "KNIGHT"
+    },
+    {
+     "word": "5D",
+     "guess": "WEIRDO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

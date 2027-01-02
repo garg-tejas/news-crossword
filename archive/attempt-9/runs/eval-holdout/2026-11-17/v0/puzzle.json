@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-17",
+ "grid": [
+  "ROSIE####",
+  "##P######",
+  "##ARAMCO#",
+  "##G#####A",
+  "##HAALAND",
+  "##E#P#N#E",
+  "##T#P#K#L",
+  "#STALLONE",
+  "##I#E####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "ROSIE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Supermarket AI on Waitrose handhelds, sharing its name with a famous wartime riveter",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SPAGHETTI",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Long pasta, served bolognese, that Coles says hard-up families still rely on",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RBA board members who voted against rate hike warned of ‘materially sharper downturn’",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/17/myefo-mid-year-budget-update-australia-treasurer-jim-chalmers",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ARAMCO",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Saudi state energy colossus whose tie-up with Fifa has riled green campaigners",
+   "topic": "sports",
+   "source": {
+    "title": "Fifa accused of climate ‘record of failure’ due to Aramco deal and tournament expansion",
+    "url": "https://www.theguardian.com/football/2026/nov/17/fifa-accused-climate-record-failure-aramco-deal-tournament-expansion",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ADELE",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "'Someone Like You' singer who got to keep a Rocky statue with her new house",
+   "topic": "entertainment",
+   "source": {
+    "title": "Call my (estate) agent! Why celebrities are always buying each other’s homes",
+    "url": "https://www.theguardian.com/film/2026/nov/17/celebrities-buying-each-others-homes-brad-pitt-sylvester-stallone-joe-pesci",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HAALAND",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "Forward whose 96th-minute penalty completed a comeback from two goals down",
+   "topic": "sports",
+   "source": {
+    "title": "Nations League roundup: Devenny’s divine strike lifts Northern Ireland to top tier",
+    "url": "https://www.theguardian.com/football/2026/nov/17/nations-league-northern-ireland-hungary-norway-denmark",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "APPLE",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Tech giant whose payment and cloud services stumbled for thousands of users",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple outage: iPhone apps suffer disruption days after major Microsoft issues",
+    "url": "https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "ANKO",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Australian Kmart house brand whose smart specs join Meta's Ray-Bans in a privacy debate",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Truck driver fired for ‘unsafe’ use of smartglasses in first reported sacking over device in Australia ",
+    "url": "https://www.theguardian.com/technology/2026/nov/17/toll-truck-driver-fired-sacked-smartglasses-australia-ntwnfb",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "STALLONE",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Actor whose battle to lead in his own script is retold in I Play Rocky",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rocky is Philadelphia’s founding myth – and 50 years later, we’re still telling it",
+    "url": "https://www.theguardian.com/film/2026/nov/17/rocky-philadelphia-founding-myth-50-years-later",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "STALLONE"
+    },
+    {
+     "word": "5A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "4D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "3A",
+     "guess": "ARAMCO"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "7D",
+     "guess": "ANKO"
+    },
+    {
+     "word": "2D",
+     "guess": "SPAGHETTI"
+    },
+    {
+     "word": "1A",
+     "guess": "ROSIE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "STALLONE"
+    },
+    {
+     "word": "4D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "3A",
+     "guess": "ARAMCO"
+    },
+    {
+     "word": "7D",
+     "guess": "ANKO"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "1A",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "2D",
+     "guess": "SPAGHETTI"
+    },
+    {
+     "word": "5A",
+     "guess": "HAALAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "3A",
+     "guess": "ARAMCO"
+    },
+    {
+     "word": "7D",
+     "guess": "ANKO"
+    },
+    {
+     "word": "4D",
+     "guess": "ADELE"
+    },
+    {
+     "word": "8A",
+     "guess": "STALLONE"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "2D",
+     "guess": "SPAGHETTI"
+    },
+    {
+     "word": "5A",
+     "guess": "HAALAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

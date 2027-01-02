@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-18",
+ "grid": [
+  "##DAPHNE#",
+  "#A#T#####",
+  "SNOWFLAKE",
+  "#T#I###U#",
+  "###C###W#",
+  "PUCK#C#A#",
+  "#####H#I#",
+  "#DUCKETT#",
+  "#####R###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DAPHNE",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Four-legged companion who kept getting up to inspect an interviewer",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The aesthetics in my family were so high, I felt ugly’: Charlotte Gainsbourg on extremism, abortion and her mother, Jane Birkin",
+    "url": "https://www.theguardian.com/culture/2026/nov/18/charlotte-gainsbourg-aesthetics-family-high-i-felt-ugly-extremism-abortion-jane-birkin",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ATWICK",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Storage site that may start shutting next summer, holding 1.5 days' supply",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour faces double blow over UK fossil fuel projects",
+    "url": "https://www.theguardian.com/business/2026/nov/18/sse-threatens-to-close-yorkshire-gas-storage-site-unless-ministers-intervene",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ANT",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "clue": "Insect that doubles as the ticker symbol for an AI firm's Nasdaq debut",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Anthropic sets share price at $83 for stock market debut, above expected range",
+    "url": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SNOWFLAKE",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Frozen crystal used to explain why no two cricket strokes or memories repeat",
+   "topic": "sports",
+   "source": {
+    "title": "Sandpapergate’s ‘war of the ghosts’ highlights perils of relying on recall",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/cricket-the-spin-australia-sandpaper-war-ghosts-highlights-perils-relying-recall",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "KUWAIT",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Country that soared to 24th place in 1998, only to slump to 189th by 2017",
+   "topic": "sports",
+   "source": {
+    "title": "Swing when you’re winning? Biggest leaps across Fifa’s football rankings",
+    "url": "https://www.theguardian.com/football/2026/nov/18/biggest-leaps-across-fifa-football-rankings-the-knowledge",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PUCK",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Media outlet sharing its name with Shakespeare's sprite, source of new 007 gossip",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bond role was ‘Josh O’Connor’s to lose’ but actor pulled out of the running, report suggests",
+    "url": "https://www.theguardian.com/film/2026/nov/18/james-bond-josh-oconnor-robert-pattinson-denis-villeneuve",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "CHER",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "'Believe' singer who is next in line for Glastonbury's legends slot",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century",
+    "url": "https://www.theguardian.com/music/2026/nov/18/sam-fender-harry-styles-and-billie-eilish-to-be-youngest-glastonbury-headliners-of-21st-century",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DUCKETT",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "England's left-handed opener Ben, whose century sank Australia in the decider",
+   "topic": "sports",
+   "source": {
+    "title": "Duckett’s bold 133 steers England to ODI series win as sandpapergate latest rocks Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/ben-duckett-steers-england-odi-cricket-series-win-sandpapergate-australia",
+    "published_date": "2026-11-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DUCKETT"
+    },
+    {
+     "word": "4A",
+     "guess": "SNOWFLAKE"
+    },
+    {
+     "word": "3D",
+     "guess": "ANT"
+    },
+    {
+     "word": "5D",
+     "guess": "KUWAIT"
+    },
+    {
+     "word": "6A",
+     "guess": "PUCK"
+    },
+    {
+     "word": "7D",
+     "guess": "CHER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "DAPHNE"
+    },
+    {
+     "word": "8A",
+     "guess": "DUCKETT"
+    },
+    {
+     "word": "6A",
+     "guess": "PUCK"
+    },
+    {
+     "word": "7D",
+     "guess": "CHER"
+    },
+    {
+     "word": "4A",
+     "guess": "SNOWFLAKE"
+    },
+    {
+     "word": "3D",
+     "guess": "ANT"
+    },
+    {
+     "word": "5D",
+     "guess": "KUWAIT"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DUCKETT"
+    },
+    {
+     "word": "3D",
+     "guess": "ANT"
+    },
+    {
+     "word": "2D",
+     "guess": "ATWICK"
+    },
+    {
+     "word": "4A",
+     "guess": "SNOWFLAKE"
+    },
+    {
+     "word": "6A",
+     "guess": "PUCK"
+    },
+    {
+     "word": "7D",
+     "guess": "CHER"
+    },
+    {
+     "word": "5D",
+     "guess": "KUWAIT"
+    },
+    {
+     "word": "1A",
+     "guess": "LAPDOG"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

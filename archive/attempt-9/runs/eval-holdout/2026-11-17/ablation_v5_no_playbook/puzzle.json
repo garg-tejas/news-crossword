@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-17",
+ "grid": [
+  "##WIEGMAN",
+  "##I######",
+  "M#S######",
+  "I#HAJRIZI",
+  "NUN##O###",
+  "C#O##SAKA",
+  "E#W##I###",
+  "###ADELE#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "WIEGMAN",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Dutch manager who led England's women to two European titles, now staying on",
+   "topic": "sports",
+   "source": {
+    "title": "Wiegman cites young talent as key to new England deal after calling up Goodwin",
+    "url": "https://www.theguardian.com/football/2026/nov/17/sarina-wiegman-england-young-talent-contract-isobel-goodwin-squad",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "WISHNOW",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Director who as a youngster puzzled over why the Roches outscored Queen",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Mick Jagger should fold up his penis and go home’: the caustic genius of music critic Robert Christgau",
+    "url": "https://www.theguardian.com/film/2026/nov/17/music-critic-robert-christgau-documentary",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MINCE",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Food that a supermarket boss says is 'growing very strongly' everywhere",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RBA board members who voted against rate hike warned of ‘materially sharper downturn’",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/17/myefo-mid-year-budget-update-australia-treasurer-jim-chalmers",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HAJRIZI",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Defender who did a goalkeeper impression on the goal line and was sent off",
+   "topic": "sports",
+   "source": {
+    "title": "Nations League roundup: Devenny’s divine strike lifts Northern Ireland to top tier",
+    "url": "https://www.theguardian.com/football/2026/nov/17/nations-league-northern-ireland-hungary-norway-denmark",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ROSIE",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "clue": "Assistant with a woman's name that makes a shelf label flash to guide staff",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waitrose to expand digital broadcasting after festive ad launch wins 2m views",
+    "url": "https://www.theguardian.com/business/2026/nov/17/waitrose-christmas-ad-launch-keira-knightley",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "NUN",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Blue habit-wearer whose name graces the wine Peter Sichel popularised",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Last Spy review – a riveting tale of CIA meddling, espionage gossip and Blue Nun wine",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/17/the-last-spy-review-a-riveting-tale-of-cia-meddling-espionage-gossip-and-blue-nun-wine",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SAKA",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "clue": "England winger Bukayo, no longer set to be his club's lone highest earner",
+   "topic": "sports",
+   "source": {
+    "title": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
+    "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ADELE",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "'Someone Like You' singer now living in a mansion once owned by Stallone",
+   "topic": "entertainment",
+   "source": {
+    "title": "Call my (estate) agent! Why celebrities are always buying each other’s homes",
+    "url": "https://www.theguardian.com/film/2026/nov/17/celebrities-buying-each-others-homes-brad-pitt-sylvester-stallone-joe-pesci",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "WIEGMAN"
+    },
+    {
+     "word": "6A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "5A",
+     "guess": "NUN"
+    },
+    {
+     "word": "7A",
+     "guess": "ADELE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "HAJRIZI"
+    },
+    {
+     "word": "2D",
+     "guess": "MANGO"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ADELE"
+    },
+    {
+     "word": "5A",
+     "guess": "NUN"
+    },
+    {
+     "word": "1A",
+     "guess": "WIEGMAN"
+    },
+    {
+     "word": "6A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "1D",
+     "guess": "WISHNOW"
+    },
+    {
+     "word": "2D",
+     "guess": "DONUT"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ADELE"
+    },
+    {
+     "word": "1A",
+     "guess": "WIEGMAN"
+    },
+    {
+     "word": "6A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "5A",
+     "guess": "NUN"
+    },
+    {
+     "word": "2D",
+     "guess": "MINCE"
+    },
+    {
+     "word": "4D",
+     "guess": "ROSIE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

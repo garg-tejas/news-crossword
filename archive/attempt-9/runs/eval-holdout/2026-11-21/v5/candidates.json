@@ -1,0 +1,1530 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "BRIGHTON",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article says the win at City 'wasn't really a shock'."
+  },
+  {
+   "answer": "SEAGULLS",
+   "levels": [
+    "1"
+   ],
+   "why": "1: Mike Cave is the sporting director, not director of recruitment."
+  },
+  {
+   "answer": "HAALAND",
+   "levels": [
+    "3"
+   ],
+   "why": "3: nothing supports Haaland being 'furiously' denied; only his manager disputed the call."
+  },
+  {
+   "answer": "ARSENAL",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SINATRA",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TATTOO",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CLAPTRAP",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "BRIGHTON",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club where a training-ground mural urges everyone to 'Challenge the Establishment'",
+    "2": "Premier League club that uses secretive data to buy cheap, sell dear and rattle the giants"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80
+   }
+  },
+  {
+   "answer": "SEAGULLS",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Bird nickname of Fabian Hürzeler's side, who have scored more than anyone in the league",
+    "3": "Nickname of Brighton's footballers, soaring after victory at the Etihad"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRADY",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Investor who sold a 3.3% stake in one football club, apparently to clear the way into another",
+    "2": "Former NFL star lining up a minority slice of a London football club",
+    "3": "Seven-time Super Bowl winner now in talks to buy into Chelsea"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAALAND",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker who jabbed the ball out of a keeper's grasp and saw his goal chalked off",
+    "2": "Manchester City forward whose finishing deserted him in a booed draw with Fulham"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95
+   }
+  },
+  {
+   "answer": "PUTELLAS",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Footballer who answered mocking away fans by turning the ball into an empty net",
+    "2": "London City Lionesses star who scored twice in a 6-2 romp over Crystal Palace",
+    "3": "Spain's three-time Ballon d'Or winner, on target twice for her London club"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain who says his job carries 'an awesome responsibility' he will never take lightly",
+    "2": "Cricket skipper given unanimous backing by his board as a sandpaper row swirls",
+    "3": "Australia's fast-bowling Test captain, keeping his job despite the ball-tampering furore"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who praised his side's spirit after a triple substitution swung a 3-2 win",
+    "2": "Coventry boss who spoiled Thomas Frank's first match in charge of Crystal Palace",
+    "3": "Chelsea's record goalscorer, now the manager celebrating a Coventry thriller"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club whose long throws helped it to a first win at a rival's ground since 1999",
+    "2": "Daniel Farke's football club, which came from behind to thump Xabi Alonso's side",
+    "3": "Yorkshire club that humbled Chelsea 4-1 at Stamford Bridge"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "2": "League leaders who lost their goalkeeper to injury in a 2-2 draw at Newcastle",
+    "3": "Mikel Arteta's north London side, pegged back on Tyneside but still top"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "FIELDER",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker who gazes nose-to-nose at his subject and simply asks if she was lying",
+    "2": "Documentary maker who moved into an annexe to study fraudster Elizabeth Holmes",
+    "3": "Comic behind The Rehearsal, now with a hit three-hour film about the Theranos boss"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SCHRADER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film-maker who got spooked when a machine wrote stage directions just like his",
+    "2": "Veteran Scorsese collaborator who says he is opening a monster's cage by using AI",
+    "3": "Writer of Taxi Driver, now making movies with artificial intelligence at 80"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MULANEY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian who cheerfully plugs a free, live-in, round-the-clock care service in a spoof advert",
+    "2": "Comic in a viral Saturday Night Live sketch who leaves Dad's care to his sibling",
+    "3": "US stand-up and former SNL writer whose 'Sister' advert set group chats buzzing"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 20,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a14",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company that says it is 'incredibly humbled' after shifting 32.5m units before launch",
+    "2": "Games developer trumpeting a $3.8bn first day, a record for any entertainment",
+    "3": "Studio behind Grand Theft Auto, whose sixth instalment has smashed sales records"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SINATRA",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer evoked by a critic when a frontman strolled on stage already mid-song",
+    "3": "Ol' Blue Eyes, whose style a critic saw in Grian Chatten's arena entrance"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MORTIMER",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian mourning a much-missed terrier in a festive special that arrives early",
+    "2": "Funnyman who goes Christmas fishing on the BBC weeks before the big day",
+    "3": "Comic who casts his line with Paul Whitehouse, and once partnered Vic Reeves"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COUGHLAN",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who chats about noodles and drama school rejection as a new role wins raves",
+    "2": "Star of Channel 4's I Am Helen, a drama about a relationship turning toxic",
+    "3": "Bridgerton and Derry Girls actress now earning rave reviews in I Am Helen"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PARTON",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Entertainer a preacher's wife hoped to resemble, leading her broadcasts with humour",
+    "2": "Country-style star whom Tammy Faye Bakker aspired to be like on Christian TV",
+    "3": "Singer of Jolene, a model for Tammy Faye in a new televangelism documentary"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 50,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Town whose football supporters battled to rid their club of troublesome owners",
+    "2": "Lancashire club whose fan revolt against the Oyston family fills a TV documentary",
+    "3": "Resort famed for its Tower and illuminations, hosting a themed week on Strictly"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DENEUVE",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Screen legend whose 'porcelain poise' a provocative director does his best to ruffle",
+    "2": "French actress celebrated with an evening of television, including a Buñuel classic",
+    "3": "Star of Belle de Jour and The Umbrellas of Cherbourg, honoured on BBC Four"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who declared a deal done, 'there in black and white in front of you'",
+    "2": "Prime minister whose talks could leave rejoining the EU 'on the table'",
+    "3": "Former Greater Manchester mayor, now in No 10 and striking deals with Europe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 96
+   }
+  },
+  {
+   "answer": "EAGLE",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Minister with a bird's name who tells farmers a new deal will open up markets",
+    "2": "Environment secretary who calls the EU food agreement a 'win-win' for farmers",
+    "3": "Cabinet minister named like a golfer's two under par, cheering an EU food pact"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader who predicted an upstart rival would be lucky to get 1% anywhere",
+    "2": "Politician being urged by allies to patch up his feud with Rupert Lowe",
+    "3": "Brexit champion whose Reform UK is weighing a pact with Restore Britain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SCHUMER",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Political leader whose office saw protesters urge him to 'step up or step aside'",
+    "2": "Veteran Democrat facing a challenge from Chris Van Hollen to lead the Senate",
+    "3": "New York senator and longtime party chief in the chamber, now fighting to stay on top"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "NIXON",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Candidate who says tax-rise attack ads hurt before she could afford to hit back",
+    "2": "Democrat who narrowly lost a Senate race and says her party missed a chance",
+    "3": "Florida's beaten Senate hopeful, who shares a name with the Watergate president"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FLORIDA",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "State whose governor boasted it could 'hold the line' against a political meteor strike",
+    "2": "Southern state where Democrats fell just short and blame a lack of national cash",
+    "3": "Sunshine State run by Ron DeSantis, where Republicans survived a blue wave"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 40,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that promised to buy whatever computing power a business partner can't sell",
+    "2": "Chipmaker propping up the AI boom, whose boss is out after an affair scandal",
+    "3": "Graphics-chip giant behind the AI gold rush, suddenly without Jensen Huang"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "AMAZON",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose tour guide promises visitors robots and humans working in harmony",
+    "2": "Employer whose Luton warehouse still needs human hands to stack its dancing shelves",
+    "3": "Online retail giant founded by Jeff Bezos, where robot hands could replace packers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "TESLA",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Manufacturer that halted two of its models so factories could turn out humanoids",
+    "2": "Carmaker betting on Optimus robots, if the tricky problem of hands can be solved",
+    "3": "Elon Musk's electric car company, now pinning hopes on humanoid robots"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "THUMB",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Body part whose bottom joint a surgeon hails as a great advance of evolution",
+    "2": "Digit that gives humans a fine pincer grip which robot makers long to copy",
+    "3": "Opposable digit, larger in us than in apes, that puzzles builders of robot hands"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "VISA",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Travel document that first brought a match-winning all-rounder to the country he now plays for",
+    "2": "Travel permit Nikhil Chaudhary was visiting Australia on when Covid struck in 2020",
+    "3": "Passport stamp that let cricketer Chaudhary into Australia, long before he sank England at the MCG"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MANNEQUIN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Shop-window figure a winger seemed to turn an opponent into while lining up a curling shot",
+    "2": "Dummy that Sunderland's Talbi made of Boubacar Kamara to get his bearings at Villa",
+    "3": "Window-display dummy Villa's Kamara was likened to as Sunderland's Talbi nearly stole a win"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Plume metaphorically added to a young midfielder's cap after a goalless afternoon",
+    "2": "Bird's plume that Jules Ahoka added to his cap with a fine first league start for Sunderland",
+    "3": "Plume in the cap, as the saying goes, for Sunderland rookie Ahoka after a 0-0 at Aston Villa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "PURGATORY",
+   "article": "a31",
+   "topic": "sports",
+   "clues": {
+    "1": "Waiting place between two fates where a club is said to be living while awaiting its punishment",
+    "2": "Limbo-like realm Manchester City inhabit after a booed draw and guilty finding",
+    "3": "Halfway house between heaven and hell, where guilty Manchester City now languish in the league"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CHERRY",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Fruit a superstar is said to have placed on top with a looping goal at the very death of a rout",
+    "2": "Fruit on top of the cake: Putellas's second goal in London City's 6-2 win, so to speak",
+    "3": "Small red fruit atop a cake, likened to Alexia Putellas's late goal against Crystal Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MURAL",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Artwork at a training ground, a head coach's idea, urging everyone to take on the elite",
+    "2": "Wall painting at Brighton's training base that reads 'Challenge the Establishment'",
+    "3": "Large wall painting that tells Premier League upstarts Brighton to challenge the big six"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92,
+    "3": 88
+   }
+  },
+  {
+   "answer": "DOSSIERS",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Files compiled on a target's character before a club decides to make its move",
+    "2": "Detailed files Brighton's recruiters prepare after quizzing a player's old coaches",
+    "3": "Secret-agent style files that data-driven Brighton assemble before signing a footballer"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "DIAMOND",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Gemstone used to picture each midfield prize who leaves a club as the next one arrives",
+    "2": "Precious stone: 'one exits, another enters' on Brighton's talent conveyor belt",
+    "3": "Hardest of gemstones, a fitting image for Caicedo, polished by Brighton then sold to Chelsea"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 10,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WATCH",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Wrist accessory a chief executive fiddled with when asked how the secret system works",
+    "2": "Timepiece Brighton boss Paul Barber toyed with when pressed about his club's data magic",
+    "3": "Wrist timepiece that Brighton's chief fiddled with while guarding his club's transfer secrets"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KNEE",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Body part a debut starter used to bundle home after muscling ahead of a hesitant defender",
+    "2": "Leg joint with which teenager Williams-Barnett scored for Spurs against Ipswich",
+    "3": "Leg joint that gave Tottenham's 18-year-old his first goal, before he teed up Solanke"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 60
+   }
+  },
+  {
+   "answer": "YOUTUBE",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Website a teenager was browsing for old wizards of the ball on the bus to his big day",
+    "2": "Video site where Spurs prodigy Williams-Barnett watched Ronaldinho clips before starting",
+    "3": "Google-owned video site a Tottenham teenager studied on the team bus before starring"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SHEEP",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals a Welsh-named presenter tries rounding up between an ice cave and a composer's birthplace",
+    "2": "Woolly animals Griff Rhys Jones has a go at herding on his trip across the Alps",
+    "3": "Woolly flock animals that comedian Griff Rhys Jones tries to herd in his Alpine TV travels"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PORCELAIN",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Delicate material used to describe a screen legend's poise, which her director tries to ruffle",
+    "2": "Fine china that describes Catherine Deneuve's unruffled poise in a BBC Four film choice",
+    "3": "Fine white ceramic likened to Deneuve's composure in Belle de Jour, showing on BBC Four"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DOGHOUSE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pet's dwelling, fitted with cooling, that showed how lavishly a preacher's family lived",
+    "2": "Air-conditioned kennel among the luxuries the Bakkers enjoyed on their church's dime",
+    "3": "Kennel, air-conditioned no less, owned by televangelists now revisited in a Netflix film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DARIA",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animated heroine a viewer said was perhaps the last bit of pop culture she had related to",
+    "2": "MTV cartoon teen a carer compared with the SNL 'Sister' sketch for feeling relatable",
+    "3": "Deadpan cartoon schoolgirl in glasses, recalled by a fan of SNL's viral 'Sister' skit"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SISTER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Relative advertised as a free, live-in, round-the-clock service in a viral spoof",
+    "2": "Female sibling John Mulaney pitches as free elder care in a viral SNL commercial",
+    "3": "Female sibling who gives a viral Saturday Night Live sketch about looking after Dad its title"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TROUSERS",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Unfeasibly baggy garment a frontman wore as he strolled on stage already singing",
+    "2": "Very baggy legwear sported by Fontaines DC singer Grian Chatten on the arena tour",
+    "3": "Baggy legwear worn by the singer of Irish rockers Fontaines DC as he whips up arenas"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 60
+   }
+  },
+  {
+   "answer": "TATTOO",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tiny piece of body art in capitals, spotted on a singer as he whipped up a huge crowd",
+    "2": "Small inked design reading 'deadly' on Fontaines DC frontman Grian Chatten"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "LEASH",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Restraint a veteran film-maker admits he lacks as he opens a certain creature's enclosure",
+    "2": "Dog's lead that Paul Schrader says he doesn't have for the AI 'monster' he is uncaging",
+    "3": "Dog lead missing, says Taxi Driver writer Paul Schrader, as he lets the AI beast loose"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TRATTORIA",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Italian eatery where an 80-year-old sipped white wine and talked of uncaging a beast",
+    "2": "Casual Italian restaurant in Greenwich Village where Paul Schrader discussed making AI films",
+    "3": "Informal Italian restaurant, the setting for Taxi Driver writer Schrader's AI confession"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "AYAHUASCA",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Psychedelic brew a writer took eight times, only to spend hours looking at a wall",
+    "2": "Amazonian psychedelic drink Paul Schrader tried on a retreat in Costa Rica",
+    "3": "Hallucinogenic jungle brew behind Taxi Driver writer Schrader's planned AI horror film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 95,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BULLDOZER",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Heavy machine pictured ploughing through the fence a performers' union is trying to put up",
+    "2": "Earth-moving machine Paul Schrader likens AI to as it flattens actors' union defences",
+    "3": "Earth-moving vehicle that Schrader says AI resembles as Hollywood unions try to fence it out"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CLAPTRAP",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Word for nonsense that, a columnist says, today's echo chambers help to gain traction",
+    "3": "Old word for twaddle, deployed by a critic of the new Elizabeth Holmes documentary"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "3": 25
+   }
+  },
+  {
+   "answer": "ANNEXE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Home extension a documentary maker moved into for a few weeks to study his subject",
+    "2": "Outbuilding at Elizabeth Holmes's home where Nathan Fielder stayed to film her",
+    "3": "Extra wing of a house, Fielder's base while filming the Theranos founder before prison"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 65
+   }
+  },
+  {
+   "answer": "PINBALL",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Arcade machine crossed with a space shooter in a new game with flippers and bumpers",
+    "2": "Flipper-and-bumper arcade game blended with spaceship blasting in Appulse",
+    "3": "Arcade table with flippers, fused with a top-down shooter in the upcoming PC game Appulse"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GIBLET",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bit of poultry offal that turns up in the title of an Aussie eccentric's new standup show",
+    "2": "Piece of offal completing comic Sam Campbell's tour title, 'Kid ___'",
+    "3": "Edible bird innard found in the name of Last One Laughing comic Sam Campbell's new tour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "TINSEL",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sparkly decoration promised among the sleuthing in a sunny island murder special",
+    "2": "Glittery strands viewers are assured of in the Death in Paradise festive episode",
+    "3": "Glittery Christmas tree trimming arriving early on iPlayer in the BBC's festive specials"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "DOORSTOP",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Household wedge used as slang for a hefty tome about a president, possibly read by another",
+    "2": "Term for a whopping book, applied to Robert Caro's work on Lyndon Johnson in a Biden review",
+    "3": "Wedge, or huge book such as the LBJ volume Joe Biden may have got through"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "AMTRAK",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rail operator that supplied a young senator's nickname, thanks to his daily commute",
+    "2": "US train company in the 'Joe' nickname Biden earned riding home to Delaware",
+    "3": "America's national passenger railway, long linked with commuting senator Joe Biden"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "RASPBERRY",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Soft fruit used to show the split-second feedback a machine maker would struggle to copy",
+    "2": "Delicate red fruit a surgeon says our fingers can pick without crushing, unlike robots",
+    "3": "Soft red berry whose gentle picking poses a puzzle for engineers building robot hands"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 60
+   }
+  },
+  {
+   "answer": "GRAPE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Snack a mechanical hand plucked and dropped, unsquashed, into a reporter's palm",
+    "2": "Vine fruit a teleoperated robot hand offered to a visiting journalist at a London firm",
+    "3": "Wine-making fruit that a dexterous robot hand can now pick from a bunch without squashing"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BUTLER",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Domestic servant that attic hobbyists first dreamed of building, before settling on one part",
+    "2": "Manservant: the robot version Shadow's founders hoped to make before focusing on hands",
+    "3": "Jeeves-style servant that a London robotics firm once aimed to build in mechanical form"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "VAUXHALL",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Car marque whose prices are now matched by many capable mechanical hands, says a professor",
+    "2": "Everyday British car brand a professor contrasts with Lamborghini-priced robot hands",
+    "3": "Griffin-badged carmaker used to show how much cheaper dexterous robot hands have become"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PLUMBER",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tradesperson whose work under the bath is said to be safe from machines for a while yet",
+    "2": "Pipe-fixing tradesperson a robotics boss says a dexterous hand alone can't replace",
+    "3": "Tradesperson who fixes leaks, a job seen as a haven as AI and robot hands advance"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 92,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CANARY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Songbird a new homeowner likens a village to, as its fightback showed the way",
+    "2": "Coalmine bird that Astley villagers are compared to in the battle against giant warehouses",
+    "3": "Yellow songbird once taken down mines, now an image for villagers fighting huge sheds"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LAPWING",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Crested bird sharing a protected gravel-pit reserve threatened by two giant sheds",
+    "2": "Wading bird, with the golden plover, at a reserve beside a proposed mega-warehouse site",
+    "3": "Crested farmland bird, also called the peewit, caught up in a Northamptonshire warehouse row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LETTERBOX",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Slot in a front door through which a new homeowner got news that reduced him to tears",
+    "2": "Mail slot that delivered a planning notice for eight huge warehouses to a Bingham family",
+    "3": "Front-door mail slot where Nottinghamshire residents learn of giant sheds planned next door"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MEGASHED",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nickname for a colossal building of which 95% of planning bids in England got the nod",
+    "2": "Slang for a giant warehouse that villagers are fighting as online shopping booms",
+    "3": "Nickname for a vast online-shopping depot, the sort now sprouting across England"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 45,
+    "3": 40
+   }
+  },
+  {
+   "answer": "SANDWICH",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Snack used to picture a debt-laden firm as the filling that takes on everyone's risk",
+    "2": "Bread-and-filling image for CoreWeave, squeezed between Nvidia and the AI labs",
+    "3": "Earl's snack used to explain where a risky AI datacentre firm sits in the chip boom"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KIDNEYS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Organs a short-seller jokes are the only asset a company's boss hasn't pledged",
+    "2": "Body organs of CoreWeave's chief that a short-seller jokes are still unmortgaged",
+    "3": "Pair of organs invoked by a short-seller to mock how much an AI firm has borrowed against"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PYRAMIDS",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Ancient monuments set beside Roman roads to introduce today's tech-boom building spree",
+    "2": "Egyptian monuments that AI datacentres are wryly compared with in a CoreWeave story",
+    "3": "Giza's giant tombs, a wry forerunner of the datacentres now being built on borrowed billions"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "METEOR",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Space rock a governor invoked to say a mere wave was far too mild for election night",
+    "2": "Space rock whose 'strike' DeSantis likened the midterm results to",
+    "3": "Streaking space rock that Florida's governor chose to describe the Democrats' midterm surge"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BEEF",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Meaty slang for the feud between two alpha males that stands in the way of an election pact",
+    "2": "Slang for the quarrel between Farage and Lowe that complicates any Reform-Restore deal",
+    "3": "Cow meat, or the grudge keeping Nigel Farage and Rupert Lowe from teaming up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 92,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "HATCHET",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Small chopping tool that two party leaders tried, and failed, to bury",
+    "2": "Little axe that Farage and Rupert Lowe made an aborted attempt to bury",
+    "3": "Short-handled axe left unburied between Reform's Nigel Farage and his former MP"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TURKEY",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "2": "Host nation of the Cop31 climate talks, pushing an electricity target",
+    "3": "Country straddling Europe and Asia that hosted Cop31, where China backed electrification"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 60,
+    "3": 97
+   }
+  },
+  {
+   "answer": "COAL",
+   "article": "a42",
+   "topic": "other",
+   "clues": {
+    "2": "Fossil fuel China still burns in power stations kept as back-up for clean energy",
+    "3": "Black fossil fuel China will keep on standby even as it pledges to electrify at Cop31"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 95,
+    "3": 98
+   }
+  }
+ ]
+}

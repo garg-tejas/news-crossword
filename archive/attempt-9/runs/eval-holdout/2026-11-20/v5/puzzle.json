@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-20",
+ "grid": [
+  "######C##",
+  "##F##KANE",
+  "##A###G##",
+  "#BRUSSELS",
+  "D#A#####H",
+  "ROGEN###R",
+  "O#E#####E",
+  "N#######K",
+  "EVERTON##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CAGE",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Actor donning silicone prosthetics to play a famously scruffy coach",
+   "topic": "entertainment",
+   "source": {
+    "title": "NFL legend John Madden’s unlikely, unfiltered brilliance: ‘Coach was indeed animated’",
+    "url": "https://www.theguardian.com/film/2026/nov/20/john-madden-nfl-football-biopic",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FARAGE",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Brexit champion and Clacton MP who says no one else can lead his party",
+   "topic": "current_affairs",
+   "source": {
+    "title": "No one else in Reform is suitable to lead the party, Nigel Farage says",
+    "url": "https://www.theguardian.com/politics/2026/nov/20/nigel-farage-leadership-reform-uk-party",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "England captain whose ankle will keep him out of Bayern's side for months",
+   "topic": "sports",
+   "source": {
+    "title": " Bayern Munich confirm Harry Kane ‘out for next few months’ with ankle injury",
+    "url": "https://www.theguardian.com/football/2026/nov/20/harry-kane-ankle-ligament-injury-bayern-munich-england",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BRUSSELS",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "City where a late press conference ended in sweetness and light",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Andy, António and Ursula: the joyful Euro throuple break Nigel’s bitter heart",
+    "url": "https://www.theguardian.com/politics/2026/nov/20/andy-burnham-and-eu-ready-to-love-again-but-question-of-tuition-fees-glossed-over",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SHREK",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Green ogre due a new sequel, whose snark echoes in Netflix's Steps",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steps review – Netflix’s Disney-lite Cinderella rework has enough pep in its step",
+    "url": "https://www.theguardian.com/film/2026/nov/20/steps-netflix-movie-review",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DRONE",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "clue": "Remote-controlled craft that filmed Mauricio Pochettino at Carrington",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino demands say on all big first-team decisions at Manchester United",
+    "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROGEN",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Writer-producer joining a festive sequel after working on a puppet special",
+   "topic": "entertainment",
+   "source": {
+    "title": "Home Alone sequel reportedly in development with Macaulay Culkin returning",
+    "url": "https://www.theguardian.com/film/2026/nov/20/home-alone-sequel-macaulay-culkin",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "EVERTON",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Football club with a miserable record whenever one referee turns up",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "url": "https://www.theguardian.com/football/2026/nov/20/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "8A",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "5D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CAGE"
+    },
+    {
+     "word": "3A",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "7A",
+     "guess": "ROGEN"
+    },
+    {
+     "word": "5D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "8A",
+     "guess": "EVERTON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "4A",
+     "guess": "BRUSSELS"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "5D",
+     "guess": "SHREK"
+    },
+    {
+     "word": "8A",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

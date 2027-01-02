@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-19",
+ "grid": [
+  "##V######",
+  "##E#O#C##",
+  "##G#L#H#B",
+  "#PALACE#R",
+  "####H#E#A",
+  "##M###S#N",
+  "##ANFIELD",
+  "##U######",
+  "NESMITH##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "VEGA",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Would-be candidate who kept vowing to stand but fell short of five endorsements",
+   "topic": "sports",
+   "source": {
+    "title": "Race for the Fifa presidency: lineup revealed to challenge Gianni Infantino",
+    "url": "https://www.theguardian.com/football/2026/nov/19/fifa-president-election-philippe-diallo-kozo-tashima-challenge-gianni-infantino",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OLAH",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Maths dropout who stood beside a pontiff while an encyclical was unveiled",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who are Anthropic’s seven co-founders, now worth $180bn?",
+    "url": "https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CHEESE",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Cheddar or Brie, say, due for easier passage across the Channel under an EU food pact",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What is at stake at the EU-UK summit in Brussels?",
+    "url": "https://www.theguardian.com/politics/2026/nov/19/eu-uk-summit-explainer-burnham-brexit-brussels",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BRAND",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Full-back who haunted opponents again by sweeping in a cross from the right",
+   "topic": "sports",
+   "source": {
+    "title": "OL Lyonnes show their class to hit Arsenal’s ambitions for a top-four WCL finish",
+    "url": "https://www.theguardian.com/football/2026/nov/19/arsenal-ol-lyonnes-womens-champions-league-match-report",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "PALACE",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Selhurst Park side, the Eagles, hoping a new manager can stop the goals flooding in",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank admits he has a point to prove after taking reins at Crystal Palace ",
+    "url": "https://www.theguardian.com/football/2026/nov/19/thomas-frank-crystal-palace-premier-league",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MAUS",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "clue": "Pulitzer-winning comic with animal characters that will never become a film",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grand Theft Auto would be a huge TV series – here’s why it will never happen",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/19/grand-theft-auto-would-be-a-huge-tv-series-heres-why-it-will-never-happen",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ANFIELD",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Liverpool's famous home, where United's new boss is demanding no fear",
+   "topic": "sports",
+   "source": {
+    "title": "Mauricio Pochettino calls for Manchester United to show no fear against Liverpool",
+    "url": "https://www.theguardian.com/football/2026/nov/19/manchester-united-mauricio-pochettino-liverpool-anfield-no-fear",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "NESMITH",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Producer won over partly by a script that opened with a four-page cartoon",
+   "topic": "entertainment",
+   "source": {
+    "title": "Alex Cox: ‘John Lydon said Sid and Nancy was a nightmarish piece of garbage’",
+    "url": "https://www.theguardian.com/film/2026/nov/19/alex-cox-john-lydon-said-sid-and-nancy-was-a-nightmarish-piece-of-garbage",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "1D",
+     "guess": "VEGA"
+    },
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "5A",
+     "guess": "PALACE"
+    },
+    {
+     "word": "4D",
+     "guess": "BRAND"
+    },
+    {
+     "word": "3D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "8A",
+     "guess": "NESMITH"
+    },
+    {
+     "word": "5A",
+     "guess": "PALACE"
+    },
+    {
+     "word": "3D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "PALACE"
+    },
+    {
+     "word": "7A",
+     "guess": "ANFIELD"
+    },
+    {
+     "word": "3D",
+     "guess": "CHEESE"
+    },
+    {
+     "word": "2D",
+     "guess": "OLAH"
+    },
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

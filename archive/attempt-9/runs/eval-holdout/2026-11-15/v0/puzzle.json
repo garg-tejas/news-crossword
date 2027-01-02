@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-15",
+ "grid": [
+  "MILBURN##",
+  "A####A###",
+  "R##J#M###",
+  "A#HANSOM#",
+  "D##C###I#",
+  "O##K###R#",
+  "NVIDIA#R#",
+  "A##A###E#",
+  "###W#KANE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MILBURN",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Reviewer set to propose a job or training guarantee for the under-25s",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bad jobs or benefits? Milburn should force employers to help the young",
+    "url": "https://www.theguardian.com/business/2026/nov/15/firms-labour-youth-employment-push",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MARADONA",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Argentine genius whose 'Hand of God' goal still rankles with England old boys",
+   "topic": "sports",
+   "source": {
+    "title": "Terry Butcher: ‘I’ve learned to live with the Hand of God goal better’",
+    "url": "https://www.theguardian.com/football/2026/nov/15/terry-butcher-ive-learned-to-live-with-the-hand-of-god-goal-better",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RAMS",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Rutting animals likened to squaring-up players in a six-red-card football 'friendly'",
+   "topic": "sports",
+   "source": {
+    "title": "Red Brawl New York: Fighting and six red cards mar ‘friendly’ v Club América",
+    "url": "https://www.theguardian.com/football/2026/nov/15/red-bulls-club-america-brawl-friendly",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "JACKDAW",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Small crow that lends its name to a gas field off Britain now in production",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Labour rebellion over Rosebank oilfield expected to top 100 MPs",
+    "url": "https://www.theguardian.com/business/2026/nov/15/rosebank-oilfield-mps-rebellion",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HANSOM",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Old-style two-wheeled taxi, a victim of New York's carriage ban in an SNL number",
+   "topic": "entertainment",
+   "source": {
+    "title": "Saturday Night Live: is John Mulaney the best modern host we have?",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/15/saturday-night-live-john-mulaney-host",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MIRREN",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Dame playing a prickly crime novelist in a new Anton Corbijn film",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘She was a monster’: the real Patricia Highsmith, by the people who knew her",
+    "url": "https://www.theguardian.com/books/2026/nov/15/she-was-a-monster-the-real-patricia-highsmith-by-the-people-who-knew-her",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "NVIDIA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Chip giant whose chief quit after an affair with a suspected spy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Jensen Huang lost his mind’: how AI’s smartest man fell for the world’s oldest trick",
+    "url": "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
+    "published_date": "2026-11-15"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "clue": "Striker whose penalty in Madrid brought up a 93rd goal for his country",
+   "topic": "sports",
+   "source": {
+    "title": "Three Lions’ win over Spain comes in two acts: the first superb, the second heroic",
+    "url": "https://www.theguardian.com/football/2026/nov/15/england-superb-heroic-spain-nations-league",
+    "published_date": "2026-11-15"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMS"
+    },
+    {
+     "word": "4A",
+     "guess": "HANSOM"
+    },
+    {
+     "word": "3D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "1A",
+     "guess": "MILBURN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "4A",
+     "guess": "HANSOM"
+    },
+    {
+     "word": "3D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "1A",
+     "guess": "MILBURN"
+    },
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": "MARADONA"
+    },
+    {
+     "word": "3D",
+     "guess": "JACKDAW"
+    },
+    {
+     "word": "1A",
+     "guess": "MILBURN"
+    },
+    {
+     "word": "4A",
+     "guess": "HANSOM"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMS"
+    },
+    {
+     "word": "5D",
+     "guess": "MIRREN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

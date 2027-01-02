@@ -1,0 +1,1551 @@
+{
+ "proposed": 77,
+ "rejected_by_code": [
+  {
+   "answer": "TERFEL",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "RICE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: article says Rice is ready to hit his best but still building up to 100 per cent, so 'now back to his best' is unsupported."
+  },
+  {
+   "answer": "KANE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SAUSAGE",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LAMPSHADE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RAILWAY",
+   "levels": [
+    "2",
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BACKHEEL",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "WATCH",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TRUSTY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "TRAFFORD",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BITUMEN",
+   "levels": [
+    "1",
+    "2"
+   ],
+   "why": "ASPHALT (also 7 letters) fits 1 and 2 equally: the article says the tanker hauls asphalt and bitumen."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "WARNER",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter who says three bowlers were never quizzed by investigators",
+    "2": "Ex vice-captain who says the sandpaper inquiry 'stinks of a cover-up'",
+    "3": "Australian opener reigniting cricket's sandpaper row eight years on"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 72
+   }
+  },
+  {
+   "answer": "CUMMINS",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Skipper who spent over an hour denying he was an architect of a scheme",
+    "2": "Test captain accused of throwing Usman Khawaja 'under the bus'",
+    "3": "Australia's fast-bowling captain, insisting he knew nothing of the sandpaper"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "JOSEPH",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Wing whose former coach joked that his big day wasn't 'very loyal'",
+    "2": "Young wing who ran in five tries in only his second Test",
+    "3": "England's five-try hero in the 78-15 rout of Japan at Twickenham"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 8,
+    "3": 15
+   }
+  },
+  {
+   "answer": "PULISIC",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward who shared fourth place on an all-time list for just 32 seconds",
+    "2": "Milan winger who scored twice as Haiti were thrashed in Miami",
+    "3": "American soccer's poster boy, bagging a double in a 6-0 romp"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 75
+   }
+  },
+  {
+   "answer": "WALES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Team whose tackling in the last half-hour was cheered like great tries",
+    "2": "Rugby side that ended a 73-year wait with victory in Cardiff",
+    "3": "Nation whose rugby men have beaten the All Blacks for the first time since 1953"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose players were told before kick-off that they 'had to be dogs'",
+    "2": "Women's side that went top thanks to Sandy Baltimore's piledriver",
+    "3": "West London club that inflicted Manchester City women's first loss of the season"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BRONZE",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Full-back who revealed a team-mate's rousing pre-match order",
+    "2": "Defender called Lucy who credited Katie McCabe with firing up her side",
+    "3": "Lioness Lucy, who says her Chelsea side were fired up to beat City"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RONALDO",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "1": "Captain whose mentor once feared he wouldn't return after Christmas",
+    "2": "Footballer whose personal brand is valued at €850m as he leaves his country's side",
+    "3": "Portugal's No 7, bowing out of international football after 146 goals"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 12,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RICE",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Player who sent his captain a voice note to explain why he'd be missing",
+    "2": "Midfielder who admits he had an 'average' World Cup after 69 games"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "2": "Ballon d'Or winner heading to Madrid to meet Lamine Yamal again",
+    "3": "England's captain and goal machine, fresh from scooping football's top prize"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "1": "Boss who hopes his stand-in goalkeeper won't be 'too over-excited'",
+    "2": "Coach handing James Trafford the gloves for a big night in Madrid",
+    "3": "England's German manager, picking Trafford over Pickford against Spain"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MOURINHO",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager said to have raged in a hotel on hearing a rival got the job",
+    "2": "Coach who claims he turned down Manchester United back in 2013",
+    "3": "The 'Special One', a boss United hired after his best years had passed"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ERIVO",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Performer whose command a critic likened to something from classical drama",
+    "2": "Star playing a barrister in the screen version of the play Prima Facie",
+    "3": "British star of Wicked, now winning raves in a courtroom drama"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BONO",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose 'classic widescreen' self turns up on Street of Dreams",
+    "2": "Frontman sounding invigorated on his band's first new album in nine years",
+    "3": "Irish rock star in shades, back with U2's Carnaval de Luz"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CUNK",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter whose stupid jokes a critic hails as a true work of art",
+    "2": "Deadpan TV documentarian now casting a dense eye over the movies",
+    "3": "Diane Morgan's clueless alter ego Philomena, taking on Hollywood"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHEERAN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Godparent praised for taking the same path as a pal, only doing it better",
+    "2": "Singer-songwriter who shares godparent duties with the late Carrie Fisher",
+    "3": "Ginger hitmaker who is godfather to James Blunt's children"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 25,
+    "3": 60
+   }
+  },
+  {
+   "answer": "BLUNT",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crooner who dropped 100,000 rose petals on his wife from a helicopter",
+    "2": "Pub-owning singer who says his wife signed him up for Celebrity Traitors",
+    "3": "'You're Beautiful' singer who jokes about what his nickname rhymes with"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "IBIZA",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Place where a musician retreated to write a gloomy second album",
+    "2": "Island where James Blunt nips out to crowd-surf before bedtime",
+    "3": "Balearic party island that the 'You're Beautiful' singer calls home"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TERFEL",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Art collector who introduces a painter's life story in the first room",
+    "2": "Knighted singer lending his voice to the immersive Kyffin Williams show",
+    "3": "Welsh bass-baritone Sir Bryn, a keen fan of Kyffin Williams's paintings"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "HOFFMAN",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author dubbed 'garrulous' and 'grandfatherly' by a book critic",
+    "2": "Screen actor looking back on his life in the memoir Look at Me",
+    "3": "Star of The Graduate and Tootsie, now telling his own story in print"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 35,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BANGKOK",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where performers rode on stage in tuk-tuks, waving flags",
+    "2": "Asian capital where a Filipina singer triumphed on Saturday night",
+    "3": "Thai capital that hosted the very first Eurovision Asia"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MICROSOFT",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose troubles sent court staff hunting for a fax machine",
+    "2": "Tech giant whose Outlook and Teams went down around the world",
+    "3": "Firm co-founded by Bill Gates, apologising for a huge global outage"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DENVER",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a jazz band welcomed revellers in 'pay your taxes' hats",
+    "2": "City hosting jubilant Democrats as they plot what to do next",
+    "3": "Colorado's Mile High capital, scene of a Democratic victory party"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SCHUMER",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician whom Elissa Slotkin flatly says she won't be voting for",
+    "2": "Long-serving Senate leader now facing a challenge from Chris Van Hollen",
+    "3": "New York senator called Chuck whose grip on his party's top job is in question"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader vowing to restore hope as a series tracks eight jobseekers",
+    "2": "Politician called Andy whose government wants more young people in work",
+    "3": "Former Manchester mayor whose government is tackling youth joblessness"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SALT",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Supply a county may eke out by mixing it half and half with gravelly stuff",
+    "2": "Road-gritting mineral running short after an Ohio mine sprang a leak",
+    "3": "Seasoning whose rock form is mined deep under Lake Erie for icy roads"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ERIE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Body of water a newspaper fears could become home to salty swamps",
+    "2": "Lake lying above a flooded Ohio mine that has had to shut for good",
+    "3": "Great Lake bordering Ohio, with salt being dug from far beneath it"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BRISTOL",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "City floating plant-covered rafts in its harbour to lure dragonflies",
+    "3": "West Country port aiming to be the UK's first 'wetland city'"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "CALAIS",
+   "article": "a20",
+   "topic": "other",
+   "clues": {
+    "2": "Port where drivers will give fingerprints without leaving their cars",
+    "3": "French town facing Folkestone, getting airport-style Eurotunnel checks"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CEREAL",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food whose aisle becomes a stalking ground for visions of young comrades",
+    "2": "Breakfast food lining an aisle where a film's old soldier is haunted by his past",
+    "3": "Breakfast food whose supermarket aisle features in the documentary Soul Patrol"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ILIAD",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ancient poem a director says already knew all about his subjects' rage",
+    "2": "Greek epic a film-maker invokes while discussing Black veterans of Vietnam",
+    "3": "Homer's epic, cited by the director of the war documentary Soul Patrol"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EMANUEL",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author who gathers old teammates for something like a school reunion crossed with therapy",
+    "2": "Veteran author whose war memoir inspired the documentary Soul Patrol",
+    "3": "Writer Ed, whose Vietnam special ops team is the focus of the film Soul Patrol"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 10,
+    "3": 25
+   }
+  },
+  {
+   "answer": "MOUSTACHE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Facial feature that feels especially dense when gallery visitors give it a touch",
+    "2": "Facial hair visitors can feel on a painter's electronic self-portrait",
+    "3": "Facial hair on Kyffin Williams's touchable self-portrait in an immersive Welsh show"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 60
+   }
+  },
+  {
+   "answer": "SHEEPDOGS",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Working animals that roam animated scenery alongside farmers in a library show",
+    "2": "Farm dogs brought to life from paintings at the National Library of Wales",
+    "3": "Dogs that herd across Kyffin Williams's animated Welsh landscapes"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HIRAETH",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Untranslatable word a curator uses for an ache for a place that may never have been",
+    "2": "Welsh word for a kind of homesickness, said to be captured in a painter's work",
+    "3": "Welsh term for longing that a curator finds in Kyffin Williams's pictures"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BOOTS",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Footwear tucked away in a library store near a paint-spattered phone",
+    "2": "Footwear a painter strode the hills in, now kept by a Welsh library",
+    "3": "Walking footwear of Kyffin Williams, preserved with his palette in Aberystwyth"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TRABANT",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Car whose back seat carries a young agent to her new life in a TV drama",
+    "2": "East German car used to smuggle a spy into Berlin in the drama Honey",
+    "3": "Boxy East German car seen as the BBC spy series Honey begins"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SAUSAGE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food made at the factory where a colleague says the victim skipped ice-cream socials",
+    "3": "Food produced at a factory Martha visits in the East Berlin drama Honey"
+   },
+   "quality": {
+    "1": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "3": 20
+   }
+  },
+  {
+   "answer": "CASSETTE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of player that provides fake bedroom noises during a secret debrief",
+    "2": "Tape format a TV spy uses to play shagging sounds and fool eavesdroppers",
+    "3": "Retro tape format whose players add to the Cold War chic of the drama Honey"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "SHEEPDOG",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal whose costume figures in a comic bit of border-crossing business",
+    "2": "Herding dog imitated by a costume during a spy's escape in the drama Honey",
+    "3": "Working dog whose outfit helps smuggle a TV agent into East Berlin"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 25
+   }
+  },
+  {
+   "answer": "GORILLA",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal a singer claims to impersonate really well, as a secret talent",
+    "2": "Great ape that James Blunt says he can do a very good impression of",
+    "3": "Great ape James Blunt says he mimics, as revealed in a newspaper Q&A"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 35,
+    "3": 35
+   }
+  },
+  {
+   "answer": "PETALS",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Flower parts dropped 100,000 at a time on a wife who thought it was OK",
+    "2": "Rose bits a singer showered from a helicopter for Valentine's Day",
+    "3": "Rose parts James Blunt says he rained on his wife from the sky"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PACHA",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Nightclub where a man danced to his own song about the very place he was in",
+    "2": "Ibiza nightclub that inspired James Blunt's song 1973",
+    "3": "Cherry-logo Ibiza club that James Blunt names as his favourite"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BURGER",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Food item a singer proudly says bears his name, like a certain ski lift",
+    "2": "Bun-based food named after James Blunt, one of his boasted achievements",
+    "3": "Fast food that James Blunt says has been named in his honour"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "LAMPSHADE",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Household item that performers seemed to borrow from Nana to wear on their heads",
+    "2": "Light cover resembling the headgear in a Vietnamese act's national final"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55
+   }
+  },
+  {
+   "answer": "KULINTANG",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Traditional instrument backing a winning mix of pop and rap, along with the kubing",
+    "2": "Philippine gong instrument heard in the first Eurovision Asia winner",
+    "3": "Set of tuned gongs that features in the song Sobra-Sobra"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 8
+   }
+  },
+  {
+   "answer": "RAILWAY",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kind of tracks beside which a future song contest champion grew up"
+   },
+   "quality": {
+    "1": 3
+   },
+   "guessable": {
+    "1": 55
+   }
+  },
+  {
+   "answer": "BUNNY",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal that sits as an archery target in a logo a veteran producer admires",
+    "2": "Rabbit on the Killer Films logo praised in a piece on cinema idents",
+    "3": "Childish word for the rabbit in the Killer Films production logo"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "STAIRCASE",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Architectural feature in a broadcaster's ident that a producer calls classy",
+    "2": "Set of steps in the Film4 logo, singled out among pre-film graphics",
+    "3": "Flight of steps seen in Film4's ident before its movies"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15,
+    "3": 20
+   }
+  },
+  {
+   "answer": "FJORD",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film that made one viewer's neighbour count logos aloud before it began",
+    "2": "Palme d'Or film starring Sebastian Stan as a father in a custody battle",
+    "3": "Norway-set Cristian Mungiu drama named after a long sea inlet"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KOI",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Fish supplied in a barrel to sum up how one-sided a match was",
+    "2": "Ornamental carp invoked to describe England's rugby rout of Japan",
+    "3": "Japanese carp a reporter put in a barrel after England's 78-15 win"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 40,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BUFFET",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Free meal spread that a captain's side duly tucked into",
+    "2": "Self-service meal used to describe England's feast of tries against Japan",
+    "3": "Help-yourself spread likened to the easy points in England's rugby romp"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 55
+   }
+  },
+  {
+   "answer": "WILLOW",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Tree whose pattern adorns the plate on which a hat-trick was served",
+    "2": "Tree behind the china pattern in a report of a wing's early tries",
+    "3": "Weeping tree whose blue china pattern flavours an England rugby report"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HOODOO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Jinx aged 73 that was finally laid to rest in front of 55,000",
+    "2": "Losing jinx against the All Blacks that Wales finally broke",
+    "3": "Curse-like run ended when Wales beat New Zealand for the first time since 1953"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DOGS",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Animals a full-back told her teammates they had to be before kick-off",
+    "2": "Animals Chelsea were urged to be before facing Manchester City",
+    "3": "Canines invoked in Katie McCabe's rallying cry before a big WSL win"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 25,
+    "3": 45
+   }
+  },
+  {
+   "answer": "DONKEY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Animal in a quiz sketch whose difference from an ass is strangely political",
+    "2": "Long-eared animal in a Two Ronnies gag quoted about Man United hiring",
+    "3": "Beast of burden in the Two Ronnies' Mastermind sketch"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 50,
+    "3": 30
+   }
+  },
+  {
+   "answer": "GRINDER",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Kitchen machine a club's home is compared to as it chews up reputations",
+    "2": "Meat mincer that Old Trafford is likened to for the managers it devours",
+    "3": "Mincing machine used as a metaphor for Manchester United's managerial job"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 60,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BACKHEEL",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Cheeky flick from a teenager that led to a defender's trip and a penalty",
+    "2": "Reverse flick by Julian Hall that set up Christian Pulisic to win a penalty"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75
+   }
+  },
+  {
+   "answer": "WATCH",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Accessory a smiling scorer mimed tapping to say it was about time",
+    "2": "Timepiece Folarin Balogun pretended to tap after finally scoring"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "TRUSTY",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "2": "Celtic defender Auston who opened the scoring for the USA against Haiti",
+    "3": "US centre-back with a name that means reliable, scorer against Haiti"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 65
+   }
+  },
+  {
+   "answer": "ZUBIMENDI",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder whose coach ranks him second on earth, behind an absent teammate",
+    "2": "Arsenal midfielder deputising for the injured Rodri for Spain",
+    "3": "Spain's Martín, hailed by De la Fuente as world's second-best midfielder"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PALLADIUM",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Venue where a coach's squad enjoyed a glittering night out in dinner jackets",
+    "2": "London theatre where Spain's stars collected football's top awards",
+    "3": "Famous West End theatre that hosted Harry Kane's Ballon d'Or night"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TRAFFORD",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "2": "Young England keeper picked by Tuchel to face Spain in Madrid",
+    "3": "James, the goalkeeper preferred to Jordan Pickford against Spain"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SCROOGE",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fictional miser whose masks rate-setters are predicted to don",
+    "2": "Dickens miser evoked as the Bank of England weighs a December rate rise",
+    "3": "Bah-humbug character used to describe a festive interest rate warning"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MECCA",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Beauty retailer proving nimbler than the old department stores",
+    "2": "Australian cosmetics chain luring shoppers away from Myer and David Jones",
+    "3": "Beauty chain, named like a holy city, that rivals Australian department stores"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "FAX",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Old-fashioned machine that crown court staff scrambled to find",
+    "2": "Dated office machine sought at a Manchester court during a Microsoft outage",
+    "3": "Pre-email document machine revived when Microsoft 365 went down"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ROUTERS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Devices that got swamped with data, leaving thousands of travellers waiting",
+    "2": "Network devices blamed for grounding flights across the United States",
+    "3": "Internet boxes whose overload halted US air traffic control"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ALLISION",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Legal term in a port's lawsuit for a moving thing striking a still one",
+    "2": "Nautical word, not quite 'collision', for a tanker hitting a docked ship",
+    "3": "Maritime law term used over the New Orleans cruise ship crash"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 40,
+    "3": 30
+   }
+  },
+  {
+   "answer": "ANCHOR",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Heavy object a diner saw dropped as a tanker's crew ran along the deck",
+    "2": "Ship's hook dropped by a tanker as it bore down on a New Orleans riverboat",
+    "3": "Mooring weight a passenger saw a runaway tanker drop on the Mississippi"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BITUMEN",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "3": "Black roofing and road material linked to the ship Atlantic Asphalt"
+   },
+   "quality": {
+    "3": 3
+   },
+   "guessable": {
+    "3": 85
+   }
+  },
+  {
+   "answer": "INTERRAIL",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of Europe trip a graduate paid for with months of hospitality work",
+    "2": "Train pass adventure Alice funded before starting her job search",
+    "3": "European rail pass trip taken by a jobseeking Oxford graduate"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 88
+   }
+  },
+  {
+   "answer": "MAIDSTONE",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town where a computing graduate finds no local software jobs for his level",
+    "2": "Kent town where jobseeker Peter, 21, lives with his parents",
+    "3": "County town of Kent, home to a young man struggling to find tech work"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "EAGLE",
+   "article": "a20",
+   "topic": "other",
+   "clues": {
+    "2": "Bird whose sharp eye names the new border cameras at Eurotunnel",
+    "3": "Bird of prey lending its name to Eurotunnel's fingerprint-checking cameras"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "KIOSKS",
+   "article": "a20",
+   "topic": "other",
+   "clues": {
+    "2": "Drive-up booths, 120 a side, where Eurotunnel drivers will give fingerprints",
+    "3": "Booths at Folkestone and Calais meant to cut Channel border queues"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 65
+   }
+  },
+  {
+   "answer": "PONDS",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "Small household water features in a plan to make Bristol a wetland city",
+    "3": "Garden pools that could help a West Country city soak up rainfall"
+   },
+   "quality": {
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "HARBOUR",
+   "article": "a13",
+   "topic": "other",
+   "clues": {
+    "2": "Bristol waterfront where floating wetlands quickly attracted dragonflies",
+    "3": "Sheltered dock area where Bristol has launched floating habitats"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 80,
+    "3": 60
+   }
+  }
+ ]
+}

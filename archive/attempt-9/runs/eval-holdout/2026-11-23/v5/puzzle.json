@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-23",
+ "grid": [
+  "KEPA#####",
+  "##O######",
+  "A#N######",
+  "HAIRCLIP#",
+  "O#E#R####",
+  "K#STETSON",
+  "A###A###E",
+  "####S###X",
+  "##KRESS#T"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KEPA",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Spanish keeper, once the world's costliest, standing in for Arsenal's injured Raya",
+   "topic": "sports",
+   "source": {
+    "title": "David Raya’s shoulder injury ‘not too serious’ and no surgery needed for Arsenal goalkeeper",
+    "url": "https://www.theguardian.com/football/2026/nov/23/david-raya-shoulder-injury-arsenal-surgery-mikel-arteta",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PONIES",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Small Dartmoor horses caught up in a culture war over Natural England",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Scapegoating’: green groups condemn plan to axe Environment Agency and Natural England",
+    "url": "https://www.theguardian.com/politics/2026/nov/23/natural-england-could-be-abolished-quango-cull-louise-haigh",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AHOKA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Young midfielder who went from sandy second-division pitches to being likened to Busquets",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 talking points from the weekend’s action",
+    "url": "https://www.theguardian.com/football/2026/nov/23/premier-league-10-talking-points-from-the-weekends-action",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HAIRCLIP",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Accessory whose daring size has a TV critic wondering if it is going to stay in",
+   "topic": "entertainment",
+   "source": {
+    "title": "Lucy Worsley’s Keys to the Castle review – heavenly TV that instantly brightens up your day",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/lucy-worsleys-keys-to-the-castle-review",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CREASE",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Line a cricket batter guards, or one a folding iPhone tries to disguise",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "STETSON",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Cowboy hat sported by Countdown's Molly Meldrum as he championed new bands",
+   "topic": "entertainment",
+   "source": {
+    "title": "Molly Meldrum, Countdown host and promoter of Australian music, dies aged 83",
+    "url": "https://www.theguardian.com/music/2026/nov/23/molly-meldrum-dies-aged-83",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "NEXT",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "clue": "Clothing and homewares chain, sounding like the one after this, hit by hackers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Next issues cyber-attack warning after ‘benign’ data accessed by hackers",
+    "url": "https://www.theguardian.com/business/2026/nov/23/next-issues-cyber-attack-warning-after-benign-data-accessed-by-hackers",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KRESS",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Finance chief who briefly kept the top chair warm at a chipmaker",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jensen Huang reinstated as Nvidia CEO after Trump intervenes",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KEPA"
+    },
+    {
+     "word": "3D",
+     "guess": "AHOKA"
+    },
+    {
+     "word": "2D",
+     "guess": "PONIES"
+    },
+    {
+     "word": "6A",
+     "guess": "STETSON"
+    },
+    {
+     "word": "7D",
+     "guess": "NEXT"
+    },
+    {
+     "word": "5D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "4A",
+     "guess": "HAIRCLIP"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KEPA"
+    },
+    {
+     "word": "6A",
+     "guess": "STETSON"
+    },
+    {
+     "word": "4A",
+     "guess": "HAIRCLIP"
+    },
+    {
+     "word": "2D",
+     "guess": "PONIES"
+    },
+    {
+     "word": "5D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "7D",
+     "guess": "NEXT"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "KRESS"
+    },
+    {
+     "word": "1A",
+     "guess": "KEPA"
+    },
+    {
+     "word": "7D",
+     "guess": "NEXT"
+    },
+    {
+     "word": "5D",
+     "guess": "CREASE"
+    },
+    {
+     "word": "6A",
+     "guess": "STETSON"
+    },
+    {
+     "word": "2D",
+     "guess": "PONIES"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

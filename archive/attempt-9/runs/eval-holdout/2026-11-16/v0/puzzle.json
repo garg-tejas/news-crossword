@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-16",
+ "grid": [
+  "GARBETT#B",
+  "###E####U",
+  "MATCHES#R",
+  "I##K##W#N",
+  "X##H##A#H",
+  "E#MADONNA",
+  "R##M##S#M",
+  "######E##",
+  "#PANGRAM#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "GARBETT",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Hackney's Green leader, defending a magazine event from Home Office pressure",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Home Office accused of trying to cancel online talk by Andreas Malm",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/home-office-andreas-malm-climate-academic-online-talk",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BECKHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Former England captain, married to a Spice Girl, in a fragrance fight",
+   "topic": "sports",
+   "source": {
+    "title": "Beckham firm sues after fragrance found for sale in discount store",
+    "url": "https://www.theguardian.com/football/2026/nov/16/david-beckham-fragrance-sale-poundland-bargain-bin-gas-station",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Prime minister declaring that leaving the EU 'has not worked'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Andy Burnham to say Brexit ‘has not worked’ and he will sign new deal with EU",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/andy-burnham-brexit-has-not-worked-sign-new-deal-with-eu",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MATCHES",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Pocket strikers that concealed contacts for Italians collecting anti-Franco songs",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A songbook for protest movements’: how did this secret mission to smuggle antifascist music out of Spain ever get forgotten?",
+    "url": "https://www.theguardian.com/film/2026/nov/16/antifascist-music-spain-the-drunkmens-marseillaise-la-marsellesa-de-los-borachos",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MIXER",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Footballers' slang target for a hopeful long ball, cited in a column on England's boss",
+   "topic": "sports",
+   "source": {
+    "title": "Tuchel and England must learn lessons of history, Seville and Southgateism ",
+    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-tuchel-england-must-learn-lessons-history-seville-gareth-southgate",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SWANSEA",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Championship side bracing to lose Vítor Matos to a French suitor",
+   "topic": "sports",
+   "source": {
+    "title": "Swansea braced to lose Vítor Matos as Strasbourg seek to replace Hugo Oliveira",
+    "url": "https://www.theguardian.com/football/2026/nov/16/swansea-city-head-coach-vitor-matos-strasbourg-chelsea-sister-club-ligue-1",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MADONNA",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Queen of Pop back in the Grammy race with a dance-floor album",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grammys 2027: Raye, Rosalía and Olivia Rodrigo lead female-heavy nominations",
+    "url": "https://www.theguardian.com/music/2026/nov/16/grammy-nominations-2027-female-artists",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PANGRAM",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "AI-detecting tool, named like an every-letter sentence, run on an Oscars speech",
+   "topic": "entertainment",
+   "source": {
+    "title": "Glenn Close cries! John Malkovich weeps! But it’s Nathan Fielder everyone wants to talk to at the honorary Oscars",
+    "url": "https://www.theguardian.com/film/2026/nov/16/governers-awards-honorary-oscars",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "BECKHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "SWANSEA"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "MADONNA"
+    },
+    {
+     "word": "7A",
+     "guess": "PANGRAM"
+    },
+    {
+     "word": "4D",
+     "guess": "HOOFS"
+    },
+    {
+     "word": "4A",
+     "guess": "MATCHES"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "PANGRAM"
+    },
+    {
+     "word": "2D",
+     "guess": "BECKHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "MADONNA"
+    },
+    {
+     "word": "4A",
+     "guess": "MATCHES"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "SWANSEA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "GARBETT"
+    },
+    {
+     "word": "2D",
+     "guess": "BECKHAM"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "SWANSEA"
+    },
+    {
+     "word": "6A",
+     "guess": "MADONNA"
+    },
+    {
+     "word": "4A",
+     "guess": "MATCHES"
+    },
+    {
+     "word": "7A",
+     "guess": "PANGRAM"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

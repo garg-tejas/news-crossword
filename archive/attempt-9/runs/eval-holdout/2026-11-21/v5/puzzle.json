@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-21",
+ "grid": [
+  "BLACKPOOL",
+  "#####U###",
+  "A#P##T##B",
+  "MULANEY#U",
+  "T#U##L##R",
+  "R#M##L##N",
+  "A#B#WATCH",
+  "KNEE#S##A",
+  "##R#####M"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BLACKPOOL",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Lancashire club whose fan revolt against the Oyston family fills a TV documentary",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: a lively look at the chaos and controversy at Blackpool FC",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/tv-tonight-a-lively-look-at-the-chaos-and-controversy-at-blackpool-fc",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PUTELLAS",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Footballer who answered mocking away fans by turning the ball into an empty net",
+   "topic": "sports",
+   "source": {
+    "title": "WSL roundup: Chelsea thwarted by Liverpool keeper, London City move to third",
+    "url": "https://www.theguardian.com/football/2026/nov/21/liverpool-chelsea-london-city-lionesses-crystal-palace-wsl",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "AMTRAK",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "US train company in the 'Joe' nickname Biden earned riding home to Delaware",
+   "topic": "entertainment",
+   "source": {
+    "title": "Promise Me, America by Joe Biden review – former president defends his decisions",
+    "url": "https://www.theguardian.com/books/2026/nov/21/promise-me-america-joe-biden-memoir-review",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "PLUMBER",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Pipe-fixing tradesperson a robotics boss says a dexterous hand alone can't replace",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘The doom of humanity’: will the quest to make robotic hands render us obsolete?",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BURNHAM",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Leader who declared a deal done, 'there in black and white in front of you'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rejoining EU ‘on the table’ as UK makes deals on trade and young people",
+    "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MULANEY",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Comedian who cheerfully plugs a free, live-in, round-the-clock care service in a spoof advert",
+   "topic": "entertainment",
+   "source": {
+    "title": "SNL’s skit Sister captures the quiet agony of caregiving for women: ‘I’ve never felt seen like that’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/21/snl-sister-caregiving",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "WATCH",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "clue": "Timepiece Brighton boss Paul Barber toyed with when pressed about his club's data magic",
+   "topic": "sports",
+   "source": {
+    "title": "Brighton are rocking the Premier League elite. But can they mount a title tilt?",
+    "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge",
+    "published_date": "2026-11-21"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KNEE",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Body part a debut starter used to bundle home after muscling ahead of a hesitant defender",
+   "topic": "sports",
+   "source": {
+    "title": "Teenage ace Williams-Barnett puts Tottenham on path to win over Ipswich",
+    "url": "https://www.theguardian.com/football/2026/nov/21/tottenham-ipswich-premier-league-match-report",
+    "published_date": "2026-11-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "WATCH"
+    },
+    {
+     "word": "8A",
+     "guess": "KNEE"
+    },
+    {
+     "word": "3D",
+     "guess": "AMTRAK"
+    },
+    {
+     "word": "1A",
+     "guess": "BLACKPOOL"
+    },
+    {
+     "word": "4D",
+     "guess": "PLUMBER"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "PUTELLAS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MULANEY"
+    },
+    {
+     "word": "3D",
+     "guess": "AMTRAK"
+    },
+    {
+     "word": "1A",
+     "guess": "BLACKPOOL"
+    },
+    {
+     "word": "4D",
+     "guess": "PLUMBER"
+    },
+    {
+     "word": "8A",
+     "guess": "KNEE"
+    },
+    {
+     "word": "7A",
+     "guess": "WATCH"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "PLUMBER"
+    },
+    {
+     "word": "7A",
+     "guess": "WATCH"
+    },
+    {
+     "word": "1A",
+     "guess": "BLACKPOOL"
+    },
+    {
+     "word": "3D",
+     "guess": "AMTRAK"
+    },
+    {
+     "word": "8A",
+     "guess": "KNEE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

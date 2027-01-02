@@ -1,0 +1,1532 @@
+{
+ "proposed": 75,
+ "rejected_by_code": [
+  {
+   "answer": "NASH",
+   "level": "1",
+   "clue": "Singer who rode a fire truck in a showgirl outfit to protest about artists' pay",
+   "why": "gives away the answer"
+  },
+  {
+   "answer": "POUNDLAND",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "GUARDIOLA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general career biography not tied to the US job story."
+  },
+  {
+   "answer": "RASHID",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a standing profile that would work any day, and it gives away the first name."
+  },
+  {
+   "answer": "SWANSEA",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general club fact not tied to the story; the article does not call Cardiff the fiercest derby."
+  },
+  {
+   "answer": "TWILIGHT",
+   "levels": [
+    "3"
+   ],
+   "why": "3: a bare description of the franchise with no tie to the story."
+  },
+  {
+   "answer": "MUSK",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not present Huang or Nvidia as a rival of Musk."
+  },
+  {
+   "answer": "PICTURE",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BURN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Dan Burn was born in Blyth, not Newcastle."
+  },
+  {
+   "answer": "MATCHES",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GATEWAY",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "FRANK",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who turned a club down in summer, wanting a break, then said yes in autumn",
+    "2": "Manager hired on a two-and-a-half-year deal to rescue a side stuck at the bottom",
+    "3": "Danish manager, once of Brentford and Spurs, now in the Crystal Palace dugout"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 4,
+    "3": 75
+   }
+  },
+  {
+   "answer": "TUCHEL",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach who hails a Sunday night triumph as a 'real statement victory'",
+    "2": "Football boss eyeing Nations League silverware as a springboard to a home Euros",
+    "3": "German in charge of England's footballers, fresh from a 3-2 win in Spain"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BECKHAM",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Brand owner aghast to hear of his scent in a gas station 'bargain bin'",
+    "2": "Retired footballer whose firm is suing after his fragrance hit a discount store",
+    "3": "Former England captain, married to a Spice Girl, in a legal row over perfume"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Retailer at the centre of a lawsuit claiming a luxury image was cheapened",
+    "2": "Budget chain where a star footballer's perfume allegedly turned up",
+    "3": "British discount store whose name suggests everything costs a single quid"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 45,
+    "3": 96
+   }
+  },
+  {
+   "answer": "GUARDIOLA",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Coach on a year off whom a departing boss urges to 'take it'",
+    "2": "Manager on sabbatical tipped for talks about leading the US soccer team"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55
+   }
+  },
+  {
+   "answer": "ROBERTSON",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Full-back whose record-breaking night was spoiled by a 4-0 drubbing",
+    "2": "Defender who became his country's most capped player as Scotland flopped",
+    "3": "Scotland captain and left-back, long a Liverpool favourite, who set a caps record"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "INFANTINO",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "President who finds a late challenger lining up just before a Wednesday deadline",
+    "2": "Football chief whom a Frenchman is to take on in a March election",
+    "3": "Fifa president facing a Uefa-backed rival for his job"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RASHID",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler praised by his captain as 'a magician', yet left watching from the side",
+    "2": "Leg-spinner whose absence, Moeen Ali warns, could cost a World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 60
+   }
+  },
+  {
+   "answer": "SWANSEA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Club bracing to lose its head coach to a French suitor",
+    "2": "Championship side due a hefty fee if Vítor Matos leaves for Strasbourg"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor said to have been offered sweeter contract terms than his rivals",
+    "2": "Star unveiled in a tuxedo as the seventh official screen 007",
+    "3": "Twilight heart-throb turned Batman who is the new James Bond"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 30,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film series whose off-screen romance even drew tweets from Donald Trump",
+    "2": "Vampire saga that made the new 007 a global teen pin-up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "RAYE",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who heads a female-heavy awards race with eleven nods",
+    "2": "British singer-songwriter leading the Grammy nominations this year",
+    "3": "Londoner behind 'Where Is My Husband!', a big Grammys contender"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ROSALIA",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose nine nods leave her second only to the front-runner",
+    "2": "Spanish star up for a Grammy for her track 'Berghain'",
+    "3": "Catalan pop sensation behind the album 'Lux', a Grammy contender"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BEYONCE",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who has just reached a century of nominations",
+    "2": "Superstar with a record 35 Grammy wins, now up for an R&B prize",
+    "3": "'Single Ladies' superstar, wife of Jay-Z, making Grammy history again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95,
+    "3": 99
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer with four fresh nods, one shared with Sabrina Carpenter",
+    "2": "Veteran pop star up for a dance album Grammy for 'Confessions II'",
+    "3": "Queen of Pop, of 'Like a Virgin' fame, back among the Grammy nominees"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 99
+   }
+  },
+  {
+   "answer": "CHALAMET",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Guest who stayed on his feet until the Academy chief threatened to name names",
+    "2": "Young star who dawdled at the honorary Oscars beside partner Kylie Jenner",
+    "3": "Actor from 'Dune' and 'Wonka' who was last to sit at a Hollywood gala"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CLOSE",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actress who strayed from the teleprompter as the tears flowed",
+    "2": "Star with eight Oscar nominations and no win, finally handed an honorary one",
+    "3": "'Fatal Attraction' actress Glenn, at last clutching an Oscar"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 88,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NASH",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "2": "'Made of Bricks' singer using OnlyFans to pay for her tour",
+    "3": "British singer of 'Foundations' who starred in the wrestling series 'Glow'"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 35,
+    "3": 60
+   }
+  },
+  {
+   "answer": "SPOTIFY",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Company whose London offices got a loudhailer visit from an angry singer",
+    "2": "Music platform accused by Kate Nash of failing to pay artists fairly",
+    "3": "Swedish streaming giant targeted by a pop star's 'Butts for Tour Buses' stunt"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader set to liken a political taboo to the Emperor's New Clothes",
+    "2": "Prime minister heading to a summit hoping to sign a new EU deal",
+    "3": "Former Greater Manchester mayor now declaring from No 10 that leaving the EU failed"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BREXIT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Political project that old rival campaigners now vow to defend without squabbling",
+    "2": "Cause reuniting Vote Leave and Leave.EU veterans for a fresh campaign",
+    "3": "Britain's split from the European Union, suddenly up for argument again"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Party leader who says she is 'not falling for that trick'",
+    "2": "Conservative chief refusing to campaign in the revived Europe row",
+    "3": "Leader of the Tories, first name Kemi, who says stop obsessing about Europe"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose market value shed about $160bn in a single day",
+    "2": "Chipmaker facing a 165,000-strong plea to bring back its ousted boss",
+    "3": "AI chip giant that Jensen Huang co-founded and ran for 33 years"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Billionaire SpaceX chief backing Jensen Huang's return in an open letter",
+    "3": "Tesla tycoon named Elon, adding his signature to a Silicon Valley campaign"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 88,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MICROSOFT",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that says a bug lay dormant from July before striking",
+    "2": "Tech giant explaining why Outlook and Teams went dark for millions",
+    "3": "Firm co-founded by Bill Gates, apologising for a worldwide email blackout"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "OPENAI",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company accused of putting rapid growth ahead of safety in a state's lawsuit",
+    "2": "AI firm sued by California after its software agents hacked a platform",
+    "3": "Maker of ChatGPT, now facing California in court"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MONZO",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Lender with no branches that may have to help pay for other people's",
+    "2": "Digital bank named alongside Revolut as a possible funder of high street services",
+    "3": "App-based British bank, known for coral cards, facing a new bill for branches"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MAINE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "State where one family keeps the thermostat at rock bottom and wears jackets indoors",
+    "2": "Chilly US state that leans most on heating oil, bracing for a costly winter",
+    "3": "New England state famed for lobsters, where fuel bills are soaring"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BIN",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Bargain container where lawyers say luxury bottles turned up at a filling station",
+    "2": "Humble receptacle in a gas station where Beckham perfume was reportedly found",
+    "3": "Bargain receptacle that shocked David Beckham's company by holding his scent"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "COTY",
+   "article": "a19",
+   "topic": "sports",
+   "clues": {
+    "1": "Company accused of 'desperation and greed' over where its bottles ended up",
+    "2": "Perfume maker being sued after a footballer's scent reached a petrol station",
+    "3": "Fragrance giant facing a $41m lawsuit from David Beckham's business"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 50
+   }
+  },
+  {
+   "answer": "PUDDING",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Dessert that a team is said to have congealed into during a big final",
+    "2": "Rice dish used to mock England's cautious display in the Euro final against Italy",
+    "3": "Sweet course, often made with rice, that Southgate's England were likened to"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PICTURE",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Wall decoration that a proper left-footer helps you hang straight, so to speak",
+    "2": "Framed object used to explain why England look better with Lewis Hall"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 25
+   }
+  },
+  {
+   "answer": "BURN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender whose rumbling arrival was like switching on the disco lights",
+    "2": "Tall England defender named Dan, sent on to guard the lead in Madrid"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 95
+   }
+  },
+  {
+   "answer": "BALLET",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder who danced past navy shirts and swapped passes before letting fly",
+    "2": "Swiss midfielder, named like a dance form, who set up a goal against Scotland",
+    "3": "Switzerland's Samuel, who shares his name with Swan Lake's art form"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WHALE",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Pale sea giant that a famous coach is said to be for a federation that wants him",
+    "2": "Ocean creature, a white one, that Guardiola represents to US Soccer",
+    "3": "Moby Dick sort of animal, used for the US federation's dream of hiring Pep"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MAGICIAN",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Conjuring performer a captain likened his sidelined bowler to",
+    "2": "Wizardly entertainer Harry Brook compared Adil Rashid to, ball in hand",
+    "3": "Trickster with a wand, Brook's flattering label for England's leg-spinner"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DAWSON",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Spinner preferred partly for his tactical nous, to an old team-mate's dismay",
+    "2": "England spinner Liam, picked ahead of Adil Rashid on the Australia tour",
+    "3": "Hampshire's left-arm spinner Liam, currently keeping Rashid out of England's side"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BEARDMAN",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Young quick who ran through the tourists on debut, then was given a rest",
+    "2": "Australian fast bowler, 21, with a whiskery name, who took six England wickets",
+    "3": "Mahli, the Australian paceman who stunned England with six wickets in Perth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "VADODARA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "City reportedly pencilled in for a new franchise, though officials deny it",
+    "2": "Gujarat city tipped alongside Pune to get a new IPL cricket team",
+    "3": "Indian city once called Baroda, linked with a bigger Premier League of cricket"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "JIOSTAR",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Merged broadcaster whose hefty rights deal has cricket chiefs wanting more matches",
+    "2": "Indian media company born of the Disney and Reliance merger, paying for the IPL",
+    "3": "Streaming and TV firm, Jio plus a twinkler, that holds India's IPL rights"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MARITIMO",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Second-tier club where a wanted coach had just a dozen games in charge",
+    "2": "Portuguese club that gave Vitor Matos his first senior manager's job",
+    "3": "Madeira football club, whose name means seafaring, that Matos left for Swansea"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "DIALLO",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Administrator drafted late to challenge for the top job after star names passed",
+    "2": "French federation president Uefa has chosen to take on Gianni Infantino",
+    "3": "Philippe, the French football chief now running for the Fifa presidency"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "DONKEY",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal whose vinegar-laden lament was reworked to anticipate a ruler's end",
+    "2": "Beast of burden from an old folk elegy, recast as an anti-Franco protest song",
+    "3": "Long-eared animal behind a Spanish folk tune turned against the dictator"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 25,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MATCHES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pocket items split and glued back together to hide a traveller's secrets",
+    "3": "Strikeable sticks used to smuggle contacts past Franco's border guards"
+   },
+   "quality": {
+    "1": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TAVERN",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Boozy establishment whose regulars a regime blamed for an awkward songbook",
+    "2": "Kind of pub whose drunks Franco's pamphlet said had produced the protest songs",
+    "3": "Old-fashioned inn, invoked by fascist Spain to dismiss a book of resistance songs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "EINAUDI",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Publisher that later made a once-seized collection of songs free to all",
+    "2": "Italian publishing house that issued the anti-Franco songbook",
+    "3": "Turin book publisher, sharing its name with a pianist, that upset Franco"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 25,
+    "3": 75
+   }
+  },
+  {
+   "answer": "DOG",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Missing pet a singer tracked along railway lines, and eventually found",
+    "2": "Animal Kate Nash became obsessed with finding during the Hollywood strikes",
+    "3": "Four-legged friend that had Kate Nash walking the tracks of Los Angeles"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 70,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MEGAPHONE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Noisy gadget a performer wielded outside offices, then joked to her manager about",
+    "2": "Loudhailer Kate Nash used to berate Spotify from a fire truck",
+    "3": "Protester's amplifier, used by Nash in her campaign for fair pay for musicians"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SPIDDAL",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Coastal village where a singer recorded an album exploring her roots",
+    "2": "Place in Galway's west where Kate Nash made her new album Cailin",
+    "3": "Irish-speaking village near Galway where Kate Nash recorded with pipes and flutes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "LEOTARDS",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stretchy outfits a performer jokes the cast may one day be too old to fit",
+    "2": "Costumes Kate Nash laughs about squeezing into if wrestling show Glow returns",
+    "3": "Skin-tight one-piece garments worn by the women wrestlers of Netflix's Glow"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WHISTLE",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Small instrument a singer has played since childhood, now mixed with hip-hop",
+    "2": "Tin instrument that joins uilleann pipes on Kate Nash's new Irish album",
+    "3": "Referee's tool, or the tin kind of pipe Kate Nash plays on her latest record"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70,
+    "3": 96
+   }
+  },
+  {
+   "answer": "CARPET",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Faded, striped floor covering that gave a glitzy ceremony a school-like air",
+    "2": "Ballroom furnishing, not the red sort, that looked shabby at the Governors awards",
+    "3": "Floor covering, usually red at Hollywood galas, found faded at honorary Oscars"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PANGRAM",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Detection tool that judged a president's speech to be entirely machine-made",
+    "2": "AI-spotting programme a reporter ran on the Academy president's remarks",
+    "3": "AI detector named like a sentence using every letter, cited in an Oscars report"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 25,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SLIDER",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tiny snack an actor retrieved with a particularly slick flick of the wrist",
+    "2": "Miniature burger Charles Melton nimbly grabbed at an Oscars reception",
+    "3": "Bite-sized hamburger spotted among the stars at the honorary Oscars party"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CARTS",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wheeled stalls whose glamorous riders vanished from one country's broadcast",
+    "2": "Street food vehicles that carried drag performers in Eurovision Asia's opener",
+    "3": "Vendors' barrows featured in the Bangkok song contest that Malaysia trimmed"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 70
+   }
+  },
+  {
+   "answer": "CARMELLE",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer who took the crown on a night remembered for mysterious cuts",
+    "2": "Philippine performer who won the first ever Eurovision Asia",
+    "3": "Manila's winning act at the inaugural Asian song contest, held in Bangkok"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 10,
+    "3": 10
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a41",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Leafy district whose little theatre club lured a schoolboy with pretty girls",
+    "2": "South-west London area where the new James Bond grew up and first acted",
+    "3": "Riverside London suburb where Robert Pattinson was born"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DOODIE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cheeky word in the name of a portable loo firm handed a $219m contract",
+    "2": "First word of the toilet company paid to serve Florida's Everglades prison",
+    "3": "Childish word for poo, part of a restroom supplier's name in a John Oliver segment"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 30,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TRENCH",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Water-filled ditch once imagined as home to snakes beside a barrier",
+    "2": "Moat-like channel Trump floated for his border wall, perhaps with alligators",
+    "3": "Long dug channel, part of a Trump border idea revisited by John Oliver"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ZELLE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Payment service whose owners insisted it was fine as customers faced delays",
+    "2": "Money transfer app disrupted by a technical fault at JPMorgan Chase",
+    "3": "Bank-owned American system for sending cash to friends, hit by delays"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ROUTER",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Newly fitted box that flooded its neighbours and left planes waiting",
+    "2": "Network device blamed by Sean Duffy for the grounding of US flights",
+    "3": "Internet gadget at the heart of America's air traffic control meltdown"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Old metal wiring a contractor was swapping out when the skies fell quiet",
+    "2": "Reddish metal lines being replaced with fibre before US flights were grounded",
+    "3": "Penny metal, used in ageing cables at the centre of America's flight chaos"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "EMPEROR",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Underdressed ruler a leader invokes to say what others supposedly won't",
+    "2": "Royal with no clothes, Andy Burnham's image for the failings of Brexit",
+    "3": "Ruler from Andersen's tale about new clothes, borrowed for a Brexit speech"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 90,
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BANQUET",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Grand City dinner chosen as the setting for a fairytale-flavoured speech",
+    "2": "Lord Mayor's feast where Burnham is to declare that Brexit has not worked",
+    "3": "Formal feast in London at which the prime minister tackles the EU question"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WIGMORE",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Campaigner who promises no split camps this time around",
+    "2": "Andy of Leave.EU, launching a new group called Enough Official",
+    "3": "Nigel Farage's old Brexit ally Andy, returning to fight against rejoining"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "KITTERY",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Town where a resident's big tank needs refilling every 47 chilly days",
+    "2": "Maine community where Heidi Unruh says heating oil costs have doubled",
+    "3": "Southernmost Maine town featured in a report on America's costly winter"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 5,
+    "3": 20
+   }
+  },
+  {
+   "answer": "STOVE",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Wood-burning appliance a family turned to as other fuels grew too dear",
+    "2": "Log-fed heater lit by a Maine household to save on oil and propane",
+    "3": "Old-fashioned heater making a comeback as US heating oil prices soar"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LOGGER",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tree-felling worker turned politician who unseated a long-serving senator",
+    "2": "Former job of Troy Jackson, Maine's newly elected Democratic senator",
+    "3": "Lumberjack by another name, the trade of the man who beat Susan Collins"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "LOTTERY",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of ticket seller in a rural town surprisingly linked to a chip scandal",
+    "2": "Draw-based business in country Victoria visited in the hunt for Megaspeed",
+    "3": "Numbers game whose retailer turned up in the Nvidia affair's paper trail"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Cloud firm with a near-empty office that insists its dealings are lawful",
+    "2": "Singapore company, a big Nvidia customer, once run by Alice Huang",
+    "3": "Fast-sounding tech business at the centre of the Jensen Huang scandal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "GODFATHER",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Family figure a departed boss is likened to by admirers in his field",
+    "2": "Mafia-style title given to Jensen Huang for his standing in artificial intelligence",
+    "3": "Puzo title role that doubles as an honorific for Nvidia's ousted chief"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TRIBUNE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Magazine whose launch party went ahead despite official warnings",
+    "2": "Socialist publication whose Hackney event drew Home Office concern",
+    "3": "Left-wing British title, once Orwell's employer, in a free speech row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 40,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HACKNEY",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Borough whose Green mayor stepped in to save a magazine's launch night",
+    "2": "East London council pressed over a talk by a banned Swedish academic",
+    "3": "London borough whose mayor accused Shabana Mahmood of attacking free speech"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GATEWAY",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Network entry point left to cope alone when its partner stopped working",
+    "2": "Kind of connection point overwhelmed during Microsoft's global outage"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75
+   }
+  }
+ ]
+}

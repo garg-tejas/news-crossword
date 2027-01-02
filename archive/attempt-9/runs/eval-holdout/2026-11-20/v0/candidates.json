@@ -1,0 +1,1517 @@
+{
+ "proposed": 78,
+ "rejected_by_code": [
+  {
+   "answer": "BONOBO",
+   "why": "duplicate"
+  },
+  {
+   "answer": "UNICORNS",
+   "why": "duplicate"
+  },
+  {
+   "answer": "THROUPLE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "WAFFLE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "BLACKPOOL",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "BRADY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "JOYSTICK",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "RAVEN",
+   "levels": [
+    "3"
+   ],
+   "why": "3: calling the raven 'Poe's favourite bird' is an unsupported claim."
+  },
+  {
+   "answer": "PUDDING",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARCODE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Newcastle are not winless; the article says one win in six."
+  },
+  {
+   "answer": "LION",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "QUINTET",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article does not say the quintet were string players."
+  },
+  {
+   "answer": "PREPPERS",
+   "levels": [
+    "2"
+   ],
+   "why": "2: preppers are not 'emergency planners', which suggests officials."
+  },
+  {
+   "answer": "FRIDGES",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "VINEYARD",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "KANE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Striker whose new deal runs to June 2029 and pays a reported £400,000-plus every week",
+    "2": "Bayern forward whose fresh contract made him Europe's best-paid player before bonuses",
+    "3": "England's goal machine, who has just signed on at Bayern Munich until 2029"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Club that has now forbidden players from picking each other in their fantasy sides",
+    "2": "Premier League side whose winger's fantasy picks tipped off Liverpool about the line-up",
+    "3": "Mikel Arteta's club, where a fantasy football leak has led to a dressing-room ban"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BRADY",
+   "article": "a23",
+   "topic": "sports",
+   "clues": {
+    "2": "NFL great who has sold his Birmingham City share and now fancies a slice of Chelsea",
+    "3": "Seven-time Super Bowl-winning quarterback in talks to buy into a London football club"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 87
+   }
+  },
+  {
+   "answer": "DELE",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Midfielder who fills spare hours on Twitch while training at a non-league ground",
+    "2": "Former Spurs star who insists his streaming hasn't ended his playing ambitions",
+    "3": "Ex-England playmaker, once Tottenham's boy wonder, now plotting a football comeback"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 65,
+    "3": 70
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Stadium where a new boss has not tasted victory since his very first visit in 2013",
+    "2": "Merseyside ground where Pochettino starts his Manchester United reign",
+    "3": "Liverpool's famous home, about to welcome a struggling Manchester United"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 92
+   }
+  },
+  {
+   "answer": "GREALISH",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Playmaker welcomed back after serving a punishment, but told to deliver more assists",
+    "2": "Everton loanee returning after he failed to report for training",
+    "3": "English winger borrowed from Manchester City, back in David Moyes's good books"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 10,
+    "3": 88
+   }
+  },
+  {
+   "answer": "UNICORNS",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "1": "Team run like a startup that lets a data tool nudge its tactics in the middle of matches",
+    "2": "San Francisco cricket side using artificial intelligence to help make on-field calls",
+    "3": "Mythical one-horned beasts that give a tech-mad San Francisco cricket team its name"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "MAMDANI",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalscorer in a 10-5 win over reporters who admits he forgot how old he was",
+    "2": "Arsenal-supporting mayor who turned out for City Hall against the press corps",
+    "3": "New York mayor whose soccer exploits have made headlines for Arsenal fans"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MADDEN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Coach who stayed unfazed when a player rode into training on a borrowed horse",
+    "2": "Gridiron coach turned commentator who shunned planes and toured America by bus",
+    "3": "Legend whose name adorns EA's American football games, now the subject of a biopic"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CAGE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who dons silicone prosthetics to play a famously unkempt sports coach",
+    "2": "Hollywood star playing John Madden in David O Russell's new biopic",
+    "3": "Face/Off star who transforms into an NFL coaching legend for a new film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CULKIN",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor who pitched studio bosses a story where his own child locks him out",
+    "2": "Former child star reportedly returning as Kevin McCallister, now a dad",
+    "3": "Home Alone star said to be heading back for another festive sequel"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Writer-producer enlisted for a comeback comedy after working on a Muppets TV special",
+    "2": "Comic actor teaming up with Evan Goldberg to script a new Home Alone film",
+    "3": "Canadian star of Knocked Up who is set to help revive Home Alone"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BLUEY",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Cartoon hit whose studio co-founder jokes that it's the colony taking back over",
+    "2": "Australian children's cartoon that has youngsters abroad saying 'brekky'",
+    "3": "Cartoon puppy whose family antics have children worldwide talking like Aussies"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GABRIEL",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Musician who made an interviewer fetch a laptop to watch his keyboard duet with an ape",
+    "2": "Ex-Genesis frontman releasing an album in both 'bright' and 'dark' mixes",
+    "3": "Sledgehammer singer, back at 76 with a sprawling 90-minute album"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BONOBO",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal whose favourite video was, perhaps obviously, Planet of the Apes",
+    "2": "Kind of ape, one named Kanzi, that picked out piano notes with a rock star",
+    "3": "Chimpanzee's close cousin that once jammed on keyboards with Peter Gabriel"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MELANIA",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "TV series in which the placing of a brooch drags on seemingly for ever",
+    "2": "First lady's two-part documentary that a critic found thinner than gruel",
+    "3": "Mrs Trump, whose Prime Video series has received a withering review"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SHREK",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hit film, due a legacy sequel next summer, whose influence a critic says we still feel",
+    "2": "Animated comedy that set the fashion for twisted fairytales 25 years ago",
+    "3": "Green ogre whose fairytale mischief paved the way for Netflix's new Cinderella spin"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MIDLER",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Performer judged perfectly cast as a secret magical helper in a new cartoon",
+    "2": "Voice of the Fairy Godmother in Netflix's Cinderella rework",
+    "3": "Bette of Hocus Pocus fame, now waving a wand in the animated film Steps"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PATTINSON",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor with no social media whose partner calls him her 'favourite weirdo'",
+    "2": "Dior ambassador whose new job is set to turbocharge a British power couple",
+    "3": "Twilight heart-throb who has landed the role of James Bond"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 40
+   }
+  },
+  {
+   "answer": "ZENDAYA",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Star whose brand deals stay separate from those of her beer-selling partner",
+    "2": "Actress who, with Tom Holland, sets the template for a low-key power couple",
+    "3": "Euphoria star whose quiet life with Spider-Man is the talk of brand experts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company whose chair has no intention of taking back the boss who quit",
+    "2": "Chipmaker hit with a California subpoena over where its exports ended up",
+    "3": "AI chip giant rocked by the honeytrap scandal around Jensen Huang"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "NASDAQ",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Index that surrendered every bit of the year's gains in a Friday slide",
+    "2": "Tech-heavy US share index that sank as investors soured on AI",
+    "3": "New York market famed for tech shares, rattled by Anthropic's shaky second day"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "BITCOIN",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Asset that sank to a four-month low while nervy investors were dumping tech shares",
+    "2": "Cryptocurrency that slipped below $60,000 during the market rout",
+    "3": "Best-known digital money, caught up in the great AI market wobble"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92,
+    "3": 94
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader keen to 'brainstorm' future ties without getting ahead of public opinion",
+    "2": "Prime minister who sealed food, emissions and youth travel deals in Brussels",
+    "3": "Former Manchester mayor, now in No 10, who has edged Britain closer to the EU"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 93
+   }
+  },
+  {
+   "answer": "THROUPLE",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Romantic set-up a sketch writer spotted amid fluttering eyelashes and pet names",
+    "2": "Three-way love affair that a columnist saw blooming between Burnham and EU chiefs",
+    "3": "Trendy term for a romance of three, used to mock a very cosy EU summit"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "WAFFLE",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sweet treat that rounded off a leaders' lunch, served up with fruit",
+    "2": "Brussels speciality that followed cod and chips when Burnham lunched with EU chiefs",
+    "3": "Gridded batter treat, a Belgian favourite, dished up to Britain's PM at an EU summit"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who says 'hold my jacket', as he is ready to refight an old battle",
+    "2": "Party leader who says he can't see anyone else capable of doing his job",
+    "3": "Reform UK boss and Brexit champion who insists he is going nowhere"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician whose team has reportedly advised changing the subject to welfare and defence",
+    "2": "Tory leader said to be steering her party away from endless Brexit talk",
+    "3": "Kemi, the Conservative chief who now treats Europe as a second-order issue"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 88,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DIMON",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Boss who says he is 'setting an example' by seeking to claw back a tax rise",
+    "2": "JP Morgan chief vowing to offset Britain's higher surcharge on banks",
+    "3": "Wall Street's best-known banker, grumbling about the UK chancellor's 'unfair' levy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "FRIDGE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Appliance whose odd malfunctions at US military bases set the Pentagon investigating",
+    "2": "Supermarket appliance that a secret UK operation helped shield from hackers",
+    "3": "Food chiller that, it turns out, cyber-attackers could meddle with from afar"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40,
+    "3": 70
+   }
+  },
+  {
+   "answer": "BLACKPOOL",
+   "article": "a02",
+   "topic": "other",
+   "clues": {
+    "2": "Seaside town where thousands of jobseekers queued along the promenade",
+    "3": "Lancashire resort with a famous Tower, now struggling to find work for its young"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TURDUCKEN",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stuffed prize that a commentator handed to the star player of a holiday game",
+    "2": "Three-bird roast John Madden awarded to Thanksgiving standouts",
+    "3": "Festive food: a chicken inside a duck inside a bigger fowl, beloved of John Madden"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "KNAPWEED",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Spotted plant that had a coach hopping off his bus, as thrilled as if his side had scored",
+    "2": "Fiery red wildflower, the spotted sort, that John Madden looked up in Nebraska",
+    "3": "Spotted wildflower, a thistle-like weed, that delighted John Madden on a road trip"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 15,
+    "3": 35
+   }
+  },
+  {
+   "answer": "STORK",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bird in the nickname of the linebacker who rode a horse to practice",
+    "2": "Long-legged bird that lent its name to 'Mad' Ted Hendricks, remembering John Madden",
+    "3": "Baby-delivering bird in the nickname of a Raiders great recalling his old coach"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CONE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Orange object a mounted player wielded like a lance at training",
+    "2": "Traffic marker that Ted Hendricks carried as a lance in John Madden's practice",
+    "3": "Orange road marker that became a jousting weapon at an Oakland Raiders practice"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "CIGAR",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Never-lit object a train passenger chewed until it crumbled over the table",
+    "2": "Huge smoke John Madden chewed while a game designer quizzed him on a train",
+    "3": "Tobacco treat John Madden chomped while helping to create his famous video game"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "JOYSTICK",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Game controller that John Madden could never master, despite his bestselling title",
+    "3": "Gaming control stick that defeated the coach whose name sells millions of football games"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 45,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BROOCH",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Piece of jewellery whose exact placing seemed to last for ever, even at 1.5x speed",
+    "2": "Accessory Melania Trump agonises over, millimetre by millimetre, in her new series",
+    "3": "Pinned ornament that gets an endless scene in the first lady's TV documentary"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "GRUEL",
+   "article": "a06",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Meagre dish whose industry a TV critic felt he might be insulting",
+    "2": "Thin porridge a reviewer said was too good to be compared with Melania",
+    "3": "Oliver Twist's fare, invoked in a scathing review of the first lady's TV series"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SASQUATCH",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hairy house guest in a film that apes loved, second only to one about their own kind",
+    "2": "Bigfoot-style creature in a film Peter Gabriel says bonobos chose to watch",
+    "3": "Bigfoot, by another name, starring in a favourite film of Peter Gabriel's ape pals"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "RAVEN",
+   "article": "a12",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bird that makes off with a very private body part in a story awaiting filming",
+    "2": "Black bird whose theft helps make a Genesis concept album seem unfilmable"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 40
+   }
+  },
+  {
+   "answer": "HONEYTRAP",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sweet-sounding scheme a wife uses to catch her mogul husband in a hotel",
+    "2": "Seduction sting that sparks the divorce battle in the TV drama War",
+    "3": "Spy-style seduction ploy that sets off Sienna Miller's on-screen divorce fight"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "GAVEL",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wooden tool whose fall will end one couple's fight, with another hearing to come",
+    "2": "Judge's hammer set to bang down on the first series of divorce drama War",
+    "3": "Courtroom hammer awaited as Dominic West's TV divorce battle reaches its finale"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 95,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARVO",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Slang word a married pair of creators refused to swap when executives asked",
+    "2": "Aussie slang for a time of day that Colin from Accounts kept despite US bosses",
+    "3": "Australian shorthand for 'afternoon' that survived in a hit sitcom script"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PUDDING",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Self-saucing dessert an executive likened to her industry's current boom",
+    "2": "Sweet dish a Netflix boss invoked to describe Australian TV's rising confidence"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 20
+   }
+  },
+  {
+   "answer": "WEIRDO",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Affectionate insult a singer uses for her husband, her 'favourite' one",
+    "2": "Oddball label Suki Waterhouse fondly gives the next 007",
+    "3": "Term for an oddball that Robert Pattinson's partner lovingly applies to him"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 55,
+    "3": 70
+   }
+  },
+  {
+   "answer": "MINOTAUR",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Mythical beast lending its name to a film about a suspicious businessman",
+    "2": "Bull-headed creature that titles Andrey Zvyagintsev's prize winner at Cannes",
+    "3": "Labyrinth monster whose name is on France's Oscar entry from an exiled director"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "KNIGHT",
+   "article": "a32",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rider in a director's fairytale who must choose between losing his horse or his head",
+    "2": "Armoured traveller at a forked road in a tale told by Andrey Zvyagintsev",
+    "3": "Chess piece shaped like a horse, and hero of an exiled film-maker's parable"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OSTRICH",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "Bird a football executive refused to imitate when his dressing room felt wrong",
+    "2": "Head-burying bird Columbus Crew chief Issa Tall would not play over a new coach",
+    "3": "Big flightless bird invoked by an MLS boss explaining a swift coach sacking"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PADEL",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Racket game a footballer has taken up while waiting for his next club",
+    "2": "Trendy racket sport filling Dele Alli's days, along with coffee and swims",
+    "3": "Fast-growing cousin of tennis that ex-England star Dele Alli now plays"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COCONUT",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Nut whose water is all a player ever drinks, says his personal coach",
+    "2": "Tropical nut providing Dele Alli's drink of choice instead of fizzy pop",
+    "3": "Hairy tropical nut whose water keeps comeback hopeful Dele Alli refreshed"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TZOLIS",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Forward whose fantasy picks gave opponents an early peek at the team",
+    "2": "Arsenal winger whose Fantasy League squad revealed he was fit to face Liverpool",
+    "3": "Greek forward at Arsenal whose fantasy football choices leaked a team secret"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 55
+   }
+  },
+  {
+   "answer": "WILDCARD",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Fantasy game chip a player apparently used to ditch all his own club-mates",
+    "2": "Fantasy football reshuffle that helped Christos Tzolis give away team news",
+    "3": "Joker-like option Arsenal's Greek winger is thought to have played before Liverpool"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BARCODE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Checkout symbol that a struggling team's shirt is said to resemble",
+    "2": "Striped supermarket label that Newcastle's kit is mocked for looking like"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 95
+   }
+  },
+  {
+   "answer": "HYDRA",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Many-headed monster likened to a club that grows stronger after every sale",
+    "2": "Mythical beast compared with Bournemouth, who thrive despite losing defenders",
+    "3": "Serpent slain by Hercules, now a nickname for resurgent Bournemouth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 85,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JAIL",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Place a manager insisted his club is not, which only made it sound like one",
+    "2": "Lock-up that Álvaro Arbeloa awkwardly said Fulham definitely isn't",
+    "3": "Prison, which Fulham's boss assured reporters his football club is not"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "KARMA",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Cosmic idea linked to a coach's belief in a universal guiding energy",
+    "2": "What-goes-around concept tied to Mauricio Pochettino's 'energia universal'",
+    "3": "Eastern idea of deserved fortune that intrigues Manchester United's new boss"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RAFTING",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "White-water pastime that ended with a manager fishing his chairman out of a river",
+    "2": "River adventure on which Mauricio Pochettino had to rescue Daniel Levy",
+    "3": "White-water sport on a Spurs bonding trip to Argentina with the club chairman"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LION",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Big cat a striker likened his old coach to, despite punishment sprints",
+    "2": "King of beasts that Nicolas Jackson called Mauricio Pochettino in farewell"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 92
+   }
+  },
+  {
+   "answer": "GRASS",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Thing a coach says he and his staff are 'animals of' and need to smell",
+    "2": "Turf whose Manchester scent Mauricio Pochettino declared lovely",
+    "3": "Green stuff Manchester United's new boss missed sniffing in international football"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DRONE",
+   "article": "a42",
+   "topic": "sports",
+   "clues": {
+    "1": "Flying gadget whose owner apologised for spying on a first practice session",
+    "2": "Airborne camera that filmed Mauricio Pochettino's first United training",
+    "3": "Remote-controlled flyer that snooped on Manchester United's new regime"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 90,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "PAWSON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Referee with whom one club wins half the time and another hardly ever",
+    "2": "Official called Craig whose whistle Everton dread ahead of the Brentford game",
+    "3": "Premier League referee Craig, in charge of Brentford's Monday match with Everton"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 25,
+    "3": 40
+   }
+  },
+  {
+   "answer": "QUINTET",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Five-strong ensemble that welcomed Andy Burnham to the EU summit",
+    "3": "Group of five musicians who serenaded the latest UK-EU get-together"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 90,
+    "3": 90
+   }
+  },
+  {
+   "answer": "EGG",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Breakfast item, the 'space' sort, that nicknames the venue of a welcome ceremony",
+    "2": "Oval nickname of the Brussels council building where Burnham was received",
+    "3": "Shape that gives a futuristic EU summit hall in Brussels its nickname"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PREPPERS",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Stockpiling types credited with an unexpected jump in supermarket takings",
+    "3": "Survival-minded shoppers who hoard supplies, boosting British retail in October"
+   },
+   "quality": {
+    "1": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "3": 80
+   }
+  },
+  {
+   "answer": "FRIDGES",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Appliances a secret operation rushed to shield from meddling hackers",
+    "2": "Supermarket coolers found to be open to cyber-attack through a controller flaw"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80
+   }
+  },
+  {
+   "answer": "JACKET",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Garment a party leader asks to have held as he readies for a rematch",
+    "2": "Item of clothing Nigel Farage wants held if the Brexit fight restarts",
+    "3": "Short coat in Farage's fighting talk about battling over Europe again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BACCHUS",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Grape variety with a god's name in an unusually early young white",
+    "2": "Grape named after the Roman wine god, picked early in Gloucestershire",
+    "3": "Roman god of wine, also a grape in Three Choirs' new English white"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "VINEYARD",
+   "article": "a28",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Gloucestershire grape grower that has beaten its harvest record and bottled early"
+   },
+   "quality": {
+    "2": 3
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "PYJAMAS",
+   "article": "a02",
+   "topic": "other",
+   "clues": {
+    "2": "Nightwear a jobseeker wore while proving to a retailer she was not a robot",
+    "3": "Bedtime outfit worn by a Blackpool teenager during a bizarre online job test"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BALLROOM",
+   "article": "a02",
+   "topic": "other",
+   "clues": {
+    "2": "Dance hall in Blackpool Tower where Strictly fans hope to get a seat",
+    "3": "Venue for waltzes that hosts Strictly each year in a seaside town short of jobs"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GENIE",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Magical being a politician says has escaped its bottle and cannot be stopped",
+    "2": "Lamp dweller Nigel Farage invoked about the reopened argument over Europe",
+    "3": "Wish-granting spirit in Farage's warning that the EU debate is unstoppable"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 96,
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SCHMIED",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender whose follow-through left a star striker limping, with no penalty given",
+    "2": "Cologne defender whose challenge sent Harry Kane off after 20 minutes",
+    "3": "Cologne's Joel, whose tackle has sidelined England's captain for months"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 10,
+    "3": 12
+   }
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-23",
+ "grid": [
+  "#E#####O#",
+  "#B##C##A#",
+  "CABBAGES#",
+  "#Y##S##I#",
+  "###SALAS#",
+  "####N#P##",
+  "###SOUP##",
+  "####V#L##",
+  "###KANE##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "EBAY",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Bidding site pressed by child safety groups over talking AI toys before Christmas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Child safety groups urge Amazon and eBay to stop selling AI toys until proved safe",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/child-safety-groups-urge-amazon-ebay-stop-selling-ai-toys-until-proved-safe",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OASIS",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Investment firm sharing its name with the Gallaghers' band, supporting Capita",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Capita boss exits and shares crash after civil service pensions failures",
+    "url": "https://www.theguardian.com/business/2026/nov/23/capita-boss-exits-shares-crash-civil-service-pensions-failures",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CASANOVA",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Legendary Venetian lover whose jailbreak features in a BBC Two castle series",
+   "topic": "entertainment",
+   "source": {
+    "title": "Lucy Worsley’s Keys to the Castle review – heavenly TV that instantly brightens up your day",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/lucy-worsleys-keys-to-the-castle-review",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CABBAGES",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Brassicas grown by the last man left by China's Three Gorges dam in a new film",
+   "topic": "entertainment",
+   "source": {
+    "title": "Chemicals, Covid and cabbage: why 2026 has been an amazing year for documentaries",
+    "url": "https://www.theguardian.com/film/2026/nov/23/musk-naza-and-you-can-see-everything-idfa-documentary-film-festival",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SALAS",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Sevilla's homegrown vice-captain who levelled the derby against Betis late on",
+   "topic": "sports",
+   "source": {
+    "title": "Madness erupts as Sevilla deny Betis in wild end to Spain’s ‘derby of derbies’ ",
+    "url": "https://www.theguardian.com/football/2026/nov/23/sevilla-real-betis-seville-derby-la-liga-kike-salas",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "APPLE",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Tech firm whose first folding phone, the Duo, costs £1,999",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SOUP",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Tinned liquid lunch that had Lady Colin Campbell and a tycoon trading insults",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The brains of a pea and the mouth of diarrhoea!’ It’s the wildest I’m a Celebrity spats",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/23/wildest-im-a-celebrity-spats-mariella-frostrup-john-fashanu-lady-colin-campbell",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "KANE",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Striker whose early exit left Bayern facing seven games without him",
+   "topic": "sports",
+   "source": {
+    "title": "Jamal Musiala controversy the nadir of Bayern Munich’s turbulent week",
+    "url": "https://www.theguardian.com/football/2026/nov/23/bayern-munich-jamal-musiala-controversy-bundesliga",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SALAS"
+    },
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "1D",
+     "guess": "EBAY"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "7A",
+     "guess": "SOUP"
+    },
+    {
+     "word": "3D",
+     "guess": "CASANOVA"
+    },
+    {
+     "word": "4A",
+     "guess": "CABBAGES"
+    },
+    {
+     "word": "2D",
+     "guess": "OASIS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SOUP"
+    },
+    {
+     "word": "4A",
+     "guess": "CABBAGES"
+    },
+    {
+     "word": "1D",
+     "guess": "EBAY"
+    },
+    {
+     "word": "3D",
+     "guess": "CASANOVA"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "5A",
+     "guess": "NAVAS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "EBAY"
+    },
+    {
+     "word": "6D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "8A",
+     "guess": "KANE"
+    },
+    {
+     "word": "5A",
+     "guess": "NAVAS"
+    },
+    {
+     "word": "2D",
+     "guess": "OASIS"
+    },
+    {
+     "word": "7A",
+     "guess": "SOUP"
+    },
+    {
+     "word": "3D",
+     "guess": "CASANOVA"
+    },
+    {
+     "word": "4A",
+     "guess": "CABBAGES"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

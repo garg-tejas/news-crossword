@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-19",
+ "grid": [
+  "#######T#",
+  "##SNOOZE#",
+  "#####L#M#",
+  "###STAMP#",
+  "#G###H#E#",
+  "#I##M##S#",
+  "#N#KATOTO",
+  "#G##U####",
+  "#ERASMUS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TEMPEST",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Next-generation warplane meant to succeed the Typhoon in BAE's factories",
+   "topic": "current_affairs",
+   "source": {
+    "title": "BAE to slash 1,000 jobs across head office and air business ",
+    "url": "https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SNOOZE",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Kristalina Georgieva's word for dozing: do it over AI readiness and you lose",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI demand will push up interest rates around the world, IMF head warns",
+    "url": "https://www.theguardian.com/world/2026/nov/19/imf-head-warns-ai-demand-push-up-interest-rates-apec",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "OLAH",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Anthropic co-founder who made headlines for his close ties to Pope Leo",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Who are Anthropic’s seven co-founders, now worth $180bn?",
+    "url": "https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "STAMP",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "clue": "Sticky item whose first-class version now costs £1.80 despite late deliveries",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Pot luck service’: Royal Mail on course to miss delivery targets for fourth year in a row",
+    "url": "https://www.theguardian.com/business/2026/nov/19/royal-mail-to-miss-delivery-targets-fourth-year-in-row",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "GINGE",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "clue": "Birmingham boxer's nickname, Boyle's guide to talking Brummie",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Sam-Bankman Fried messaged me from prison’: rising star Anthony Boyle on playing the disgraced tech bro – and a zero-hours bike courier",
+    "url": "https://www.theguardian.com/film/2026/nov/19/anthony-boyle-actor-interview-see-buildings-fall-like-lightning-altruists",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MAUS",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "clue": "Pulitzer-winning comic with animal-masked people that studios can't adapt",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grand Theft Auto would be a huge TV series – here’s why it will never happen",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/19/grand-theft-auto-would-be-a-huge-tv-series-heres-why-it-will-never-happen",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "KATOTO",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "France striker who set up Dumornay as Lyon beat Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "OL Lyonnes show their class to hit Arsenal’s ambitions for a top-four WCL finish",
+    "url": "https://www.theguardian.com/football/2026/nov/19/arsenal-ol-lyonnes-womens-champions-league-match-report",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ERASMUS",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Study-abroad scheme García rejects as a label for three young Madrid lads at Fulham",
+   "topic": "sports",
+   "source": {
+    "title": "Gonzalo García: ‘I love Craven Cottage – the fans can reach out and touch you’",
+    "url": "https://www.theguardian.com/football/2026/nov/19/gonzalo-garcia-fulham-spain-premier-leaue-interview",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ERASMUS"
+    },
+    {
+     "word": "7A",
+     "guess": "KATOTO"
+    },
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "4A",
+     "guess": "STAMP"
+    },
+    {
+     "word": "2A",
+     "guess": "SNOOZE"
+    },
+    {
+     "word": "1D",
+     "guess": "TEMPEST"
+    },
+    {
+     "word": "3D",
+     "guess": "OLAH"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "1D",
+     "guess": "TEMPEST"
+    },
+    {
+     "word": "5D",
+     "guess": "GINGE"
+    },
+    {
+     "word": "2A",
+     "guess": "SNOOZE"
+    },
+    {
+     "word": "4A",
+     "guess": "STAMP"
+    },
+    {
+     "word": "8A",
+     "guess": "ERASMUS"
+    },
+    {
+     "word": "3D",
+     "guess": "OLAH"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SNOOZE"
+    },
+    {
+     "word": "3D",
+     "guess": "OLAH"
+    },
+    {
+     "word": "1D",
+     "guess": "TEMPEST"
+    },
+    {
+     "word": "4A",
+     "guess": "STAMP"
+    },
+    {
+     "word": "6D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "8A",
+     "guess": "ERASMUS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

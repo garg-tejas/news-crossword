@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-14",
+ "grid": [
+  "#TERFEL##",
+  "##R######",
+  "##I#S####",
+  "#MECCA#H#",
+  "####H#KOI",
+  "####U##O#",
+  "ZUBIMENDI",
+  "####E##O#",
+  "###ERIVO#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "TERFEL",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Art collector who introduces a painter's life story in the first room",
+   "topic": "entertainment",
+   "source": {
+    "title": "Immersive show brings Kyffin Williams’ rugged Welsh landscapes to life",
+    "url": "https://www.theguardian.com/artanddesign/2026/nov/14/sir-kyffin-williams-artist-immersive-exhibition-national-library-wales-aberystwyth",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ERIE",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Great Lake bordering Ohio, with salt being dug from far beneath it",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Underwater salt mine closure in Ohio raises safety and supply concerns for winter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/salt-mine-ohio-flooding-safety-winter",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SCHUMER",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "New York senator called Chuck whose grip on his party's top job is in question",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘We must deliver’: jubilant Democrats gather in Denver to chart way forward",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/democrats-denver-whats-next-conference",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MECCA",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Beauty retailer proving nimbler than the old department stores",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones’ future looks grim. Is Myer next?",
+    "url": "https://www.theguardian.com/business/2026/nov/15/myer-david-jones-stores-closures-administration",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "HOODOO",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Losing jinx against the All Blacks that Wales finally broke",
+   "topic": "sports",
+   "source": {
+    "title": "Wales bury 73-year All Blacks hoodoo with seismic victory over New Zealand",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/wales-new-zealand-nations-championship-match-report",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "KOI",
+   "direction": "across",
+   "row": 5,
+   "col": 7,
+   "clue": "Fish supplied in a barrel to sum up how one-sided a match was",
+   "topic": "sports",
+   "source": {
+    "title": "Five-try Will Joseph equals record as England steamroller Japan",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/england-japan-nations-championship-match-report",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ZUBIMENDI",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Midfielder whose coach ranks him second on earth, behind an absent teammate",
+   "topic": "sports",
+   "source": {
+    "title": "De la Fuente feels the strain as Lamine Yamal club v country debate rages in Spain",
+    "url": "https://www.theguardian.com/football/2026/nov/14/lamine-yamal-luis-de-la-fuente-spain-england-club-country",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ERIVO",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "British star of Wicked, now winning raves in a courtroom drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Cunk on Cinema to Prima Facie: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/14/from-cunk-on-cinema-to-prima-facie-the-week-in-rave-reviews",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "KOI"
+    },
+    {
+     "word": "7A",
+     "guess": "ZUBIMENDI"
+    },
+    {
+     "word": "8A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "5D",
+     "guess": "HOODOO"
+    },
+    {
+     "word": "2D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "MECCA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "2D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "5D",
+     "guess": "HOODOO"
+    },
+    {
+     "word": "6A",
+     "guess": "COD"
+    },
+    {
+     "word": "1A",
+     "guess": "TERFEL"
+    },
+    {
+     "word": "4A",
+     "guess": "MECCA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MECCA"
+    },
+    {
+     "word": "2D",
+     "guess": "ERIE"
+    },
+    {
+     "word": "3D",
+     "guess": "SCHUMER"
+    },
+    {
+     "word": "5D",
+     "guess": "HOODOO"
+    },
+    {
+     "word": "8A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "6A",
+     "guess": "COD"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

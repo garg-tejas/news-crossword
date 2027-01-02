@@ -1,0 +1,1525 @@
+{
+ "proposed": 77,
+ "rejected_by_code": [
+  {
+   "answer": "SAUSAGE",
+   "why": "duplicate"
+  },
+  {
+   "answer": "LOLLIPOP",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "SAUSAGE",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article never says it was a breakfast sausage."
+  },
+  {
+   "answer": "LAMPARD",
+   "levels": [
+    "3"
+   ],
+   "why": "3: general-knowledge clue not tied to this story."
+  },
+  {
+   "answer": "SNAKES",
+   "levels": [
+    "1"
+   ],
+   "why": "1: she compared snakes with Bake Off, not with TV judges."
+  },
+  {
+   "answer": "POPSOCKET",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PONIES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: 'Shetland-style' is unsupported and misleading for Dartmoor ponies."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "OSMOND",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose new single hit the airwaves billed as the work of a 'mystery artist'",
+    "2": "Former teen idol who says a superstar friend advised him to change his name",
+    "3": "'Puppy Love' heart-throb, now 68, preparing to tour UK arenas"
+   },
+   "quality": {
+    "1": 5,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 8,
+    "3": 75
+   }
+  },
+  {
+   "answer": "VEGAS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "City where a grandfather of 16 clocks in for work six months of the year",
+    "2": "Desert city where a former teen idol now has his own long-running solo show",
+    "3": "Nevada city, for short, where Donny Osmond has a residency"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CASANOVA",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Prisoner whose bold escape route a coat-loving historian retraces on TV",
+    "2": "Famous lover whose jailbreak in Venice is retraced in a new castle series",
+    "3": "Legendary Venetian seducer who fled the prison at the Doge's Palace"
+   },
+   "quality": {
+    "1": 4,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 50,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BLENHEIM",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stately pile praised on TV as an early adopter of the corridor",
+    "2": "English palace where Lucy Worsley explores a future prime minister's childhood",
+    "3": "Oxfordshire palace where young Winston Churchill largely grew up"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "NIGELLA",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Newcomer likened to Swiss buttercream spread over a slightly sunken cake",
+    "2": "TV cook credited with adding glamour to a baking contest that needed saving",
+    "3": "'Domestic Goddess' Lawson, who has joined The Great British Bake Off"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 25,
+    "3": 98
+   }
+  },
+  {
+   "answer": "SPIELBERG",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Director who promises his next picture 'kicks ass' and has 'no tropes'",
+    "2": "Film-maker teaming up with Paul Thomas Anderson on a tale of two fugitives",
+    "3": "'Jaws' director who is saddling up to shoot a cowboy picture"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 15,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WESTERN",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film genre for a tale of two runaways that its director says will dodge the clichés",
+    "2": "Type of movie Steven Spielberg will make from a script by a fellow Oscar winner",
+    "3": "Cowboy film genre that Spielberg is tackling with Cillian Murphy in the cast"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 65,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Subject whose final weeks of freedom became a box-office sensation",
+    "2": "Fraudster followed by Nathan Fielder in a documentary that has passed $100m",
+    "3": "Theranos founder Elizabeth, star subject of the film 'You Can See Everything'"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SAUSAGE",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Solitary reward, one apiece, that had a chef urging a mass walkout",
+    "2": "Banger that sparked a camp rebellion on 'I'm a Celebrity' back in 2003"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 35
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a24",
+   "topic": "sports",
+   "clues": {
+    "1": "Bidder said to be out in front as football bosses ask for a second round of offers",
+    "2": "Streaming giant tipped to beat Fox to American rights for a big football event",
+    "3": "'Stranger Things' streamer chasing US rights to the 2030 World Cup"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WEMBLEY",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "Venue proposed to stage the last of 104 matches in the summer of 2035",
+    "2": "Famous stadium put forward for the final of a Women's World Cup",
+    "3": "Arched London stadium lined up to crown the women's world champions in 2035"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANFIELD",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Ground where a new head coach endured a 4-0 baptism after three days in the job",
+    "2": "Stadium where Florian Wirtz ran riot as Manchester United were thrashed",
+    "3": "Liverpool's home ground, scene of a miserable debut for Mauricio Pochettino"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SEVILLA",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Cash-strapped club whose defender's scruffy late leveller sparked tears of joy",
+    "2": "Spanish side that snatched a 91st-minute derby draw against Real Betis",
+    "3": "Andalusian football club that Sergio Ramos's consortium failed to buy"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 70
+   }
+  },
+  {
+   "answer": "NAPOLI",
+   "article": "a29",
+   "topic": "sports",
+   "clues": {
+    "1": "Visiting side whose Belgian star says he still has nothing but love for his hosts",
+    "2": "Italian club bringing Kevin De Bruyne back to the Etihad",
+    "3": "Serie A club from Naples facing Manchester City in the Champions League"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Side whose left-back struck twice, each time with the help of a deflection",
+    "2": "London club that put four past ten-man Everton",
+    "3": "West London football club nicknamed the Bees, now flying high in sixth"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ISTANBUL",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "City where emergency repairs to a sandy pitch have the visitors wary",
+    "2": "Turkish city where Aston Villa face a dodgy playing surface",
+    "3": "City on the Bosphorus where Galatasaray host Champions League visitors"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager who says a surprise back four forced him into a hasty rejig",
+    "2": "Coventry boss who reshuffled his side before edging Crystal Palace 3-2"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 85
+   }
+  },
+  {
+   "answer": "OFGEM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Watchdog expected to add £443 to a typical yearly bill",
+    "2": "Regulator poised to raise the energy price cap by 26% from January",
+    "3": "Britain's gas and electricity regulator, about to deliver chilly news on bills"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "QATAR",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Supplier nation whose slowing shipments have left a continent fretting about winter",
+    "2": "Gulf state whose reduced gas exports are helping to push up European prices",
+    "3": "2022 World Cup host whose gas slowdown is worrying Europe"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "NVIDIA",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that added over $1tn in a day by taking back its old boss",
+    "2": "Chipmaker that reinstated Jensen Huang after the US president stepped in",
+    "3": "AI chip giant whose boss is back less than two weeks after resigning"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leader who says former premiers are 'stuck in the past'",
+    "2": "Politician who says rejoining the EU without a public vote would be 'unthinkable'",
+    "3": "Prime minister and ex-mayor of Greater Manchester reopening the Brexit debate"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 20,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MORRISONS",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer picked for a prime ministerial visit to show off its young recruits",
+    "2": "Supermarket chain where Andy Burnham went to promise cheaper food",
+    "3": "Bradford-based grocer used as the backdrop to sell a new EU food deal"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 25,
+    "3": 90
+   }
+  },
+  {
+   "answer": "JAGUAR",
+   "article": "a32",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Marque whose new electric models will not start out with British batteries",
+    "2": "Carmaker awaiting power packs from a troubled Somerset gigafactory",
+    "3": "Big-cat car brand, sister to Land Rover, facing a battery factory setback"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45,
+    "3": 95
+   }
+  },
+  {
+   "answer": "IPHONE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gadget that opens like a book and moves its dock over to the right",
+    "2": "Apple handset that now folds out into a small tablet, for £1,999",
+    "3": "Apple's famous smartphone, which has just learned to bend in the middle"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BEIJING",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "City where a 50-strong delegation is heading for a first summit in nine years",
+    "2": "Capital the education secretary is visiting despite a warning from MI5",
+    "3": "Chinese capital where Lucy Powell is promoting British universities"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 60,
+    "3": 95
+   }
+  },
+  {
+   "answer": "JETSTAR",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company accused of handing out vouchers when customers were owed cash",
+    "2": "Budget airline facing a class action over refunds for cancelled flights",
+    "3": "Qantas's low-cost sister carrier, taken to court by Australian passengers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 30,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EBAY",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Marketplace urged, along with a bigger rival, to clear chatty playthings off its shelves",
+    "2": "Online retailer asked by child safety groups to stop selling AI toys",
+    "3": "Auction website under pressure to pull talking AI toys before Christmas"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 25,
+    "3": 65
+   }
+  },
+  {
+   "answer": "LOLLIPOP",
+   "article": "a19",
+   "topic": "other",
+   "clues": {
+    "2": "Sweet nickname for the school crossing helpers that councils struggle to recruit",
+    "3": "Sweet on a stick that names the sign-wielding friend of the school run"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GORE",
+   "article": "a06",
+   "topic": "other",
+   "clues": {
+    "2": "Climate campaigner Al, who wants UN summits reformed after talks collapsed",
+    "3": "Former US vice-president behind 'An Inconvenient Truth', fuming at Cop31"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 97,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CLAIROL",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brand a veteran crooner jokingly calls the lady who looks after his hair",
+    "2": "Hair dye brand Donny Osmond says is the 'lady' keeping his locks dark",
+    "3": "Hair colour brand Donny Osmond wisecracks about to explain his dark mane at 68"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45,
+    "3": 45
+   }
+  },
+  {
+   "answer": "TACOS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Snack two young pop idols ordered from a clown while sitting in a black limo",
+    "2": "Mexican food Donny and Michael munched in a limo on Sunset Boulevard",
+    "3": "Folded Mexican snacks Donny Osmond fondly recalls sharing with Michael Jackson"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "TRUCKS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Toys a homesick eight-year-old performer longed to go home and play with",
+    "2": "Toy vehicles young Donny Osmond missed while stuck on tour in Sweden",
+    "3": "Toy lorries, American style, that a homesick young Donny Osmond pined for"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 20,
+    "3": 75
+   }
+  },
+  {
+   "answer": "SUNROOF",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Car feature two teenage stars opened to let the wind blow through their hair",
+    "2": "Limo opening that let the breeze in as Donny and Michael ate their takeaway",
+    "3": "Hatch in a car top that Donny Osmond and Michael Jackson opened on Sunset Boulevard"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ETTINGER",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Radio music director who relented and played a song as by a 'mystery artist'",
+    "2": "New York radio boss Jessica, who hid Donny Osmond's name when airing his song",
+    "3": "WPLJ music director whose on-air ruse helped revive Donny Osmond's pop career"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 1,
+    "2": 8,
+    "3": 4
+   }
+  },
+  {
+   "answer": "MUFFIN",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Small bake that a TV presenter's elbow accidentally landed in during a challenge",
+    "2": "Cupcake-like bake of Howard's that Sue Perkins put her elbow in",
+    "3": "Bake Off treat, often blueberry, that Sue Perkins once squashed with her elbow"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 35,
+    "3": 70
+   }
+  },
+  {
+   "answer": "SHEEP",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animals a baker placed outside her prize-winning cake version of a show tent",
+    "2": "Woolly farm animals on Abbi Lawson's winning village show cake",
+    "3": "Woolly grazers that decorated a Bake Off hopeful's village show creation"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 60
+   }
+  },
+  {
+   "answer": "MARQUEE",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Structure a baker recreated in cake, entries inside, to win best in show",
+    "2": "Big tent that Abbi Lawson modelled in cake for her village show",
+    "3": "Large party tent that a Bake Off contestant once made out of cake"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SNAKES",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Reptiles in Kim-Joy's comparison for facing her fears on Bake Off",
+    "3": "Slithering reptiles Kim-Joy invokes to explain Bake Off as exposure therapy"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "PANDAN",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Leafy flavouring in the black forest birthday cake baked for a shoe designer",
+    "2": "Fragrant Asian leaf Syabira put in a birthday cake for Jimmy Choo",
+    "3": "Green tropical leaf flavouring a Bake Off winner's cake for Jimmy Choo"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CAT",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Animal a boxer was dressed as while saying sorry for scoffing a reward",
+    "2": "Pet whose costume Amir Khan wore to apologise in the jungle",
+    "3": "Feline outfit worn by Amir Khan during his I'm a Celebrity dessert apology"
+   },
+   "quality": {
+    "1": 5,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 50,
+    "3": 90
+   }
+  },
+  {
+   "answer": "HAIRCLIP",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Accessory a reviewer wonders about: how big, and will it stay in?",
+    "2": "Head accessory of Lucy Worsley's that delights a TV critic",
+    "3": "Grip for the locks that is a Lucy Worsley trademark on screen"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 55,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CORRIDOR",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Architectural feature a stately home is praised for adopting early",
+    "2": "Passageway that Blenheim Palace embraced early, says Lucy Worsley's show",
+    "3": "Long indoor passage Blenheim was quick to adopt, as TV viewers learn"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 12,
+    "2": 65,
+    "3": 80
+   }
+  },
+  {
+   "answer": "CORNETTO",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Treat a once-mighty trading power now sells to crowds, a critic quips",
+    "2": "Ice cream cone a reviewer says modern Venice is busy selling",
+    "3": "Wall's ice cream cone, famously linked to Venice, in a Lucy Worsley review"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "OTTOMAN",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bedroom seat where a film fan perched to cackle at a favourite comedy",
+    "2": "Padded footstool a writer sat on to watch Coming to America with mum",
+    "3": "Cushioned seat, named like an old empire, in a writer's movie-night memory"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ZAMUNDA",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Kingdom a bride-hunting heir leaves behind after a coin flip and globe spin",
+    "2": "Made-up African kingdom of Eddie Murphy's Prince Akeem",
+    "3": "Fictional homeland of the royal who seeks love in Queens in Coming to America"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CABBAGES",
+   "article": "a36",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Vegetables a lone hermit harvests to boil over an open fire each evening",
+    "2": "Leafy crop boiled by the last villager in a Yangtze documentary",
+    "3": "Round green vegetables sustaining a hermit near the Three Gorges dam on film"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 40
+   }
+  },
+  {
+   "answer": "DRAGON",
+   "article": "a36",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Beast that a corroded old cruise ship is dressed up as for its last voyage",
+    "2": "Mythical creature a Yangtze pleasure boat resembles in a new documentary",
+    "3": "Fire-breathing creature of Chinese legend that a film's river ship imitates"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SULPHUR",
+   "article": "a15",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Substance mined where a critic feels he clocks on with each new episode",
+    "2": "Yellow element in the underground mine a critic likens a sci-fi show to",
+    "3": "Smelly yellow element invoked to mock the gloom of Blade Runner 2099"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ANIMAL",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Wild drummer a striker's pumping arm resembled after a late derby goal",
+    "2": "Muppet whose drumming Robbie Ure's celebration brought to mind",
+    "3": "Shaggy Muppet percussionist evoked in a report on the Seville derby"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ROMCOM",
+   "article": "a18",
+   "topic": "sports",
+   "clues": {
+    "1": "Film genre evoked as a coach in a blue suit waded alone against the crowd",
+    "2": "Movie genre whose station chase a Sevilla coach's dash resembled",
+    "3": "Love-and-laughs film type likened to a manager's solo run in the Seville derby"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "CROWN",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Royal headgear in a goal celebration a midfielder shelved after a word",
+    "2": "Regal item mimed by Felix Nmecha in a celebration he has now dropped",
+    "3": "Monarch's headwear behind a Dortmund player's controversial goal gesture"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 60,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LINEN",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Dirty fabric a famous club is accused of airing in public yet again",
+    "2": "Dirty washing material Bayern bosses aired over a young star's contract",
+    "3": "Fabric in the 'dirty laundry' saying applied to Bayern's public squabble"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ORANGE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Colour for the borderline tackles said to fill a sent-off captain's past",
+    "2": "Shade between yellow and red used for Tarkowski's risky tackles",
+    "3": "Fruity colour describing an Everton skipper's not-quite-red challenges"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CATTERICK",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Former boss whose club record of games in charge has just been passed",
+    "2": "Everton manager Harry, overtaken by David Moyes for matches in charge",
+    "3": "Harry who led Everton to titles in the 1960s, now passed by Moyes"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 55
+   }
+  },
+  {
+   "answer": "TZOLAKIS",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Goalkeeper whose string of saves set up two injury-time goals and a win",
+    "2": "Hull keeper Konstantinos, hailed for the display of the season",
+    "3": "Greek goalkeeper who frustrated Brighton time and again for Hull"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35,
+    "3": 25
+   }
+  },
+  {
+   "answer": "AHOKA",
+   "article": "a28",
+   "topic": "sports",
+   "clues": {
+    "1": "Young midfielder who was playing on sandy pitches not long ago, now a star",
+    "2": "Sunderland midfielder Jules, likened by a teammate to Busquets",
+    "3": "Congolese youngster who shone for Sunderland at Villa Park"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 2,
+    "2": 15,
+    "3": 8
+   }
+  },
+  {
+   "answer": "CREIGHTON",
+   "article": "a30",
+   "topic": "sports",
+   "clues": {
+    "1": "TV presenter who, with four schoolchildren, fronted a winning tournament bid",
+    "2": "Sky Sports News host Jess, who led the UK's World Cup pitch in Zurich",
+    "3": "Broadcaster Jess who presented Britain's 2035 Women's World Cup bid"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30,
+    "3": 35
+   }
+  },
+  {
+   "answer": "GHOST",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Spooky visitor a young hat-trick scorer looked as if he had just met",
+    "2": "Dickensian spirit of 'Belgium past' said to haunt striker Pio Esposito",
+    "3": "Phantom invoked as De Ketelaere spoiled an Inter striker's night again"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75,
+    "3": 35
+   }
+  },
+  {
+   "answer": "SAND",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Gritty material still showing on a pitch despite round-the-clock repairs",
+    "2": "Beach stuff lingering on Galatasaray's troubled playing surface",
+    "3": "Grainy material troubling the turf before Aston Villa's trip to Istanbul"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 65,
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "BOX",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Container in the code name for a secretive plan to sell off commercial rights",
+    "2": "Cube-like word in the 'Project' nickname investors gave Fifa's scheme",
+    "3": "Word after 'Project' in Thrive's code for Infantino's sell-off plan"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 20,
+    "3": 15
+   }
+  },
+  {
+   "answer": "POPSOCKET",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Stick-on grip that still cannot make a very wide new gadget one-handed",
+    "2": "Phone-back grip that a reviewer says won't tame the wide iPhone Duo"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75
+   }
+  },
+  {
+   "answer": "CREASE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Line down the middle that a matt finish helpfully hides on a new gadget",
+    "2": "Fold mark that is hidden on the inside screen of the iPhone Duo",
+    "3": "Wrinkle that folding phones, including Apple's new one, try to disguise"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HINGE",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Part that lets a pricey gadget stand like an A or a greetings card",
+    "2": "Moving joint that holds the iPhone Duo open in various poses",
+    "3": "Pivoting joint at the heart of Apple's first folding phone"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 70,
+    "2": 92,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BUNNY",
+   "article": "a27",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Plush animal that vanished from a retail site, then hopped back under a new seller",
+    "2": "Cuddly rabbit toy linked to ChatGPT that alarmed child safety testers",
+    "3": "Children's word for a rabbit, the shape of a worrying AI toy sold online"
+   },
+   "quality": {
+    "1": 5,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MEGASPEED",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Singapore firm added to a trade blacklist the day a tech boss got his job back",
+    "2": "Company once run by Alice Huang, now barred from buying US chips",
+    "3": "Singaporean business at the centre of an Nvidia chip smuggling inquiry"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 3,
+    "2": 12,
+    "3": 12
+   }
+  },
+  {
+   "answer": "FRIDGES",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Appliances a secret government operation shielded from hackers",
+    "2": "Supermarket chillers recently protected from a cyber-attack",
+    "3": "Cold appliances revealed as hacker targets in news after Next's data warning"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 55,
+    "3": 25
+   }
+  },
+  {
+   "answer": "PONIES",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Animals a nature watchdog was wrongly accused of planning to cull",
+    "2": "Small Dartmoor horses at the heart of a row over Natural England"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 92
+   }
+  },
+  {
+   "answer": "NEWTS",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Small creatures whose protection rules were reviewed to speed up building",
+    "2": "Pond amphibians Natural England's chair mentions alongside bats",
+    "3": "Great crested amphibians often blamed for holding up new housing"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 80,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SKYLARKS",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Birds that a wildlife boss says are suffering 'a death by a thousand cuts', with hares",
+    "2": "Songbirds a charity chief fears for as green protections are chipped away",
+    "3": "High-singing meadow birds cited in the row over axing Natural England"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 15,
+    "3": 60
+   }
+  },
+  {
+   "answer": "OASIS",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Activist investor backing a struggling outsourcer's plea for more cash",
+    "2": "Capita's biggest shareholder, named like a desert watering hole",
+    "3": "Management firm, sharing a Britpop band's name, that backs Capita's fundraising"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80,
+    "3": 93
+   }
+  },
+  {
+   "answer": "BEAZLEY",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Specialist insurer whose takeover adds to a stock market's list of exits",
+    "2": "London insurer snapped up by Zurich, as Compass eyes New York",
+    "3": "Lloyd's insurer that agreed an £8bn sale to a Swiss rival"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 50,
+    "3": 45
+   }
+  },
+  {
+   "answer": "ECHO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Law firm wanting a million flyers to know its court notice is no scam",
+    "2": "Firm suing Jetstar over credits, named like a repeated sound",
+    "3": "Australian law firm behind Covid refund class actions against airlines"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 70,
+    "3": 20
+   }
+  },
+  {
+   "answer": "HALLAM",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "University recalled for halting research after a demand from abroad",
+    "2": "Sheffield university that bowed to Beijing over a research project",
+    "3": "Second word in the name of Sheffield's other university, cited in a China row"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 75
+   }
+  },
+  {
+   "answer": "ZEBRA",
+   "article": "a19",
+   "topic": "other",
+   "clues": {
+    "2": "Striped crossing a council may install where no patrol can be hired",
+    "3": "Striped animal naming the crossing that could replace a school patrol"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ANTALYA",
+   "article": "a06",
+   "topic": "other",
+   "clues": {
+    "2": "Turkish resort city where a climate pact collapsed at Cop31",
+    "3": "Mediterranean holiday city that hosted this Cop31 summit"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 55,
+    "3": 75
+   }
+  }
+ ]
+}

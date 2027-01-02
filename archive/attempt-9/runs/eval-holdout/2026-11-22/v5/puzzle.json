@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-22",
+ "grid": [
+  "#COOGAN##",
+  "######O##",
+  "##T#TURIN",
+  "CLONE#R#E",
+  "L#D#X#I#S",
+  "A#D#A#S#B",
+  "U#Y#S###I",
+  "D#######T",
+  "E########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "COOGAN",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Alan Partridge actor Steve, off to the Arctic Circle with Rob Brydon",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘He’s open and affable – I avoid being recognised like the plague’: Steve Coogan and Rob Brydon on celebrity, friendship and their trip to the Arctic circle",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/the-trip-northern-lights-steve-coogan-rob-brydon-interview",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "NORRIS",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Driver who chased the winner home in a race where the lead kept changing hands",
+   "topic": "sports",
+   "source": {
+    "title": "Max Verstappen claims dramatic Las Vegas F1 GP win after Ferraris collide",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-touches-perfection-in-dramatic-las-vegas-grand-prix-win",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "TODDY",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Hot mix of whisky, lemon and sugar, sparking a toothy debate on the letters page",
+   "topic": "entertainment",
+   "source": {
+    "title": "An album to keep your mind on track",
+    "url": "https://www.theguardian.com/music/2026/nov/22/an-album-to-keep-your-mind-on-track",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "TURIN",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "clue": "Home city of Juventus, where Alcaraz has just conquered the ATP Finals",
+   "topic": "sports",
+   "source": {
+    "title": "Alcaraz puts Zverev in shade as world’s best beats No 1 for first ATP Finals title",
+    "url": "https://www.theguardian.com/sport/2026/nov/22/carlos-alcaraz-first-atp-finals-title-alexander-zverev-tennis",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "TEXAS",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Band a Glasgow hairdresser joined, writing their first song just before turning 18",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I do a really good version of AC/DC’s Highway to Hell, which throws people’: Sharleen Spiteri’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/nov/22/sharleen-spiteri-texas-honest-playlist-acdc-elvis-costello",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "NESBIT",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Actor in the directors' box who shared a helpless laugh with a famous old manager",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool hand Pochettino nightmare Manchester United start after Yoro sees red",
+    "url": "https://www.theguardian.com/football/2026/nov/22/liverpool-manchester-united-premier-league-match-report",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CLONE",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Genetic copy like Dolly the sheep, or a nickname for BYD's Defender lookalike",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Court bans China’s BYD from selling ‘Defender clone’ SUV in EU",
+    "url": "https://www.theguardian.com/business/2026/nov/22/court-bans-china-byd-selling-defender-clone-suv-in-eu",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "CLAUDE",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "clue": "Helper that 'flew, and danced, and sparkled' near a mathematical finish line",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
+    "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "4A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "2D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "6A",
+     "guess": "CLONE"
+    },
+    {
+     "word": "3D",
+     "guess": "TODDY"
+    },
+    {
+     "word": "5D",
+     "guess": "NESBIT"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "TEXAS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "4A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "6A",
+     "guess": "CLONE"
+    },
+    {
+     "word": "3D",
+     "guess": "TODDY"
+    },
+    {
+     "word": "4D",
+     "guess": "TEXAS"
+    },
+    {
+     "word": "2D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "CLAUDE"
+    },
+    {
+     "word": "6A",
+     "guess": "CLONE"
+    },
+    {
+     "word": "1A",
+     "guess": "COOGAN"
+    },
+    {
+     "word": "4A",
+     "guess": "TURIN"
+    },
+    {
+     "word": "4D",
+     "guess": "TEXAS"
+    },
+    {
+     "word": "3D",
+     "guess": "TODDY"
+    },
+    {
+     "word": "2D",
+     "guess": "NORRIS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

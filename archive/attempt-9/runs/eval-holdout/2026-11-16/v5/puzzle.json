@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-16",
+ "grid": [
+  "######C##",
+  "#####FORK",
+  "####W#P#I",
+  "#T##E#P#T",
+  "#ORANGE#T",
+  "#Y##G#R#E",
+  "DONKEY##R",
+  "#T##R###Y",
+  "BALI#####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "COPPER",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Reddish metal of old phone wire, being replaced when America's planes were grounded",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Customers report difficulty accessing online services at major US banks",
+    "url": "https://www.theguardian.com/business/2026/nov/16/us-bank-outage-chase-wells-fargo",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "FORK",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "Cutlery item, and Alan Milburn's image for Britain's youth jobs choice",
+   "topic": "other",
+   "source": {
+    "title": "Alan Milburn urges Burnham to spend billions on ‘new deal’ for young people",
+    "url": "https://www.theguardian.com/society/2026/nov/16/alan-milburn-urges-burnham-spend-billions-new-deal-young-people-youth-jobs-crisis-welfare-employment",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "KITTERY",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Town where a resident's 250-gallon tank needs topping up every 47 cold days",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Americans relying on heating oil brace for harsh winter: ‘We’re often cold in our own home’ ",
+    "url": "https://www.theguardian.com/business/2026/nov/16/heating-oil-price-increase-winter",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "WENGER",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "clue": "Frenchman who led Arsenal's Invincibles, a late hope to challenge Fifa's president",
+   "topic": "sports",
+   "source": {
+    "title": "French football head Philippe Diallo to fight Infantino for Fifa presidency",
+    "url": "https://www.theguardian.com/football/2026/nov/16/philippe-diallo-fifa-gianni-infantino-president-french-football-federation",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TOYOTA",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Make of the hybrid a reporter feared was the worst car in the lot",
+   "topic": "entertainment",
+   "source": {
+    "title": "Glenn Close cries! John Malkovich weeps! But it’s Nathan Fielder everyone wants to talk to at the honorary Oscars",
+    "url": "https://www.theguardian.com/film/2026/nov/16/governers-awards-honorary-oscars",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ORANGE",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "clue": "Fruit sharing its name with a colour, a half-time treat as Scotland struggled",
+   "topic": "sports",
+   "source": {
+    "title": "Switzerland roll over sorry Scotland to increase the pressure on Pocognoli",
+    "url": "https://www.theguardian.com/football/2026/nov/16/switzerland-scotland-nations-league-match-report",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DONKEY",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Animal whose elegy was reworked into a song looking forward to a dictator's end",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘A songbook for protest movements’: how did this secret mission to smuggle antifascist music out of Spain ever get forgotten?",
+    "url": "https://www.theguardian.com/film/2026/nov/16/antifascist-music-spain-the-drunkmens-marseillaise-la-marsellesa-de-los-borachos",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BALI",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Island where a board meeting cleared the calendar for a bigger league",
+   "topic": "sports",
+   "source": {
+    "title": "Jay Shah re-elected unopposed as ICC chair after board clears way for bigger IPL",
+    "url": "https://www.theguardian.com/sport/2026/nov/16/jay-shah-icc-chair-bigger-ipl-cricket",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BALI"
+    },
+    {
+     "word": "6A",
+     "guess": "ORANGE"
+    },
+    {
+     "word": "4D",
+     "guess": "WENGER"
+    },
+    {
+     "word": "2A",
+     "guess": "FORK"
+    },
+    {
+     "word": "1D",
+     "guess": "COPPER"
+    },
+    {
+     "word": "5D",
+     "guess": "TOYOTA"
+    },
+    {
+     "word": "7A",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ORANGE"
+    },
+    {
+     "word": "7A",
+     "guess": "DONKEY"
+    },
+    {
+     "word": "5D",
+     "guess": "TOYOTA"
+    },
+    {
+     "word": "1D",
+     "guess": "COPPER"
+    },
+    {
+     "word": "2A",
+     "guess": "FORK"
+    },
+    {
+     "word": "4D",
+     "guess": "WENGER"
+    },
+    {
+     "word": "8A",
+     "guess": "BALI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "COPPER"
+    },
+    {
+     "word": "3D",
+     "guess": "KITTERY"
+    },
+    {
+     "word": "6A",
+     "guess": "ORANGE"
+    },
+    {
+     "word": "2A",
+     "guess": "FORK"
+    },
+    {
+     "word": "4D",
+     "guess": "WENGER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "HOLDEN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

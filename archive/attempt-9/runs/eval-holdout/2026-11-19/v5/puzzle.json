@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-19",
+ "grid": [
+  "#B#####F#",
+  "#R##G##L#",
+  "COCKAPOO#",
+  "#N##R##W#",
+  "#T##N#M##",
+  "#ARSENAL#",
+  "#N##R#U##",
+  "SABR##SOS",
+  "#X#######"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BRONTANAX",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Dinosaur-sounding name for a pilotless combat aircraft unveiled at an airshow",
+   "topic": "current_affairs",
+   "source": {
+    "title": "BAE to slash 1,000 jobs across head office and air business ",
+    "url": "https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "FLOW",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Animated film a cult director watched three times in a row, calling it the only recent good one",
+   "topic": "entertainment",
+   "source": {
+    "title": "Alex Cox: ‘John Lydon said Sid and Nancy was a nightmarish piece of garbage’",
+    "url": "https://www.theguardian.com/film/2026/nov/19/alex-cox-john-lydon-said-sid-and-nancy-was-a-nightmarish-piece-of-garbage",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GARNER",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Actress playing a maths whizz whose on-off romance runs entirely on her own open terms",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Altruists review – two of TV’s best actors light up this chaotic crypto tale ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/19/the-altruists-review-anthony-boyle-julia-garner",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "COCKAPOO",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Spaniel-poodle cross John Crace uses to picture James Cleverly's clinging bad luck",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jimmy Dimly is back and we should treasure him while we can",
+    "url": "https://www.theguardian.com/politics/2026/nov/19/james-cleverly-london-mayor-john-crace-sketch",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MAUS",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Spiegelman's comic in which people wear animal faces, its title German for a rodent",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grand Theft Auto would be a huge TV series – here’s why it will never happen",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/19/grand-theft-auto-would-be-a-huge-tv-series-heres-why-it-will-never-happen",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ARSENAL",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Club nicknamed the Gunners, beaten 2-0 at home in the Women's Champions League",
+   "topic": "sports",
+   "source": {
+    "title": "OL Lyonnes show their class to hit Arsenal’s ambitions for a top-four WCL finish",
+    "url": "https://www.theguardian.com/football/2026/nov/19/arsenal-ol-lyonnes-womens-champions-league-match-report",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SABR",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Four-letter title of a book whose claim that 'all of us' were to blame reopened an old saga",
+   "topic": "sports",
+   "source": {
+    "title": "Pat Cummins stands by ‘consistent’ sandpaper position after Cameron Bancroft’s claims",
+    "url": "https://www.theguardian.com/sport/2026/nov/19/cameron-bancroft-sandpapergate-ball-tampering-cricket-australia-cummins-warner-lehmann-ntwnfb",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SOS",
+   "direction": "across",
+   "row": 8,
+   "col": 7,
+   "clue": "Three-letter distress call Palace made to Frank after slumping to the foot of the league",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank admits he has a point to prove after taking reins at Crystal Palace ",
+    "url": "https://www.theguardian.com/football/2026/nov/19/thomas-frank-crystal-palace-premier-league",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SOS"
+    },
+    {
+     "word": "7A",
+     "guess": "SABR"
+    },
+    {
+     "word": "5D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "6A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "4A",
+     "guess": "COCKAPOO"
+    },
+    {
+     "word": "2D",
+     "guess": "FLOW"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SOS"
+    },
+    {
+     "word": "5D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "6A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2D",
+     "guess": "FLOW"
+    },
+    {
+     "word": "4A",
+     "guess": "COCKAPOO"
+    },
+    {
+     "word": "3D",
+     "guess": "GARNER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SOS"
+    },
+    {
+     "word": "5D",
+     "guess": "MAUS"
+    },
+    {
+     "word": "4A",
+     "guess": "COCKAPOO"
+    },
+    {
+     "word": "1D",
+     "guess": "BRONTANAX"
+    },
+    {
+     "word": "6A",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "2D",
+     "guess": "FLOW"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-14",
+ "grid": [
+  "#C#######",
+  "SANDPAPER",
+  "#B###L##I",
+  "#I###L##C",
+  "#N#ERIE#E",
+  "#E#R#S#F#",
+  "#T#IBIZA#",
+  "###V#O#X#",
+  "###O#N###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CABINET",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Battery-swapping box that New York has been slow to install for e-bikes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Enough is enough’: rising number of deadly ebike battery fires spark fear in New York City",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/new-york-city-ebike-battery-fires-deaths",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SANDPAPER",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Abrasive sheet behind the Australian cricket scandal that David Warner has reopened",
+   "topic": "sports",
+   "source": {
+    "title": "‘Stinks of a cover-up’: David Warner fans flames with new sandpapergate claim",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/david-warner-statement-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ALLISION",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Maritime word, not quite collision, in the New Orleans lawsuit against a tanker",
+   "topic": "current_affairs",
+   "source": {
+    "title": "New Orleans officials file $1m lawsuit after ‘Mississippi miracle’ tanker crash",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/new-orleans-mississippi-river-tanker-crash-lawsuit",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "RICE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Midfielder who admits he had an 'average' World Cup after a 69-game season",
+   "topic": "sports",
+   "source": {
+    "title": "Declan Rice accepts he had an ‘average World Cup’ as England gear up for Spain showdown",
+    "url": "https://www.theguardian.com/football/2026/nov/14/declan-rice-england-spain-nations-league-world-cup-thomas-tuchel",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ERIE",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "clue": "Great Lake on Ohio's northern shore, sitting above a shuttered salt mine",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Underwater salt mine closure in Ohio raises safety and supply concerns for winter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/14/salt-mine-ohio-flooding-safety-winter",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ERIVO",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Star of Prima Facie, playing a barrister whose outlook is turned upside down",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Cunk on Cinema to Prima Facie: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/14/from-cunk-on-cinema-to-prima-facie-the-week-in-rave-reviews",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "FAX",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "clue": "Pre-email office gadget revived as Microsoft 365 went down worldwide",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Microsoft says services fully restored after global outage hits governments",
+    "url": "https://www.theguardian.com/technology/2026/nov/14/microsoft-says-services-fully-restored-after-global-outage",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "IBIZA",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Party island where a pop star nips out to crowd surf before the kids' bedtime",
+   "topic": "entertainment",
+   "source": {
+    "title": "James Blunt: ‘Do I have a nickname? Yes, it rhymes with blunt’",
+    "url": "https://www.theguardian.com/music/2026/nov/15/james-blunt-10-chaotic-questions-interview",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "4D",
+     "guess": "RICE"
+    },
+    {
+     "word": "5A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "6D",
+     "guess": "FAX"
+    },
+    {
+     "word": "3D",
+     "guess": "ALLISION"
+    },
+    {
+     "word": "7A",
+     "guess": "IBIZA"
+    },
+    {
+     "word": "1D",
+     "guess": "CABINET"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "7A",
+     "guess": "IBIZA"
+    },
+    {
+     "word": "2A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "5A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "3D",
+     "guess": "ALLISION"
+    },
+    {
+     "word": "4D",
+     "guess": "RICE"
+    },
+    {
+     "word": "6D",
+     "guess": "FAX"
+    },
+    {
+     "word": "1D",
+     "guess": "CABINET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "FAX"
+    },
+    {
+     "word": "4D",
+     "guess": "RICE"
+    },
+    {
+     "word": "5A",
+     "guess": "ERIE"
+    },
+    {
+     "word": "2A",
+     "guess": "SANDPAPER"
+    },
+    {
+     "word": "1D",
+     "guess": "CABINET"
+    },
+    {
+     "word": "3D",
+     "guess": "ALLISION"
+    },
+    {
+     "word": "7A",
+     "guess": "IBIZA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

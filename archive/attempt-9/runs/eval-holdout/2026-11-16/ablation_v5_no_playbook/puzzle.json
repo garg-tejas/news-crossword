@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-16",
+ "grid": [
+  "#T##FRANK",
+  "#R######I",
+  "#E#BALLET",
+  "#N######T",
+  "#CARMELLE",
+  "#H#A####R",
+  "###Y#D##Y",
+  "BADENOCH#",
+  "#####G###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TRENCH",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Moat-like channel Trump floated for his border wall, perhaps with alligators",
+   "topic": "entertainment",
+   "source": {
+    "title": "John Oliver remembers ‘Alligator Alcatraz’: ‘the utter disgrace’",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/16/john-oliver-alligator-alcatraz",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "FRANK",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "clue": "Manager who turned a club down in summer, wanting a break, then said yes in autumn",
+   "topic": "sports",
+   "source": {
+    "title": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking",
+    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-frank-confirmed-crystal-palace-manager-pierre-sage",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "KITTERY",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Town where a resident's big tank needs refilling every 47 chilly days",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Americans relying on heating oil brace for harsh winter: ‘We’re often cold in our own home’ ",
+    "url": "https://www.theguardian.com/business/2026/nov/16/heating-oil-price-increase-winter",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "BALLET",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Midfielder who danced past navy shirts and swapped passes before letting fly",
+   "topic": "sports",
+   "source": {
+    "title": "Switzerland roll over sorry Scotland to increase the pressure on Pocognoli",
+    "url": "https://www.theguardian.com/football/2026/nov/16/switzerland-scotland-nations-league-match-report",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CARMELLE",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "clue": "Singer who took the crown on a night remembered for mysterious cuts",
+   "topic": "entertainment",
+   "source": {
+    "title": "Eurovision organisers criticise Malaysian removal of LGBT+ footage in first Asian contest",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/16/eurovision-organisers-malaysia-removal-lgbt-footage-first-asian-contest",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "RAYE",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Londoner behind 'Where Is My Husband!', a big Grammys contender",
+   "topic": "entertainment",
+   "source": {
+    "title": "Grammys 2027: Raye, Rosalía and Olivia Rodrigo lead female-heavy nominations",
+    "url": "https://www.theguardian.com/music/2026/nov/16/grammy-nominations-2027-female-artists",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "DOG",
+   "direction": "down",
+   "row": 7,
+   "col": 6,
+   "clue": "Four-legged friend that had Kate Nash walking the tracks of Los Angeles",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I have to sell my bum on OnlyFans to go on tour’: Kate Nash on fame, feminism and fighting the music business",
+    "url": "https://www.theguardian.com/music/2026/nov/16/kate-nash-interview-cailin-spotify-bum-onlyfans",
+    "published_date": "2026-11-16"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "BADENOCH",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Leader of the Tories, first name Kemi, who says stop obsessing about Europe",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Leave.EU and Vote Leave veterans launch rival campaigns to defend Brexit",
+    "url": "https://www.theguardian.com/politics/2026/nov/16/people-behind-vote-leave-eu-launch-new-incarnations-brexit",
+    "published_date": "2026-11-16"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BADENOCH"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANK"
+    },
+    {
+     "word": "4A",
+     "guess": "BALLET"
+    },
+    {
+     "word": "6D",
+     "guess": "RAYE"
+    },
+    {
+     "word": "7D",
+     "guess": "DOG"
+    },
+    {
+     "word": "1D",
+     "guess": "TRENCH"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BADENOCH"
+    },
+    {
+     "word": "7D",
+     "guess": "DOG"
+    },
+    {
+     "word": "6D",
+     "guess": "RAYE"
+    },
+    {
+     "word": "1D",
+     "guess": "TRENCH"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANK"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "BADENOCH"
+    },
+    {
+     "word": "7D",
+     "guess": "DOG"
+    },
+    {
+     "word": "6D",
+     "guess": "RAYE"
+    },
+    {
+     "word": "3D",
+     "guess": "KITTERY"
+    },
+    {
+     "word": "2A",
+     "guess": "FRANK"
+    },
+    {
+     "word": "1D",
+     "guess": "TRENCH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

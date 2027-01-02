@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v0",
+ "news_date": "2026-11-18",
+ "grid": [
+  "##H#G####",
+  "#JAVA###H",
+  "C#L#V#C#O",
+  "H#I#A#H#B",
+  "E#M#G#A#A",
+  "LEICESTER",
+  "S#####G#T",
+  "E#####P##",
+  "A##PUNTER"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HALIMI",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Gisèle, the French-Tunisian advocate famed for the 1972 Bobigny trial, now on screen",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The aesthetics in my family were so high, I felt ugly’: Charlotte Gainsbourg on extremism, abortion and her mother, Jane Birkin",
+    "url": "https://www.theguardian.com/culture/2026/nov/18/charlotte-gainsbourg-aesthetics-family-high-i-felt-ugly-extremism-abortion-jane-birkin",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "GAVAGE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "French word for the force-feeding method used to make foie gras",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ministers to drop foie gras imports ban to help seal EU food trade deal",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/labour-drops-foie-gras-import-ban-eu-food-trade-deal",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "JAVA",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "clue": "Software language sharing its name with an Indonesian island, now needing a patch",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Zero’ evidence that recent cascade of tech outages are linked, says Rubio",
+    "url": "https://www.theguardian.com/us-news/2026/nov/18/zero-evidence-recent-tech-outages-linked-marco-rubio",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HOBART",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Tasmania's capital, scene of England's latest triumph over the Aussies",
+   "topic": "sports",
+   "source": {
+    "title": "Duckett’s bold 133 steers England to ODI series win as sandpapergate latest rocks Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/18/ben-duckett-steers-england-odi-cricket-series-win-sandpapergate-australia",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CHELSEA",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Football club sent top of its European league phase by Veerle Buurman's scramble",
+   "topic": "sports",
+   "source": {
+    "title": "Veerle Buurman scrambles late WCL winner to push blunt Chelsea past PSG",
+    "url": "https://www.theguardian.com/football/2026/nov/18/chelsea-paris-saint-germain-womens-champions-league-match-report",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "CHATGPT",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "AI tool Burnham mocked himself over after an adviser was caught using it on a train",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Kemi and Andy put another nail in the coffin of his consensus politics ",
+    "url": "https://www.theguardian.com/politics/2026/nov/18/kemi-badenoch-andy-burnham-consensus-politics-pmqs",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "LEICESTER",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "The Foxes, shock Premier League champions of 2016, now scrapping a shirt sponsor",
+   "topic": "sports",
+   "source": {
+    "title": "Leicester part ways with BC Game after sponsor’s partnership with porn actor",
+    "url": "https://www.theguardian.com/football/2026/nov/18/leicester-city-bc-game-porn-star-eva-elfie-sponsorship",
+    "published_date": "2026-11-18"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "PUNTER",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Informal word for the paying festivalgoer Harry Styles was before topping the bill",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sam Fender, Harry Styles and Billie Eilish to be youngest Glastonbury headliners of 21st century",
+    "url": "https://www.theguardian.com/music/2026/nov/18/sam-fender-harry-styles-and-billie-eilish-to-be-youngest-glastonbury-headliners-of-21st-century",
+    "published_date": "2026-11-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LEICESTER"
+    },
+    {
+     "word": "4D",
+     "guess": "HOBART"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "1D",
+     "guess": "HALIMI"
+    },
+    {
+     "word": "3A",
+     "guess": "JAVA"
+    },
+    {
+     "word": "2D",
+     "guess": "GAVAGE"
+    },
+    {
+     "word": "6D",
+     "guess": "CHATGPT"
+    },
+    {
+     "word": "8A",
+     "guess": "PUNTER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "PUNTER"
+    },
+    {
+     "word": "1D",
+     "guess": "HALIMI"
+    },
+    {
+     "word": "7A",
+     "guess": "LEICESTER"
+    },
+    {
+     "word": "2D",
+     "guess": "GAVAGE"
+    },
+    {
+     "word": "4D",
+     "guess": "HOBART"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "3A",
+     "guess": "JAVA"
+    },
+    {
+     "word": "6D",
+     "guess": "CHATGPT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "PUNTER"
+    },
+    {
+     "word": "2D",
+     "guess": "GAVAGE"
+    },
+    {
+     "word": "1D",
+     "guess": "HALIMI"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "3A",
+     "guess": "JAVA"
+    },
+    {
+     "word": "4D",
+     "guess": "HOBART"
+    },
+    {
+     "word": "6D",
+     "guess": "CHATGPT"
+    },
+    {
+     "word": "7A",
+     "guess": "LEICESTER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-14",
+ "grid": [
+  "PILL##R##",
+  "###A##I##",
+  "#W#MECCA#",
+  "#A#P##E##",
+  "TRUSTY###",
+  "#N#H###B#",
+  "#E#A###O#",
+  "#R#D###N#",
+  "###ERIVO#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "PILL",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Economist with a bitter message for borrowers: 'we have further to go'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
+    "url": "https://www.theguardian.com/business/2026/nov/14/interest-rate-rises-inflation-bank-of-england-chief-economist",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LAMPSHADE",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Light cover that Vietnam's Eurovision Asia costumes resembled in the national final",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mesh masks, Nana’s lampshade and the other Beck: what to watch for at Eurovision Asia",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/eurovision-asia-bangkok-thailand",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RICE",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Arsenal's England midfielder, Declan, refreshed and ready for Spain",
+   "topic": "sports",
+   "source": {
+    "title": "Declan Rice accepts he had an ‘average World Cup’ as England gear up for Spain showdown",
+    "url": "https://www.theguardian.com/football/2026/nov/14/declan-rice-england-spain-nations-league-world-cup-thomas-tuchel",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "WARNER",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Australian opener banned over sandpapergate, now reopening the whole row",
+   "topic": "sports",
+   "source": {
+    "title": "‘Stinks of a cover-up’: David Warner fans flames with new sandpapergate claim",
+    "url": "https://www.theguardian.com/sport/2026/nov/14/david-warner-statement-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "MECCA",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "clue": "Retailer held up as a nimble specialist while the old department stores lumber",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones’ future looks grim. Is Myer next?",
+    "url": "https://www.theguardian.com/business/2026/nov/15/myer-david-jones-stores-closures-administration",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TRUSTY",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Defender left so unmarked for a far-post goal that officials took a while to check it",
+   "topic": "sports",
+   "source": {
+    "title": "Pulisic double leads US to 6-0 rout of Haiti in Pochettino’s farewell tour",
+    "url": "https://www.theguardian.com/football/2026/nov/14/usmnt-haiti-pulisic-pochettino-nations-league-quarter-final",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "BONO",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "clue": "U2's shades-wearing singer, back with the 'Carnaval de Luz' record",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Fjord to U2: your complete entertainment guide to the week ahead",
+    "url": "https://www.theguardian.com/culture/2026/nov/14/going-out-staying-in-fjord-u2-grand-theft-auto-vi-complete-entertainment-guide-week-ahead",
+    "published_date": "2026-11-14"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ERIVO",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "clue": "Actor praised for a 'blazingly fierce' turn as a courtroom lawyer",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Cunk on Cinema to Prima Facie: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/14/from-cunk-on-cinema-to-prima-facie-the-week-in-rave-reviews",
+    "published_date": "2026-11-14"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "RICE"
+    },
+    {
+     "word": "4D",
+     "guess": "WARNER"
+    },
+    {
+     "word": "7D",
+     "guess": "BONO"
+    },
+    {
+     "word": "1A",
+     "guess": "RISE"
+    },
+    {
+     "word": "2D",
+     "guess": "LAMPSHADE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ERIVO"
+    },
+    {
+     "word": "7D",
+     "guess": "BONO"
+    },
+    {
+     "word": "3D",
+     "guess": "RICE"
+    },
+    {
+     "word": "4D",
+     "guess": "WARNER"
+    },
+    {
+     "word": "2D",
+     "guess": "LAMPSHADE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "PILL"
+    },
+    {
+     "word": "7D",
+     "guess": "BONO"
+    },
+    {
+     "word": "3D",
+     "guess": "RICE"
+    },
+    {
+     "word": "5A",
+     "guess": "MECCA"
+    },
+    {
+     "word": "4D",
+     "guess": "WARNER"
+    },
+    {
+     "word": "2D",
+     "guess": "LAMPSHADE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

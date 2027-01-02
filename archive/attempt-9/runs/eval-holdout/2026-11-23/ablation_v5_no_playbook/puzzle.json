@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-ablation_v5_no_playbook",
+ "news_date": "2026-11-23",
+ "grid": [
+  "####G####",
+  "I##HOLMES",
+  "P###R##T#",
+  "H###E##T#",
+  "O##A###I#",
+  "N##H#SAND",
+  "ECHO###G#",
+  "###K###E#",
+  "##JAGUAR#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "GORE",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Former US vice-president behind 'An Inconvenient Truth', fuming at Cop31",
+   "topic": "other",
+   "source": {
+    "title": "Failure of Cop31 prompts calls for urgent reform of UN climate summits ",
+    "url": "https://www.theguardian.com/environment/2026/nov/23/failure-cop31-calls-urgent-reform-un-climate-summits",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "IPHONE",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Apple's famous smartphone, which has just learned to bend in the middle",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "HOLMES",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "clue": "Theranos founder Elizabeth, star subject of the film 'You Can See Everything'",
+   "topic": "entertainment",
+   "source": {
+    "title": "You Can See Everything passes $100m at global box office as UK release starts strong",
+    "url": "https://www.theguardian.com/film/2026/nov/23/you-can-see-everything-global-box-office-uk-release-nathan-fielder-elizabeth-holmes",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ETTINGER",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Radio music director who relented and played a song as by a 'mystery artist'",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My name was poison’: Donny Osmond on fame, failure – and his friend Michael Jackson",
+    "url": "https://www.theguardian.com/music/2026/nov/23/donny-osmond-interview-fame-failure-michael-jackson-friendship",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "AHOKA",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Young midfielder who was playing on sandy pitches not long ago, now a star",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League: 10 talking points from the weekend’s action",
+    "url": "https://www.theguardian.com/football/2026/nov/23/premier-league-10-talking-points-from-the-weekends-action",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SAND",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "clue": "Gritty material still showing on a pitch despite round-the-clock repairs",
+   "topic": "sports",
+   "source": {
+    "title": "Emery insists no change of plan for Aston Villa despite Galatasaray surface",
+    "url": "https://www.theguardian.com/football/2026/nov/23/unai-emery-no-change-of-plan-aston-villa-galatasaray-surface",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ECHO",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Law firm wanting a million flyers to know its court notice is no scam",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Up to 1.1m people eligible to join class action against Jetstar over alleged failure to refund Covid flights",
+    "url": "https://www.theguardian.com/business/2026/nov/23/up-to-11m-people-eligible-to-join-class-action-against-jetstar-over-alleged-failure-to-refund-covid-flights-ntwnfb",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JAGUAR",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Big-cat car brand, sister to Land Rover, facing a battery factory setback",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Flagship UK gigafactory plan in turmoil after it loses second builder in five months",
+    "url": "https://www.theguardian.com/business/2026/nov/23/flagship-uk-gigafactory-turmoil-loses-second-builder",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "SAND"
+    },
+    {
+     "word": "8A",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "1D",
+     "guess": "GORE"
+    },
+    {
+     "word": "2D",
+     "guess": "IPHONE"
+    },
+    {
+     "word": "3A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "5D",
+     "guess": "AHOKA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "1D",
+     "guess": "GORE"
+    },
+    {
+     "word": "8A",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "4D",
+     "guess": "ETTINGER"
+    },
+    {
+     "word": "2D",
+     "guess": "IPHONE"
+    },
+    {
+     "word": "6A",
+     "guess": "SAND"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "GORE"
+    },
+    {
+     "word": "2D",
+     "guess": "IPHONE"
+    },
+    {
+     "word": "3A",
+     "guess": "HOLMES"
+    },
+    {
+     "word": "8A",
+     "guess": "JAGUAR"
+    },
+    {
+     "word": "7A",
+     "guess": "ECHO"
+    },
+    {
+     "word": "6A",
+     "guess": "GRIT"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
