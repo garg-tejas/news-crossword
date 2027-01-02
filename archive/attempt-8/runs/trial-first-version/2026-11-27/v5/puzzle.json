@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-27",
+ "grid": [
+  "##STYLES#",
+  "###W#####",
+  "#M#E###F#",
+  "#AZAZ##I#",
+  "#E#K###R#",
+  "#L#E#M#T#",
+  "#Y#ROUGH#",
+  "#N###S###",
+  "##ASHES##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "STYLES",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "British pop star whose red short shorts sent Melbourne into a frenzy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Styles comes to town and Melbourne loses its mind over a pair of red short shorts ",
+    "url": "https://www.theguardian.com/music/2026/nov/27/popstar-harry-styles-melbourne-red-short-shorts-together-together-tour-australia",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TWEAKER",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Cricket slang for the specialist Australia's selectors increasingly dare to do without",
+   "topic": "sports",
+   "source": {
+    "title": "Nathan Lyon set to be axed from Australia squad for opening New Zealand Test",
+    "url": "https://www.theguardian.com/sport/2026/nov/27/nathan-lyon-set-to-be-axed-from-australia-squad-nz-test",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MAELYN",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "clue": "Restless heroine of a Netflix time-loop romcom, stuck repeating Christmas at a family cabin",
+   "topic": "entertainment",
+   "source": {
+    "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
+    "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "FIRTH",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Oscar winner for The King's Speech, never quite dried off after playing Mr Darcy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "AZAZ",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Southampton playmaker who ran the length of the pitch to mock-weep at his old Boro fans",
+   "topic": "sports",
+   "source": {
+    "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
+    "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MUSE",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "Meta's new AI helper, signed up with M&S and Currys to do your Christmas shopping",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+    "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROUGH",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Threatened Yorkshire gas store whose name is the opposite of smooth",
+   "topic": "current_affairs",
+   "source": {
+    "title": "British Gas owner seeks urgent government talks over future of storage facility",
+    "url": "https://www.theguardian.com/business/2026/nov/27/british-gas-owner-seeks-urgent-government-talks-gas-storage-faciity-future",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ASHES",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Old rivalry with England, played for a tiny urn, facing fresh sandpaper questions",
+   "topic": "sports",
+   "source": {
+    "title": "No sanctions and no recrimination: Cricket Australia ball tampering forum to include 2017-18 Ashes series",
+    "url": "https://www.theguardian.com/sport/2026/nov/27/cricket-australia-ball-tampering-forum-inquiry-2017-2018-ashes-series-ntwnfb",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASHES"
+    },
+    {
+     "word": "7A",
+     "guess": "ROUGH"
+    },
+    {
+     "word": "5A",
+     "guess": "AZAZ"
+    },
+    {
+     "word": "1A",
+     "guess": "STYLES"
+    },
+    {
+     "word": "4D",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "2D",
+     "guess": "TWEAKER"
+    },
+    {
+     "word": "6D",
+     "guess": "MUSE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASHES"
+    },
+    {
+     "word": "1A",
+     "guess": "HARRY"
+    },
+    {
+     "word": "3D",
+     "guess": "MAELYN"
+    },
+    {
+     "word": "5A",
+     "guess": "AZAZ"
+    },
+    {
+     "word": "4D",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "7A",
+     "guess": "ROUGH"
+    },
+    {
+     "word": "2D",
+     "guess": "TWEAKER"
+    },
+    {
+     "word": "1A",
+     "guess": "STYLES"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASHES"
+    },
+    {
+     "word": "1A",
+     "guess": "STYLES"
+    },
+    {
+     "word": "5A",
+     "guess": "AZAZ"
+    },
+    {
+     "word": "6D",
+     "guess": "MUSE"
+    },
+    {
+     "word": "7A",
+     "guess": "ROUGH"
+    },
+    {
+     "word": "4D",
+     "guess": "FIRTH"
+    },
+    {
+     "word": "2D",
+     "guess": "TWEAKER"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

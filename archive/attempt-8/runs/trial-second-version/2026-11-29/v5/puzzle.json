@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-29",
+ "grid": [
+  "H###L####",
+  "O#SHUTTLE",
+  "N###M####",
+  "CROCOMBE#",
+  "H#####A##",
+  "O#H###R##",
+  "#MULLET##",
+  "##L###E##",
+  "WILSHERE#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "HONCHO",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "PR agency whose chief executive admits he's pretty useless at his new video game missions",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+    "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LUMO",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Train operator whose service took a junction so fast that some of its wheels left the rails",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Are Britain’s railways becoming less safe?",
+    "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "SHUTTLE",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Vehicle Europe may build so its astronauts needn't hitch a lift from America",
+   "topic": "other",
+   "source": {
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CROCOMBE",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Young England quick who held his nerve with a wide bouncer to sink Australia's century man",
+   "topic": "sports",
+   "source": {
+    "title": "England hold off mighty Marsh in T20 thriller to seal series against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BARTER",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "RHS chief horticulturist who advises keeping your cut Christmas tree outdoors in a bucket",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Christmas comes earlier as more Britons order trees and party food in November",
+    "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "HULL",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "clue": "Promoted club that left Crystal Palace bottom after a 3-2 win",
+   "topic": "sports",
+   "source": {
+    "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
+    "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MULLET",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Fish sought by Mortimer and Whitehouse, sharing its name with a short-front, long-back haircut",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: the unsolved disappearance of teenager Amy Fitzpatrick",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/29/tv-tonight-the-unsolved-disappearance-of-teenager-amy-fitzpatrick",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "WILSHERE",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Former England midfield prodigy Jack, now swapping tactics with Aaron Ramsey from the dugout",
+   "topic": "sports",
+   "source": {
+    "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+    "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CROCOMBE"
+    },
+    {
+     "word": "6D",
+     "guess": "HULL"
+    },
+    {
+     "word": "8A",
+     "guess": "WILSHERE"
+    },
+    {
+     "word": "7A",
+     "guess": "MULLET"
+    },
+    {
+     "word": "5D",
+     "guess": "BARTER"
+    },
+    {
+     "word": "3A",
+     "guess": "ORBITER"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MULLET"
+    },
+    {
+     "word": "6D",
+     "guess": "HULL"
+    },
+    {
+     "word": "5D",
+     "guess": "BARTER"
+    },
+    {
+     "word": "1D",
+     "guess": "HONCHO"
+    },
+    {
+     "word": "8A",
+     "guess": "WILSHERE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "WILSHERE"
+    },
+    {
+     "word": "6D",
+     "guess": "HULL"
+    },
+    {
+     "word": "5D",
+     "guess": "BARTER"
+    },
+    {
+     "word": "2D",
+     "guess": "LUMO"
+    },
+    {
+     "word": "7A",
+     "guess": "MULLET"
+    },
+    {
+     "word": "3A",
+     "guess": "SHUTTLE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

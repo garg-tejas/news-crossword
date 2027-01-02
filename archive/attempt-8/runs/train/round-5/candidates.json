@@ -1,0 +1,1264 @@
+{
+ "proposed": 72,
+ "rejected_by_code": [
+  {
+   "answer": "ROBERTOS",
+   "why": "not in article text"
+  },
+  {
+   "answer": "COATES",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "CLICKY",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the article never calls him a batter; faking nicks is not a batter's trick."
+  },
+  {
+   "answer": "MULAZZANO",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the wordplay spells MULZAZANO, not MULAZZANO."
+  },
+  {
+   "answer": "CICERI",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Cicero plus an I gives CICEROI; the O has to be replaced."
+  },
+  {
+   "answer": "IBEH",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "PENSO",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "EZENWATA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: a unit of power (WATT) with A gives WATTA, not WATA. 'Teenage' is also not in the article."
+  },
+  {
+   "answer": "MACPHEE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: MAC + FEE + E does not spell MACPHEE."
+  },
+  {
+   "answer": "VISHMI",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "GUNARATNE",
+   "levels": [
+    "2"
+   ],
+   "why": "2: RAT with its tail swapped for NE gives RANE, so the answer comes out as GUNARANE."
+  },
+  {
+   "answer": "MELTON",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CARLIER",
+   "levels": [
+    "2"
+   ],
+   "why": "2: LIAR minus A is LIR, giving CARLIR."
+  },
+  {
+   "answer": "DOREEN",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the 'Lawrence gave us a Lorna one' reference is garbled; Lorna Doone is by Blackmore and is not Doreen."
+  },
+  {
+   "answer": "SEARLING",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "SANDY",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ACASTER",
+   "levels": [
+    "2"
+   ],
+   "why": "2: removing the R from CASTER gives ACASTE."
+  },
+  {
+   "answer": "OKAMOTO",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the ending MOTO is not a short word for a car."
+  },
+  {
+   "answer": "KERING",
+   "levels": [
+    "2"
+   ],
+   "why": "2: dropping a C from CARING gives ARING, not KERING."
+  },
+  {
+   "answer": "OMDIA",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "RASHFORD",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "2": "Forward who stunned Sunderland in two minutes, also famed for a free school meals campaign",
+    "3": "Manchester United forward, back from Barcelona loan, who is suddenly scoring and creating again"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club, namesake of a sticky bun, that put four past leaderless Ipswich",
+    "3": "London club that ran riot at Ipswich under manager Xabi Alonso"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CAICEDO",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Ecuadorian midfielder whose double set Chelsea on the way to a rout at Portman Road",
+    "3": "Chelsea's costly signing from Brighton, who popped up with two goals at Ipswich"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 96
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "2": "North London football champions who spluttered past Fulham yet stayed six points clear",
+    "3": "Mikel Arteta's title leaders, who came from behind to edge out Fulham"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Club from the Beatles' home city that turned 2-0 down into a 5-2 romp at Aston Villa",
+    "3": "Anfield side, managed by Andoni Iraola, who hit five past ten-man Aston Villa"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "CHIESA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Substitute, named like the Italian for 'church', who scored with his very first touch",
+    "3": "Italian winger, a Euro 2020 star, who came off Liverpool's bench to spark party time"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club nicknamed the Bees that stung ten-man Coventry 3-1",
+    "3": "West London club, Igor Thiago's employer, now buzzing towards a place in Europe"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Manager, once Chelsea's record scorer, who grumbles that VAR has lost its human touch",
+    "3": "Former England midfielder, now Coventry's boss, fuming at a trip to the pitchside screen"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Ex-Arsenal midfielder, sounding like a sweary TV chef, now tasked with rescuing Bristol City",
+    "3": "Welsh star of Euro 2016 who has swapped the Oxford dugout for one at Bristol City"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "FOREST",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Football side, named like Robin Hood's hideout, that hit back from two down at Newcastle",
+    "3": "Nottingham club, once Brian Clough's, that snatched a draw on Tyneside"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 98,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BARNES",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Newcastle winger, sounding like farm buildings, whose early double still wasn't enough",
+    "3": "Winger once of Leicester who scored twice for Newcastle but could not see off Forest"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MONET",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "French painter whose 2027 Tate Modern show wades far beyond his lily pond",
+    "3": "Impressionist of water-lily fame who gets a big London exhibition in 2027"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 98
+   }
+  },
+  {
+   "answer": "REMBRANDT",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Old master of The Night Watch whose radical prints are a treat in store for 2027",
+    "3": "Dutch artist, famous for his self-portraits, billed as a radical in the 2027 art diary"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TATE",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Gallery, sharing its name with a sugar giant, that is planning a big Monet show",
+    "3": "London art institution whose Modern branch will hang Monet in 2027"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "MADONNA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop star, titled like the Virgin Mary in art, whose album Erotica has won a late convert",
+    "3": "Queen of Pop whose 1992 album one writer has only just fallen for"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "TRAITORS",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Reality show of turncoats and Faithfuls, now under Hannah Fry's scientific microscope",
+    "3": "BBC castle game, hosted by Claudia Winkleman, that has spawned its own science special"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "TENNANT",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor, sounding like a renter, who hosts the end-of-year Have I Got News quiz",
+    "3": "Former Doctor Who star taking the quizmaster's chair for a Have I Got News special"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 80
+   }
+  },
+  {
+   "answer": "ROGEN",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Comic actor with a famously gravelly laugh, whose mum told off a novelist for mocking his looks",
+    "3": "Knocked Up star whose mother leapt into an online row with Joyce Carol Oates"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "JOLIE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actress, her name French for 'pretty', who plays an opera diva in BBC Two's film Maria",
+    "3": "Maleficent star who takes on the role of soprano Maria Callas"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "ODYSSEY",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Blockbuster film, its title now meaning any long journey, helping UK cinemas top £1bn",
+    "3": "Christopher Nolan's epic from Homer, one of the films packing British cinemas"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 99
+   }
+  },
+  {
+   "answer": "AVENGERS",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Superhero team, sharing a name with a Steed and Mrs Peel series, set to boost UK cinemas",
+    "3": "Marvel film franchise whose latest outing is helping the box office past £1bn"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WIGAN",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pie-loving town where Casino all-nighters made northern soul famous",
+    "3": "Lancashire rugby league town whose Casino drew millions of northern soul dancers"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "GUCCI",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Italian fashion house in a pickle after talk of milking its best customers like cows",
+    "3": "Luxury label with a double-G logo whose parent company's boss has had to say sorry"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ALDI",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "German discount grocer that shifted 47m pigs in blankets yet saw takings stand still",
+    "3": "Supermarket, rival to Lidl, whose record Christmas footfall failed to lift sales"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 93,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COPPER",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Metal, also slang for a police officer, whose old phone network BT is switching off",
+    "3": "Reddish metal whose wires are being retired as Britain's home phones go digital"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "LANDLINE",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Home phone connection, the non-mobile kind, facing a big digital switchover",
+    "3": "Old-fashioned household phone service that BT is moving on to broadband"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 98,
+    "3": 92
+   }
+  },
+  {
+   "answer": "SNAPCHAT",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "App with a ghost logo that is promising new safeguards for teenagers",
+    "3": "Disappearing-message app whose owner will pay up to $500m to settle a privacy case"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 97
+   }
+  },
+  {
+   "answer": "COATES",
+   "article": "a42",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Bet365 boss, sounding like winter outerwear, who has awarded herself £276m",
+    "3": "Stoke tycoon Denise, whose online betting empire has now paid her over £3bn"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 98,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "other",
+   "clues": {
+    "2": "Prime minister, once Mayor of Greater Manchester, whose 10-year plan skips a homes target",
+    "3": "Labour leader in No 10 who is accused of lowering his sights on housebuilding"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FEATHER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Item of plumage, worn as a rainbow pin, that vanished from University Challenge",
+    "3": "Light-as-air emblem on a badge that the BBC digitally plucked from a quiz contestant"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 72
+   }
+  },
+  {
+   "answer": "CLICKY",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Nickname of the Saltburn 2nd XI cricketer whose fake nicks won 8.1m views and a two-year ban"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 4
+   }
+  },
+  {
+   "answer": "SPICES",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Indian restaurant left 'shocked and disgusted' by the fake-nick cricketer it sponsored",
+    "2": "Curry house that sponsored a cheating cricketer, named like the contents of a kitchen rack"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55
+   }
+  },
+  {
+   "answer": "MULAZZANO",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Italian ninth-tier football club whose banned coach sneaked to matches dressed as a priest"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 2
+   }
+  },
+  {
+   "answer": "CICERI",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Italian amateur coach who beat a touchline ban by wearing a cassock and standing on a ladder"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 3
+   }
+  },
+  {
+   "answer": "BIGBABY",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Heavyweight boxer's nickname: he tossed his toupee to the Madison Square Garden crowd mid-bout",
+    "2": "Nickname of the boxer who flung his wig to the crowd, suggesting an outsized infant"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 60
+   }
+  },
+  {
+   "answer": "IBEH",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Heavyweight boxer beaten in New York by a rival who threw his own wig into the crowd"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 5
+   }
+  },
+  {
+   "answer": "NESBITT",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Ex-chemistry professor who ran the line in an all-female crew at the men's World Cup",
+    "2": "Chemist turned World Cup assistant referee, sharing a name with the star of TV's Cold Feet"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70
+   }
+  },
+  {
+   "answer": "PENSO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "American referee in the first all-female, all-US crew at a men's World Cup"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 50
+   }
+  },
+  {
+   "answer": "MAYO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Official who completed the all-female American refereeing trio at the men's World Cup",
+    "2": "World Cup official in a pioneering crew, sharing her name with a sandwich spread's short form"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 80
+   }
+  },
+  {
+   "answer": "EZENWATA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Young Chelsea striker told 'casually' the day before that he'd make his Premier League debut"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 3
+   }
+  },
+  {
+   "answer": "MACPHEE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Chelsea's 'celebrity' coach of corners and free-kicks, who enjoyed a triumphant night at Ipswich"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 55
+   }
+  },
+  {
+   "answer": "VISHMI",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Sri Lankan opener, 21, whose 324 runs helped her side win the Emerging Nations Trophy"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 20
+   }
+  },
+  {
+   "answer": "GUNARATNE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Sri Lankan cricketer, 21, who averaged 81 while her legendary team-mate was missing"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 10
+   }
+  },
+  {
+   "answer": "MELTON",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Leicestershire home town where a University Challenge contestant never felt able to express herself"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 25
+   }
+  },
+  {
+   "answer": "CARLIER",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Leicester quizzer whose pride flag pins were digitally wiped from University Challenge"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 1
+   }
+  },
+  {
+   "answer": "EMMELINE",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Quizzer whose rainbow feather pin was edited off University Challenge, to her disbelief",
+    "2": "Leicester quizzer whose feather badge vanished, sharing a first name with suffragette Mrs Pankhurst"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 4,
+    "2": 90
+   }
+  },
+  {
+   "answer": "DOREEN",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Babysitter who dated a northern soul DJ and took her teenage charge to Wigan Casino"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 5
+   }
+  },
+  {
+   "answer": "SEARLING",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Wigan Casino DJ who fuelled up on pizza at the town's Italian restaurant before all-nighters"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 12
+   }
+  },
+  {
+   "answer": "VANPELT",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New York midwest emo band behind Sultans of Sentiment, a Guardian critic's cool summer breeze",
+    "2": "Emo band found by a critic: a delivery vehicle, then an animal's hide"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SULTANS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "First word of the Van Pelt's chiming, autumnal emo album '... of Sentiment'",
+    "2": "Rulers of Sentiment on an emo album, and of Swing in a Dire Straits hit"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 99
+   }
+  },
+  {
+   "answer": "KOIZUMI",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Japanese idol singer who swerved into acid and techno with a 1989 'in the House' album",
+    "2": "Pop idol who went house, sharing a name with Japan's wavy-haired Elvis-fan prime minister"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 90
+   }
+  },
+  {
+   "answer": "ONGAKU",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Femme fatale breakbeat track on a Japanese idol's 1989 house album, praised by a Guardian writer",
+    "2": "Breakbeat track on a Japanese house album, its title simply the Japanese word for music"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 5,
+    "2": 70
+   }
+  },
+  {
+   "answer": "NUNES",
+   "article": "a17",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Nurse told to crouch and growl, who became the model for Paula Rego's Dog Woman pastels",
+    "2": "Growling model for Paula Rego's Dog Woman, whose name looks like several convent sisters"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75
+   }
+  },
+  {
+   "answer": "SANDY",
+   "article": "a39",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Seth Rogen's mum, who told Joyce Carol Oates 'You are not a nice person!'"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 80
+   }
+  },
+  {
+   "answer": "ACASTER",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comedian whose turn in the Traitors cloak was deemed a dreadful decision for the franchise"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 55
+   }
+  },
+  {
+   "answer": "DILLY",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ms Carter, one of the famous faces in the hot seat on tonight's Celebrity Mastermind",
+    "2": "Celebrity Mastermind contestant Carter, whose name follows 'daffy-down' in a nursery rhyme"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 90
+   }
+  },
+  {
+   "answer": "TRIET",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "French director of In Bed with Victoria, who changed Virginie Efira's life",
+    "2": "Director who transformed a Belgian actor's career; her name is an anagram of TIRE plus T"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 80
+   }
+  },
+  {
+   "answer": "OKAMOTO",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Japanese co-star who shared the Cannes best actress prize for All of a Sudden"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 45
+   }
+  },
+  {
+   "answer": "ALLBIRDS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Maker of woolly sneakers loved in Silicon Valley that ditched shoes to chase AI",
+    "2": "Woolly-trainer firm turned AI hopeful, whose name suggests an entire aviary"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 88,
+    "2": 90
+   }
+  },
+  {
+   "answer": "DRAYTON",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Shropshire 'Market' town offered to a London family, sounding like a horse-drawn cart and a weight"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 90
+   }
+  },
+  {
+   "answer": "KIRKBY",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Yorkshire home offered to a Londoner: a Scottish church followed by the word 'by'"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "CREWE",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Rail town 160 miles from a London family's old home, sounding like a ship's company"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 97
+   }
+  },
+  {
+   "answer": "REDBRIDGE",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "London council under fire over a far-off flat: a warning colour, then a way over a river"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 95
+   }
+  },
+  {
+   "answer": "OPENREACH",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "BT offshoot moving the last landline stragglers off the ageing copper network",
+    "2": "BT arm ringing time on copper phone lines: not shut, then stretch out"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 97,
+    "2": 97
+   }
+  },
+  {
+   "answer": "KERING",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gucci's French owner, whose shares slid after a boss likened big spenders to milked cows"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 95
+   }
+  },
+  {
+   "answer": "PINAULT",
+   "article": "a22",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "French billionaire family that stood by the Gucci-owning boss after his 'milk like cows' gaffe",
+    "2": "Family backing a gaffe-prone luxury boss: a wine grape, Pinot, sounds much like them"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 92,
+    "2": 90
+   }
+  },
+  {
+   "answer": "MEHTA",
+   "article": "a25",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Host of the private event where Meta's AI chief called humans stupid, who says he egged him on",
+    "2": "Event host who says he goaded Meta's AI boss; his name is Meta with an H slipped inside"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 90
+   }
+  },
+  {
+   "answer": "IBISWORLD",
+   "article": "a18",
+   "topic": "other",
+   "clues": {
+    "2": "Firm that totted up private ambulance bills: a long-beaked wading bird, then the globe"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 75
+   }
+  },
+  {
+   "answer": "OMDIA",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Research firm predicting British cinemas' best box office takings since 2019"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 30
+   }
+  },
+  {
+   "answer": "LILLEY",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Openreach man who says the copper switch-off has reached 'the hard stuff' and awaits a hockey stick",
+    "2": "Phone network director expecting a late rush, sounding like a white Easter flower"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 5,
+    "2": 50
+   }
+  }
+ ]
+}

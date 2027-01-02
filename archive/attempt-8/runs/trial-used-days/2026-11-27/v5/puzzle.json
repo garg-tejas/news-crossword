@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-27",
+ "grid": [
+  "###C####W",
+  "##CHELSEA",
+  "B##A##T#T",
+  "LYON##Y#E",
+  "A#####L#R",
+  "K#DICKENS",
+  "E#####S#U",
+  "########R",
+  "##VULTURE"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "CHAN",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "British ex-pilot whose Hollywood warehouse once built Britney Spears a giant aeroplane loo",
+   "topic": "entertainment",
+   "source": {
+    "title": "Get me a 747 and deploy the oxygen masks! The British pilot behind Hollywood’s greatest inflight scenes",
+    "url": "https://www.theguardian.com/film/2026/nov/27/british-pilot-plane-film-hollywood-focker-in-law-britney-spears-aero-mock-ups",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "WATERSURE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Under-claimed bill discount scheme whose name sounds like H2O plus 'certain'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Water firms to identify 250,000 vulnerable households in England eligible for discounts",
+    "url": "https://www.theguardian.com/business/2026/nov/27/water-firms-to-identify-250000-vulnerable-households-in-england-eligible-for-discounts",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "CHELSEA",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "clue": "Club whose fans turned on their own defender; it shares a name with a famous flower show",
+   "topic": "sports",
+   "source": {
+    "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
+    "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "STYLES",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "British pop star called Harry whose red short shorts sent Melbourne into a frenzy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Styles comes to town and Melbourne loses its mind over a pair of red short shorts ",
+    "url": "https://www.theguardian.com/music/2026/nov/27/popstar-harry-styles-melbourne-red-short-shorts-together-together-tour-australia",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "BLAKE",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Birmingham shop worker of 25 years who says Poundland's owners 'punched us in the guts'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
+    "url": "https://www.theguardian.com/business/2026/nov/27/poundland-staff-administration-closures-job-losses-suppliers",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "LYON",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Veteran spinner facing the axe, who shares his name with a French city",
+   "topic": "sports",
+   "source": {
+    "title": "Nathan Lyon set to be axed from Australia squad for opening New Zealand Test",
+    "url": "https://www.theguardian.com/sport/2026/nov/27/nathan-lyon-set-to-be-axed-from-australia-squad-nz-test",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "DICKENS",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Author behind a festive TV spook tale, whose name follows 'What the' in mild surprise",
+   "topic": "entertainment",
+   "source": {
+    "title": "A Ghost Story for Christmas: The Bride’s Chamber review – Mark Gatiss just made his best spooky festive tale yet",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/a-ghost-story-for-christmas-the-brides-chamber-review-mark-gatiss-bbc",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "VULTURE",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "Street by Brisbane's cricket ground where, one muggy Friday, the locals got little to cheer",
+   "topic": "sports",
+   "source": {
+    "title": "Overton’s fiery five-wicket haul helps England to flip Gabba script against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/27/overton-england-beat-australia-seven-wickets-third-t20-cricket",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "STYLES"
+    },
+    {
+     "word": "6A",
+     "guess": "LYON"
+    },
+    {
+     "word": "8A",
+     "guess": "VULTURE"
+    },
+    {
+     "word": "7A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "2D",
+     "guess": "WATERSURE"
+    },
+    {
+     "word": "3A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "STYLES"
+    },
+    {
+     "word": "1D",
+     "guess": "CHAN"
+    },
+    {
+     "word": "6A",
+     "guess": "LYON"
+    },
+    {
+     "word": "7A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "3A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "8A",
+     "guess": "VULTURE"
+    },
+    {
+     "word": "2D",
+     "guess": "WATERSURE"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "LYON"
+    },
+    {
+     "word": "4D",
+     "guess": "STYLES"
+    },
+    {
+     "word": "5D",
+     "guess": "BLAKE"
+    },
+    {
+     "word": "7A",
+     "guess": "DICKENS"
+    },
+    {
+     "word": "3A",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "8A",
+     "guess": "VULTURE"
+    },
+    {
+     "word": "2D",
+     "guess": "WATERSURE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

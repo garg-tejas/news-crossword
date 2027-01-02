@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-28",
+ "grid": [
+  "MUSE###D#",
+  "O######I#",
+  "U##B###V#",
+  "S#POSTBOX",
+  "T##T###T#",
+  "A##H##C#Y",
+  "CAPARROSA",
+  "H##M##M#G",
+  "E#####B#A"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MUSE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Meta's table-booking bot, sharing its name with one of the nine inspirers of Greek myth",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MOUSTACHE",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Neatly kept facial feature that marks out Palace's new Norwegian striker at a photo shoot",
+   "topic": "sports",
+   "source": {
+    "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
+    "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DIVOT",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Lump of turf credited with scoring in Manchester United's chaotic night in Lisbon",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable",
+    "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BOTHAM",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Ashes hero of 1981, now a peer, wine seller and new great-grandfather",
+   "topic": "sports",
+   "source": {
+    "title": "Brit-splaining Botham and the impossible task of defining a sporting life without limits ",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/brit-splaining-ian-botham-sporting-life-without-limits",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "POSTBOX",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Red object that vanished from a Devon village, which is now told the ground is too stony",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Village plea for replacement Royal Mail postbox hits the rocks (literally)",
+    "url": "https://www.theguardian.com/business/2026/nov/28/mystery-of-the-missing-mailbox-oyal-mail-postbox-falls-on-stony-ground",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "COMB",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "clue": "Hair item that a missing Agatha Christie took to Harrogate with cash and a hot-water bottle",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+    "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "YAGA",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "clue": "TV drama named for Baba ___, the Slavic witch whose hut stands on chicken legs",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CAPARROSA",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Maya Ch'orti' village in Guatemala where the maize waits, inches high, for overdue rain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis ",
+    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "MOUSTACHE"
+    },
+    {
+     "word": "2D",
+     "guess": "DIVOT"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "YAGA"
+    },
+    {
+     "word": "5D",
+     "guess": "GRIP"
+    },
+    {
+     "word": "4A",
+     "guess": "POSTBOX"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "COMB"
+    },
+    {
+     "word": "6D",
+     "guess": "YAGA"
+    },
+    {
+     "word": "3D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "4A",
+     "guess": "POSTBOX"
+    },
+    {
+     "word": "1A",
+     "guess": "CLIO"
+    },
+    {
+     "word": "2D",
+     "guess": "DIVOT"
+    },
+    {
+     "word": "1D",
+     "guess": "MOUSTACHE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CAPARROSA"
+    },
+    {
+     "word": "1A",
+     "guess": "MUSE"
+    },
+    {
+     "word": "1D",
+     "guess": "MOUSTACHE"
+    },
+    {
+     "word": "3D",
+     "guess": "BOTHAM"
+    },
+    {
+     "word": "4A",
+     "guess": "POSTBOX"
+    },
+    {
+     "word": "5D",
+     "guess": "COMB"
+    },
+    {
+     "word": "2D",
+     "guess": "DIVOT"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

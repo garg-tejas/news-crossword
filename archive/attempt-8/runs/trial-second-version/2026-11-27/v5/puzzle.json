@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-27",
+ "grid": [
+  "#####S###",
+  "TRUELAYER",
+  "I####B###",
+  "S#N##A###",
+  "S#I#C#M##",
+  "U#G#I#I#L",
+  "ECHOBELLY",
+  "S#Y#I#K#O",
+  "########N"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "SABA",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Fashion label with booths inside David Jones, owed $1.7m when the Australian chain collapsed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "David Jones owed $250m to Chanel, Calvin Klein and others when it collapsed. What comes next?",
+    "url": "https://www.theguardian.com/business/2026/nov/28/david-jones-owed-250m-to-chanel-calvin-klein-and-others-when-it-collapsed-what-comes-next",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "TRUELAYER",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Fintech behind a cardless pizza first, its name suggesting a genuine hen or coating",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pizza history: AI agent’s cardless purchase is a first for UK",
+    "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TISSUES",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Boxed items placed before the managers as a cheeky dig after Southampton beat Middlesbrough",
+   "topic": "sports",
+   "source": {
+    "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
+    "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "NIGHY",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Actor who calls himself a \"big, big\" customer of a cuddly toy brand",
+   "topic": "other",
+   "source": {
+    "title": "Too old for soft toys? Tell that to kidults booking up the Harrods Jellycat cafe",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/jellycat-soft-toys-kidults-harrods-cafe-galerie-lafayette",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CIBI",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Collingwood cafe that had to ban photos after Harry Styles dropped in for a Japanese breakfast",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Styles comes to town and Melbourne loses its mind over a pair of red short shorts ",
+    "url": "https://www.theguardian.com/music/2026/nov/27/popstar-harry-styles-melbourne-red-short-shorts-together-together-tour-australia",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MILK",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "clue": "Doorstep drink losing ground in British fridges to oat alternatives",
+   "topic": "other",
+   "source": {
+    "title": "UK’s taste for cow’s milk sours as sales hit record low",
+    "url": "https://www.theguardian.com/food/2026/nov/27/britain-cows-milk-sales-record-low-oat-almond",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LYON",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "clue": "Spin bowler with 577 Test wickets who gave up booze but looks set to miss out",
+   "topic": "sports",
+   "source": {
+    "title": "Nathan Lyon set to be axed from Australia squad for opening New Zealand Test",
+    "url": "https://www.theguardian.com/sport/2026/nov/27/nathan-lyon-set-to-be-axed-from-australia-squad-nz-test",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ECHOBELLY",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Reunited Britpop band whose name suggests a rumbling tummy in an empty room",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘We had a drug dealer called Satan on our tour bus’: Britpop stars Echobelly on debauchery, being pals with Oasis – and their spiritual return",
+    "url": "https://www.theguardian.com/music/2026/nov/27/we-had-a-drug-dealer-called-satan-on-our-tour-bus-britpop-stars-echobelly-on-debauchery-being-pals-with-oasis-and-their-spiritual-return",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "LYON"
+    },
+    {
+     "word": "2D",
+     "guess": "TISSUES"
+    },
+    {
+     "word": "5D",
+     "guess": "MILK"
+    },
+    {
+     "word": "7A",
+     "guess": "ECHOBELLY"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "CIBI"
+    },
+    {
+     "word": "5D",
+     "guess": "MILK"
+    },
+    {
+     "word": "6D",
+     "guess": "LYON"
+    },
+    {
+     "word": "7A",
+     "guess": "ECHOBELLY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "TISSUES"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "TRUELAYER"
+    },
+    {
+     "word": "1D",
+     "guess": "SABA"
+    },
+    {
+     "word": "6D",
+     "guess": "LYON"
+    },
+    {
+     "word": "7A",
+     "guess": "ECHOBELLY"
+    },
+    {
+     "word": "5D",
+     "guess": "MILK"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-26",
+ "grid": [
+  "T#####C##",
+  "Y#H###A#H",
+  "R#U###U#U",
+  "ELEMENTUM",
+  "S#L###Y#B",
+  "O##K####L",
+  "##FASLANE",
+  "###N#####",
+  "##DELPY##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TYRESO",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Swedish women's club that reached a Champions League final, then went bankrupt within a month",
+   "topic": "sports",
+   "source": {
+    "title": "‘We are on the edge’: how Swedish league declined from summit of women’s game",
+    "url": "https://www.theguardian.com/football/2026/nov/26/damallsvenskan-swedish-league-decline-fans-attendances-media-coverage-finances",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CAUTY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "KLF artist who says a pyramid in Birkenhead may be the best thing he has been involved in",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘My brother was its first body’: would you add your corpse to Birkenhead’s pyramid of dead people?",
+    "url": "https://www.theguardian.com/music/2026/nov/26/birkenhead-day-of-the-dead-peoples-pyramid-klf",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HUEL",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Nutrition drink turned label-out in a spoof podcast; it rhymes with what cars burn",
+   "topic": "sports",
+   "source": {
+    "title": "Neville, Carragher and the inescapable podcasting feedback loop of doom",
+    "url": "https://www.theguardian.com/football/2026/nov/26/gary-neville-jamie-carragher-podcast-manchester-united-michael-carrick",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "HUMBLE",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Modest-sounding sort of parliamentary 'address' used to prise out the Mandelson files",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What we learned from the government’s latest release of Mandelson documents",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/what-we-learned-latest-release-peter-mandelson-documents",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "ELEMENTUM",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "UK-registered energy firm expected to build and run a British-funded windfarm in Ukraine",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UK to invest £9.5m in Ukraine windfarm to bolster war-hit energy system",
+    "url": "https://www.theguardian.com/business/2026/nov/26/uk-to-invest-95m-in-ukraine-windfarm-war-hit-energy-system",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KANE",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "clue": "England captain sorely missed up front as his German club lost in France",
+   "topic": "sports",
+   "source": {
+    "title": "Bayern Munich go from bad to worse with own goals on and off the pitch",
+    "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "FASLANE",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "clue": "Scottish submarine base whose name sounds like the quick side of a motorway",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ministry of Defence signs £8.7bn deal with Babcock to maintain submarines",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/ministry-of-defence-deal-babcock-maintain-submarines",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DELPY",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "French star of Before Sunrise who can write at her desk for 18 hours",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
+    "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "HUEL"
+    },
+    {
+     "word": "1D",
+     "guess": "TYRESO"
+    },
+    {
+     "word": "6D",
+     "guess": "KANE"
+    },
+    {
+     "word": "7A",
+     "guess": "FASLANE"
+    },
+    {
+     "word": "8A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "2D",
+     "guess": "CAUTY"
+    },
+    {
+     "word": "4D",
+     "guess": "HUMBLE"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "2D",
+     "guess": "CAUTY"
+    },
+    {
+     "word": "1D",
+     "guess": "TYRESO"
+    },
+    {
+     "word": "7A",
+     "guess": "FASLANE"
+    },
+    {
+     "word": "6D",
+     "guess": "KANE"
+    },
+    {
+     "word": "4D",
+     "guess": "HUMBLE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FASLANE"
+    },
+    {
+     "word": "5A",
+     "guess": "ELEMENTUM"
+    },
+    {
+     "word": "8A",
+     "guess": "DELPY"
+    },
+    {
+     "word": "6D",
+     "guess": "KANE"
+    },
+    {
+     "word": "4D",
+     "guess": "HUMBLE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "TYRESO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

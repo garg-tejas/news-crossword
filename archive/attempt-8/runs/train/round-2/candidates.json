@@ -1,0 +1,1183 @@
+{
+ "proposed": 70,
+ "rejected_by_code": [
+  {
+   "answer": "MARKRAM",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "RABADA",
+   "levels": [
+    "2"
+   ],
+   "why": "RABADA is not close to an ABBA anagram, so the wordplay misleads."
+  },
+  {
+   "answer": "WHITTAKER",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "NEWTON",
+   "levels": [
+    "1"
+   ],
+   "why": "The district is Newton Heath, not Newton, and the 'revived' phrasing is muddled."
+  },
+  {
+   "answer": "MANNY",
+   "levels": [
+    "2"
+   ],
+   "why": "'Sounds like plenty of many' is garbled, and Manny does not sound like 'many'."
+  },
+  {
+   "answer": "DISASI",
+   "levels": [
+    "2"
+   ],
+   "why": "The 'Disney's Asia' letter wordplay does not work and is unintelligible."
+  },
+  {
+   "answer": "MIASMA",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DURGA",
+   "levels": [
+    "2"
+   ],
+   "why": "'Gadur' is not a known Hindi film (the film is 'Gadar', which is not an anagram)."
+  },
+  {
+   "answer": "AVELIA",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "LEYTON",
+   "levels": [
+    "2"
+   ],
+   "why": "'Shares its football club with neighbouring Orient' is wrong: Orient is the club's name, not a neighbouring place."
+  },
+  {
+   "answer": "COGECA",
+   "levels": [
+    "2"
+   ],
+   "why": "COGECA is 'cog' plus 'eca', which is not the start of 'cage'."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ATKINSON",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "2": "England bowler, sharing a name with Mr Bean's Rowan, whose 75 with the bat rescued a Test",
+    "3": "England seamer Gus who swapped roles and top-scored with the bat at Centurion"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MARKRAM",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "3": "Proteas batter Aiden, whose tantrum sent his bat flying onto a Barmy Army fan"
+   },
+   "quality": {
+    "3": 3.0
+   },
+   "guessable": {
+    "3": 95
+   }
+  },
+  {
+   "answer": "RABADA",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "3": "South Africa's star quick Kagiso, explaining how a colleague's bat landed in the crowd"
+   },
+   "quality": {
+    "3": 2.0
+   },
+   "guessable": {
+    "3": 94
+   }
+  },
+  {
+   "answer": "GREAVES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Darts trailblazer, sharing a name with goal-scoring Jimmy, who is first woman into the last 16",
+    "3": "Beau, the darts player making World Championship history for women at Ally Pally"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 91
+   }
+  },
+  {
+   "answer": "LITTLER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Darts champion, sounding less big, who also advanced on the night a woman made history",
+    "3": "Teenage darts sensation Luke, now sharing the limelight with a record-breaking woman"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Forward whose first United goal in two years was anything but a hasty effort, despite his name",
+    "3": "Wythenshawe-born England forward back scoring at Old Trafford after loan spells away"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TIELEMANS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Belgian midfielder who opened the scoring as Manchester United floored Nottingham Forest",
+    "3": "Youri, the ex-Aston Villa midfielder who helped lift Manchester United off the bottom"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAVERTZ",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Arsenal's German scorer, sounding as if he has pains, whose thigh-or-was-it-arm goal caused a row",
+    "3": "Kai, the German forward whose disputed volley put Arsenal ahead at Crystal Palace"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "ARTETA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "2": "Spanish manager, with ART in his name, telling his leaky defence to look in the mirror",
+    "3": "Arsenal boss Mikel, unhappy after yet another game without a clean sheet"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club, named like a London flower show, whose striker hit a hat-trick then limped off",
+    "3": "The Blues, the London club that spoiled Frank Lampard's day at Coventry"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "EXETER",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "2": "Devon rugby side, sounding like a way out, who squeezed past Saracens by a point",
+    "3": "West Country rugby club, the Chiefs, celebrating Henry Slade's late winning kick"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SARACENS",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "2": "North London rugby club, named after medieval warriors, who saw a late winning try ruled out",
+    "3": "Maro Itoje's rugby club, pipped 20-19 in a Devon thriller"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "VINYL",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Record material, once nearly obsolete, now spinning towards a 19th straight year of growth",
+    "3": "LP format on course to outsell CDs for the first time since the 1980s"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 98,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Bleak House author, a devil of a name to some, now decoded in a London museum show",
+    "3": "Victorian novelist whose monthly instalments are coming out of the dark for an exhibition"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 96,
+    "3": 94
+   }
+  },
+  {
+   "answer": "HARINGTON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor who left Game of Thrones behind to play Sydney Carton in a drama the critic panned",
+    "3": "Kit, the Jon Snow star now lost in a murky new A Tale of Two Cities"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "WHITTAKER",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Jodie, the first woman to play the Doctor, confessing her love of East 17"
+   },
+   "quality": {
+    "3": 1.5
+   },
+   "guessable": {
+    "3": 97
+   }
+  },
+  {
+   "answer": "KYLIE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop star whose I Should Be So Lucky was a Doctor Who actor's first single",
+    "3": "Australian pop princess Minogue, whose black leotard a TV Time Lord still longs to pull off"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "RIHANNA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer whose We Found Love gets Jodie Whittaker pushing to the front at karaoke",
+    "3": "Barbadian pop star behind the banger a former Doctor Who insists on belting out"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 65
+   }
+  },
+  {
+   "answer": "OPRAH",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Chat show queen, harp rearranged with an O, who needed a towel after a film screening",
+    "3": "US talk show legend Winfrey, seen clinging to Andrew Scott like a comfort blanket"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Streaming giant that paid $5m to catch Spanish epic La Bola Negra for US viewers",
+    "3": "Home of Stranger Things, splashing millions on a hit from the Cannes film festival"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LOWRY",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Lancashire painter who thought a little-known Wigan artist was better than himself",
+    "3": "Painter famed for matchstick men, now said to have rated a forgotten rival above himself"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 90,
+    "3": 99
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Downing Street cat, as happy as the saying goes, until a prime ministerial dog arrives",
+    "3": "No 10's chief mouser, facing a new canine neighbour called Axel"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Prime minister, with a scorch in his name, planning to move his bichon-poo into No 10",
+    "3": "Former Greater Manchester mayor now fretting over how his dog will greet a famous cat"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 92,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EUROSTAR",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Cross-Channel train firm, no longer the only act in its depot now a rival is moving in",
+    "3": "Company running trains from London to Paris, about to face competition from Richard Branson"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 90,
+    "3": 96
+   }
+  },
+  {
+   "answer": "VIRGIN",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Branson's brand, a newcomer by name, muscling into a London train depot",
+    "3": "Richard Branson's company, plotting a return to rail with trains under the Channel"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "VODAFONE",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Mobile network telling fewer than 25,000 customers that hackers had come calling",
+    "3": "FTSE 100 telecoms giant with a red logo, latest big name hit by cybercriminals"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Reform leader, almost a long way off, whose party's petitions never seem to reach No 10",
+    "3": "Nigel, the former Ukip chief whose party is accused of harvesting voters' details"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 96,
+    "3": 99
+   }
+  },
+  {
+   "answer": "MACBOOK",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Apple laptop, sounding like a raincoat's reading matter, whose budget Neo model wowed in 2026",
+    "3": "Apple's portable computer, whose cheaper Neo version shook up rival laptop makers"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Brussels vegetables, which also means shoots up, best shredded raw in a festive salad",
+    "3": "Much-maligned Christmas greens that a recipe writer says need no cooking at all"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 94
+   }
+  },
+  {
+   "answer": "PBLUNITED",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Alliance of five Old Trafford fan groups that printed 20,000 protest placards aimed at the owners"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 15
+   }
+  },
+  {
+   "answer": "BARMY",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "England supporters' 'Army' whose member caught a South African's flying bat on the shoulder",
+    "2": "Daft-sounding 'Army' of England cricket fans, one of whom was hit by a flying South African bat"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 97,
+    "2": 98
+   }
+  },
+  {
+   "answer": "SARRIES",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Nickname of the north London rugby side whose late 'winning' try at Exeter was chalked off",
+    "2": "Nickname of the rugby side denied a late winner at Exeter, clipped from a word for Roman-era Arabs"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 88,
+    "2": 92
+   }
+  },
+  {
+   "answer": "MANNY",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Nickname of the Exeter wing who skinned three tacklers on his first game in eight weeks"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 35
+   }
+  },
+  {
+   "answer": "DRAYTON",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Darts player Jack who led Beau Greaves 2-1 before she ground him down to make history",
+    "2": "Darts Jack beaten by trailblazing Beau Greaves, his name a horse-drawn cart plus a heavy weight"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 82
+   }
+  },
+  {
+   "answer": "SHERROCK",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Fallon who threatened to conquer men's darts seven years ago, before Beau Greaves went further",
+    "2": "Darts pioneer Fallon, overtaken by Beau Greaves, whose name sounds like a certain stone"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 95,
+    "2": 96
+   }
+  },
+  {
+   "answer": "DOWMAN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Arsenal's 16-year-old, denied one-on-one by Henderson on his first league start of the season",
+    "2": "Arsenal's teenager who missed a big chance on his first league start: sounds like he's feeling low"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 88,
+    "2": 90
+   }
+  },
+  {
+   "answer": "KHAWAJA",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Australian batter Usman, whose explosive book set cricket's old sandpaper scandal ablaze again",
+    "2": "Australian batter Usman whose book reignited sandpapergate; his name starts like a Genghis 'Khan'"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 97,
+    "2": 98
+   }
+  },
+  {
+   "answer": "ELSINORE",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film drama that had Oprah clinging to Andrew Scott and needing a towel for her tears",
+    "2": "Weepie that had Oprah clutching Andrew Scott, named like the castle where Hamlet broods"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CLUBKID",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Jordan Firstman's debut film, snapped up by A24 for $17m, the fattest deal at Cannes",
+    "2": "Debut film that fetched $17m at Cannes, named like a young regular on the nightclub scene"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 50
+   }
+  },
+  {
+   "answer": "MIASMA",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "'Camp' in Jane Schoenbrun's erotic chiller title, named after a foul, unwholesome vapour"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 92
+   }
+  },
+  {
+   "answer": "FIGHTLAND",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "50 Cent's flashy boxing drama, panned as a TV turkey that resembled a casino advert",
+    "2": "50 Cent's boxing drama turkey, its title suggesting a theme park where everyone throws punches"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 45,
+    "2": 50
+   }
+  },
+  {
+   "answer": "CRUNCHER",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dickens's cockney who procures bodies for Lucie to practise surgery on in the BBC's new drama",
+    "2": "Cockney supplier in the panned Dickens drama, named like someone who munches or does sums"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 75
+   }
+  },
+  {
+   "answer": "JARNDYCE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Name, said twice, of the endless Bleak House lawsuit featured in a 175th anniversary show",
+    "2": "Endless Bleak House court case, said twice; it sounds a bit like 'jaundice'"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 97,
+    "2": 98
+   }
+  },
+  {
+   "answer": "CLOCKWORK",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Moniker of the London sound engineer who wrote a book on Clapton's pirate radio stations",
+    "2": "Moniker of a pirate radio historian called Andy, suggesting wind-up toys and perfect regularity"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 45
+   }
+  },
+  {
+   "answer": "CLAPTON",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "East London district in the title of Andy Clockwork's book about its 'Pirate Park'",
+    "2": "Pirate radio hotspot in east London, sharing its name with a guitarist called Eric"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92
+   }
+  },
+  {
+   "answer": "HEAPS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ex-financier who rented a £650-a-month Wigan billboard to hunt for a forgotten painter's work",
+    "2": "Ex-financier whose Wigan billboard begged for paintings; he clearly wanted piles of them"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 45
+   }
+  },
+  {
+   "answer": "BLOOM",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Collector Monty who rolled up in a Rolls-Royce, only for artist Theodore Major to send him away",
+    "2": "Rolls-Royce-driving collector Monty, turned away by a Wigan painter of flowers in full ___"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85
+   }
+  },
+  {
+   "answer": "YOURHOUSE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hidden track on Alanis Morissette's album that Jodie Whittaker knows every word of",
+    "2": "Secret Alanis track Jodie Whittaker knows by heart, titled like the place where you live"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75
+   }
+  },
+  {
+   "answer": "FAITHLESS",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dance act whose 'Insomnia' is Jodie Whittaker's pick for the best song to play at a party",
+    "2": "Band behind Jodie Whittaker's top party tune, whose name suggests they believe in nothing"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 96,
+    "2": 95
+   }
+  },
+  {
+   "answer": "GRACIE",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Friend who vanished after a ouija board session in ITV1's unsettling Aussie drama",
+    "2": "Girl lost after a ouija session in an Aussie drama, sharing her name with singer Ms Fields"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80
+   }
+  },
+  {
+   "answer": "CREE",
+   "article": "a13",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Ancient Dumfries and Galloway wood where Hamza Yassin rings flycatcher chicks on Countryfile",
+    "2": "Scottish wood explored on Countryfile, sharing its name with a Native North American people"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 93
+   }
+  },
+  {
+   "answer": "DURGA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Hindu goddess whose lookalikes were cut from Shah Rukh Khan's new blockbuster after protests"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 85
+   }
+  },
+  {
+   "answer": "TPAIN",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nickname Nigerians gave President Tinubu for what his reforms did to household budgets",
+    "2": "Nigerian president's nickname, borrowed from an American singer, for hurting people's pockets"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SUNDAY",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Unpaid Nigerian police sergeant who flagged down a car for a free lift to charge his torches",
+    "2": "Nigerian sergeant hitching a ride to charge torches, whose name is a day of rest"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BAYELSA",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Nigerian state bordering Rivers, where a sergeant flagged down a car for a free ride",
+    "2": "Nigerian state where a sergeant sought a free ride: a 'bay' followed by a Frozen queen"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "AVELIA",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Alstom 'Stream' train ordered by Virgin that may be a bit too long for a London depot"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 45
+   }
+  },
+  {
+   "answer": "ALSTOM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "French maker of the Avelia trains Virgin has agreed to buy to take on Eurostar",
+    "2": "Maker of Virgin's new cross-Channel trains: 'also' and 'Tom' squeezed together, nearly"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 90,
+    "2": 95
+   }
+  },
+  {
+   "answer": "LEYTON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "East London district where depot staff ride pink bikes around a 435-metre Eurostar shed"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 80
+   }
+  },
+  {
+   "answer": "OURA",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Maker of a smart ring, now 40% smaller, that looks almost like a wedding band",
+    "2": "Smart ring maker whose slimmer model won praise, sounding rather like a person's 'aura'"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 90,
+    "2": 92
+   }
+  },
+  {
+   "answer": "NEO",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Budget MacBook with an iPhone chip, hailed as the standout laptop of the year",
+    "2": "Apple's bargain laptop of the year, sharing its name with the hero of The Matrix"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "COGECA",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Copa's partner in the EU farmers' union that says 12 years to empty hen cages isn't enough"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 60
+   }
+  },
+  {
+   "answer": "DELO",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Mega-donor Ben, who helped make Reform the richest party as it hunts for voter data",
+    "2": "Reform mega-donor Ben, whose name is 'ode' plus an L, all shuffled"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 60,
+    "2": 85
+   }
+  },
+  {
+   "answer": "AIRDROP",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "iPhone sharing feature Australian holidaymakers are urged to switch off to dodge malware",
+    "2": "iPhone feature to disable on holiday, named like a parachute delivery of supplies"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 93,
+    "2": 95
+   }
+  },
+  {
+   "answer": "MRI",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Footfall-counting software firm that found Boxing Day shoppers down almost 10%",
+    "2": "Software firm counting thin Boxing Day crowds, sharing its initials with a hospital scanner"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 80
+   }
+  },
+  {
+   "answer": "AXEL",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "The PM's small dog, who must never meet Larry, named like a figure skater's jump"
+   },
+   "quality": {
+    "2": 3.5
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "DILYN",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Johnson's No 10 terrier, outlasted by Larry, sounding just like a folk singer called Bob"
+   },
+   "quality": {
+    "2": 3.5
+   },
+   "guessable": {
+    "2": 97
+   }
+  },
+  {
+   "answer": "NOVA",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Sunak's red labrador, outlasted by Larry, named like a star that suddenly flares"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 96
+   }
+  }
+ ]
+}

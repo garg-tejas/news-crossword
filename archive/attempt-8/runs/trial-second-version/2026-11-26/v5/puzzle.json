@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-26",
+ "grid": [
+  "R########",
+  "O###C###L",
+  "E#KNOT##E",
+  "F###W#R#W",
+  "SANREMO#I",
+  "####L#S#S",
+  "#TRILBY#H",
+  "######T#A",
+  "#SYDENHAM"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "ROEFS",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Sunderland's Dutch keeper Robin, kept busy by the Poles; his name sounds like things overhead",
+   "topic": "sports",
+   "source": {
+    "title": "Reinildo error extends Sunderland woe as Jagiellonia grab Europa League draw",
+    "url": "https://www.theguardian.com/football/2026/nov/26/sunderland-jagiellonia-bialystok-europa-league-match-report",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "COWELL",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "X Factor supremo Simon, won over by a promise to 'look pretty and cry'",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tulisa: The Reckoning review – it’s hard to believe how far the disgusting drugs set-up went ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/26/tulisa-the-reckoning-review-n-dubz-paramount-plus",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "LEWISHAM",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "London borough whose Green council's demand for cheaper homes stalled a shopping centre revamp",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s in quite a dark place’: why UK housebuilding is struggling",
+    "url": "https://www.theguardian.com/business/2026/nov/26/why-uk-housebuilding-is-struggling",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "KNOT",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Klaas, the Netherlands' beaten contender for Europe's top bank job, who might feel tied up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
+    "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ROSYTH",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "clue": "Fife town building Type 31 warships; it begins like a cheerful, pink-tinted outlook",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ministry of Defence signs £8.7bn deal with Babcock to maintain submarines",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/ministry-of-defence-deal-babcock-maintain-submarines",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SANREMO",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Italian pop festival where Duran Duran's guitarist looked as if he'd dropped in from a metal band",
+   "topic": "entertainment",
+   "source": {
+    "title": "Duran Duran were transformed by Andy Taylor’s rock edge – and never quite the same without him",
+    "url": "https://www.theguardian.com/music/2026/nov/26/andy-taylor-death-duran-duran-transformed-by-guitarists-rock-edge",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TRILBY",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Natty hat worn by Éric Cantona as he met his interviewer in Marseille",
+   "topic": "sports",
+   "source": {
+    "title": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
+    "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SYDENHAM",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "South London suburb where a-ha took turns sleeping on a mattress with popping springs",
+   "topic": "entertainment",
+   "source": {
+    "title": "a-ha’s Morten Harket: ‘My Parkinson’s diagnosis wasn’t devastating. I have a new appreciation for the human organism’",
+    "url": "https://www.theguardian.com/music/2026/nov/26/a-ha-morten-harket-parkinsons-diagnosis",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "TRILBY"
+    },
+    {
+     "word": "4A",
+     "guess": "KNOT"
+    },
+    {
+     "word": "1D",
+     "guess": "ROOFS"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSYTH"
+    },
+    {
+     "word": "6A",
+     "guess": "SANREMO"
+    },
+    {
+     "word": "2D",
+     "guess": "COWELL"
+    },
+    {
+     "word": "8A",
+     "guess": "SYDENHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "EAVES"
+    },
+    {
+     "word": "3D",
+     "guess": "LEWISHAM"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "KNOT"
+    },
+    {
+     "word": "6A",
+     "guess": "SANREMO"
+    },
+    {
+     "word": "8A",
+     "guess": "SYDENHAM"
+    },
+    {
+     "word": "1D",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "2D",
+     "guess": "MODELS"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSYTH"
+    },
+    {
+     "word": "7A",
+     "guess": "TRILBY"
+    },
+    {
+     "word": "3D",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "KNOT"
+    },
+    {
+     "word": "1D",
+     "guess": "ROEFS"
+    },
+    {
+     "word": "3D",
+     "guess": "LEWISHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSYTH"
+    },
+    {
+     "word": "7A",
+     "guess": "TRILBY"
+    },
+    {
+     "word": "6A",
+     "guess": "SANREMO"
+    },
+    {
+     "word": "8A",
+     "guess": "SYDENHAM"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

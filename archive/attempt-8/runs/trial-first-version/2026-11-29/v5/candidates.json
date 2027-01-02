@@ -1,0 +1,1269 @@
+{
+ "proposed": 77,
+ "rejected_by_code": [
+  {
+   "answer": "OLIMPICO",
+   "why": "duplicate"
+  },
+  {
+   "answer": "LEONIDA",
+   "why": "duplicate"
+  },
+  {
+   "answer": "SPRUCE",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "GREALISH",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MURDOCH",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MADDISON",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Spurs midfielder who sent a corner straight into the Sunderland net",
+    "3": "England playmaker, once of Leicester, now pulling Tottenham's strings and bending in corners"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 72,
+    "3": 85
+   }
+  },
+  {
+   "answer": "OLIMPICO",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "2": "Rare kind of goal, straight from a corner, that lit up Tottenham's win at Sunderland",
+    "3": "Football's fancy term for scoring direct from a corner, as Spurs did on Wearside"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 48,
+    "3": 50
+   }
+  },
+  {
+   "answer": "GYOKERES",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Arsenal substitute whose handy block against Manchester City somehow earned no penalty",
+    "3": "Swedish striker, ex-Sporting Lisbon, who did a fine goalkeeper impression for Arsenal"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 40,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TIMBER",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Arsenal defender whose goal against Manchester City made it 2-2",
+    "3": "Dutch defender, once of Ajax, who branched out into scoring Arsenal's leveller against City"
+   },
+   "quality": {
+    "2": 1.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 65,
+    "3": 82
+   }
+  },
+  {
+   "answer": "MARESCA",
+   "article": "a07",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester City manager who ran onto the pitch to take issue with the referee",
+    "3": "Italian coach, formerly in charge at Chelsea, left fuming by a penalty that City never got"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 67,
+    "3": 72
+   }
+  },
+  {
+   "answer": "IRAOLA",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Liverpool head coach who found his side short of 'sharpness' in the Merseyside derby",
+    "3": "Basque boss who swapped Bournemouth for Anfield and got a draw from his first Everton derby"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 60,
+    "3": 68
+   }
+  },
+  {
+   "answer": "GREALISH",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "3": "Floppy-haired England winger, once City's £100m man, helping Everton battle back"
+   },
+   "quality": {
+    "3": 3.5
+   },
+   "guessable": {
+    "3": 85
+   }
+  },
+  {
+   "answer": "HEARTS",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "2": "Edinburgh football club that came from behind to swat aside Celtic 3-1",
+    "3": "Scottish side from Tynecastle, in maroon, who gave Celtic a bruising afternoon"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 80,
+    "3": 85
+   }
+  },
+  {
+   "answer": "WILSHERE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "2": "Luton manager who drew with his old Arsenal midfield pal's Oxford side",
+    "3": "Former Arsenal and England midfield prodigy now barking orders from Luton's dugout"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 82
+   }
+  },
+  {
+   "answer": "RAMSEY",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "2": "Oxford United boss who faced a former Arsenal teammate in a breathless draw",
+    "3": "Welsh midfielder, scorer of FA Cup final winners for Arsenal, now managing Oxford"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 45,
+    "3": 70
+   }
+  },
+  {
+   "answer": "COLE",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "2": "Former Chelsea defender in talks to become manager of Bristol Rovers",
+    "3": "Left-back with 107 England caps who may land his first English managing job in League Two"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 55,
+    "3": 82
+   }
+  },
+  {
+   "answer": "MARSH",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Australian batter whose blazing century still left his side short against England",
+    "3": "Burly Aussie all-rounder, nicknamed the Bison, who clubbed a ton in Sydney yet lost"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 65,
+    "3": 72
+   }
+  },
+  {
+   "answer": "CANBERRA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "City hosting the final T20 match after England had already clinched the series",
+    "3": "Australia's capital, where England's cricketers can play with the series already won"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 8,
+    "3": 85
+   }
+  },
+  {
+   "answer": "PLACEBO",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Indie band marking 30 years with a phone-free trip back to their first two albums",
+    "3": "Rock group behind 'Nancy Boy' whose birthday gig had a real effect, despite the name"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 35,
+    "3": 72
+   }
+  },
+  {
+   "answer": "RIDERS",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Jilly Cooper's showjumping novel, now facing fresh claims of copying",
+    "3": "The first of the Rutshire Chronicles, a saddle-and-scandal novel accused of borrowing"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 90,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GROUCHO",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Marx brother whose cry for hard-boiled eggs was cracked up by a letter writer",
+    "3": "Comedian with a painted moustache, hailed by a reader for ordering eggs in a packed ship's cabin"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LEONIDA",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Fictional state where middle-aged GTA VI players cause mayhem after the kids' bedtime",
+    "3": "Grand Theft Auto VI's made-up version of Florida, calling weary fortysomethings back"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 35,
+    "3": 42
+   }
+  },
+  {
+   "answer": "ROCKSTAR",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Games studio whose latest release has busy parents playing crime sprees after dark",
+    "3": "Maker of Grand Theft Auto, with a name fit for a guitar-smashing idol"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MOWGLI",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Jungle boy whose wolf-pack upbringing is swinging onto the National Theatre stage",
+    "3": "Kipling's man-cub, starring in a Christmas show with puppet animal pals"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 96,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ATWOOD",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Canadian author fighting plans for a giant 'bird sushi tower' on a small island",
+    "3": "The Handmaid's Tale novelist, in a flap over a huge mast on a bird migration route"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Prime minister whose EU reset may boost Britain only half as much as advertised",
+    "3": "Ex-mayor of Greater Manchester whose sums on a Brussels deal a German bank queries"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 78
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "City where Britain struck a deal on food checks and a youth scheme",
+    "3": "Belgian capital, home of the EU, where London's reset bargain was hammered out"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 96
+   }
+  },
+  {
+   "answer": "THAMES",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Debt-soaked water company whose lenders are dangling a 'golden share' before ministers",
+    "3": "River-named utility, deep in the red, that may yet be nationalised"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "WAITROSE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Supermarket where searches for frozen party food have soared ahead of Christmas",
+    "3": "Upmarket grocer in the John Lewis stable, seeing mince pies fly out early"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 35,
+    "3": 93
+   }
+  },
+  {
+   "answer": "SPRUCE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Norway tree losing its festive crown to the Nordmann fir, which hangs on to its needles",
+    "3": "Traditional Christmas conifer, prone to shedding, that early decorators are passing over"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Party leader whom some Tory voters would even back Labour to thwart",
+    "3": "Reform UK boss and Brexit campaigner inspiring unlikely tactical voting"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "MURDOCH",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Media mogul listed among the billionaires still richer than Anthropic's boss"
+   },
+   "quality": {
+    "2": 1.5
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "ROME",
+   "article": "a37",
+   "topic": "other",
+   "clues": {
+    "2": "City where ministers will vote on sending Europe's astronauts up in Europe's own craft",
+    "3": "Italian capital hosting a €10bn decision that could launch a European space shuttle"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 15,
+    "3": 90
+   }
+  },
+  {
+   "answer": "ROEFS",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Dutch goalkeeper at Sunderland who had little to do until Tottenham's flicked opener",
+    "2": "Sunderland's Dutch keeper, idle until Spurs struck; sounds like what's over your head, in the plural"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 45
+   }
+  },
+  {
+   "answer": "MCBURNIE",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Hull's talismanic Scottish striker, who headed across goal and in to sink Crystal Palace",
+    "2": "Scots striker who gave Hull the lead at Palace; his name has a Scottish stream in flames, almost"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 62
+   }
+  },
+  {
+   "answer": "MINGUEZA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Palace's Spanish defender, who went down clutching his face just before Sorba Thomas scored",
+    "2": "Spanish ex-Barcelona defender, left holding his face as Hull scored; starts like a Chinese dynasty"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 22,
+    "2": 35
+   }
+  },
+  {
+   "answer": "HORNICEK",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Newcastle's new goalkeeper, who ran the length of the pitch to join a penalty celebration",
+    "2": "Newcastle's Czech keeper, who sprinted upfield to celebrate; begins like something you toot"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 38
+   }
+  },
+  {
+   "answer": "BLIZZARD",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Wintry nickname for Brighton's whirlwind attacking, which Newcastle's muscle managed to survive",
+    "2": "Newcastle weathered Brighton's one: a howling snowstorm of attacks at the Amex"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 72
+   }
+  },
+  {
+   "answer": "TRAPDOORS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Hatches that Luton 'dropped through', one after another, on the way down from the Premier League",
+    "2": "Stage hatches, used as an image for Luton's successive relegations; a snare plus entrances"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 72,
+    "2": 75
+   }
+  },
+  {
+   "answer": "ROSENBORG",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian club whose Icelandic coach bowed out with a derby win before heading for Swansea",
+    "2": "Norwegian club losing its coach to Swansea; sounds like a flowery Danish castle"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60
+   }
+  },
+  {
+   "answer": "CESENA",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Italian Serie B club where Ashley Cole's first spell as head coach lasted just four months",
+    "2": "Italian club Ashley Cole left after four months; sounds a bit like a small aircraft maker"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 42,
+    "2": 50
+   }
+  },
+  {
+   "answer": "BISON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Nickname of the broad-shouldered Australian captain who smashed sixes against England in Sydney",
+    "2": "Mitch Marsh's beefy nickname, borrowed from a shaggy beast of the American plains"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92
+   }
+  },
+  {
+   "answer": "CROCOMBE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Young English quick, in only his fourth T20, who kept his nerve to deny Australia in Sydney",
+    "2": "England's young quick who sealed the series; a snappy reptile followed by a hair tidier"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 12,
+    "2": 45
+   }
+  },
+  {
+   "answer": "LASAGNE",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "1": "Layered Italian dish a writer likened Arsenal v City to, as a serving of 'rolling content'",
+    "2": "'Rolling content ___': a baked dish of pasta sheets, used to describe Arsenal v City"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CLEANNESS",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Quality, along with sharpness, that Iraola said Liverpool's finishing lacked in the derby",
+    "2": "What Iraola found missing in Liverpool's last pass: the virtue said to be next to godliness, nearly"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55
+   }
+  },
+  {
+   "answer": "MAROON",
+   "article": "a15",
+   "topic": "sports",
+   "clues": {
+    "1": "Colour of the 'redemption' enjoyed by Hearts as they roared back to beat Celtic",
+    "2": "Hearts' deep red shade; it can also mean to leave someone stranded on an island"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 95
+   }
+  },
+  {
+   "answer": "MOLDE",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian club beaten 2-1 by rivals Rosenborg in a coach's farewell before his move to Wales",
+    "2": "Norwegian side beaten in a Swansea-bound coach's farewell; sounds like it's gone a bit furry"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 42,
+    "2": 65
+   }
+  },
+  {
+   "answer": "RUTSHIRE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional county of Jilly Cooper's 'Chronicles', where the showjumping saga Riders begins",
+    "2": "Made-up county of Cooper's bonkbusters: a deep wheel track plus an English county ending"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BUSTER",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Horse in a 1949 novel who hated any box but his own, a line said to resurface in Riders",
+    "2": "Fictional hack with a Keaton first name, whose stable-kicking habit Cooper allegedly copied"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 12,
+    "2": 35
+   }
+  },
+  {
+   "answer": "FARRAR",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Brat ___, Josephine Tey's 1949 novel whose horseman plot Jilly Cooper is accused of lifting"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 40
+   }
+  },
+  {
+   "answer": "PRUDENCE",
+   "article": "a05",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Jilly Cooper's 1978 romance, said to have copied Josephine Tey's The Franchise Affair",
+    "2": "Cooper's 1978 title accused of copying: a cautious virtue, and a girl's name too"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85
+   }
+  },
+  {
+   "answer": "FLAMINGOS",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pink ___, John Waters' outrageous film that a former egg salesman says was snubbed",
+    "2": "Pink birds in the title of John Waters' eggy cult film; they often stand on one leg"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 90,
+    "2": 94
+   }
+  },
+  {
+   "answer": "WALRUS",
+   "article": "a08",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Tusked animal a reader says is nowhere to be seen, though Pink Flamingos has an egg man"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 80
+   }
+  },
+  {
+   "answer": "ALLIGATOR",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Swamp reptile that gobbled up a PR boss right at the end of his GTA VI boat mission",
+    "2": "Snappy reptile that ate a middle-aged gamer; 'see you later' to it in a rhyme"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 92
+   }
+  },
+  {
+   "answer": "HONCHO",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "PR agency whose chief admits he is pretty useless at Grand Theft Auto VI missions",
+    "2": "Agency of a struggling gamer boss; its name is slang for the head man, often 'head ___'"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75
+   }
+  },
+  {
+   "answer": "OLSDAL",
+   "article": "a10",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Placebo's Swedish bassist, snaking round the stage in a skin-tight PVC vest",
+    "2": "Placebo's tall Swede in a shiny vest; his name ends like a Nordic word for valley"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 42
+   }
+  },
+  {
+   "answer": "SCAFELL",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "___ Pike, England's highest peak, climbed by the Princess of Wales in her new documentary",
+    "2": "England's top Pike on Catherine's Three Peaks trek; sounds like a scarf that took a tumble"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 93,
+    "2": 94
+   }
+  },
+  {
+   "answer": "MULLET",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fish that Mortimer and Whitehouse hope to land in the New Forest, despite a lack of water",
+    "2": "Fish Bob and Paul are after in a dry spot; also a haircut that's short in front, long behind"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 4.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 93
+   }
+  },
+  {
+   "answer": "ELSINORE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Upcoming film written by Stephen Beresford, who also penned the miners' story Pride",
+    "2": "Forthcoming film by the Pride writer, sharing its name with Hamlet's castle"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MATAFEO",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New Zealand comedian, creator of Starstruck, among the stars of the Live at Christmas tour",
+    "2": "Kiwi stand-up Rose on the Christmas comedy tour; begins like a pal, Aussie style"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 65
+   }
+  },
+  {
+   "answer": "SOLENT",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Strait off the Isle of Wight where TV anglers Bob and Paul ambitiously hunt for a shark",
+    "2": "Stretch of water where Gone Fishing seeks a shark: anagram of STOLEN"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 90
+   }
+  },
+  {
+   "answer": "NORDMANN",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Type of fir whose needles cling on so well that Britons can put up Christmas trees earlier",
+    "2": "Needle-keeping Christmas fir; sounds like a fellow from Scandinavia"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 80
+   }
+  },
+  {
+   "answer": "PICKY",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of grazing spread, straight from freezer to oven, that Waitrose says festive hosts want",
+    "2": "A '___ spread' of party nibbles for Christmas: the same word describes a fussy eater"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 92
+   }
+  },
+  {
+   "answer": "WEBVAN",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Dotcom-era online firm once valued at $8bn, recalled as a warning to today's AI giants",
+    "2": "Vanished $8bn e-commerce firm: think internet plus a delivery vehicle"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 55
+   }
+  },
+  {
+   "answer": "ALTAVISTA",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Once-leading search engine, now a distant memory, cited as a lesson for AI's champions",
+    "2": "Forgotten search engine whose name suggests a 'high view' in Spanish or Italian"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 88
+   }
+  },
+  {
+   "answer": "PUPPET",
+   "article": "a23",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sock creature that starred in a Super Bowl advert for doomed dotcom Pets.com",
+    "2": "Pets.com's famous sock mascot, worked by hand like Punch or Judy"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "BEETALOO",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Northern Territory gas basin whose fuel is meant to power vast Australian datacentres",
+    "2": "Australian gas basin wooing AI firms: a root vegetable, almost, then a British lavatory"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "MURRANJI",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Australian cattle station eyed for a 1GW datacentre campus over 19,000 hectares",
+    "2": "Outback cattle station picked for a giant datacentre; starts like an Australian river"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 3,
+    "2": 15
+   }
+  },
+  {
+   "answer": "LUMO",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Train operator whose service took a junction at triple the limit, lifting wheels off the rails",
+    "2": "East coast train firm that went far too fast; sounds like a glow-in-the-dark nickname"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 68
+   }
+  },
+  {
+   "answer": "GUND",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "St Louis manufacturer that has gone more than 75 years without laying anyone off",
+    "2": "Family firm with a 75-year no-layoff streak: a firearm with a D on the end"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65
+   }
+  },
+  {
+   "answer": "YES",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Initials of the planned scheme letting under-32s live and work across the UK and EU",
+    "2": "Acronym of the UK-EU youth scheme: the answer any eager applicant hopes to hear"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "GOLDEN",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of special share that Thames Water's creditors may offer to give ministers a say",
+    "2": "Precious-sounding sort of share dangled to ministers, coloured like a treasured goose's eggs"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 92,
+    "2": 96
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Leftwing group whose poll found many Tories would vote Labour to keep Reform out",
+    "2": "Campaign group behind a tactical voting study, named after a gadget that points north"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 88
+   }
+  },
+  {
+   "answer": "LEASEHOLD",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of property reform said to have jumped the queue ahead of stripping a peerage",
+    "2": "Property tenure up for reform before a peerage bill: you own the flat, but only for a term"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 60,
+    "2": 93
+   }
+  },
+  {
+   "answer": "ASCENT",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "American ___, new US rightwing group recruiting 'future statesmen' for a 'cold civil war'",
+    "2": "Second word of a new Maga-linked group's name: it means a climb upward"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 10,
+    "2": 80
+   }
+  },
+  {
+   "answer": "PELEE",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Lake Erie island Atwood is defending; sounds like a Brazilian football great, with an extra E"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 75
+   }
+  },
+  {
+   "answer": "SUSHI",
+   "article": "a04",
+   "topic": "other",
+   "clues": {
+    "2": "Atwood's 'bird ___ tower': a Japanese treat of rice, often with raw fish"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 98
+   }
+  },
+  {
+   "answer": "LEAN",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Proof-checking computer language whose name also means to tilt, or to be without fat"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 92
+   }
+  },
+  {
+   "answer": "HERMES",
+   "article": "a37",
+   "topic": "other",
+   "clues": {
+    "2": "Europe's old space plane project, named for the wing-footed messenger of the Greek gods"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 88
+   }
+  }
+ ]
+}

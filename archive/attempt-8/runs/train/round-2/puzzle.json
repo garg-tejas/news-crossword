@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "OPRAH#N##",
+  "#B####E##",
+  "CLOCKWORK",
+  "#U#H#####",
+  "#N#E###T#",
+  "#I#L###P#",
+  "#T#SUNDAY",
+  "#E#E###I#",
+  "#DRAYTON#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "OPRAH",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "US talk show legend Winfrey, seen clinging to Andrew Scott like a comfort blanket",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+    "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PBLUNITED",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Alliance of five Old Trafford fan groups that printed 20,000 protest placards aimed at the owners",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+    "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "NEO",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Apple's bargain laptop of the year, sharing its name with the hero of The Matrix",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+    "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CLOCKWORK",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Moniker of the London sound engineer who wrote a book on Clapton's pirate radio stations",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "CHELSEA",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Football club, named like a London flower show, whose striker hit a hat-trick then limped off",
+   "topic": "sports",
+   "source": {
+    "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "TPAIN",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "clue": "Nickname Nigerians gave President Tinubu for what his reforms did to household budgets",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+    "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SUNDAY",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "Unpaid Nigerian police sergeant who flagged down a car for a free lift to charge his torches",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+    "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "DRAYTON",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "clue": "Darts Jack beaten by trailblazing Beau Greaves, his name a horse-drawn cart plus a heavy weight",
+   "topic": "sports",
+   "source": {
+    "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DRAYTON"
+    },
+    {
+     "word": "3D",
+     "guess": "NEO"
+    },
+    {
+     "word": "1A",
+     "guess": "OPRAH"
+    },
+    {
+     "word": "2D",
+     "guess": "PBLUNITED"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "OPRAH"
+    },
+    {
+     "word": "4A",
+     "guess": "CLOCKWORK"
+    },
+    {
+     "word": "3D",
+     "guess": "NEO"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "NEO"
+    },
+    {
+     "word": "7A",
+     "guess": "SUNDAY"
+    },
+    {
+     "word": "1A",
+     "guess": "OPRAH"
+    },
+    {
+     "word": "6D",
+     "guess": "TPAIN"
+    },
+    {
+     "word": "5D",
+     "guess": "CHELSEA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

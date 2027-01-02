@@ -28,9 +28,10 @@ Training days differ, so the rounds alone prove nothing. Instead, the untrained 
 
 The gain is 79 points (rough 95% interval 61 to 94), and v5 was better on all ten days. Most of it comes from the solve model; the playbook's 11 points could be luck (interval -3 to 27).
 
-This is my seventh version of the engine. I changed it between versions, never between rounds, and each restarted untrained; all are in `archive/`. Two taught me most:
+I built eight versions and ship the seventh. I changed the engine between versions, never between rounds, and each training run started untrained; all are in `archive/`. Three taught me most:
 - **Version 4 hit 89-94%, and I rejected it.** It got there with clues like "Zanara is one" for MACAW. Only 11% of its reader-only clues said what kind of thing was wanted; now all do.
 - **Version 6 scored 80% on days I had already used, then 57% on new ones.** Since then, only untouched days count as proof.
+- **Version 8 had better clues but missed the target.** Exact clues to little-known answers raised the clue score from 3.0 to as much as 3.4 out of 5, but only 67-72% of plays landed on 5-6, even on days I had tuned on. I kept version 7.
 
 ## What the creator learned
 - **Reading the article matters most** (weight 1.0 to 2.3), and **the guessability rating can be trusted** (0 to 1.7).

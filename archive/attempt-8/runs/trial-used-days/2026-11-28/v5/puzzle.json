@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-28",
+ "grid": [
+  "#L#####Y#",
+  "RING#C#A#",
+  "#V###HOGG",
+  "DECKER#A#",
+  "#R###I###",
+  "#P#MUSK##",
+  "#O###T###",
+  "ROUBAIX##",
+  "#L###E###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LIVERPOOL",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Club with a Basque head coach, named like an offal-filled swimming bath",
+   "topic": "sports",
+   "source": {
+    "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
+    "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "YAGA",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Freaky Sky drama about a Slavic witch, Baba ___, whose hut stands on chicken legs",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "RING",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Devon villager who suspects Royal Mail simply came and took the missing postbox",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Village plea for replacement Royal Mail postbox hits the rocks (literally)",
+    "url": "https://www.theguardian.com/business/2026/nov/28/mystery-of-the-missing-mailbox-oyal-mail-postbox-falls-on-stony-ground",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CHRISTIE",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Queen of Crime whose 11-day vanishing act is being turned into a film",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+    "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "HOGG",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Wit behind the famous line that England's cricket captain Mike Brearley had 'a degree in people'",
+   "topic": "sports",
+   "source": {
+    "title": "Brit-splaining Botham and the impossible task of defining a sporting life without limits ",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/brit-splaining-ian-botham-sporting-life-without-limits",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "DECKER",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Fictional submarine officer in Netflix thriller Trinity who uncovers a military cover-up",
+   "topic": "entertainment",
+   "source": {
+    "title": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked! ",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/trinity-jed-mercurios-nuclear-thriller-is-a-phallus-slapping-freudian-nightmare-youll-be-hooked",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "MUSK",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "clue": "Tycoon facing a grilling from Congress, whose name is also a heady perfume note",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+    "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ROUBAIX",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Home town of LVMH's boss, where a famously bumpy cobbled cycle race from Paris finishes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "YAGA"
+    },
+    {
+     "word": "5A",
+     "guess": "HOGG"
+    },
+    {
+     "word": "7A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "8A",
+     "guess": "ROUBAIX"
+    },
+    {
+     "word": "1D",
+     "guess": "LIVERPOOL"
+    },
+    {
+     "word": "4D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ROUBAIX"
+    },
+    {
+     "word": "6A",
+     "guess": "DECKER"
+    },
+    {
+     "word": "2D",
+     "guess": "YAGA"
+    },
+    {
+     "word": "7A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "4D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "LIVERPOOL"
+    },
+    {
+     "word": "3A",
+     "guess": "HIND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ROUBAIX"
+    },
+    {
+     "word": "3A",
+     "guess": "RING"
+    },
+    {
+     "word": "7A",
+     "guess": "MUSK"
+    },
+    {
+     "word": "2D",
+     "guess": "YAGA"
+    },
+    {
+     "word": "4D",
+     "guess": "CHRISTIE"
+    },
+    {
+     "word": "1D",
+     "guess": "LIVERPOOL"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

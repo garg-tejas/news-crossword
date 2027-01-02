@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-28",
+ "grid": [
+  "##MESSI##",
+  "##I######",
+  "##N###M#H",
+  "#HOGG#U#E",
+  "##T###S#X",
+  "#CASHMERE",
+  "##U##U##D",
+  "AARONSON#",
+  "#####K###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MESSI",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "clue": "Eight-time Ballon d'Or winner left pondering his future after Miami's title defence fizzled",
+   "topic": "sports",
+   "source": {
+    "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
+    "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "MINOTAUR",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Russian director's noir about a mini-oligarch, his first film for almost a decade",
+   "topic": "entertainment",
+   "source": {
+    "title": "From The Slightest Touch to Bob Dylan: the week in rave reviews",
+    "url": "https://www.theguardian.com/culture/2026/nov/28/from-the-slightest-touch-to-bob-dylan-the-week-in-rave-reviews",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "MUSE",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "clue": "Meta's new AI assistant, which can pester restaurants for a table on your behalf",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HEXED",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "clue": "Disney witch film whose title means under a spell, or sounds like a six-sided start",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Minotaur to Björk: your complete entertainment guide to the week ahead",
+    "url": "https://www.theguardian.com/culture/2026/nov/28/going-out-staying-in-minotaur-one-day-bjork-complete-entertainment-guide-to-the-week-ahead",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HOGG",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Australian fast bowler who quipped that England's captain had a degree in people",
+   "topic": "sports",
+   "source": {
+    "title": "Brit-splaining Botham and the impossible task of defining a sporting life without limits ",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/brit-splaining-ian-botham-sporting-life-without-limits",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CASHMERE",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "clue": "Posh goat wool in a tycoon's wolfish nickname; it sounds like ready money plus only",
+   "topic": "current_affairs",
+   "source": {
+    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "MUSK",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "clue": "Space X boss and world's richest man, who may find Congress less than starry-eyed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+    "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "AARONSON",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "US computer scientist sure that AI labs are sitting on code-breaking 'bombshells'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "4A",
+     "guess": "HOGG"
+    },
+    {
+     "word": "6D",
+     "guess": "ELON"
+    },
+    {
+     "word": "5A",
+     "guess": "CASHMERE"
+    },
+    {
+     "word": "6D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "1D",
+     "guess": "MINOTAUR"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "1D",
+     "guess": "MINOTAUR"
+    },
+    {
+     "word": "6D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "5A",
+     "guess": "CASHMERE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "AARONSON"
+    },
+    {
+     "word": "5A",
+     "guess": "CASHMERE"
+    },
+    {
+     "word": "6D",
+     "guess": "MUSK"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSE"
+    },
+    {
+     "word": "1A",
+     "guess": "MESSI"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,1280 @@
+{
+ "proposed": 76,
+ "rejected_by_code": [
+  {
+   "answer": "BANTON",
+   "why": "duplicate"
+  },
+  {
+   "answer": "RIZLA",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "LAGARDE",
+   "levels": [
+    "2"
+   ],
+   "why": "'French central bank boss' reads as head of the Banque de France; Lagarde heads the European Central Bank."
+  },
+  {
+   "answer": "GATWICK",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "MATARAZZO",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DIYA",
+   "levels": [
+    "2"
+   ],
+   "why": "The sound wordplay doesn't work: 'see ya' without 'see' leaves only 'ya', not 'diya'."
+  },
+  {
+   "answer": "MONTROSE",
+   "levels": [
+    "2"
+   ],
+   "why": "Montrose is not the name of a flower."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "LAGARDE",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "3": "European Central Bank president who now knows who gets her chair next"
+   },
+   "quality": {
+    "3": 3.0
+   },
+   "guessable": {
+    "3": 92
+   }
+  },
+  {
+   "answer": "MACRON",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "French leader who announced a consensus on who should run Europe's central bank",
+    "3": "Élysée Palace resident hailing agreement on new faces at the European Central Bank"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 93,
+    "3": 92
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Party leader whose monthly newspaper gets a mock advert for the recycling bin",
+    "3": "Reform UK boss spoofed as the sole author of every word in his own newspaper"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a33",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Politician accused by the Welsh first minister of casually brushing Wales aside",
+    "3": "Prime minister told he is treating Wales as just another bit of England"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 35,
+    "3": 45
+   }
+  },
+  {
+   "answer": "BADENOCH",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Opposition politician who says she would scrap the \"terrible\" new EU deal",
+    "3": "Tory leader vowing to tear up the government's fresh agreement with Brussels"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MILIBAND",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Cabinet minister pledging British cash for a Ukrainian windfarm",
+    "3": "Ed of Labour, now foreign secretary, sending a breezy £9.5m to Kyiv"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BRUSSELS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Summit city where the UK and EU unveiled deals on food, emissions and youth travel",
+    "3": "Belgian city where Britain and the EU shook hands on a trio of deals"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BARCLAYS",
+   "article": "a34",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Bank told by the regulator to stop sending car finance payout offers for now",
+    "3": "High street bank with an eagle logo, asked to pause its offers to drivers"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MARLBORO",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Cigarette brand whose maker is eyeing a bid for a British tobacco firm",
+    "3": "Cowboy-advertised cigarette brand whose owner is sizing up Imperial"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 90
+   }
+  },
+  {
+   "answer": "RIZLA",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Rolling paper brand that could change hands if Imperial gets a bid",
+    "3": "Thin paper brand for roll-ups, caught up in a possible tobacco takeover"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 83
+   }
+  },
+  {
+   "answer": "GATWICK",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Airport where Norse Atlantic's long-haul flights to Bangkok have been halted"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 65
+   }
+  },
+  {
+   "answer": "HEATHROW",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "Airport whose third runway plan MPs say should be grounded",
+    "3": "Britain's busiest airport, still waiting to hear if a third runway will take off"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARGOS",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Retailer investigating how its returned toasters reached a dump in Ghana",
+    "3": "Catalogue-famous retailer whose faulty gadgets turned up on a tip in Accra"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 50,
+    "3": 95
+   }
+  },
+  {
+   "answer": "SEYFRIED",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor from The Dropout who admits she couldn't keep a documentary secret",
+    "3": "Mamma Mia! star who confesses she \"told a lot of people\" about a secret film"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 65,
+    "3": 72
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Theranos founder whose egg-whisking is taken over by her boyfriend on film",
+    "3": "Disgraced blood-test tycoon getting a breakfast lesson in a hit documentary"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "VERTIGO",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Classic film that the buzzy Theranos documentary openly riffs on",
+    "3": "Hitchcock film with a dizzying title, echoed in a new docufiction"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 30,
+    "3": 93
+   }
+  },
+  {
+   "answer": "DELPY",
+   "article": "a09",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor-director from the Before films who is writing six screenplays at once",
+    "3": "French star of Before Sunrise who can write at her desk for 18 hours"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DURAN",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Word heard twice in the name of the band Andy Taylor gave a rock edge",
+    "3": "Half the name, said twice, of the band behind Rio and Girls on Film"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 4.0
+   },
+   "guessable": {
+    "2": 82,
+    "3": 90
+   }
+  },
+  {
+   "answer": "COWELL",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "2": "TV mogul who hired an N-Dubz singer on the spot after her pitch",
+    "3": "High-trousered X Factor supremo who liked a would-be judge's sales pitch"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CANTONA",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "2": "Trilby-wearing footballer calling himself a flower of evil in a new film",
+    "3": "French Manchester United icon of the upturned collar, now musing on angels and demons"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 4.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KANE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "2": "Bayern striker whose boots a right-back was sent out to fill against Lille",
+    "3": "England captain sorely missed up front as his German club lost in France"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 92,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LILLE",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "2": "French club that \"played like a monster\" to beat Bayern Munich",
+    "3": "Football team from northern France that handed Bayern a first defeat"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 40,
+    "3": 65
+   }
+  },
+  {
+   "answer": "MATETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Crystal Palace striker whose penalty woke up the Selhurst Park crowd",
+    "3": "French forward who levelled from the spot as Palace stunned Real Sociedad"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 80,
+    "3": 65
+   }
+  },
+  {
+   "answer": "NEVILLE",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "2": "Pundit spoofed for fussing over which way the drink labels face",
+    "3": "Former Manchester United right-back sent up as a podcast tycoon"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 50,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CARRICK",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "2": "Ex-manager who is the special guest in a spoof Manchester United podcast",
+    "3": "Former United midfielder and boss, lured into a satirical podcast studio"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 35,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BANTON",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "2": "Somerset batter told at an airport that he is England's new vice-captain",
+    "3": "England cricketer promoted to deputy for the T20 tour of Australia"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 35,
+    "3": 15
+   }
+  },
+  {
+   "answer": "FLORIDA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "2": "US state tipped to host India against West Indies in T20 cricket",
+    "3": "Sunshine State where cricketers may soon be swinging their bats"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MARTA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "2": "Star forward who once graced Sweden's now struggling women's league",
+    "3": "Brazilian football great who was among the stars drawn to play in Sweden"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TYRESO",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Swedish women's club that reached a Champions League final, then went bankrupt within a month",
+    "2": "Bankrupt Swedish women's club whose name starts like a car's rubber and ends like 'so'"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 12,
+    "2": 40
+   }
+  },
+  {
+   "answer": "HACKEN",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Gothenburg club that says it got a world record fee for selling a wonderkid to Real Madrid",
+    "2": "Gothenburg football club, a record seller, whose name sounds like chopping roughly, Swedish-style"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "MATARAZZO",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "1": "Real Sociedad's manager, who could only blame the referee for his side's defeat at Selhurst Park"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 25
+   }
+  },
+  {
+   "answer": "TIFO",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Giant fan display which, along with drums, has gone missing since Palace's ultras disbanded",
+    "2": "Terrace banner spectacle Palace now lacks; Italian word that sounds like 'tea foe'"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70
+   }
+  },
+  {
+   "answer": "UNWRITTEN",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Natasha Bedingfield song on the Palace playlist that one fed-up fan says drowns out supporters",
+    "2": "Bedingfield hit Palace fans grumble about, its title describing a page still blank"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85
+   }
+  },
+  {
+   "answer": "TEESDALE",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Lifelong Palace fan who gave up his season ticket even after seeing the club win trophies",
+    "2": "Disillusioned Palace season-ticket quitter, named like a valley of a north-east English river"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 2,
+    "2": 35
+   }
+  },
+  {
+   "answer": "DIVOT",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Lump in the Lisbon turf, dug by Bruno Fernandes himself, that helped his shot beat the keeper",
+    "2": "Bit of torn-up turf, familiar to golfers, that gave Manchester United a farcical goal"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "CLOBBER",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Slang for the casual gear made by the fashion firm behind Manchester City's odd orange kit",
+    "2": "Slang for football fans' smart gear that, as a verb, means to wallop"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 88
+   }
+  },
+  {
+   "answer": "SKECHERS",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "American footwear brand worn by Harry Kane, whose boots a stand-in right-back failed to fill",
+    "2": "Kane's boot brand, which sounds like people making quick drawings"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 90
+   }
+  },
+  {
+   "answer": "GABBA",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Brisbane cricket ground where England's new vice-captain was due for the third T20",
+    "2": "Australian cricket ground whose nickname sounds like chatter, or an Abba tribute with a G"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88
+   }
+  },
+  {
+   "answer": "WIGGIN",
+   "article": "a26",
+   "topic": "sports",
+   "clues": {
+    "1": "London law firm hired by Manchester United, Liverpool and Spurs to pursue City for damages",
+    "2": "Law firm for City's aggrieved rivals; its name starts like a barrister's headgear"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 3,
+    "2": 35
+   }
+  },
+  {
+   "answer": "TRILBY",
+   "article": "a36",
+   "topic": "sports",
+   "clues": {
+    "1": "Natty hat Eric Cantona wore in Marseille to discuss his kung fu kick and his darker side",
+    "2": "Cantona's jaunty headgear, a narrow-brimmed felt hat named after a novel's heroine"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 4.0
+   },
+   "guessable": {
+    "1": 82,
+    "2": 92
+   }
+  },
+  {
+   "answer": "HUEL",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Meal-drink brand whose bottles a spoof Gary Neville insists must show their labels on camera",
+    "2": "Nutrition drink turned label-out in a spoof podcast; it rhymes with what cars burn"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 72
+   }
+  },
+  {
+   "answer": "MANBANK",
+   "article": "a37",
+   "topic": "sports",
+   "clues": {
+    "1": "Made-up app sponsoring a spoof Neville podcast, for when you want to do money with your mates",
+    "2": "Spoof podcast sponsor: a blokes-only place for your money, app and all"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35
+   }
+  },
+  {
+   "answer": "POMONA",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Southern Californian city getting a temporary cricket stadium for the 2028 Olympics",
+    "2": "Californian host of Olympic cricket, sharing its name with the Roman goddess of fruit trees"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 70
+   }
+  },
+  {
+   "answer": "MARYMOOR",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Seattle park listed as a possible venue for a 2034 cricket World Cup in the United States",
+    "2": "Seattle park eyed for cricket, sounding like a woman's name plus a stretch of heath"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40
+   }
+  },
+  {
+   "answer": "TOXTETH",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Liverpool district where the KLF duo first built their pyramid of ashes, on waste ground",
+    "2": "Liverpool district of the first people's pyramid; sounds like a poisonous molar"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 65
+   }
+  },
+  {
+   "answer": "KILN",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Oven where ashes are fired inside bricks until they turn to glaze for a Birkenhead pyramid",
+    "2": "Potter's oven used for the KLF's unusual bricks; its last letter is often silent"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 88,
+    "2": 97
+   }
+  },
+  {
+   "answer": "CAUTY",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "KLF artist who says a pyramid in Birkenhead may be the best thing he has been involved in"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 10
+   }
+  },
+  {
+   "answer": "QISAS",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sharia term for retaliation in kind, one of three choices in the film 'An Eye for an Eye'",
+    "2": "Arabic legal term for like-for-like justice in an Iranian film: a Q with no U after it"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 45
+   }
+  },
+  {
+   "answer": "DIYA",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sharia term for money paid by an offender to a victim's heirs, explored in an Iranian film"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 40
+   }
+  },
+  {
+   "answer": "CALCIFER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Character voiced by Billy Crystal who banters with Howl in a film's famous bacon-and-egg scene",
+    "2": "Fire demon of Howl's hearth, named a bit like the mineral that builds eggshells"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 60,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MILLINER",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Sophie's trade in Howl's Moving Castle, a cursed tale with an appetising fry-up",
+    "2": "Cursed Miyazaki heroine's job, a maker of headwear, sounding a bit like a flour grinder"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 75,
+    "2": 82
+   }
+  },
+  {
+   "answer": "SANREMO",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Italian pop festival where Andy Taylor looked like he'd strayed in from a heavy metal band",
+    "2": "Italian song festival town in Duran Duran's 1985 photos, named like a holy man"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80
+   }
+  },
+  {
+   "answer": "MONTROSE",
+   "article": "a25",
+   "topic": "entertainment",
+   "clues": {
+    "1": "American hard rock band Andy Taylor covered on his solo album, alongside Thin Lizzy and AC/DC"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 30
+   }
+  },
+  {
+   "answer": "SABZIAN",
+   "article": "a38",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Jobless Tehran film lover who posed as a famous director and won over a family in 'Close-Up'",
+    "2": "Impostor in Kiarostami's 'Close-Up', whose name begins like a sword, the 'sab' of sabre"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 15
+   }
+  },
+  {
+   "answer": "SYDENHAM",
+   "article": "a42",
+   "topic": "entertainment",
+   "clues": {
+    "1": "South London suburb where a-ha lived in squalor, taking turns on a mattress with popping springs",
+    "2": "a-ha's grim London base, sounding like a big Australian city ending in cured pork"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75
+   }
+  },
+  {
+   "answer": "BUTTERS",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "South Park boy whose gadget-crammed house, jukebox and all, hogs power during blackouts",
+    "2": "South Park kid who loves a pimple-popping show, named like spreads for toast"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 75
+   }
+  },
+  {
+   "answer": "JUKEBOX",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Coin-style music machine among the power-guzzlers found in a South Park boy's tricked-out house",
+    "2": "Music machine draining power in South Park; starts with a footballer's sidestep"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92
+   }
+  },
+  {
+   "answer": "KNOT",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Former Dutch central bank chief beaten by a Spaniard in the race to run the European Central Bank",
+    "2": "Losing Dutch candidate for ECB president, whose name is something sailors tie"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80
+   }
+  },
+  {
+   "answer": "DITCHLEY",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Foundation whose audience got a speech that Mandelson first showed his old lobbying colleagues",
+    "2": "Foundation for Mandelson's China speech; its name starts like a roadside trench"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 15,
+    "2": 50
+   }
+  },
+  {
+   "answer": "HUMBLE",
+   "article": "a24",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kind of 'address', a Commons motion, that forced out the papers on Mandelson's appointment",
+    "2": "Modest-sounding sort of parliamentary 'address' used to prise out the Mandelson files"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 65,
+    "2": 82
+   }
+  },
+  {
+   "answer": "GAULOISES",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "French cigarette brand in the stable of Imperial, the British firm eyed by a US rival",
+    "2": "Imperial's very French smokes, named after the ancient people Asterix belongs to"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 4.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "LEWISHAM",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "South-east London borough whose Green council's housing demand stalled a shopping centre rebuild",
+    "2": "London borough where homes are on hold; a man's name plus what goes in a sandwich"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75
+   }
+  },
+  {
+   "answer": "LANDSEC",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Property firm owning a 1980s red-brick shopping centre whose 1,000-flat makeover is paused",
+    "2": "Developer stalled in south-east London; its name is ground followed by a brief moment"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 45
+   }
+  },
+  {
+   "answer": "CROCKPOT",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Branded slow cooker dumped in Accra, named like an earthenware stewing vessel"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "COOKWORKS",
+   "article": "a29",
+   "topic": "other",
+   "clues": {
+    "2": "Argos kitchen label found dumped in Accra, sounding like a factory run by chefs"
+   },
+   "quality": {
+    "2": 2.0
+   },
+   "guessable": {
+    "2": 35
+   }
+  },
+  {
+   "answer": "FALCON",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bird naming a Norwegian airline's cost-cutting Project, which axed jobs to save $50m",
+    "2": "Swift bird of prey that lent its name to Norse Atlantic's money-saving plan"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80
+   }
+  },
+  {
+   "answer": "FASLANE",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Scottish naval base, with Devonport, covered by Babcock's £8.7bn submarine upkeep deal",
+    "2": "Scottish submarine base whose name sounds like the quick side of a motorway"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88
+   }
+  },
+  {
+   "answer": "ROSYTH",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Scottish dockyard town where Babcock is building five Type 31 frigates for the Royal Navy",
+    "2": "Fife town building frigates; its name starts like a pink flush"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 78
+   }
+  },
+  {
+   "answer": "BABCOCK",
+   "article": "a40",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Defence company whose record £8.7bn contract aims to get British submarines out of dry dock",
+    "2": "Submarine maintenance firm, its name joining an infant, almost, to a rooster"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 65,
+    "2": 75
+   }
+  },
+  {
+   "answer": "ELEMENTUM",
+   "article": "a39",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "UK-registered energy firm expected to build and run a British-funded windfarm in Ukraine",
+    "2": "Windfarm builder for Ukraine whose name sounds like a Latin version of a chemist's basic stuff"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 2,
+    "2": 50
+   }
+  },
+  {
+   "answer": "CORK",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "What a Scottish Secretary says Britain has been, bobbing on the tides of history since Brexit",
+    "2": "Bottle stopper that Douglas Alexander likens powerless Britain to, bobbing about"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "REFORMER",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Monthly party newspaper that a spoof Nigel Farage says he wrote every word of",
+    "2": "Farage's party paper, mocked in a spoof; the title means one who wants to change things"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 65
+   }
+  },
+  {
+   "answer": "KHAPRA",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Beetle threatening Australian wheat silos; its name rhymes roughly with 'Capra', the director"
+   },
+   "quality": {
+    "2": 2.0
+   },
+   "guessable": {
+    "2": 45
+   }
+  },
+  {
+   "answer": "AUBURN",
+   "article": "a11",
+   "topic": "other",
+   "clues": {
+    "2": "Sydney suburb invaded by fire ants, sharing its name with a reddish-brown hair colour"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 85
+   }
+  }
+ ]
+}

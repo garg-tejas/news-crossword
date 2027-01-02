@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#####E###",
+  "G#C##MAYO",
+  "U#A##M###",
+  "C#I##E#L#",
+  "C#C#ALDI#",
+  "IBEH#I#L#",
+  "##D##N#L#",
+  "#JOLIE#E#",
+  "#######Y#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "EMMELINE",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "clue": "Quizzer whose rainbow feather pin was edited off University Challenge, to her disbelief",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "GUCCI",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Luxury label with a double-G logo whose parent company's boss has had to say sorry",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CAICEDO",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Chelsea's costly signing from Brighton, who popped up with two goals at Ipswich",
+   "topic": "sports",
+   "source": {
+    "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+    "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "MAYO",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "clue": "World Cup official in a pioneering crew, sharing her name with a sandwich spread's short form",
+   "topic": "sports",
+   "source": {
+    "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+    "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "LILLEY",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "clue": "Openreach man who says the copper switch-off has reached 'the hard stuff' and awaits a hockey stick",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
+    "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ALDI",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "clue": "Supermarket, rival to Lidl, whose record Christmas footfall failed to lift sales",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "IBEH",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Heavyweight boxer beaten in New York by a rival who threw his own wig into the crowd",
+   "topic": "sports",
+   "source": {
+    "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "JOLIE",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "clue": "Actress, her name French for 'pretty', who plays an opera diva in BBC Two's film Maria",
+   "topic": "entertainment",
+   "source": {
+    "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "IBEH"
+    },
+    {
+     "word": "4A",
+     "guess": "MAYO"
+    },
+    {
+     "word": "6A",
+     "guess": "ALDI"
+    },
+    {
+     "word": "2D",
+     "guess": "GUCCI"
+    },
+    {
+     "word": "8A",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "3D",
+     "guess": "CAICEDO"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "1D",
+     "guess": "EMMELINE"
+    },
+    {
+     "word": "2D",
+     "guess": "GUCCI"
+    },
+    {
+     "word": "3D",
+     "guess": "CAICEDO"
+    },
+    {
+     "word": "6A",
+     "guess": "ALDI"
+    },
+    {
+     "word": "4A",
+     "guess": "MAYO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "DIGGER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ALDI"
+    },
+    {
+     "word": "8A",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "2D",
+     "guess": "GUCCI"
+    },
+    {
+     "word": "3D",
+     "guess": "CAICEDO"
+    },
+    {
+     "word": "5D",
+     "guess": "LILLEY"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

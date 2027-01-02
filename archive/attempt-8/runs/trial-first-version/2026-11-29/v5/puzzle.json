@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-29",
+ "grid": [
+  "#########",
+  "###I###B#",
+  "MURRANJI#",
+  "O##A###S#",
+  "W#HONCHO#",
+  "G##L#O#N#",
+  "L##A#L##Y",
+  "I###PELEE",
+  "########S"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "IRAOLA",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Basque boss who swapped Bournemouth for Anfield and got a draw from his first Everton derby",
+   "topic": "sports",
+   "source": {
+    "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BISON",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Nickname of the broad-shouldered Australian captain who smashed sixes against England in Sydney",
+   "topic": "sports",
+   "source": {
+    "title": "England hold off mighty Marsh in T20 thriller to seal series against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "MURRANJI",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Australian cattle station eyed for a 1GW datacentre campus over 19,000 hectares",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "MOWGLI",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Kipling's man-cub, starring in a Christmas show with puppet animal pals",
+   "topic": "entertainment",
+   "source": {
+    "title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+    "url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HONCHO",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "clue": "PR agency whose chief admits he is pretty useless at Grand Theft Auto VI missions",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+    "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "COLE",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "clue": "Left-back with 107 England caps who may land his first English managing job in League Two",
+   "topic": "sports",
+   "source": {
+    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "YES",
+   "direction": "down",
+   "row": 7,
+   "col": 9,
+   "clue": "Acronym of the UK-EU youth scheme: the answer any eager applicant hopes to hear",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+    "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PELEE",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "clue": "Lake Erie island Atwood is defending; sounds like a Brazilian football great, with an extra E",
+   "topic": "other",
+   "source": {
+    "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+    "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "COLE"
+    },
+    {
+     "word": "1D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "2D",
+     "guess": "BISON"
+    },
+    {
+     "word": "6D",
+     "guess": "YES"
+    },
+    {
+     "word": "3D",
+     "guess": "MOWGLI"
+    },
+    {
+     "word": "7A",
+     "guess": "PELEE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "MARRAKAI"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "6D",
+     "guess": "YES"
+    },
+    {
+     "word": "3D",
+     "guess": "MOWGLI"
+    },
+    {
+     "word": "5D",
+     "guess": "COLE"
+    },
+    {
+     "word": "4A",
+     "guess": "HONCHO"
+    },
+    {
+     "word": "7A",
+     "guess": "PELEE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "YES"
+    },
+    {
+     "word": "3A",
+     "guess": "MURRANJI"
+    },
+    {
+     "word": "7A",
+     "guess": "PELEE"
+    },
+    {
+     "word": "1D",
+     "guess": "IRAOLA"
+    },
+    {
+     "word": "3D",
+     "guess": "MOWGLI"
+    },
+    {
+     "word": "5D",
+     "guess": "COLE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

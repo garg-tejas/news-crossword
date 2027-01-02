@@ -1,0 +1,136 @@
+{
+ "round": 3,
+ "date": "2026-12-28",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 7
+ },
+ "predicted": {
+  "sports_fan": 5.79,
+  "entertainment_fan": 5.7,
+  "current_affairs_fan": 5.73
+ },
+ "creator_version_used": 2,
+ "creator_version_saved": 3,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.784,
+  "entertainment_fan": 0.782,
+  "current_affairs_fan": 0.794
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The sports fan landed in band at 6/8, but the entertainment and current affairs fans each got 7/8, so the puzzle ran slightly easy against predictions of about 5.7. That is the solve model's job, and it has already been refitted. The four level 3 words (QANTAS, NARUTO, OCEAN, HOWE) were solved by everyone, as intended. Two clues did not match their labels. TRIONDA, at level 2, gave both a definition ('World Cup ball') and the meaning of its name ('three waves'), and both off-topic fans solved it from _R_____. SINGHATEH, at level 1, gave his club and first name, and both off-topic fans completed it from partial letters, though the crossings may explain much of that. The only misses were blanks on CAIN and DALICE by off-topic readers, which is how level 1 should behave, and no transcript shows a rival answer.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.4017,
+   0.6521,
+   0.6018
+  ],
+  "own_topic": [
+   2.1449,
+   2.1285,
+   0.7557
+  ],
+  "headline_self": [
+   0.2314,
+   0.0275,
+   0.7685
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.1005,
+   0.1007,
+   0.675
+  ],
+  "clue_overlap": [
+   -0.0738,
+   -0.1335,
+   0.6907
+  ],
+  "directness": [
+   0.828,
+   0.7165,
+   0.5674
+  ],
+  "off_x_directness": [
+   1.1584,
+   0.831,
+   0.7673
+  ],
+  "guessable": [
+   0.9651,
+   1.0804,
+   0.5847
+  ],
+  "length": [
+   -0.1603,
+   0.092,
+   0.4267
+  ],
+  "crossings": [
+   -0.1588,
+   0.286,
+   0.4472
+  ],
+  "is_sports_fan": [
+   0.1091,
+   0.005,
+   0.4505
+  ],
+  "is_entertainment_fan": [
+   -0.0272,
+   0.0514,
+   0.4456
+  ],
+  "is_current_affairs_fan": [
+   0.0186,
+   0.1066,
+   0.4492
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "In a level 2 clue, pair the story with one outside hint only: a definition, a namesake, a sound-alike or a hidden word. Stacking two gives the answer away by accident and turns it into a level 3 clue. Keep the hint that is most fun.",
+   "text": "In a level 2 clue, pair the story with one outside hint only: a definition, a namesake, a sound-alike, a hidden word or what the name means. Saying exactly what the answer is already counts as that hint, so add no second one. Keep the most fun one.",
+   "reason": "The rule was active but a stacked clue still got through, probably because the writer did not count a plain identification, or the meaning of a name, as an outside hint. This closes that gap without changing the rule's aim.",
+   "evidence": "TRIONDA's level 2 clue combined 'World Cup ball' with 'a name hinting at three waves'. It was rated 95 guessable, close to the level 3 clues at 97 to 99, and the entertainment and current affairs fans both solved it from _R_____.",
+   "expectation": "No level 2 clue will both identify the answer outright and add wordplay or a name meaning, and each will read as clearly distinct from the level 3 clue for the same word, with no rival answers in the transcripts."
+  },
+  {
+   "op": "add",
+   "id": "R4",
+   "text": "In a level 1 clue for a person, give their role in the story but not their first name. A first name beside a club, job or book title singles them out to anyone who knows the field. Use a detail from the article that its readers will remember.",
+   "reason": "A level 1 clue should name the kind of thing wanted without a fact that singles out the answer. A first name is a lookup key, not a story detail, and it is less fun than something the reader recalls from the article.",
+   "evidence": "SINGHATEH's level 1 clue gave 'Sparta Prague player, Ebrima by name', and two fans who had not read the article completed it from S_N__A_EH and S_N__A__H. DALICE's clue also gave a first name ('Haitian David'), though both off-topic fans left it blank. The crossings may explain part of the first case, so this rule is provisional.",
+   "expectation": "Level 1 clues for people will rest on a remembered story detail and carry no first name. Readers of the article will still name the person without rival guesses, and the clue will still make plain what kind of person is wanted."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 4
+}

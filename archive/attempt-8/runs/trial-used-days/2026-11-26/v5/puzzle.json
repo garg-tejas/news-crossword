@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-26",
+ "grid": [
+  "EASYJET#V",
+  "V#####E#E",
+  "A#NORSE#N",
+  "N#####S#G",
+  "S###S#D#E",
+  "####P#A#A",
+  "###FALLON",
+  "####I#E#C",
+  "POMONA##E"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "EASYJET",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Airline whose name promises a simple flight, now being scooped up in a takeover",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Marlboro maker Altria considering takeover bid for Imperial Brands",
+    "url": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "EVANS",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Boyfriend who grabs Elizabeth Holmes's bowl to show her how eggs should be beaten",
+   "topic": "entertainment",
+   "source": {
+    "title": "You’re cracking me up: cinema’s greatest egg scenes – ranked! ",
+    "url": "https://www.theguardian.com/film/2026/nov/26/cinemas-greatest-egg-scenes-ranked",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TEESDALE",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Crystal Palace fan who ditched his season ticket, fed up with fireworks and blaring music",
+   "topic": "sports",
+   "source": {
+    "title": "No drums, no tifo … no point? The impact of Palace’s missing Holmesdale Fanatics",
+    "url": "https://www.theguardian.com/football/2026/nov/26/no-drums-no-tifo-no-point-the-impact-of-palaces-missing-holmesdale-fanatics",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "VENGEANCE",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Royal Navy submarine that stayed under the waves for a record 217 days",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ministry of Defence signs £8.7bn deal with Babcock to maintain submarines",
+    "url": "https://www.theguardian.com/politics/2026/nov/26/ministry-of-defence-deal-babcock-maintain-submarines",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "NORSE",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "clue": "Cash-strapped airline whose name also describes the Vikings' language and gods",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Norse Atlantic Airways suspends all flights as it makes urgent funding plea",
+    "url": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SPAIN",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "clue": "Country where the rain stays mainly on the plain, now landing the top job in euro banking",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
+    "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "FALLON",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "clue": "US late-night host on whose show Amanda Seyfried confessed to spilling a film secret",
+   "topic": "entertainment",
+   "source": {
+    "title": "Amanda Seyfried needed ‘five-factor authentication’ to read You Can See Everything script but still ‘told everyone’",
+    "url": "https://www.theguardian.com/film/2026/nov/26/amanda-seyfried-you-can-see-everything-elizabeth-holmes-the-dropout",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "POMONA",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "Olympic cricket host city in California that shares its name with the Roman goddess of fruit",
+   "topic": "sports",
+   "source": {
+    "title": "United States lined up to co-host 2034 men’s T20 World Cup with West Indies",
+    "url": "https://www.theguardian.com/sport/2026/nov/26/united-states-co-host-2034-cricket-mens-t20-world-cup-west-indies",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "2D",
+     "guess": "TEESDALE"
+    },
+    {
+     "word": "5D",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "1D",
+     "guess": "SUNNY"
+    },
+    {
+     "word": "6A",
+     "guess": "FALLON"
+    },
+    {
+     "word": "7A",
+     "guess": "POMONA"
+    },
+    {
+     "word": "1A",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "1D",
+     "guess": "EVANS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "FALLON"
+    },
+    {
+     "word": "1D",
+     "guess": "BILLY"
+    },
+    {
+     "word": "7A",
+     "guess": "POMONA"
+    },
+    {
+     "word": "4A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "5D",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "1A",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "1D",
+     "guess": "EVANS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "7A",
+     "guess": "POMONA"
+    },
+    {
+     "word": "4A",
+     "guess": "NORSE"
+    },
+    {
+     "word": "1A",
+     "guess": "EASYJET"
+    },
+    {
+     "word": "6A",
+     "guess": "FALLON"
+    },
+    {
+     "word": "3D",
+     "guess": "VENGEANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "EVANS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

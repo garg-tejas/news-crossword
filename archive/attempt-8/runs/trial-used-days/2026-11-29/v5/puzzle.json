@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-29",
+ "grid": [
+  "ASCENT###",
+  "##O###B##",
+  "##L###I##",
+  "#HEARTS##",
+  "####A#O##",
+  "NORDMANN#",
+  "####S####",
+  "PRIDE####",
+  "####YONAS"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "ASCENT",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "American ___, new rightwing group recruiting 'future statesmen' for a 'cold civil war'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "COLE",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "clue": "Ex-England left-back, whose namesake crooned 'Unforgettable', in talks with Bristol Rovers",
+   "topic": "sports",
+   "source": {
+    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BISON",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Beastly nickname of the broad-shouldered Aussie who hit a T20 century and still lost",
+   "topic": "sports",
+   "source": {
+    "title": "England hold off mighty Marsh in T20 thriller to seal series against Australia",
+    "url": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HEARTS",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Maroon-shirted Edinburgh club, named like a card suit, that swatted Celtic aside",
+   "topic": "sports",
+   "source": {
+    "title": "McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
+    "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "RAMSEY",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "clue": "Wales and Arsenal midfield great now running Oxford, who shook hands with an old pal",
+   "topic": "sports",
+   "source": {
+    "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+    "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "NORDMANN",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Fir that keeps its needles, sounding like a fellow from the far north",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Christmas comes earlier as more Britons order trees and party food in November",
+    "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PRIDE",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Musical about miners' unlikely allies, sharing its name with a group of lions",
+   "topic": "entertainment",
+   "source": {
+    "title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+    "url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "YONAS",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "clue": "Opera son who seeks out his father in ENO's Adriana Mater, only to find him blind",
+   "topic": "entertainment",
+   "source": {
+    "title": "Adriana Mater – a keening cry for hope and redemption amid the brutalities of war ",
+    "url": "https://www.theguardian.com/music/2026/nov/29/adriana-mater-opera-kaija-saariaho-coliseum-london",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "2D",
+     "guess": "COLE"
+    },
+    {
+     "word": "3D",
+     "guess": "BISON"
+    },
+    {
+     "word": "4A",
+     "guess": "HEARTS"
+    },
+    {
+     "word": "7A",
+     "guess": "PRIDE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "NORDMANN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "YONAS"
+    },
+    {
+     "word": "7A",
+     "guess": "PRIDE"
+    },
+    {
+     "word": "2D",
+     "guess": "COLE"
+    },
+    {
+     "word": "5D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "4A",
+     "guess": "HEARTS"
+    },
+    {
+     "word": "6A",
+     "guess": "NORDMANN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "PRIDE"
+    },
+    {
+     "word": "2D",
+     "guess": "COLE"
+    },
+    {
+     "word": "6A",
+     "guess": "NORDMANN"
+    },
+    {
+     "word": "1A",
+     "guess": "ASCENT"
+    },
+    {
+     "word": "4A",
+     "guess": "HEARTS"
+    },
+    {
+     "word": "5D",
+     "guess": "RAMSEY"
+    },
+    {
+     "word": "8A",
+     "guess": "YUSUF"
+    },
+    {
+     "word": "3D",
+     "guess": "BISON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

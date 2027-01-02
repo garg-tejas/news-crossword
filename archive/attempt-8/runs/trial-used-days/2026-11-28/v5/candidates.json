@@ -1,0 +1,1220 @@
+{
+ "proposed": 70,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "MERCEDES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: Mercedes is a Spanish given name, so 'German-named' is wrong or misleading, although the team is German."
+  },
+  {
+   "answer": "HALDEN",
+   "levels": [
+    "2"
+   ],
+   "why": "2: 'stopped' plus a short 'inside' does not produce the sound of Halden."
+  },
+  {
+   "answer": "SANTI",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the front half of Father Christmas (Santa) is not Santi."
+  },
+  {
+   "answer": "RYDSTROM",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Rydstrom does not sound like 'ride' plus 'storm'; the letters are 'strom'."
+  },
+  {
+   "answer": "EIDEVALL",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "CAPARROSA",
+   "levels": [
+    "2"
+   ],
+   "why": "2: CAPARROSA does not contain 'car' as consecutive letters."
+  },
+  {
+   "answer": "HUISH",
+   "levels": [
+    "2"
+   ],
+   "why": "2: Huish (roughly 'HEW-ish') does not sound like 'wish' with an H in front."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MESSI",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "Miami forward dumped out of the playoffs, sounding like his dressing room needs a tidy",
+    "3": "Argentine superstar whose American club has just lost its grip on the MLS Cup"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "RUSSELL",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Driver on pole in Qatar, whose name sounds like a stir among dry leaves",
+    "3": "Mercedes driver who answered Verstappen's 'absolute joke' jibe with pole position"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "NORRIS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Racer third on the Qatar grid, sharing a name with a roundhouse-kicking action star",
+    "3": "British McLaren driver who will start behind two Mercedes in Qatar"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 93,
+    "3": 90
+   }
+  },
+  {
+   "answer": "MERCEDES",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Racing team hogging Qatar's front row, sharing its name with many a Spanish woman"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 97
+   }
+  },
+  {
+   "answer": "QATAR",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Gulf host of a Grand Prix grid battle, sounding rather like a stringed instrument",
+    "3": "Gulf state where George Russell stormed to pole at the Lusail circuit"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 92,
+    "3": 99
+   }
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricketing great-grandad: 'the two of them' followed by the morning hours",
+    "3": "England all-rounder of 1981 Ashes legend who is now a great-grandfather"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "2": "Title favourites, six points clear, whom fans call the Gunners",
+    "3": "North London football club still well ahead despite two draws in a row"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 96,
+    "3": 88
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Derby club whose name is a word for 'always' followed by a very heavy weight",
+    "3": "Merseyside football club that David Moyes is preparing for a fierce derby"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 96,
+    "3": 99
+   }
+  },
+  {
+   "answer": "LIVERPOOL",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Club with a Basque head coach, named like an offal-filled swimming bath",
+    "3": "Football club whose boss Andoni Iraola is about to taste his first Merseyside derby"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 95,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "Team that won 4-0 at Old Trafford: the boss in The Office, then a river crossing",
+    "3": "West London club whose first win at Old Trafford since 1937 was a 4-0 romp"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club that strolled past Coventry, sounding just like what dog walkers hold",
+    "3": "Yorkshire club up to sixth and dreaming of Europe after a 3-0 romp"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 75
+   }
+  },
+  {
+   "answer": "BRAZIL",
+   "article": "a22",
+   "topic": "sports",
+   "clues": {
+    "2": "Host nation of the next Women's World Cup, sharing its name with a nut",
+    "3": "South American country where the US women booked their place with an 8-0 win"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 65
+   }
+  },
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actress who moulds cheese wax into comedy lips, and rhymes with a park seat",
+    "3": "Oscar-winning dame, 91, who had to be coaxed into a Q&A with a game of Bananagrams"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 93,
+    "3": 75
+   }
+  },
+  {
+   "answer": "PARROT",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Judi Dench's chatty pet, whose kind gives us a verb for repeating without thinking",
+    "3": "Talking bird called Sweetie that Dame Judi Dench was quizzed about"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 82
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Saga that John Green loves 'without apology', named after the dusky hour",
+    "3": "Teen vampire saga that novelist John Green defends 'without apology'"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHRISTIE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Novelist who hid at a hotel for days, sharing a name with a grand auction house",
+    "3": "Queen of Crime whose 11-day vanishing act is being turned into a film"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "MARPLE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Village sleuth back in a new mystery, sharing her name with a town near Stockport",
+    "3": "Knitting amateur detective revived in a new novel by Lucy Foley"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 98,
+    "3": 97
+   }
+  },
+  {
+   "answer": "POIROT",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Sleuth with famous little grey cells, now getting a hot young screen version",
+    "3": "Agatha Christie's moustachioed Belgian detective, getting a youthful makeover"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 99,
+    "3": 99
+   }
+  },
+  {
+   "answer": "HARROGATE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Town famed for toffee and Turkish baths, where a missing novelist turned up",
+    "3": "Yorkshire spa town where Agatha Christie was found staying under a false name"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "DYLAN",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer winning raves, who shares a name with the poet behind Under Milk Wood",
+    "3": "Nobel-winning songwriter whose voice is hailed as 'vital and rugged as ever'"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 92
+   }
+  },
+  {
+   "answer": "BONO",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Rocker playing the Tate, whose name follows 'pro' when lawyers work for free",
+    "3": "U2 frontman belting out new songs beneath Brian Eno's artwork"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 96,
+    "3": 98
+   }
+  },
+  {
+   "answer": "MADDEN",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor playing a dishy defence secretary, whose name means to drive you wild",
+    "3": "Scots star of Bodyguard who now heads a murky conspiracy in Netflix's Trinity"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "HOLMES",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Disgraced boss in a Nathan Fielder film, sharing a name with a Baker Street sleuth",
+    "3": "Theranos founder who gave a comedian unlimited access for his documentary"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 98,
+    "3": 97
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Christmas vegetables running small this year, whose name also means 'shoots up'",
+    "3": "Divisive festive vegetables left stunted by Britain's hot, dry summer"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POSTBOX",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Red roadside fixture a Devon village lost, leaving stamped envelopes homeless",
+    "3": "Street fixture Royal Mail says it can't replace because the ground is too stony"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TIFFANY",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Jeweller in a French family's empire, also a style of stained-glass lamp",
+    "3": "Jewellery brand in the Arnault empire, famous for blue boxes and a Breakfast"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 99
+   }
+  },
+  {
+   "answer": "DIOR",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Label on a rich clan's matching suits, ending with the French word for gold",
+    "3": "Paris fashion house whose suits the Arnault dynasty wears in matching style"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 93
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Tycoon facing a grilling from Congress, whose name is also a heady perfume note",
+    "3": "World's richest man, whose lavish spending for Trump has Democrats asking questions"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 98,
+    "3": 98
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Leader drafting a 10-year plan, whose name sounds like scorching a cured meat",
+    "3": "Prime minister who, insiders insist, 'holds the pen' on Britain's 10-year plan"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 72
+   }
+  },
+  {
+   "answer": "FRED",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Manchester United mascot who got a high five just before the club's 4-0 home drubbing",
+    "2": "United mascot, high-fived before a drubbing, who shares his name with a Flintstone caveman"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 92,
+    "2": 98
+   }
+  },
+  {
+   "answer": "POCH",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Chummy short name for United's new boss, painted on a Stretford End welcome banner",
+    "2": "Matey short name on United's welcome banner, one letter away from Victoria Beckham's Spice nickname"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 80
+   }
+  },
+  {
+   "answer": "NEWTON",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "___ Heath, old United identity whose green and gold coloured a Stretford End protest banner",
+    "2": "___ Heath, whose colours United fans flew in protest; a scientist bonked by an apple shares the word"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 98,
+    "2": 97
+   }
+  },
+  {
+   "answer": "ANDREWS",
+   "article": "a13",
+   "topic": "sports",
+   "clues": {
+    "1": "Brentford boss who led the Bees to their first win at Old Trafford since 1937",
+    "2": "Boss behind Brentford's historic Old Trafford win; Scotland's patron saint lends him most of it"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 92
+   }
+  },
+  {
+   "answer": "HALDEN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian border town where a Palace striker grew up chasing balls in his parents' dressing rooms"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 35
+   }
+  },
+  {
+   "answer": "VIBEKE",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Amateur goalscorer whose little boy trailed her round dressing rooms and now strikes for Norway"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 20
+   }
+  },
+  {
+   "answer": "SANTI",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Uruguayan whose stoppage-time winner for Columbus knocked Messi's Inter Miami out of the playoffs"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 15
+   }
+  },
+  {
+   "answer": "COURTOIS",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Interim coach who took Columbus from the doldrums to a playoff upset of Messi's Inter Miami",
+    "2": "Stand-in Columbus coach who toppled Messi, and a namesake of Real Madrid's giant Belgian keeper"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92
+   }
+  },
+  {
+   "answer": "RYDSTROM",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Head coach sacked halfway through the season, before the Columbus Crew caught fire without him"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 30
+   }
+  },
+  {
+   "answer": "HOGG",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Wit behind the famous line that England's cricket captain Mike Brearley had 'a degree in people'",
+    "2": "Man who said Brearley had 'a degree in people', and who sounds like a greedy farmyard pig"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75
+   }
+  },
+  {
+   "answer": "SLEGERS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Arsenal manager shown the door 18 months after winning the Champions League against Barcelona",
+    "2": "Boss axed by Arsenal after European glory; the name looks like 'sledgers' that have lost a D"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 88
+   }
+  },
+  {
+   "answer": "EIDEVALL",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Former Arsenal Women manager listed, with Montemurro, as shown the door before the latest boss"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 85
+   }
+  },
+  {
+   "answer": "SWEETIE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Judi Dench's pet parrot, whom a comedian suspects of being taught to say bizarre things",
+    "2": "Dame Judi's chatty parrot, named like something you might pop in your mouth from a jar"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55
+   }
+  },
+  {
+   "answer": "BABYBEL",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Little cheese whose red wax Judi Dench moulds into comedy lips to dodge interview questions",
+    "2": "Wax-coated cheese Dame Judi turns into lips; it sounds like an infant's chime"
+   },
+   "quality": {
+    "1": 4.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 97,
+    "2": 97
+   }
+  },
+  {
+   "answer": "BECKWITH",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Indiana lieutenant governor whom novelist John Green calls his nemesis after a library book row",
+    "2": "Author John Green's political nemesis, whose name sounds like a summons 'with' a nod"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 60
+   }
+  },
+  {
+   "answer": "NEELE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "False name a missing Agatha Christie used at a Harrogate hotel, borrowed from her husband's lover",
+    "2": "Alias of the vanished Agatha Christie in Harrogate; it sounds just like going down on one knee"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85
+   }
+  },
+  {
+   "answer": "HURTMORE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Aptly painful-sounding cottage where Christie's husband was with his lover the night she vanished",
+    "2": "Cottage where Archie Christie dallied, its name suggesting even greater pain"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 30
+   }
+  },
+  {
+   "answer": "SWAN",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Harrogate spa hotel where a runaway Agatha Christie danced the Charleston, not very well",
+    "2": "Harrogate hotel that hid Agatha Christie, named after a graceful white bird"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 88
+   }
+  },
+  {
+   "answer": "TAKERU",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Suguro ___, the Japanese TV version of Hercule Poirot, cited as proof of Christie's global reach",
+    "2": "Suguro ___, Japan's Poirot: sounds like someone who accepts, followed by an Australian bird's tail"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 15,
+    "2": 55
+   }
+  },
+  {
+   "answer": "YAGA",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Chicken-obsessed supernatural Sky drama whose bananas finale features a jar of testicles",
+    "2": "Freaky Sky drama about a Slavic witch, Baba ___, whose hut stands on chicken legs"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 96
+   }
+  },
+  {
+   "answer": "HONEY",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Stylish BBC spy thriller, a Killing Eve prequel set in East Berlin, where Stasi close in on MI6",
+    "2": "East Berlin-set Killing Eve prequel whose sweet title is something bees make"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75
+   }
+  },
+  {
+   "answer": "KULPAL",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Contestant on The Wheel hoping a haphazard celebrity bunch, including Harry Hill, can help",
+    "2": "Hopeful on Michael McIntyre's The Wheel, whose name sounds like a 'cool' chum"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 2,
+    "2": 15
+   }
+  },
+  {
+   "answer": "HEXED",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "New Disney film in which suburban Billie Doe discovers powers, witches and family secrets",
+    "2": "Disney's new witchy film, whose title means put under a spell"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SKYLIGHT",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Peggy's ___, a Nottingham venue hosting a jazz harpist and saxophonist duo",
+    "2": "Peggy's ___, Nottingham jazz spot named for a window in the roof"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "TRAPSOUL",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bryson Tiller's 2015 breakthrough album, being celebrated on his new arena tour",
+    "2": "Tiller's breakthrough record, a title welding a snare to the music of Aretha Franklin"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80
+   }
+  },
+  {
+   "answer": "DECKER",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Fictional submarine officer in Netflix thriller Trinity who uncovers a military cover-up",
+    "2": "Submarine heroine of Netflix's Trinity, sharing her name with half of a tall London bus"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70
+   }
+  },
+  {
+   "answer": "PRESTON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Devastatingly eligible defence secretary played by Richard Madden in nuclear thriller Trinity",
+    "2": "Richard Madden's dishy defence chief in Trinity, who shares his name with a Lancashire city"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CRAWLEY",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "British cinematographer, first name Lol, whose work on The Brutalist won an Oscar",
+    "2": "Oscar-winning cameraman of The Brutalist, a namesake of the town beside Gatwick"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 70,
+    "2": 90
+   }
+  },
+  {
+   "answer": "CAPARROSA",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Parched Maya village in Guatemala where the maize is just inches high as families await rain"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 5
+   }
+  },
+  {
+   "answer": "CANICULA",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Midseason dry spell that Central American farmers have long timed their maize planting around",
+    "2": "Dry break in Guatemala's rainy season, named from the Latin for a little dog, like the dog days"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "ROUBAIX",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Northern French industrial town where luxury tycoon Bernard Arnault grew up",
+    "2": "Home town of LVMH's boss, where a famously bumpy cobbled cycle race from Paris finishes"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 99
+   }
+  },
+  {
+   "answer": "LANEZ",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "French author whose book says the Arnaults are like deities in a performance",
+    "2": "Writer probing the LVMH heirs' rivalry; sounds like narrow country roads, with a Z"
+   },
+   "quality": {
+    "1": 0.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 8,
+    "2": 40
+   }
+  },
+  {
+   "answer": "FACEWATCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Face-scanning security system that got a retired teacher wrongly marched out of Sainsbury's",
+    "2": "Shop security tech that wrongly flagged a shopper: a dial plus something you wear on your wrist"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 70,
+    "2": 90
+   }
+  },
+  {
+   "answer": "RESY",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Restaurant booking platform that banned AI bots after they swarmed and snapped up every table",
+    "2": "Booking platform that barred greedy bots, its name a clipped form of what you make for a table"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BOUCHON",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "___ Racine, crowned UK restaurant of the year, whose owner had a row with an AI caller",
+    "2": "___ Racine, top French restaurant that argued with a bot; the word is French for a cork"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 60,
+    "2": 80
+   }
+  },
+  {
+   "answer": "COKE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Concierge paid by celebrities to bag top tables, who fears chaos from swarms of AI bots",
+    "2": "Celebrity table-getter worried by AI bots, who shares her name with a fizzy cola"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 8,
+    "2": 80
+   }
+  },
+  {
+   "answer": "ODDBOX",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Low-waste retailer of wonky veg that is getting an awful lot of stunted sprouts this year",
+    "2": "Wonky-veg seller flooded with tiny sprouts: its name means a peculiar carton"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88
+   }
+  },
+  {
+   "answer": "LEAN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rigorous coding language used to verify AI's startling new mathematical proofs",
+    "2": "Code language that checks AI's maths proofs, spelled like meat without much fat"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "HUISH",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "North ___, remote Devon village told its ground is too stony to replace a vanished postbox"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 55
+   }
+  },
+  {
+   "answer": "RING",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Devon villager who suspects Royal Mail simply came and took the missing postbox",
+    "2": "Resident battling Royal Mail over a postbox, who shares a name with a wedding band"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 8,
+    "2": 75
+   }
+  },
+  {
+   "answer": "SEVA",
+   "article": "a10",
+   "topic": "other",
+   "clues": {
+    "2": "Sikh ideal of selfless service, which is an anagram of 'save'"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 85
+   }
+  }
+ ]
+}

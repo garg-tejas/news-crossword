@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "#K####T#I",
+  "ZELDA#U#N",
+  "#M#E#ISAK",
+  "#P#L##C##",
+  "#TWIXMAS#",
+  "#O#L##N##",
+  "#N#A##YEW",
+  "###H#####",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "KEMPTON",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Home of the King George VI Chase, where a youngster left his elders trailing",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TUSCANY",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Home of Chianti, where raiders used the warehouse's own forklifts to load their haul",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+    "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "INK",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Boyle's newspaper drama, titled after the stuff that gets on a press baron's fingers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ZELDA",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Legendary video game princess, back on the Switch 2 to charm nostalgic millennials",
+   "topic": "entertainment",
+   "source": {
+    "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+    "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DELILAH",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Yorkshire singer's 2019 song, named like Samson's barber and a Tom Jones belter",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best songs of 2026 … you might not have heard",
+    "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ISAK",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "clue": "Swedish forward who left Santa's present unopened in front of the Hull goal",
+   "topic": "sports",
+   "source": {
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TWIXMAS",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "clue": "Festive in-between days whose nickname seems to hide a two-fingered chocolate bar",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+    "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "YEW",
+   "direction": "across",
+   "row": 7,
+   "col": 7,
+   "clue": "Pickle-fizz maker named after a churchyard tree, and sounding just like its customer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ISAK"
+    },
+    {
+     "word": "1D",
+     "guess": "KEMPTON"
+    },
+    {
+     "word": "3D",
+     "guess": "INK"
+    },
+    {
+     "word": "8A",
+     "guess": "YEW"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "5D",
+     "guess": "DELILAH"
+    },
+    {
+     "word": "4A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "2D",
+     "guess": "TUSCANY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "YEW"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "4A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "1D",
+     "guess": "KEMPTON"
+    },
+    {
+     "word": "5D",
+     "guess": "DELILAH"
+    },
+    {
+     "word": "3D",
+     "guess": "INK"
+    },
+    {
+     "word": "6A",
+     "guess": "ISAK"
+    },
+    {
+     "word": "2D",
+     "guess": "TUSCANY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "YEW"
+    },
+    {
+     "word": "2D",
+     "guess": "TUSCANY"
+    },
+    {
+     "word": "3D",
+     "guess": "INK"
+    },
+    {
+     "word": "7A",
+     "guess": "TWIXMAS"
+    },
+    {
+     "word": "4A",
+     "guess": "ZELDA"
+    },
+    {
+     "word": "6A",
+     "guess": "ISAK"
+    },
+    {
+     "word": "1D",
+     "guess": "KEMPTON"
+    },
+    {
+     "word": "5D",
+     "guess": "DELILAH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

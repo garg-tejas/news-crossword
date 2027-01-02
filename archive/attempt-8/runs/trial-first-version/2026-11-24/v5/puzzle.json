@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-24",
+ "grid": [
+  "#########",
+  "#####K#C#",
+  "B##P#O#U#",
+  "U#CARRARA",
+  "S##N#I#R#",
+  "HEXED##Y#",
+  "###N#RUST",
+  "###K#####",
+  "##CANTEEN"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "KORI",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Fiancée played by Emily Browning, shoved into a magic hole on a talking fox's advice",
+   "topic": "entertainment",
+   "source": {
+    "title": "Olivia Colman as a fox and Sam Neill as a sweary magpie: The Fox is one of the best Australian movies in years",
+    "url": "https://www.theguardian.com/film/2026/nov/25/the-fox-movie-trailer-olivia-colman-sam-neill-dario-russo-comedy",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CURRYS",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Gadget chain in Meta's shopping deal, sounding like a selection of spicy takeaways",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Meta launches Muse in UK – the AI agent that can do your Christmas shopping",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BUSH",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "clue": "Wuthering Heights singer running up that hill to Canberra to defend copyright",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’ ",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/kate-bush-grace-jones-australian-artists-copyright-law-ai",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "PANENKA",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "clue": "Dinked penalty down the middle, named after a Czech, that Brahim Diaz fluffed",
+   "topic": "sports",
+   "source": {
+    "title": "Senegal restored as Africa Cup of Nations champions after court ruling",
+    "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "CARRARA",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "clue": "Aussie cricket ground sharing its name with the Italian town famed for white marble",
+   "topic": "sports",
+   "source": {
+    "title": "Salt and Donald vaporise target as England crush Australia in 13.1 overs to win second T20",
+    "url": "https://www.theguardian.com/sport/2026/nov/24/salt-donald-blast-england-crushing-twenty20-victory-australia",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "HEXED",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Disney film whose title means 'put under a spell', though it failed to bewitch our critic",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hexed review – Disney’s witchy caper is a wicked disappointment",
+    "url": "https://www.theguardian.com/film/2026/nov/24/hexed-movie-review-disney",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RUST",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "clue": "Colour of the new kit Manchester City debuted before a nonplussed crowd against Napoli",
+   "topic": "sports",
+   "source": {
+    "title": "Rayan Cherki magic denies Napoli but Manchester City’s struggles continue",
+    "url": "https://www.theguardian.com/football/2026/nov/24/manchester-city-napoli-champions-league-match-report",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CANTEEN",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "clue": "US vending and food firm bought in 1994, giving caterer Compass its American foothold",
+   "topic": "current_affairs",
+   "source": {
+    "title": " NHS caterer Compass confirms plan to ditch main London listing for New York",
+    "url": "https://www.theguardian.com/business/2026/nov/24/nhs-caterer-compass-london-listing-new-york-us-ftse-100",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "RUST"
+    },
+    {
+     "word": "3D",
+     "guess": "KATE"
+    },
+    {
+     "word": "6A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "5A",
+     "guess": "CARRARA"
+    },
+    {
+     "word": "8A",
+     "guess": "CANTEEN"
+    },
+    {
+     "word": "4D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "2D",
+     "guess": "CURRYS"
+    },
+    {
+     "word": "3D",
+     "guess": "BUSH"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "1D",
+     "guess": "KORI"
+    },
+    {
+     "word": "3D",
+     "guess": "BUSH"
+    },
+    {
+     "word": "8A",
+     "guess": "CANTEEN"
+    },
+    {
+     "word": "5A",
+     "guess": "CARRARA"
+    },
+    {
+     "word": "4D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "2D",
+     "guess": "CURRYS"
+    },
+    {
+     "word": "7A",
+     "guess": "ROSE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "HEXED"
+    },
+    {
+     "word": "8A",
+     "guess": "CANTEEN"
+    },
+    {
+     "word": "3D",
+     "guess": "BUSH"
+    },
+    {
+     "word": "5A",
+     "guess": "CARRARA"
+    },
+    {
+     "word": "2D",
+     "guess": "CURRYS"
+    },
+    {
+     "word": "4D",
+     "guess": "PANENKA"
+    },
+    {
+     "word": "7A",
+     "guess": "ROSE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

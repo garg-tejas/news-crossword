@@ -1,0 +1,136 @@
+{
+ "round": 4,
+ "date": "2026-12-29",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 5.74,
+  "entertainment_fan": 5.68,
+  "current_affairs_fan": 5.65
+ },
+ "creator_version_used": 3,
+ "creator_version_saved": 4,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.805,
+  "entertainment_fan": 0.71,
+  "current_affairs_fan": 0.716
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three fans solved 6 of 8, in band and close to the predicted 5.65 to 5.74, so difficulty needs no comment beyond what the refitted model already has. The clearest fairness fault was the FROGS clue, 'Red ___, the group handing icy poles and water'. The entertainment fan (from _____) and the current affairs fan (from ____S) both answered CROSS, a better-known five-letter fit that suits the story and even shares the final S. DICKINSON's level 2 clue located the answer exactly as half of a stadium name and also gave the poet's first name; it was rated 99 guessable, level with the level 3 clues, and the entertainment fan got it with no letters, so R1's expectation was not met. The misses on ARTEX and KREMLYN were blanks by off-topic fans on level 1 clues, while the on-topic fan solved each, which is how level 1 should work. The entertainment fan's POUNDSTRETCHER did not fit the grid length and was corrected with more crossings, so it does not justify a rule. R2, R3 and R4 were barely tested, with no clue built from parts, no fused abbreviation and no level 1 clue for a person, so I leave them unchanged.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.6521,
+   0.6337,
+   0.6051
+  ],
+  "own_topic": [
+   2.1285,
+   2.2789,
+   0.7428
+  ],
+  "headline_self": [
+   0.0275,
+   -0.0277,
+   0.792
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.1007,
+   0.0806,
+   0.6789
+  ],
+  "clue_overlap": [
+   -0.1335,
+   0.0146,
+   0.688
+  ],
+  "directness": [
+   0.7165,
+   0.6632,
+   0.5488
+  ],
+  "off_x_directness": [
+   0.831,
+   0.867,
+   0.7148
+  ],
+  "guessable": [
+   1.0804,
+   1.3073,
+   0.5311
+  ],
+  "length": [
+   0.092,
+   0.3094,
+   0.4151
+  ],
+  "crossings": [
+   0.286,
+   0.2873,
+   0.4406
+  ],
+  "is_sports_fan": [
+   0.005,
+   0.0207,
+   0.4503
+  ],
+  "is_entertainment_fan": [
+   0.0514,
+   0.0428,
+   0.4416
+  ],
+  "is_current_affairs_fan": [
+   0.1066,
+   0.0949,
+   0.443
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "In a level 2 clue, pair the story with one outside hint only: a definition, a namesake, a sound-alike, a hidden word or what the name means. Saying exactly what the answer is already counts as that hint, so add no second one. Keep the most fun one.",
+   "text": "In a level 2 clue, pair the story with one outside hint only: a definition, namesake, sound-alike, hidden word or meaning. Saying exactly what the answer is uses up that hint. Describe a namesake without giving the rest of their name.",
+   "reason": "The rule was active, but a clue still both pinpointed the answer and added a namesake. Giving the namesake's other name turns the hint into a simple name completion, so the level 2 clue reads like a level 3 one and leaves nothing to work out.",
+   "evidence": "DICKINSON's level 2 clue, 'Second half of Everton's stadium name, shared with the American poet Emily', was rated 99 guessable against 94 to 99 for the level 3 clues. The entertainment fan solved it from _________ with no letters. TRIONDA's stacked level 2 clue showed a similar fault earlier.",
+   "expectation": "Level 2 clues will carry a single outside hint, and namesakes will be described rather than part-named. Each will read as clearly distinct from the level 3 clue for the same word, with no rival answers in the transcripts."
+  },
+  {
+   "op": "add",
+   "id": "R5",
+   "text": "Before leaving a gap in a phrase or name, check whether a more familiar word of the same length also fits both the gap and the story. If one does, add a story detail that rules it out, or ask for the answer another way.",
+   "reason": "A gap invites the best-known completion. If that word also suits the story and the length, a solver who reasons well is marked wrong, which is unfair at any level.",
+   "evidence": "For 'Red ___, the group handing icy poles and water to sweltering fans', the entertainment fan answered CROSS from _____ and the current affairs fan answered CROSS from ____S. The answer was FROGS, and nothing in the clue ruled out the better-known aid group. This is one clue, but two of three solvers fell for the same rival.",
+   "expectation": "No transcript will show a solver entering a familiar phrase completion that fits the clue, the length and the story but is not the answer. Wrong guesses on gap clues will not converge on one shared rival."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

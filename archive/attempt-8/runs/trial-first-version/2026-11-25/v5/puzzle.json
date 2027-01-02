@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-25",
+ "grid": [
+  "###M###P#",
+  "SAYERS#O#",
+  "W##T#T#U#",
+  "I##A#I#N#",
+  "T####G#D#",
+  "TIDAL##L#",
+  "E####R#A#",
+  "RINGDOWN#",
+  "#####A#D#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "META",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "clue": "Zuckerberg's social media empire, handing more of its content checking to machines",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+    "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "POUNDLAND",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "High street bargain retailer, famed for a single price, that was itself sold for a single coin",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundland collapses, putting more than 10,000 jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "SAYERS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Former Australian bowler, on the 2018 tour, who backed the claim that the whole side knew",
+   "topic": "sports",
+   "source": {
+    "title": "Sandpapergate: the six burning questions still to be answered ",
+    "url": "https://www.theguardian.com/sport/2026/nov/25/sandpapergate-six-burning-questions-unanswered",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SWITTER",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Supermarket's new word for a sweet-and-bitter flavour tipped to fill future shelves",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Nature’s Ozempic’: oat sales soar as shoppers seek out foods that mimic effect of GLP-1s",
+    "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "STIG",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "clue": "Top Gear's anonymous racing driver in a white helmet, due for a return",
+   "topic": "entertainment",
+   "source": {
+    "title": "Top Gear to return with Gordon Ramsay as lead host",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/top-gear-to-return-with-gordon-ramsay-as-lead-host",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "TIDAL",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Hi-fi rival to Spotify that is sweeping out songs made entirely by robots",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+    "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ROA",
+   "direction": "down",
+   "row": 7,
+   "col": 6,
+   "clue": "Argentine goalkeeper who left football to await the end of the world, then joined Mallorca",
+   "topic": "sports",
+   "source": {
+    "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? ",
+    "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RINGDOWN",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "'Electronic cinematic pop duo' formed by composer Caroline Shaw and her wife",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Working with Kanye West? Talk about intractable egos!’ Caroline Shaw: the Pulitzer-winning composer everyone wants to work with",
+    "url": "https://www.theguardian.com/music/2026/nov/25/working-with-kanye-west-talk-about-intractable-egos-caroline-shaw-the-pulitzer-winning-composer-everyone-wants-to-work-with",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "ROA"
+    },
+    {
+     "word": "3A",
+     "guess": "SAYERS"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "1D",
+     "guess": "META"
+    },
+    {
+     "word": "5A",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "4D",
+     "guess": "STIG"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "4D",
+     "guess": "STIG"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "RINGDOWN"
+    },
+    {
+     "word": "1D",
+     "guess": "META"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "META"
+    },
+    {
+     "word": "2D",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "4D",
+     "guess": "STIG"
+    },
+    {
+     "word": "3D",
+     "guess": "SWITTER"
+    },
+    {
+     "word": "5A",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

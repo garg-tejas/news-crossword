@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-25",
+ "grid": [
+  "#########",
+  "L#W#S####",
+  "ALI#T#WIT",
+  "P#G#U##M#",
+  "T#M#F#ROA",
+  "O#O#F##G#",
+  "PORRIDGE#",
+  "S#E#N##N#",
+  "####G####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "LAPTOPS",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Work tools Kagiso Rabada urged fans to bring to a Test, hoping to liven up empty stands",
+   "topic": "sports",
+   "source": {
+    "title": "South Africa fans are furious over tickets for New Year Test, but are they right to be?",
+    "url": "https://www.theguardian.com/sport/2026/nov/25/south-africa-england-test-series-tickets-kagiso-rabada-barmy-army-cricket-the-spin",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "WIGMORE",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "Andy, Brexit spin doctor back in the band, whose name suggests extra hairpieces",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ten years on … the Bad Boys of Brexit are back in town",
+    "url": "https://www.theguardian.com/politics/2026/nov/25/ten-years-on-the-bad-boys-of-brexit-are-back-in-town",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "STUFFING",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "clue": "Filling for a Christmas turkey, figuratively knocked out of Australia by a rate rise",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Australia is inching closer to a recession after one RBA rate rise too many",
+    "url": "https://www.theguardian.com/business/grogonomics/2026/nov/25/australian-economy-unemployment-rba-interest-rate-recession",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ALI",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Boxing legend who told actress Jane Alexander that her hit play was his own story",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom",
+    "url": "https://www.theguardian.com/film/2026/nov/25/jane-alexander-interview",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "WIT",
+   "direction": "across",
+   "row": 3,
+   "col": 7,
+   "clue": "Polish conductor whose 24-minute Mahler movement can soundtrack mayhem in GTA VI",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steal a chopper listening to Liszt! I love how Grand Theft Auto VI went crazy for classical",
+    "url": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-yuja-wang-piano-mahler-sibelius-liszt",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "IMOGEN",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "clue": "Swing-dancing 21-year-old Australian who applied for over 200 jobs without landing one",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Hundreds of applications and no offers: the young Australians looking for work as economy hits perfect storm",
+    "url": "https://www.theguardian.com/business/2026/nov/26/hundreds-of-applications-no-offers-young-australians-looking-for-work-as-economy-hits-perfect-storm",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ROA",
+   "direction": "across",
+   "row": 5,
+   "col": 7,
+   "clue": "Argentina goalkeeper who left football to await the end of the world, then returned a year later",
+   "topic": "sports",
+   "source": {
+    "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? ",
+    "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "PORRIDGE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Humble oaty breakfast that social media has crowned a rival to weight-loss jabs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Nature’s Ozempic’: oat sales soar as shoppers seek out foods that mimic effect of GLP-1s",
+    "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ROA"
+    },
+    {
+     "word": "1D",
+     "guess": "LAPTOPS"
+    },
+    {
+     "word": "4A",
+     "guess": "ALI"
+    },
+    {
+     "word": "8A",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "5A",
+     "guess": "WIT"
+    },
+    {
+     "word": "3D",
+     "guess": "STUFFING"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "ALI"
+    },
+    {
+     "word": "5A",
+     "guess": "WIT"
+    },
+    {
+     "word": "8A",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "3D",
+     "guess": "STUFFING"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "WIGMORE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "WIT"
+    },
+    {
+     "word": "8A",
+     "guess": "PORRIDGE"
+    },
+    {
+     "word": "3D",
+     "guess": "STUFFING"
+    },
+    {
+     "word": "4A",
+     "guess": "ALI"
+    },
+    {
+     "word": "6D",
+     "guess": "IMOGEN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

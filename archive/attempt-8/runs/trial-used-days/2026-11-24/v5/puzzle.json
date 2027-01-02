@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-24",
+ "grid": [
+  "#HOWAT###",
+  "####R###H",
+  "####S###E",
+  "HAMNETT#X",
+  "##A#N###E",
+  "S#HAALAND",
+  "A#I#L####",
+  "LORI#####",
+  "T########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "HOWAT",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "clue": "Palace substitute whose 46 seconds of live play cost her club three league points",
+   "topic": "sports",
+   "source": {
+    "title": "Crystal Palace docked three WSL points for extra substitution against Everton",
+    "url": "https://www.theguardian.com/football/2026/nov/24/crystal-palace-docked-three-points-wsl-extra-substitution-everton",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ARSENAL",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "London football club that fired 30 shots at Dortmund yet only drew",
+   "topic": "sports",
+   "source": {
+    "title": "Dortmund’s Beier halts Arsenal charge after thunderbolt from Gyökeres ",
+    "url": "https://www.theguardian.com/football/2026/nov/24/arsenal-borussia-dortmund-champions-league-match-report",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "HEXED",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "clue": "Disney's teen-witch film, whose title means under a spell, though the critic found little magic",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hexed review – Disney’s witchy caper is a wicked disappointment",
+    "url": "https://www.theguardian.com/film/2026/nov/24/hexed-movie-review-disney",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HAMNETT",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Influencer who recreated Hugh Grant's Love Actually dance inside Downing Street",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham under fire over influencers’ No 10 reception after TikTok video row",
+    "url": "https://www.theguardian.com/politics/2026/nov/24/andy-burnham-influencers-no-10-reception-max-balegde-tiktok-explicit-lyrics",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MAHIR",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "clue": "Law student Mo, who faces a graduate and a hairdresser in the all-male Bake Off final",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The icing on the cake’: how Nigella saved Bake Off",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/nov/24/how-nigella-lawson-saved-bake-off",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "SALT",
+   "direction": "down",
+   "row": 6,
+   "col": 1,
+   "clue": "England batter, a natural partner for pepper, who helped flatten Australia's total",
+   "topic": "sports",
+   "source": {
+    "title": "Salt and Donald vaporise target as England crush Australia in 13.1 overs to win second T20",
+    "url": "https://www.theguardian.com/sport/2026/nov/24/salt-donald-blast-england-crushing-twenty20-victory-australia",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HAALAND",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "clue": "Manchester City's goal machine, left grumbling after a draw with Napoli",
+   "topic": "sports",
+   "source": {
+    "title": "Rayan Cherki magic denies Napoli but Manchester City’s struggles continue",
+    "url": "https://www.theguardian.com/football/2026/nov/24/manchester-city-napoli-champions-league-match-report",
+    "published_date": "2026-11-24"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "LORI",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "clue": "Jensen Huang's wife, whose name sounds like a British word for a big truck",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
+    "published_date": "2026-11-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "SALT"
+    },
+    {
+     "word": "1A",
+     "guess": "HOWAT"
+    },
+    {
+     "word": "7A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "8A",
+     "guess": "LORI"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "8A",
+     "guess": "LORI"
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "1A",
+     "guess": "ANNIE"
+    },
+    {
+     "word": "6D",
+     "guess": "SALT"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "5D",
+     "guess": "MAHIR"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "LORI"
+    },
+    {
+     "word": "7A",
+     "guess": "HAALAND"
+    },
+    {
+     "word": "4A",
+     "guess": "HAMNETT"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "HEXED"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "round": 5,
+ "date": "2026-12-30",
+ "solved": {
+  "sports_fan": 6,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.72,
+  "entertainment_fan": 5.62,
+  "current_affairs_fan": 5.58
+ },
+ "creator_version_used": 4,
+ "creator_version_saved": 5,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.834,
+  "entertainment_fan": 0.841,
+  "current_affairs_fan": 0.813
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "All three fans landed in the band (6, 6 and 5, against predictions of 5.72, 5.62 and 5.58), so overall difficulty needs no comment beyond what the refitted model already holds. The level 1 clues for people were fair: each fan solved the one from their own topic (IBEH, EMMELINE, LILLEY), and every off-topic attempt failed. The clear clue fault was JOLIE at level 2. It gave her job, her role and the film title, then added the French meaning of her name; it was rated 99 guessable, above all three level 3 clues, and every fan solved it with no letters. MAYO shows the level working better: one story detail plus one described association, solved by two fans and left blank by the current affairs fan at ____. The entertainment fan's DIGGER for LILLEY suggests that the quoted jargon ('the hard stuff', 'a hockey stick') may have obscured that a person's name was wanted, but one off-topic miss is too little to justify a rule.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.6337,
+   0.5232,
+   0.5863
+  ],
+  "own_topic": [
+   2.2789,
+   2.4364,
+   0.7253
+  ],
+  "headline_self": [
+   -0.0277,
+   0.0936,
+   0.7925
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0806,
+   0.0958,
+   0.6759
+  ],
+  "clue_overlap": [
+   0.0146,
+   -0.0264,
+   0.6866
+  ],
+  "directness": [
+   0.6632,
+   0.6371,
+   0.5435
+  ],
+  "off_x_directness": [
+   0.867,
+   0.8722,
+   0.7199
+  ],
+  "guessable": [
+   1.3073,
+   1.3577,
+   0.5107
+  ],
+  "length": [
+   0.3094,
+   0.3117,
+   0.417
+  ],
+  "crossings": [
+   0.2873,
+   0.2852,
+   0.4442
+  ],
+  "is_sports_fan": [
+   0.0207,
+   0.0546,
+   0.4498
+  ],
+  "is_entertainment_fan": [
+   0.0428,
+   0.1015,
+   0.4409
+  ],
+  "is_current_affairs_fan": [
+   0.0949,
+   -0.0253,
+   0.4404
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "revise",
+   "id": "R1",
+   "before": "In a level 2 clue, pair the story with one outside hint only: a definition, namesake, sound-alike, hidden word or meaning. Saying exactly what the answer is uses up that hint. Describe a namesake without giving the rest of their name.",
+   "text": "In a level 2 clue, add just one outside hint to the story: a namesake, sound-alike, hidden word or meaning. If the story half alone names the answer to outsiders, use a different story detail. Describe a namesake; never part-name it.",
+   "reason": "The rule was active, but a level 2 clue still read like a level 3 one. The old wording limited the outside hints without making the writer check whether the story half already gave the answer away. When it does, the added hint is redundant and there is nothing to work out.",
+   "evidence": "JOLIE's level 2 clue, 'Actress, her name French for 'pretty', who plays an opera diva in BBC Two's film Maria', was rated 99 guessable against 95 to 97 for the level 3 clues, and all three fans solved it from _____. MAYO's level 2 clue, with a little-known official and one sandwich-spread hint, was rated 80 and stayed distinct.",
+   "expectation": "In level 2 clues, the story half will not identify the answer to a general reader by itself, so the single outside hint will do real work. Each will read as clearly distinct from the level 3 clue for the same word, with no rival answers in the transcripts."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 5
+}

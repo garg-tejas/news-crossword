@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "eval-v5",
+ "news_date": "2026-11-25",
+ "grid": [
+  "#########",
+  "GOIAS##E#",
+  "###L#J#V#",
+  "#T#IMOGEN",
+  "WIT##L#R#",
+  "#D###I#T#",
+  "FARAGE#O#",
+  "#L#####N#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "GOIAS",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "clue": "Brazilian club Fluminense beat the day Ronaldinho played what looked like his last pro half",
+   "topic": "sports",
+   "source": {
+    "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? ",
+    "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ALI",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "clue": "Boxer, once Cassius Clay, who wandered onto a Broadway stage and played to empty seats",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom",
+    "url": "https://www.theguardian.com/film/2026/nov/25/jane-alexander-interview",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "EVERTON",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "clue": "Football club nicknamed the Toffees, first in the queue this season to seek new investment",
+   "topic": "sports",
+   "source": {
+    "title": "Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue",
+    "url": "https://www.theguardian.com/football/2026/nov/25/saudi-arabia-pif-newcastle-share-issue",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "JOLIE",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "Actress, whose name is French for 'pretty', now at peace over a French vineyard",
+   "topic": "entertainment",
+   "source": {
+    "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
+    "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TIDAL",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "clue": "Streaming service, named like a kind of wave, that is washing away robot-made songs",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+    "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "IMOGEN",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "clue": "Young Australian swing dancer who applied for over 200 jobs and landed none",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Hundreds of applications and no offers: the young Australians looking for work as economy hits perfect storm",
+    "url": "https://www.theguardian.com/business/2026/nov/26/hundreds-of-applications-no-offers-young-australians-looking-for-work-as-economy-hits-perfect-storm",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "WIT",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Conductor whose 24-minute Mahler movement can accompany GTA VI players mowing down alligators",
+   "topic": "entertainment",
+   "source": {
+    "title": "Steal a chopper listening to Liszt! I love how Grand Theft Auto VI went crazy for classical",
+    "url": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-yuja-wang-piano-mahler-sibelius-liszt",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "clue": "Nigel the veteran Leave campaigner, ready for another referendum fight",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ten years on … the Bad Boys of Brexit are back in town",
+    "url": "https://www.theguardian.com/politics/2026/nov/25/ten-years-on-the-bad-boys-of-brexit-are-back-in-town",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "2D",
+     "guess": "ALI"
+    },
+    {
+     "word": "1A",
+     "guess": "GOIAS"
+    },
+    {
+     "word": "3D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "4D",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "5D",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "WIT"
+    },
+    {
+     "word": "3D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "2D",
+     "guess": "ALI"
+    },
+    {
+     "word": "4D",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "5D",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "8A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ALI"
+    },
+    {
+     "word": "8A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "6A",
+     "guess": "IMOGEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TIDAL"
+    },
+    {
+     "word": "4D",
+     "guess": "JOLIE"
+    },
+    {
+     "word": "3D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

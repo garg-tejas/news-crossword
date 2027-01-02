@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "Q######D#",
+  "A#T####A#",
+  "NARUTO#L#",
+  "T#I##CAIN",
+  "A#O##E#C#",
+  "SINGHATEH",
+  "##D##N##O",
+  "##A#####W",
+  "########E"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "QANTAS",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "clue": "Flying-kangaroo airline facing a cheeky new challenger on home turf",
+   "topic": "current_affairs",
+   "source": {
+    "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+    "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DALICE",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "clue": "Haitian David of the novel The Slip, a boxing mentor who spins tall tales of sexual conquests",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+    "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "TRIONDA",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "clue": "World Cup ball, bought in miniature for a toddler, with a name hinting at three waves",
+   "topic": "sports",
+   "source": {
+    "title": " In the US, the 2026 World Cup already feels like little more than a moment in time",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "NARUTO",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Orange-clad cartoon ninja making a big splash on British teenagers' phones",
+   "topic": "entertainment",
+   "source": {
+    "title": "Popularity of Japanese anime and manga surges among British teenagers",
+    "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "OCEAN",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "clue": "Frank R&B star behind Blonde, slipping a surprise new song onto Instagram",
+   "topic": "entertainment",
+   "source": {
+    "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+    "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CAIN",
+   "direction": "across",
+   "row": 4,
+   "col": 6,
+   "clue": "Ashton butcher who has served the new PM and says to give 'the fella' a chance",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SINGHATEH",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "clue": "Sparta Prague player, Ebrima by name, who went it alone to score against Bournemouth",
+   "topic": "sports",
+   "source": {
+    "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+    "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8D",
+   "answer": "HOWE",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "clue": "Eddie, the former Magpies manager giving Craven Cottage the cold shoulder",
+   "topic": "sports",
+   "source": {
+    "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+    "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8D",
+     "guess": "HOWE"
+    },
+    {
+     "word": "7A",
+     "guess": "SINGHATEH"
+    },
+    {
+     "word": "4A",
+     "guess": "NARUTO"
+    },
+    {
+     "word": "1D",
+     "guess": "QANTAS"
+    },
+    {
+     "word": "3D",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "5D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "NARUTO"
+    },
+    {
+     "word": "5D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "8D",
+     "guess": "HOWE"
+    },
+    {
+     "word": "2D",
+     "guess": "DALICE"
+    },
+    {
+     "word": "1D",
+     "guess": "QANTAS"
+    },
+    {
+     "word": "3D",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "SINGHATEH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "QANTAS"
+    },
+    {
+     "word": "6A",
+     "guess": "CAIN"
+    },
+    {
+     "word": "4A",
+     "guess": "NARUTO"
+    },
+    {
+     "word": "5D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "8D",
+     "guess": "HOWE"
+    },
+    {
+     "word": "3D",
+     "guess": "TRIONDA"
+    },
+    {
+     "word": "7A",
+     "guess": "SINGHATEH"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

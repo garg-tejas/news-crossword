@@ -1,0 +1,127 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 8
+ },
+ "predicted": {
+  "sports_fan": 4.61,
+  "entertainment_fan": 4.63,
+  "current_affairs_fan": 4.96
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.459,
+  "entertainment_fan": 0.461,
+  "current_affairs_fan": 0.516
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was far too easy: all three personas solved 8/8 with no misses, against predictions of 4.6 to 5.0. The solve model has already been refitted on this (intercept +1.18, guessable +0.97), so overall difficulty is left to it. No clue drew a rival answer or a wrong guess, so there is no sign of unfairness to solvers. The one craft fault is that several level 2 clues stacked independent giveaways and so read like level 3. YEW had a churchyard tree plus a sound-alike, TWIXMAS had the festive in-between days plus a hidden chocolate bar, and DELILAH had Samson's barber plus a Tom Jones hit. Off-topic personas filled YEW and TWIXMAS with no crossing letters, while DELILAH always had one or two letters in place, so its evidence is weaker. With only one puzzle to go on, one narrow rule is enough.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   0.0,
+   1.179,
+   0.7968
+  ],
+  "own_topic": [
+   1.0,
+   1.3887,
+   0.8837
+  ],
+  "headline_self": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "clue_overlap": [
+   0.0,
+   0.0412,
+   0.6976
+  ],
+  "directness": [
+   0.5,
+   0.6686,
+   0.6619
+  ],
+  "off_x_directness": [
+   0.0,
+   0.2078,
+   0.9325
+  ],
+  "guessable": [
+   0.0,
+   0.9733,
+   0.7412
+  ],
+  "length": [
+   0.0,
+   -0.0956,
+   0.4738
+  ],
+  "crossings": [
+   0.0,
+   -0.0278,
+   0.4914
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.1,
+   0.4836
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.0987,
+   0.4833
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   0.0961,
+   0.4835
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "In a level 2 clue, pair the story with one outside hint only: a definition, a namesake, a sound-alike or a hidden word. Stacking two gives the answer away by accident and turns it into a level 3 clue. Keep the hint that is most fun.",
+   "reason": "Stacked hints leak the answer and blur level 2 into level 3, so the clue no longer matches its label.",
+   "evidence": "YEW (churchyard tree + sounds like its customer) was solved from ___ by the entertainment and current affairs fans. TWIXMAS (in-between days + hidden chocolate bar) was solved from a blank grid entry by the entertainment fan. DELILAH combined Samson's barber with a Tom Jones song.",
+   "expectation": "Level 2 clues will each carry a single outside hint alongside the story, will still point to one answer with no rival guesses in the transcripts, and will read as clearly distinct from the level 3 clue for the same word."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 1
+}

@@ -1,0 +1,1243 @@
+{
+ "proposed": 74,
+ "rejected_by_code": [
+  {
+   "answer": "ROSEBANK",
+   "why": "duplicate"
+  },
+  {
+   "answer": "JELLYCAT",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "STYLES",
+   "levels": [
+    "3"
+   ],
+   "why": "3: the article reports only one almond flat white, not flat whites bought all over Melbourne."
+  },
+  {
+   "answer": "CIBI",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the 'one letter off a digital radio ID' wordplay is unintelligible."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ARTETA",
+   "article": "a02",
+   "topic": "sports",
+   "clues": {
+    "2": "Football manager who wants 100 points, having helped Guardiola reach that mark",
+    "3": "Arsenal manager setting his champions a target of 100 league points"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FERNANDES",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "2": "Midfield captain whose club triggered a clause to stop him leaving for free",
+    "3": "Portuguese captain Manchester United have just tied down until 2028"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 72,
+    "3": 93
+   }
+  },
+  {
+   "answer": "REDKNAPP",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "2": "Pundit who blamed Pochettino's softer side on bracelets, haircut and high-fives",
+    "3": "Ex-Liverpool midfielder turned pundit who says Pochettino has gone soft"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 90,
+    "3": 82
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club visiting for Pochettino's first home game as Manchester United boss",
+    "3": "London club, the Bees, heading to Old Trafford to face Pochettino's new side"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 25,
+    "3": 88
+   }
+  },
+  {
+   "answer": "LYON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "2": "Spin bowler with 577 Test wickets who gave up booze but looks set to miss out",
+    "3": "Veteran Australian off-spinner facing the axe before the New Zealand Test"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "GABBA",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricket ground where England bowled Australia out for just 108",
+    "3": "Brisbane cricket ground where English tourists, for once, gave Australia a hiding"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "ALONSO",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Football manager who stuck by his defender after a loose-lipped French interview",
+    "3": "Spanish Chelsea boss left glum after a fourth defeat in five games"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.0
+   },
+   "guessable": {
+    "2": 40,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club whose own fans told a defender he wasn't welcome",
+    "3": "London club beaten 3-2 on a foggy Friday night at Nottingham Forest"
+   },
+   "quality": {
+    "2": 1.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 15,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SPURS",
+   "article": "a40",
+   "topic": "sports",
+   "clues": {
+    "2": "Football team whose boss may replay their own misery to gee them up",
+    "3": "North London side heading back to Sunderland, scene of De Zerbi's gloomy debut"
+   },
+   "quality": {
+    "2": 1.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 35,
+    "3": 90
+   }
+  },
+  {
+   "answer": "NETFLIX",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Streaming service serving up six original helpings of festive fluff",
+    "3": "Streaming giant behind A Christmas Prince and its cosy holiday successors"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 98
+   }
+  },
+  {
+   "answer": "QUAID",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor described as romcom royalty, now starring in A Dog's Perfect Christmas",
+    "3": "Dennis, the star of The Parent Trap, now making a festive dog movie"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 45,
+    "3": 97
+   }
+  },
+  {
+   "answer": "STYLES",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Pop star whose red short shorts had all of Melbourne on the lookout"
+   },
+   "quality": {
+    "2": 3.5
+   },
+   "guessable": {
+    "2": 85
+   }
+  },
+  {
+   "answer": "BRIDGERS",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer-songwriter who locks away fans' phones before playing under a giant dome",
+    "3": "American singer of Punisher fame who has banned phones from her arena tour"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "CORRIN",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor playing Elizabeth Bennet opposite a ginger Mr Darcy",
+    "3": "Star of The Crown, once its Diana, now lacing up as Lizzy Bennet"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DARCY",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Period drama hero now being played as a redhead by Jack Lowden",
+    "3": "Austen gentleman whom Colin Firth made famous in a dripping shirt"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 4.0
+   },
+   "guessable": {
+    "2": 93,
+    "3": 99
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Author whose ghost tale is Mark Gatiss's latest spooky Christmas treat",
+    "3": "Victorian novelist, more or less played by Martin Freeman, who meets a real ghost"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CONCORDE",
+   "article": "a33",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Aircraft whose old seats greet visitors to a Hollywood film-set warehouse",
+    "3": "Supersonic airliner whose seats are a set-builder's favourite keepsake"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MARVEL",
+   "article": "a21",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Film studio setting fans more homework before Avengers: Doomsday",
+    "3": "Superhero studio whose loose ends have fans swotting up on the multiverse"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "NIGHY",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Actor who calls himself a \"big, big\" customer of a cuddly toy brand",
+    "3": "Love Actually's ageing rocker, now revealed as a soft toy devotee"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 25,
+    "3": 96
+   }
+  },
+  {
+   "answer": "HARRODS",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Department store opening a brunch cafe where diners can buy cuddly food",
+    "3": "Knightsbridge store where grown-ups are booking brunch with soft toys"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 65,
+    "3": 75
+   }
+  },
+  {
+   "answer": "JELLYCAT",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Toy brand whose cuddly croissants and teabags have adults hooked",
+    "3": "British maker of soft toys that grown-ups now dangle from designer handbags"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 4.0
+   },
+   "guessable": {
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "POUNDLAND",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Budget retailer whose staff face an anxious Christmas under administrators",
+    "3": "High street discounter, owner of the Dealz chain, now seeking a buyer"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 55,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHANEL",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Luxury brand among the creditors of collapsed Australian store David Jones",
+    "3": "French fashion house of No 5 fame, left $5.7m short by a department store"
+   },
+   "quality": {
+    "2": 1.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 20,
+    "3": 99
+   }
+  },
+  {
+   "answer": "ROSEBANK",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Oilfield that has nearly 100 Labour MPs writing to the prime minister",
+    "3": "Disputed North Sea drilling project splitting Labour down the middle"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Political leader caught between rival MPs' letters over North Sea drilling",
+    "3": "Prime minister, once Manchester's mayor, facing a sticky choice over oil"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ORWELL",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Author whose \"memory hole\" a Meta whistleblower likened to gagging clauses",
+    "3": "Writer of 1984, honoured by a London lecture on secrecy deals"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 96,
+    "3": 99
+   }
+  },
+  {
+   "answer": "PIZZA",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Food ordered by an AI agent in a British first for cardless shopping",
+    "3": "Italian dish that a chatbot has bought from Papa John's without a bank card"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 98
+   }
+  },
+  {
+   "answer": "GATWICK",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Airport from which Norse's planned flights to Thailand will not be leaving",
+    "3": "Sussex airport losing long-haul routes as a Norwegian budget airline folds"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MILK",
+   "article": "a08",
+   "topic": "other",
+   "clues": {
+    "2": "Drink that Britons are now buying less of than at any time in 52 years",
+    "3": "Doorstep drink losing ground in British fridges to oat alternatives"
+   },
+   "quality": {
+    "2": 3.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "ALOYSIUS",
+   "article": "a01",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Teddy bear toted by a floppy-fringed Oxford toff in ITV's lavish 1981 Evelyn Waugh serial",
+    "2": "Brideshead teddy bear, hailed again among costume-drama joys, who shares a name with a Jesuit saint"
+   },
+   "quality": {
+    "1": 3.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 98,
+    "2": 99
+   }
+  },
+  {
+   "answer": "ECHOBELLY",
+   "article": "a03",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Britpop band, back as a duo, who say they out-partied Oasis on their 1994 US travels",
+    "2": "Reunited Britpop band whose name suggests a rumbling tummy in an empty room"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "MELWAYS",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Pre-GPS Melbourne street directory that Harry Styles seemed to be speed-reading on foot",
+    "2": "Street directory evoked by Styles's city wanderings, its name blending Melbourne with its roads"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70
+   }
+  },
+  {
+   "answer": "CIBI",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Collingwood cafe that had to ban photos after Harry Styles dropped in for a Japanese breakfast"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 8
+   }
+  },
+  {
+   "answer": "PENRITE",
+   "article": "a07",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Engine oil brand whose Instagram proved Harry Styles really did top up a Hyundai in Melbourne",
+    "2": "Oil brand that snapped Styles filling up a hatchback: a writing tool followed by 'correct', in sound"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 80
+   }
+  },
+  {
+   "answer": "EPCOT",
+   "article": "a11",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Disney World park evoked by the giant white dome hanging over Phoebe Bridgers' phone-free stage",
+    "2": "Florida park with a famous sphere, recalled by Bridgers' dome; its initials mean a future community"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 99
+   }
+  },
+  {
+   "answer": "HOLIDAZE",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "'In a ___', Netflix romcom where Maddie Ziegler is stuck reliving the same cabin Christmas",
+    "2": "Last word of Maddie Ziegler's time-loop Netflix film title, a festive season spelt to sound woozy"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80
+   }
+  },
+  {
+   "answer": "MAELYN",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Restless heroine Maddie Ziegler plays, trapped reliving Christmas until she trusts her gut",
+    "2": "Ziegler's time-looped Christmas heroine, whose name sounds like the fifth month plus 'Lynn'"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55
+   }
+  },
+  {
+   "answer": "PADALECKI",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Gilmore Girls heartthrob playing a rock star who needs Leighton Meester as his festive bodyguard",
+    "2": "Actor Jared of Supernatural fame, guarded by Leighton Meester in a Netflix Christmas film"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 92,
+    "2": 99
+   }
+  },
+  {
+   "answer": "PEREL",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Belgian psychotherapist who turned a chicken-shop chat show's farewell into a therapy session",
+    "2": "Relationship guru Esther, last guest of Amelia Dimoldenberg, sounding much like a sea gem"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 96
+   }
+  },
+  {
+   "answer": "GNOD",
+   "article": "a29",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Experimental noise act that a Lancashire ballad singer joins when not at harvest festivals",
+    "2": "Noisy band who team up with folk singer Jennifer Reid; sounds like a yes made with the head"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55
+   }
+  },
+  {
+   "answer": "MEANTIME",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Early Mike Leigh film for which the retiring director confesses he has a soft spot",
+    "2": "Mike Leigh's favourite-ish film, as he picks among his 'children'; its title means 'for now'"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 75
+   }
+  },
+  {
+   "answer": "MIKADO",
+   "article": "a27",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Comic opera whose making fills Topsy-Turvy, Mike Leigh's own choice of film last Christmas",
+    "2": "Gilbert and Sullivan opera behind the Leigh romp he rewatched, named for a Japanese emperor"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 90,
+    "2": 99
+   }
+  },
+  {
+   "answer": "GOODCHILD",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crotchety Francis, Martin Freeman's thinly veiled Charles Dickens in a festive ghost story",
+    "2": "Freeman's ghost-meeting Francis in The Bride's Chamber, a name suggesting a well-behaved youngster"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 50
+   }
+  },
+  {
+   "answer": "DINGWALL",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Highland town whose League One footballers have rattled in 102 goals this season",
+    "2": "Home town of Ross County's goal machine; its name sounds like a bell's ring plus a barrier"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "STRANRAER",
+   "article": "a14",
+   "topic": "sports",
+   "clues": {
+    "1": "Scottish club that Lewis Reid played for before joining Ross County's goal-crazy squad",
+    "2": "South-west Scottish ferry town, former club of a goal-happy Ross County player"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 85
+   }
+  },
+  {
+   "answer": "AZAZ",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Southampton playmaker Finn who ran the length of the pitch to mock-cry at his old Boro fans",
+    "2": "Saints scorer whose cry-baby jig riled Middlesbrough; his short name is A to Z, twice trimmed"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ECKERT",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Southampton manager who removed a box of tissues planted at the post-Boro press conference",
+    "2": "German Saints boss Tonda, shocked by a tissue box after beating Boro in the Spygate rematch"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 70,
+    "2": 85
+   }
+  },
+  {
+   "answer": "TISSUES",
+   "article": "a10",
+   "topic": "sports",
+   "clues": {
+    "1": "Boxed items placed before the managers as a cheeky dig after Southampton beat Middlesbrough",
+    "2": "Paper hankies left for the bosses after Saints' win, as if someone was expected to blub"
+   },
+   "quality": {
+    "1": 3.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92
+   }
+  },
+  {
+   "answer": "GABBATOIR",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Grim nickname of the Brisbane cricket ground where England's bowlers turned the tables",
+    "2": "Brisbane ground's nickname, blending its short name with a slaughterhouse, as England won there"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 93
+   }
+  },
+  {
+   "answer": "OVERTON",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Surrey's giant Devonian quick who took five for 12 as England skittled Australia in a T20",
+    "2": "England's Jamie, whose five-wicket haul flipped the Gabba; his name starts like six balls"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "VULTURE",
+   "article": "a41",
+   "topic": "sports",
+   "clues": {
+    "1": "Bird naming the Brisbane street where, for once, the locals had slim pickings against England",
+    "2": "Scavenging bird whose namesake street by the Gabba saw little for Australian fans to feast on"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "SANDPAPER",
+   "article": "a35",
+   "topic": "sports",
+   "clues": {
+    "1": "Abrasive item Cameron Bancroft was caught with, now reopened for an Australian cricket forum",
+    "2": "Rough sheet used on a Cape Town cricket ball, as DIY smoothers use it on wood"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 92,
+    "2": 99
+   }
+  },
+  {
+   "answer": "GQEBERHA",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "South African city where spinner Nathan Lyon was dropped for a seamer in a soggy Test",
+    "2": "Wet Test venue where Lyon sat out: the city formerly called Port Elizabeth"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 95
+   }
+  },
+  {
+   "answer": "TWEAKER",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Cricket slang for a spin bowler, a specialist Australia's selectors now often do without",
+    "2": "Slang for Nathan Lyon's type of bowler, who gives the ball a little twist, or a fine adjuster"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 50,
+    "2": 75
+   }
+  },
+  {
+   "answer": "SWEPSON",
+   "article": "a05",
+   "topic": "sports",
+   "clues": {
+    "1": "Queensland legspinner Mitchell who out-bowled Nathan Lyon in Sydney as the veteran's place wobbled",
+    "2": "Legspinner who upstaged Lyon this week; his surname starts like a broom's past action"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 90
+   }
+  },
+  {
+   "answer": "EMEGHA",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Young striker from Strasbourg whose two goals off the bench couldn't save Chelsea at Forest",
+    "2": "Chelsea substitute Emmanuel, scorer of a vain double in the Nottingham fog"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 88
+   }
+  },
+  {
+   "answer": "BRACELETS",
+   "article": "a06",
+   "topic": "sports",
+   "clues": {
+    "1": "Wrist adornments Jamie Redknapp cites as a sign Pochettino has lost his old toughness",
+    "2": "Bangle-like items that, with a haircut, made a pundit doubt United's new boss is still hard"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 70,
+    "2": 70
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Man United goalkeeper whose fumble of a simple high ball gifted Sporting a late draw",
+    "2": "United keeper Senne, on red alert after a Lisbon howler, with Brentford next at Old Trafford"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "SLEGERS",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "1": "Dutch coach who won Arsenal Women a Champions League, then left after six straight home draws",
+    "2": "Departing Arsenal Women boss Renée, who beat Barcelona in the 2025 final in Lisbon"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 95
+   }
+  },
+  {
+   "answer": "WATERSURE",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Bill discount scheme that firms will now use state data to offer 250,000 more English homes",
+    "2": "Support scheme for hefty utility bills, its name promising certainty about what flows from taps"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 35,
+    "2": 70
+   }
+  },
+  {
+   "answer": "JACKDAW",
+   "article": "a31",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gasfield cited by Scottish Labour's leader as a different decision from the Rosebank oil row",
+    "2": "North Sea gas project sharing its name with a small, thieving member of the crow family"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 95
+   }
+  },
+  {
+   "answer": "FOOKES",
+   "article": "a13",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Monmouthshire MP Catherine, who rounded up colleagues' signatures against a giant oilfield",
+    "2": "Labour MP behind the anti-Rosebank letter, who says the PM is a good listener"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 1.0
+   },
+   "guessable": {
+    "1": 50,
+    "2": 30
+   }
+  },
+  {
+   "answer": "ROUGH",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Yorkshire-coast gas store that Centrica's boss wants ministers to help save from closure",
+    "2": "Offshore gas storage site facing a bumpy future, and named accordingly"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ATWICK",
+   "article": "a19",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "East Yorkshire gas storage site that SSE says will shut next summer without state support",
+    "2": "SSE's threatened gas store, whose name is a preposition followed by a candle's string"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80
+   }
+  },
+  {
+   "answer": "NORSE",
+   "article": "a30",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Low-cost long-haul airline that told stranded flyers to ask airport desks as it went bust",
+    "2": "Bankrupt Norwegian carrier whose name recalls the Vikings and their mythology"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "DEALZ",
+   "article": "a12",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sister chain of Poundland, caught up as the budget retailer heads into administration",
+    "2": "Poundland's sibling shops, named like bargains with a slangy final letter"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 80,
+    "2": 90
+   }
+  },
+  {
+   "answer": "SKIMS",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Kim Kardashian's underwear brand, left more than $1m short by David Jones's collapse",
+    "2": "Shapewear label owed by an Australian store; its name could mean reads quickly"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 99,
+    "2": 95
+   }
+  },
+  {
+   "answer": "SABA",
+   "article": "a04",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Fashion label with booths inside David Jones, owed $1.7m when the Australian chain collapsed",
+    "2": "Concession brand stung by David Jones's debts, sharing its name with a tiny Dutch Caribbean isle"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75
+   }
+  },
+  {
+   "answer": "TRUELAYER",
+   "article": "a36",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "London payments firm that let an AI bot buy Papa John's pizzas without any bank card",
+    "2": "Fintech behind a cardless pizza first, its name suggesting a genuine hen or coating"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a17",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Meta's new AI shopping assistant, signing up M&S and Currys in time for Black Friday",
+    "2": "Meta's helper that promises to do your Christmas shopping, named like an artist's inspiration"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 50,
+    "2": 90
+   }
+  },
+  {
+   "answer": "KIDULT",
+   "article": "a22",
+   "topic": "other",
+   "clues": {
+    "2": "Trend label for over-18 toy buyers, a mash-up of child and grown-up"
+   },
+   "quality": {
+    "2": 3.5
+   },
+   "guessable": {
+    "2": 97
+   }
+  },
+  {
+   "answer": "AVONMOUTH",
+   "article": "a26",
+   "topic": "other",
+   "clues": {
+    "2": "Flood-prone site of a disputed datacentre, where Bristol's river meets the Severn"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 97
+   }
+  }
+ ]
+}

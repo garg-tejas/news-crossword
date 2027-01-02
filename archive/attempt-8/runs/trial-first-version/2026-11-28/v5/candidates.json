@@ -1,0 +1,1344 @@
+{
+ "proposed": 77,
+ "rejected_by_code": [],
+ "rejected_by_verifier": [
+  {
+   "answer": "LEEDS",
+   "levels": [
+    "3"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DYLAN",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DIVOT",
+   "levels": [
+    "2"
+   ],
+   "why": "The article does not say the divot goal was scored against United."
+  },
+  {
+   "answer": "LAMMENS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "IRAOLA",
+   "levels": [
+    "2"
+   ],
+   "why": "The wordplay is faulty: anger is 'ire', not 'Ira', unless a Latin or Spanish word is signalled."
+  },
+  {
+   "answer": "SLEGERS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "ACKROYD",
+   "levels": [
+    "2"
+   ],
+   "why": "The Ghostbusters star is Dan Aykroyd, not Ackroyd, so the names differ."
+  },
+  {
+   "answer": "BILLIARDS",
+   "levels": [
+    "2"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "HUISH",
+   "levels": [
+    "2"
+   ],
+   "why": "Huish is usually said 'HEW-ish', so it does not rhyme with 'wish'."
+  }
+ ],
+ "pool": [
+  {
+   "answer": "MESSI",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "Argentine forward whose Inter Miami were dumped out of the playoffs in stoppage time",
+    "3": "Eight-time Ballon d'Or winner left pondering his future after Miami's title defence fizzled"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 92,
+    "3": 97
+   }
+  },
+  {
+   "answer": "RUSSELL",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Driver who let his Qatar pole lap answer Verstappen's \"absolute joke\" jibe",
+    "3": "British Mercedes driver who swapped a war of words for top spot on the Qatar grid"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "HAMILTON",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Ferrari driver who struggled to ninth on the grid in Qatar",
+    "3": "Seven-time world champion left more than a second off the pace in his red car in Qatar"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 85,
+    "3": 96
+   }
+  },
+  {
+   "answer": "NORRIS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "McLaren driver who qualified third in Qatar, one place ahead of his teammate",
+    "3": "British racer, 2025 world champion, who had to settle for third on the Qatar grid"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FERRARI",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Racing team whose two drivers could manage only seventh and ninth on the Qatar grid",
+    "3": "Italian team with the prancing horse, left trotting well behind in Qatar qualifying"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 97
+   }
+  },
+  {
+   "answer": "BOTHAM",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "2": "Cricket all-rounder and wine seller who has just become a great-grandfather",
+    "3": "Hero of the 1981 Ashes, now in the Lords, who had to be explained to a young American"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a33",
+   "topic": "sports",
+   "clues": {
+    "2": "London football club six points clear despite a wobble of back-to-back draws",
+    "3": "Title-chasing Gunners whose rivals are huffing and puffing to keep up"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 95
+   }
+  },
+  {
+   "answer": "LEEDS",
+   "article": "a34",
+   "topic": "sports",
+   "clues": {
+    "2": "Yorkshire club whose fans are dreaming of Europe after thumping Coventry 3-0"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 82
+   }
+  },
+  {
+   "answer": "BRENTFORD",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "London football club that waited 89 years to win again at Old Trafford",
+    "3": "The Bees, a club whose sting left Manchester United four goals down at home"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 88
+   }
+  },
+  {
+   "answer": "EVERTON",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "2": "Football club managed by David Moyes, preparing to face its Merseyside neighbours",
+    "3": "The Toffees, a team hoping to end a sticky record in the derby with Liverpool"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "MAGUIRE",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "2": "United defender who headed against the bar, then was skipped past for the opening goal",
+    "3": "England centre-back with a famously large head, which hit the bar but couldn't save United"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DENCH",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor, 91, who would sooner make comedy lips from Babybel wax than answer questions",
+    "3": "Dame of stage and screen, Bond's first female M, quizzed by friends about her cheeky parrot"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 55,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SKYFALL",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Bond film whose final day of shooting earned Judi Dench a huge portrait of herself",
+    "3": "007 film with an Adele theme song, which left its M with a giant painting to take home"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BONO",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Singer leading an Irish quartet through new songs and old classics at Tate Modern",
+    "3": "U2 frontman, rarely seen without shades, bringing the noise to an art gallery"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 88,
+    "3": 97
+   }
+  },
+  {
+   "answer": "CHRISTIE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Novelist who vanished for 11 days and turned up dancing the Charleston in Harrogate",
+    "3": "Queen of Crime whose own disappearing act is being turned into a film"
+   },
+   "quality": {
+    "2": 4.0,
+    "3": 4.0
+   },
+   "guessable": {
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "POIROT",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Fictional detective getting a hot young makeover for the screen",
+    "3": "Belgian sleuth with famous little grey cells, now looking surprisingly youthful on screen"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 60,
+    "3": 96
+   }
+  },
+  {
+   "answer": "TWILIGHT",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Vampire saga that author John Green says he loves \"without apology\"",
+    "3": "Saga of Bella and Edward, proudly adored by the author of The Fault in Our Stars"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 25,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DYLAN",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "3": "Nobel-winning songwriter of Blowin' in the Wind, still sounding vital and rugged"
+   },
+   "quality": {
+    "3": 3.0
+   },
+   "guessable": {
+    "3": 98
+   }
+  },
+  {
+   "answer": "MADDEN",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Actor playing a dishy but suspect defence secretary in the thriller Trinity",
+    "3": "Scottish star of Bodyguard, back on Netflix as a politician you may not want to trust"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 35,
+    "3": 80
+   }
+  },
+  {
+   "answer": "TARANTINO",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "2": "Writer of the new Cliff Booth film, who handed the directing to David Fincher",
+    "3": "Pulp Fiction film-maker whose stuntman from Once Upon a Time in Hollywood rides again"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BURNHAM",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Prime minister who insists he alone holds the pen on a 10-year blueprint",
+    "3": "Former Manchester mayor now at No 10, plotting a whole decade ahead"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 40,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ARNAULT",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "French luxury tycoon, 77, who may keep his children waiting for the top job until he is 95",
+    "3": "LVMH boss nicknamed the \"wolf in cashmere\", whose heirs are said to be circling"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 75,
+    "3": 75
+   }
+  },
+  {
+   "answer": "FEDERER",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Swiss tennis champion who knocks up with France's richest man",
+    "3": "Winner of 20 Grand Slams who serves as a tennis partner to a luxury billionaire"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "TIFFANY",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Jewellery brand in the luxury empire that a French family may be squabbling over",
+    "3": "Jeweller of little blue boxes, one gem in the crown that Arnault's children might inherit"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "MUSK",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Tech billionaire facing scrutiny after spending millions to help Trump win",
+    "3": "Space X boss and world's richest man, who may find Congress less than starry-eyed"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 97,
+    "3": 99
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Christmas dinner vegetables left smaller than usual by a thirsty summer",
+    "3": "Divisive festive greens from Brussels, coming up short on plates this year"
+   },
+   "quality": {
+    "2": 3.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 80,
+    "3": 98
+   }
+  },
+  {
+   "answer": "POSTBOX",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Red roadside fixture that vanished from a Devon village, leaving residents to drive off",
+    "3": "Royal Mail fixture that a village can't get back because the ground is too stony"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 2.5
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "WHATSAPP",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Messaging app a restaurant concierge trusts for bookings more than any AI bot",
+    "3": "Green-logo messaging service a top-table fixer prefers to swarming booking bots"
+   },
+   "quality": {
+    "2": 2.5,
+    "3": 3.0
+   },
+   "guessable": {
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TOYOTA",
+   "article": "a14",
+   "topic": "current_affairs",
+   "clues": {
+    "2": "Carmaker held up as a model for ministers because it listens to its workers",
+    "3": "Japanese maker of the Prius, offered to Downing Street as a lesson in how to steer"
+   },
+   "quality": {
+    "2": 2.0,
+    "3": 3.5
+   },
+   "guessable": {
+    "2": 25,
+    "3": 95
+   }
+  },
+  {
+   "answer": "DIVOT",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Loose lump of turf credited with a goal in Manchester United's chaotic night in Lisbon"
+   },
+   "quality": {
+    "1": 3.5
+   },
+   "guessable": {
+    "1": 82
+   }
+  },
+  {
+   "answer": "ZIRKZEE",
+   "article": "a16",
+   "topic": "sports",
+   "clues": {
+    "1": "Manchester United forward, given a rare run as a No 9, who scuffed an early chance against Brentford",
+    "2": "United's Dutch No 9 who fluffed a chance v Brentford; his name has two Zs and ends like a bee's buzz"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 45,
+    "2": 80
+   }
+  },
+  {
+   "answer": "LAMMENS",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Manchester United's Belgian goalkeeper, beaten from 20 yards by a shot hit right at him"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 55
+   }
+  },
+  {
+   "answer": "FRED",
+   "article": "a38",
+   "topic": "sports",
+   "clues": {
+    "1": "Devilish Manchester United mascot who got a high five on the new boss's miserable home debut",
+    "2": "United's scarlet mascot, high-fived before a 4-0 drubbing; he shares a name with a Flintstone"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95
+   }
+  },
+  {
+   "answer": "LUSAIL",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Qatari circuit where a British Mercedes driver stormed to pole after a war of words",
+    "2": "Qatar's Grand Prix track; its name sounds like a boat's canvas with a 'Lou' in front"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65
+   }
+  },
+  {
+   "answer": "HADJAR",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "French Red Bull driver who qualified fifth in Qatar, one place ahead of his famous team-mate",
+    "2": "Red Bull's young Frenchman who outqualified a champion in Qatar; his name starts like 'had'"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 50,
+    "2": 55
+   }
+  },
+  {
+   "answer": "HALDEN",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian town by the Swedish border where a Palace striker grew up trailing his goalscoring parents",
+    "2": "Border town in Norway where a Palace forward learned the game; sounds like a 'hall' plus a 'den'"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 65
+   }
+  },
+  {
+   "answer": "SCORPION",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Flashy type of kick with which a Crystal Palace striker laid on a goal at Coventry",
+    "2": "Crystal Palace assist at Coventry named after a creature with a sting in its tail"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 92
+   }
+  },
+  {
+   "answer": "KRONER",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Norwegian money: a Crystal Palace striker set out to raise a million of them for charity",
+    "2": "Currency a Palace forward is collecting for a Norway charity; sounds like old-style singers"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 85,
+    "2": 92
+   }
+  },
+  {
+   "answer": "MOUSTACHE",
+   "article": "a21",
+   "topic": "sports",
+   "clues": {
+    "1": "Neatly manicured feature that gives away a Norwegian striker holding up a Palace scarf",
+    "2": "Well-groomed growth on a new Palace striker, found just between his nose and his top lip"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 95
+   }
+  },
+  {
+   "answer": "IRAOLA",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Liverpool head coach who once captained Athletic Bilbao and now faces his first Merseyside derby"
+   },
+   "quality": {
+    "1": 2.0
+   },
+   "guessable": {
+    "1": 70
+   }
+  },
+  {
+   "answer": "OYARZABAL",
+   "article": "a32",
+   "topic": "sports",
+   "clues": {
+    "1": "Basque forward handed his Real Sociedad debut by the manager who now runs Everton",
+    "2": "Spain forward blooded at Sociedad by Everton's boss; a Z sits in the middle of his long name"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 70
+   }
+  },
+  {
+   "answer": "WISDEN",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Yellow-covered cricket almanac whose best-of tables still bristle with Botham's feats",
+    "2": "Cricket's annual bible, full of Botham's records; its name starts like the quality a sage has"
+   },
+   "quality": {
+    "1": 3.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 87,
+    "2": 95
+   }
+  },
+  {
+   "answer": "HOGG",
+   "article": "a27",
+   "topic": "sports",
+   "clues": {
+    "1": "Australian fast bowler who quipped that England's captain had a degree in people",
+    "2": "Aussie quick famed for a quip about Brearley; his name sounds like a greedy farm animal"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55
+   }
+  },
+  {
+   "answer": "SLEGERS",
+   "article": "a39",
+   "topic": "sports",
+   "clues": {
+    "1": "Dutch manager who won Arsenal women the Champions League, then left after a run of home draws"
+   },
+   "quality": {
+    "1": 1.5
+   },
+   "guessable": {
+    "1": 40
+   }
+  },
+  {
+   "answer": "BABYBEL",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Little waxed cheese whose red coat Judi Dench moulded into comedy lips to dodge an interview",
+    "2": "Snack cheese that gave a Dame fake red lips; its name sounds like an infant's chime"
+   },
+   "quality": {
+    "1": 4.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 95,
+    "2": 95
+   }
+  },
+  {
+   "answer": "SWEETIE",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Judi Dench's pet parrot, taught by persons unknown to come out with some bizarro things",
+    "2": "Dench's talking parrot, whose sugary name is what you might call a darling or a boiled treat"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 20,
+    "2": 85
+   }
+  },
+  {
+   "answer": "POPCORN",
+   "article": "a02",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Toffee-coated snack that a 91-year-old acting Dame crammed into her mouth as a personal challenge",
+    "2": "Cinema nibble, toffee-flavoured, that a Dame stuffed in her cheeks; its kernels go bang"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 96
+   }
+  },
+  {
+   "answer": "NEELE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "False name a missing crime writer used at a Harrogate hotel, borrowed from her husband's lover",
+    "2": "Alias of a vanished mystery author in Harrogate; sounds just like getting down on one knee"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 60
+   }
+  },
+  {
+   "answer": "ACKROYD",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Victim in the title of the 1926 masterpiece Agatha Christie published in her worst year"
+   },
+   "quality": {
+    "1": 3.0
+   },
+   "guessable": {
+    "1": 85
+   }
+  },
+  {
+   "answer": "HARROGATE",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Yorkshire spa town where a missing Agatha Christie danced the Charleston under a false name",
+    "2": "Spa town where a vanished author turned up; its name ends in an entrance to a field"
+   },
+   "quality": {
+    "1": 3.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 92,
+    "2": 97
+   }
+  },
+  {
+   "answer": "BILLIARDS",
+   "article": "a24",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Table game a famous crime writer played at a spa hotel while police hunted for her"
+   },
+   "quality": {
+    "1": 2.5
+   },
+   "guessable": {
+    "1": 35
+   }
+  },
+  {
+   "answer": "ZUGSPITZE",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bavarian mountain with a glacier, where a comedian pondered the climate on a Channel 4 travelogue",
+    "2": "Germany's Alpine peak on 'Griff Across the Alps'; its name starts like a train in German"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80
+   }
+  },
+  {
+   "answer": "CRAWLEY",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "British cinematographer whose Oscar came for filming The Brutalist in revived VistaVision",
+    "2": "Oscar-winning cameraman of The Brutalist; shares a name with a Sussex town and Downton's family"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 15,
+    "2": 75
+   }
+  },
+  {
+   "answer": "THERANOS",
+   "article": "a20",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Disgraced blood-testing firm whose boss gave a comedian unlimited access for a documentary",
+    "2": "Elizabeth Holmes's fallen company, its name a blend of 'therapy' and 'diagnosis'"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 80,
+    "2": 85
+   }
+  },
+  {
+   "answer": "MINOTAUR",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Russian director's noir about a mini-oligarch, his first film for almost a decade",
+    "2": "Zvyagintsev's new thriller, named after a bull-headed beast that lurked in a maze"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 15,
+    "2": 85
+   }
+  },
+  {
+   "answer": "HEXED",
+   "article": "a28",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Disney's new film in which young Billie is swept from suburbia into a world of witches",
+    "2": "Disney witch film whose title means under a spell, or sounds like a six-sided start"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "NEMESIS",
+   "article": "a04",
+   "topic": "entertainment",
+   "clues": {
+    "1": "What author John Green calls Indiana's lieutenant governor, against his publicist's wishes",
+    "2": "Word for a sworn foe, borrowed from a Greek goddess of payback, that John Green pins on a politician"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 40,
+    "2": 95
+   }
+  },
+  {
+   "answer": "DECKER",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Submarine officer in Netflix's Trinity, played by Gugu Mbatha-Raw, who uncovers a cover-up",
+    "2": "Navy heroine of the thriller Trinity, whose name could suit a two-storey London bus"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 10,
+    "2": 65
+   }
+  },
+  {
+   "answer": "FOGARTY",
+   "article": "a26",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Emma, whose gentle friendship with Colin Farrell is the subject of the film The Slightest Touch",
+    "2": "Colin Farrell's friend in an HBO film about a Dublin race; her name begins in a thick mist"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 10,
+    "2": 55
+   }
+  },
+  {
+   "answer": "CAPARROSA",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Maya village in eastern Guatemala where the late rains have left the maize just inches high",
+    "2": "Parched Guatemalan village whose name starts like a cloak and ends like a pink bloom in Spanish"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 1.5
+   },
+   "guessable": {
+    "1": 3,
+    "2": 30
+   }
+  },
+  {
+   "answer": "CANICULA",
+   "article": "a01",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Name for the dry spell that traditionally splits Central America's six-month rainy season",
+    "2": "Midsummer dry spell in Guatemala, named from the Latin for a little dog, after the Dog Star"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 55
+   }
+  },
+  {
+   "answer": "FACEWATCH",
+   "article": "a05",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Shop security system whose alert led Sainsbury's staff to march out an innocent former teacher",
+    "2": "Camera system used against shoplifters; its name pairs the front of your head with a lookout"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 50,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ODDBOX",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Retailer of wonky fruit and veg that is getting an awful lot of stunted sprouts this winter",
+    "2": "Rescuer of misshapen veg, whose name suggests a peculiar container"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 65,
+    "2": 80
+   }
+  },
+  {
+   "answer": "BRASSICA",
+   "article": "a08",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Plant family, cabbage and cauliflower included, that suffered in a parched British summer",
+    "2": "Botanical group of the Christmas sprout; it begins with a yellow metal alloy"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85
+   }
+  },
+  {
+   "answer": "RESY",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Restaurant booking platform that banned AI bots after they swarmed to snap up every table",
+    "2": "Table-booking app that shut out bots; its name is a clipped, chummy form of 'reservation'"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 60
+   }
+  },
+  {
+   "answer": "MUSE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Meta's new AI assistant, which can pester restaurants for a table on your behalf",
+    "2": "Meta's table-booking bot, named like one of the nine Greek goddesses of inspiration"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 30,
+    "2": 85
+   }
+  },
+  {
+   "answer": "ROUBAIX",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Northern French industrial town where the boss of LVMH grew up and ran the family building firm",
+    "2": "Luxury tycoon's hometown near Lille, where a famously cobbled bike race from Paris finishes"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85
+   }
+  },
+  {
+   "answer": "CASHMERE",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Soft fabric worn by the 'wolf', as France's luxury billionaire is nicknamed for his takeovers",
+    "2": "Posh goat wool in a tycoon's wolfish nickname; it sounds like ready money plus only"
+   },
+   "quality": {
+    "1": 2.5,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 85,
+    "2": 97
+   }
+  },
+  {
+   "answer": "TREADMILL",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Machine on which a billionaire's pianist wife watches the drama Succession early in the morning",
+    "2": "Gym machine for a tycoon's wife's dawn viewing, where you walk miles and get nowhere"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 3.5
+   },
+   "guessable": {
+    "1": 40,
+    "2": 95
+   }
+  },
+  {
+   "answer": "HUISH",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Remote Devon village, 'North' something, where the postbox vanished and the ground is 'too stony'"
+   },
+   "quality": {
+    "1": 1.0
+   },
+   "guessable": {
+    "1": 30
+   }
+  },
+  {
+   "answer": "KIOSK",
+   "article": "a37",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Public telephone booth beside which a Devon village's missing postbox used to stand",
+    "2": "Phone booth next to a lost postbox, a word also used for a little newspaper stall"
+   },
+   "quality": {
+    "1": 2.0,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 75,
+    "2": 95
+   }
+  },
+  {
+   "answer": "AARONSON",
+   "article": "a29",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "US computer scientist sure that AI labs are sitting on code-breaking 'bombshells'",
+    "2": "Encryption expert warning of AI bombshells; his name suggests the child of Moses's brother"
+   },
+   "quality": {
+    "1": 1.0,
+    "2": 2.0
+   },
+   "guessable": {
+    "1": 25,
+    "2": 45
+   }
+  },
+  {
+   "answer": "LEAN",
+   "article": "a09",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rigorous coding language that has checked AI's maths proofs before humans could",
+    "2": "Proof-checking computer language whose name also means slim, or to tilt to one side"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 3.0
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85
+   }
+  },
+  {
+   "answer": "COMPASS",
+   "article": "a35",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Pressure group whose director fears the PM's 10-year plan will not be bold enough",
+    "2": "Political group fretting over Burnham's blueprint, named after a gadget that finds north"
+   },
+   "quality": {
+    "1": 1.5,
+    "2": 2.5
+   },
+   "guessable": {
+    "1": 35,
+    "2": 85
+   }
+  },
+  {
+   "answer": "SEVA",
+   "article": "a10",
+   "topic": "other",
+   "clues": {
+    "2": "Sikh word for selfless service, put to a carer; it is an anagram of 'save'"
+   },
+   "quality": {
+    "2": 2.5
+   },
+   "guessable": {
+    "2": 70
+   }
+  },
+  {
+   "answer": "OOCYTE",
+   "article": "a23",
+   "topic": "other",
+   "clues": {
+    "2": "Medical term for an egg cell in fertility freezing; it begins with two round letters"
+   },
+   "quality": {
+    "2": 3.0
+   },
+   "guessable": {
+    "2": 75
+   }
+  },
+  {
+   "answer": "SOAP",
+   "article": "a12",
+   "topic": "other",
+   "clues": {
+    "2": "Bathroom staple behind a slick jail getaway, and also a word for EastEnders-style drama"
+   },
+   "quality": {
+    "2": 3.5
+   },
+   "guessable": {
+    "2": 97
+   }
+  }
+ ]
+}

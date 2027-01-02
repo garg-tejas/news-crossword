@@ -1,0 +1,135 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 4,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.83,
+  "entertainment_fan": 5.76,
+  "current_affairs_fan": 5.87
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": true,
+  "entertainment_fan": true,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.606,
+  "entertainment_fan": 0.601,
+  "current_affairs_fan": 0.598
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "3"
+ ],
+ "diagnosis": "The puzzle ran a little too hard: the sports and current affairs fans landed on 5, but the entertainment fan got only 4 against 5.76 predicted. That is for the solve model, which has already been refitted on it. Most off-topic misses were level 1 clues working as intended: SUNDAY, CLOCKWORK and PBLUNITED were each solved only by the fan of that topic. The fairness problem was DRAYTON, a level 2 clue rated 82 guessable. Both non-sports fans left it blank, even with __A___N showing, because its only outside help was a charade built on the rare word 'dray'. PBLUNITED is also a weak answer, since initials fused to a word look like nonsense in the grid and the clue never hinted at an abbreviation. R1 held up: NEO and CHELSEA each used one namesake hint, and all three fans solved them without a rival guess.",
+ "reflector_error": null,
+ "weights": {
+  "intercept": [
+   1.179,
+   0.4017,
+   0.6364
+  ],
+  "own_topic": [
+   1.3887,
+   2.1449,
+   0.7691
+  ],
+  "headline_self": [
+   0.0,
+   0.2314,
+   0.7602
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.1005,
+   0.6754
+  ],
+  "clue_overlap": [
+   0.0412,
+   -0.0738,
+   0.6932
+  ],
+  "directness": [
+   0.6686,
+   0.828,
+   0.5859
+  ],
+  "off_x_directness": [
+   0.2078,
+   1.1584,
+   0.8097
+  ],
+  "guessable": [
+   0.9733,
+   0.9651,
+   0.6098
+  ],
+  "length": [
+   -0.0956,
+   -0.1603,
+   0.4396
+  ],
+  "crossings": [
+   -0.0278,
+   -0.1588,
+   0.4753
+  ],
+  "is_sports_fan": [
+   0.1,
+   0.1091,
+   0.4579
+  ],
+  "is_entertainment_fan": [
+   0.0987,
+   -0.0272,
+   0.4525
+  ],
+  "is_current_affairs_fan": [
+   0.0961,
+   0.0186,
+   0.458
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "If a level 2 clue builds the answer from parts, every part must be an everyday word with an obvious definition. If a part is rare or old-fashioned, drop the wordplay and use a namesake, sound-alike or plain association instead.",
+   "reason": "Wordplay that depends on an obscure part gives outsiders nothing to work with, so a level 2 clue behaves like a level 1 clue with decoration.",
+   "evidence": "DRAYTON ('a horse-drawn cart plus a heavy weight') was rated 82 guessable, but the entertainment fan left it blank at __A____ and the current affairs fan at __A___N. The familiar namesake hints for CHELSEA and NEO were solved by all three fans.",
+   "expectation": "When a level 2 clue uses wordplay, solvers who did not read the article will offer a real attempt built from its parts, not a blank, and no transcript will show a solver stuck on an obscure component."
+  },
+  {
+   "op": "add",
+   "id": "R3",
+   "text": "Avoid answers that fuse initials or an abbreviation to a full word, or that look like a random string once spaces and punctuation go. Prefer a real word or name from the same story. If you must use one, have the clue signal the short form.",
+   "reason": "Fused strings do not look like words, so crossing letters mislead solvers and the finished entry is unsatisfying. The solver is also never told that an abbreviation is wanted.",
+   "evidence": "PBLUNITED was clued only as an 'alliance of five Old Trafford fan groups', with no sign that the entry starts with initials. The entertainment fan had P_L______ and the current affairs fan P________, and both left it blank. This is one case, so the rule is provisional.",
+   "expectation": "Entries will be recognisable as words or names once filled, and any abbreviated answer will have a clue that signals the short form, so no solver is left unsure what form of answer is wanted."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 3
+}

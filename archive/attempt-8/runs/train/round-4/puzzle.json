@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "POUNDLAND",
+  "####E#R#I",
+  "##K#V#T#C",
+  "MARIO#E#K",
+  "##E#N#X#I",
+  "##M#####N",
+  "##L#FROGS",
+  "##Y#####O",
+  "CENTURION"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "POUNDLAND",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "High street chain famous for £1 bargains that managed to bag itself a buyer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+    "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DEVON",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "County next door to Cornwall that is soaking up people leaving the big cities",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ARTEX",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "AI hacking tool the FBI warned of, likened to a mech suit for would-be basketball players",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cyber-attackers steal code linked to Google’s Gemini AI models ",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "DICKINSON",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "clue": "Second half of Everton's stadium name, shared with the American poet Emily",
+   "topic": "sports",
+   "source": {
+    "title": "Manchester City drop Donnarumma then two points at improved Everton",
+    "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "KREMLYN",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "clue": "Cool Catalan teen synth trio behind a yelping, bleepy track called The Girl Is Mine",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+    "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MARIO",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "clue": "Nintendo hero in red whose recent films make his 1993 flop look like a bad dream",
+   "topic": "entertainment",
+   "source": {
+    "title": "Why 2026 was the best year for gamer cinema yet",
+    "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "FROGS",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "clue": "Red ___, the group handing icy poles and water to sweltering fans at the Melbourne Test",
+   "topic": "sports",
+   "source": {
+    "title": "Play allowed to continue despite temperatures soaring above 40C at MCG ",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CENTURION",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "South African ground where England, set 409 to win, lost their top three inside four overs",
+   "topic": "sports",
+   "source": {
+    "title": "England reduced to rubble as South Africa win second Test to level series",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/south-africa-england-second-test-day-four-match-report-cricket",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FROGS"
+    },
+    {
+     "word": "6A",
+     "guess": "MARIO"
+    },
+    {
+     "word": "8A",
+     "guess": "CENTURION"
+    },
+    {
+     "word": "2D",
+     "guess": "DEVON"
+    },
+    {
+     "word": "1A",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "4D",
+     "guess": "DICKINSON"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MARIO"
+    },
+    {
+     "word": "7A",
+     "guess": "CROSS"
+    },
+    {
+     "word": "5D",
+     "guess": "KREMLYN"
+    },
+    {
+     "word": "4D",
+     "guess": "DICKINSON"
+    },
+    {
+     "word": "1A",
+     "guess": "POUNDSTRETCHER"
+    },
+    {
+     "word": "8A",
+     "guess": "CENTURION"
+    },
+    {
+     "word": "2D",
+     "guess": "DEVON"
+    },
+    {
+     "word": "1A",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "DEVON"
+    },
+    {
+     "word": "1A",
+     "guess": "POUNDLAND"
+    },
+    {
+     "word": "3D",
+     "guess": "ARTEX"
+    },
+    {
+     "word": "4D",
+     "guess": "DICKINSON"
+    },
+    {
+     "word": "6A",
+     "guess": "MARIO"
+    },
+    {
+     "word": "7A",
+     "guess": "CROSS"
+    },
+    {
+     "word": "8A",
+     "guess": "CENTURION"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
