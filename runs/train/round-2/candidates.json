@@ -1,0 +1,1430 @@
+{
+ "proposed": 72,
+ "rejected_by_code": [
+  {
+   "answer": "DRAYTON",
+   "level": "3",
+   "clue": "Surname shared with the Elizabethan poet Michael, and with Jack, whom Beau Greaves just beat at darts",
+   "why": "too long"
+  },
+  {
+   "answer": "VINTED",
+   "why": "duplicate"
+  }
+ ],
+ "rejected_by_verifier": [
+  {
+   "answer": "PALMER",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the article never calls Torp a defender; he is a midfielder."
+  },
+  {
+   "answer": "RASHFORD",
+   "levels": [
+    "1"
+   ],
+   "why": "1: the two-year wait was for a Manchester United goal, not a club goal; he played on loan at Villa and Barcelona in between."
+  },
+  {
+   "answer": "ROONEY",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "DARTS",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  },
+  {
+   "answer": "BARMY",
+   "levels": [
+    "2"
+   ],
+   "why": "2: the apology was to one member of the Barmy Army who was struck, not to the Army."
+  },
+  {
+   "answer": "OCHE",
+   "levels": [
+    "1"
+   ],
+   "why": ""
+  }
+ ],
+ "pool": [
+  {
+   "answer": "ATKINSON",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Batter at No 8 who hit 11 fours and was soon back opening the bowling",
+    "2": "England bowler whose 75 with the bat hauled his side into the lead at Centurion",
+    "3": "England's Gus, a quick bowler who smashed 75 against South Africa"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 22,
+    "2": 45,
+    "3": 85
+   }
+  },
+  {
+   "answer": "ARCHER",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Bowler whose very first ball drew the faintest nick and a flying bat tantrum",
+    "2": "England quick who got Markram with his first delivery, sparking a bat-throwing fit",
+    "3": "Jofra, the England speedster whose first ball sent Markram into a bat-flinging rage"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CHELSEA",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Club whose players serenaded the opposing manager after putting three past his team",
+    "2": "London football club that won 3-1 at Coventry thanks to a Brazilian's hat-trick",
+    "3": "Stamford Bridge club whose striker João Pedro marked his return with a hat-trick"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LAMPARD",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Manager serenaded by the visiting players after his side's 3-1 defeat",
+    "2": "Coventry manager who saw his old club's striker put a hat-trick past his side",
+    "3": "Chelsea's record goalscorer, now a manager, whose Coventry lost 3-1 to his old club"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 8,
+    "2": 55,
+    "3": 90
+   }
+  },
+  {
+   "answer": "PALMER",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "2": "Chelsea midfielder Cole, who teed up a hat-trick hero with a left-foot cross",
+    "3": "England's 'Cold' Cole, the Chelsea artist who tormented Coventry"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "RASHFORD",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "2": "Manchester United forward, back from loans, who scored against Nottingham Forest",
+    "3": "Free school meals campaigner and footballer who ended his Old Trafford goal drought"
+   },
+   "quality": {
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "ARSENAL",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Football club told by its own manager to take a hard look in the mirror",
+    "2": "League leaders held 1-1 by Crystal Palace after Kai Havertz's disputed opener",
+    "3": "The Gunners, whose title lead was trimmed by a late Crystal Palace header"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 92
+   }
+  },
+  {
+   "answer": "ROONEY",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "2": "England great whose feat of starting more than once at 16 Max Dowman has now matched",
+    "3": "Man United's record scorer, whose teenage milestone Arsenal's Max Dowman has matched"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DARTS",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Pub-born sport in which Beau Greaves became the first woman to reach a world last 16",
+    "3": "Sport of the oche and double four, where Beau Greaves has just made history"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 92,
+    "3": 96
+   }
+  },
+  {
+   "answer": "LITTLER",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Defending champion who survived a mighty challenge and now faces a Dutch-sounding Cor",
+    "2": "Young darts champion who could meet trailblazer Beau Greaves in the quarter-finals",
+    "3": "Teenage darts sensation Luke, who may be on a collision course with Beau Greaves"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EXETER",
+   "article": "a20",
+   "topic": "sports",
+   "clues": {
+    "1": "Rugby club that clung on with 13 men as a rival's late try was chalked off",
+    "2": "Devon rugby side that edged Saracens 20-19 with Henry Slade's late penalty",
+    "3": "Cathedral city whose rugby Chiefs squeaked past Saracens by a single point"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 75,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DICKENS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Author who said his 900-page hit was 'merrily blazing away' despite sniffy reviews",
+    "2": "Victorian novelist whose Bleak House is being decoded in a London exhibition",
+    "3": "Creator of Scrooge, whose foggy legal saga Bleak House is marking 175 years"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 97,
+    "3": 98
+   }
+  },
+  {
+   "answer": "HARINGTON",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Actor whose tiny judicial wig clings on like a terrier to a car windscreen",
+    "2": "Star playing boozy lawyer Sydney Carton in the BBC's murky new adaptation",
+    "3": "Game of Thrones' Jon Snow, now staggering through A Tale of Two Cities"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "MINOGUE",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose black leotard and high-waisted jeans a Time Lord actor still covets",
+    "2": "Pop star Kylie, whose I Should Be So Lucky was Jodie Whittaker's first single",
+    "3": "Australian pop princess and former Neighbours star adored by Jodie Whittaker"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "RIHANNA",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Singer whose banger an actor pushes to the front to belt out, invited or not",
+    "2": "Barbadian star whose We Found Love is Jodie Whittaker's karaoke showstopper",
+    "3": "Umbrella singer whose hit sends Jodie Whittaker barging to the karaoke mic"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 75,
+    "3": 93
+   }
+  },
+  {
+   "answer": "VINYL",
+   "article": "a16",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Format that sank to just over 200,000 sales before a 19-year winning streak",
+    "2": "Old-school music format on course to outsell CDs in Britain once again",
+    "3": "Material of LPs, whose comeback could soon see them outselling shiny discs"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "2": 90,
+    "3": 95
+   }
+  },
+  {
+   "answer": "OPRAH",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Host who said a towel was needed to mop up the tears after a festival screening",
+    "2": "Chat show queen who clung to Andrew Scott like an emotional support blanket",
+    "3": "American TV mogul Winfrey, left sobbing by Andrew Scott's new film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 5,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 97
+   }
+  },
+  {
+   "answer": "TITANIC",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Blockbuster a director invoked to sell his own popcorn-friendly, three-era romance",
+    "2": "Ocean liner romance that La Bola Negra's co-director says his epic is the gay version of",
+    "3": "James Cameron's iceberg weepie, held up as a model for Spain's big new queer epic"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 30,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BARBIE",
+   "article": "a37",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Film whose colourful look its director nicknamed with a 'Techni-' prefix",
+    "2": "Greta Gerwig's vivid hit, cited as proof that cinema hasn't lost all its colour",
+    "3": "Doll whose very pink movie shows not every modern film looks washed out"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 92
+   }
+  },
+  {
+   "answer": "WINKLEMAN",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Presenter with an unstoppable black fringe who quit a sofa show after one series",
+    "2": "Claudia, the host whose starry new chatshow landed on a list of TV turkeys",
+    "3": "Traitors host with the famous fringe, whose chatshow fell flat"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "EUROSTAR",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Train firm where depot staff get about a huge shed on pink bikes",
+    "2": "Cross-Channel rail operator being made to share its London depot with a rival",
+    "3": "High-speed train service from St Pancras to Paris that is losing its monopoly"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 80,
+    "3": 96
+   }
+  },
+  {
+   "answer": "BRANSON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Tycoon whose firm is an uninvited guest at a depot in Leyton",
+    "2": "Knighted entrepreneur Sir Richard, whose company plans to take on Eurostar",
+    "3": "Balloon-flying Virgin boss who wants to run trains under the Channel"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "VODAFONE",
+   "article": "a10",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Company that took systems offline after an intruder peeked at some customers' details",
+    "2": "Mobile network that says under 25,000 customers were hit by a pre-Christmas hack",
+    "3": "Phone giant with a red speech-mark logo that has suffered a cyber-attack"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 40,
+    "3": 92
+   }
+  },
+  {
+   "answer": "IPHONE",
+   "article": "a38",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Gadget whose chip ended up powering a surprisingly cheap aluminium laptop",
+    "2": "Apple handset that has at last arrived in a folding version called the Duo",
+    "3": "Smartphone launched by Steve Jobs that can now be opened up like a book"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 20,
+    "2": 90,
+    "3": 93
+   }
+  },
+  {
+   "answer": "FARAGE",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Politician who once made a show of delivering petitions to No 10 under another banner",
+    "2": "Reform UK leader whose party is accused of harvesting voter data through petitions",
+    "3": "Brexit campaigner Nigel, whose party has been reported to the data watchdog"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 93,
+    "3": 97
+   }
+  },
+  {
+   "answer": "VINTED",
+   "article": "a03",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Marketplace that reckons 'Sell-It Sunday' is the new sales day",
+    "2": "Secondhand selling app expecting a flood of unwanted Christmas presents",
+    "3": "Online site for preloved clothes, braced for a rush of unloved gifts"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 88,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LARRY",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Downing Street's tabby mouser, who may soon have to put up with the PM's dog",
+    "3": "Famous No 10 cat who has seen six prime ministers come and go"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 96
+   }
+  },
+  {
+   "answer": "SPROUTS",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Much-maligned vegetable that a recipe writer says shines when shredded raw",
+    "3": "Brussels greens, a Christmas dinner divider, now being served up as a salad"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 40,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BALCONY",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Ledge a flung piece of kit sailed over after bouncing back off a fence",
+    "2": "Dressing-room perch from which a batter's bat tumbled into the crowd",
+    "3": "Spot, famous from Romeo and Juliet, where Markram's thrown bat took an unplanned dive"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "BARMY",
+   "article": "a12",
+   "topic": "sports",
+   "clues": {
+    "1": "Word in the name of the supporters' group whose member got an airborne surprise",
+    "3": "British slang for daft, and part of the name of England's travelling cricket fan 'Army'"
+   },
+   "quality": {
+    "1": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 60,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CENTURION",
+   "article": "a01",
+   "topic": "sports",
+   "clues": {
+    "1": "Venue where a number eight's rescue act turned a wobble into a slender lead",
+    "2": "South African town hosting the Test in which Gus Atkinson hit 75",
+    "3": "Roman officer's title shared by the ground town where England are playing South Africa's cricketers"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "CANTEEN",
+   "article": "a11",
+   "topic": "sports",
+   "clues": {
+    "1": "Training-ground spot where a manager sought tactical wisdom from a visiting pundit",
+    "2": "Staff eatery where Arteta asked Jamie Carragher how Arsenal could improve",
+    "3": "Soldier's water flask, or the Arsenal eatery where Carragher told Arteta he needs an A-lister"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MIRROR",
+   "article": "a25",
+   "topic": "sports",
+   "clues": {
+    "1": "Household object a frustrated manager said his side must face after letting victory slip",
+    "2": "Looking-glass that Arteta told Arsenal to consult after the Crystal Palace draw",
+    "3": "Object Snow White's queen consulted, and where Arteta says his Arsenal players must now look"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "BALLOONS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Colourful party items security seized from fans, a move branded petty",
+    "2": "Green inflatables confiscated at Old Trafford during a protest against United's owners",
+    "3": "Party inflatables, the sort used in Pixar's Up, that Old Trafford security took from protesters"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 70,
+    "3": 93
+   }
+  },
+  {
+   "answer": "PLACARDS",
+   "article": "a17",
+   "topic": "sports",
+   "clues": {
+    "1": "Items printed 20,000 strong and raised at kick-off to tell the bosses to go",
+    "2": "Protest signs reading 'Old Trafford, New Owners' held up by Manchester United fans",
+    "3": "Hand-held protest boards that Manchester United fans waved in the old Newton Heath colours"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 80,
+    "3": 75
+   }
+  },
+  {
+   "answer": "OCHE",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "2": "Darts throwing line where Jack Drayton and Beau Greaves fought for a last-16 place",
+    "3": "Darts term for the throwing line, where Beau Greaves has just made World Championship history"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 85
+   }
+  },
+  {
+   "answer": "DRAYTON",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "Young player who nearly swapped his sport for American golf, then lifted his conqueror's arm",
+    "2": "Darts youngster Jack, beaten 4-2 by Beau Greaves at the World Championship"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4
+   },
+   "guessable": {
+    "1": 5,
+    "2": 35
+   }
+  },
+  {
+   "answer": "GREAVES",
+   "article": "a09",
+   "topic": "sports",
+   "clues": {
+    "1": "'Speechless' record-breaker who said they were proud of every woman who plays",
+    "2": "Doncaster darts star Beau, first woman into the PDC World Championship last 16",
+    "3": "Darts trailblazer sharing a surname with England goal-scoring great Jimmy"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 35,
+    "2": 92,
+    "3": 85
+   }
+  },
+  {
+   "answer": "GUSTO",
+   "article": "a04",
+   "topic": "sports",
+   "clues": {
+    "1": "Defender whose whipped cross set up the first of a treble, and who was later booked for diving",
+    "2": "Chelsea's Malo, who crossed for Joao Pedro's opening goal at Coventry",
+    "3": "Chelsea's French full-back Malo, whose name also means hearty enthusiasm"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 70,
+    "3": 85
+   }
+  },
+  {
+   "answer": "FRANKSTON",
+   "article": "a08",
+   "topic": "sports",
+   "clues": {
+    "1": "Suburban venue where a warm-up serve found an unsuspecting elderly onlooker",
+    "2": "Melbourne bayside suburb where Nick Kyrgios ended his year in a Tennis Victoria match",
+    "3": "Bayside Melbourne suburb on Port Phillip where Nick Kyrgios finished his tennis year"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 2,
+    "2": 40,
+    "3": 55
+   }
+  },
+  {
+   "answer": "BILLBOARD",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Giant rented structure announcing an art dealer's hunt for a forgotten painter's pictures",
+    "2": "Wigan 'WANTED' sign costing £650 a month in a collector's quest for paintings",
+    "3": "Giant advert hoarding, as in the Ebbing, Missouri film, rented to seek Theodore Major's art"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 70,
+    "2": 75,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHICKENS",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Birds dotted around a painter's untidy kitchen, where a young visitor could bring her pony",
+    "2": "Poultry that roamed the kitchen of Wigan artist Theodore Major's cottage",
+    "3": "Egg-laying birds that shared the kitchen with Theodore Major, the painter Lowry admired"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 55,
+    "2": 75,
+    "3": 80
+   }
+  },
+  {
+   "answer": "WIGAN",
+   "article": "a23",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Smoggy hometown a painter defended, calling a famous author a fool for his book on it",
+    "2": "Lancashire town whose chimneys and clouds obsessed artist Theodore Major",
+    "3": "Town with a 'Pier' in an Orwell title, and the muse of rediscovered painter Theodore Major"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 75,
+    "3": 97
+   }
+  },
+  {
+   "answer": "LOINCLOTH",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Skimpy garment a singer wore to perform a film song in honour of a saint",
+    "2": "Tarzan-style covering worn by Guitarricadelafuente to sing La Nieve",
+    "3": "Tarzan's scanty garment, worn by a Spanish singer chasing awards with La Bola Negra's song"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "TOWEL",
+   "article": "a22",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Bathroom item a famous chat host said was needed to mop up after a screening",
+    "2": "Cloth Oprah Winfrey needed for her tears after seeing Andrew Scott's Elsinore",
+    "3": "Item Hitchhiker's Guide fans never forget, which Oprah said she needed to dry her Elsinore tears"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 80,
+    "3": 95
+   }
+  },
+  {
+   "answer": "TERRIER",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Dog likened to a barrister's tiny wig clinging on at a jaunty angle",
+    "2": "Dog that Kit Harington's legal wig resembles, says a scathing Dickens review",
+    "3": "Dog type, such as a Jack Russell, used to mock Kit Harington's wig in A Tale of Two Cities"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 50,
+    "2": 50,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CREPES",
+   "article": "a30",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Thin food a reviewer's nose came to resemble, pressed to a gloomy screen",
+    "2": "French pancakes invoked in a scathing review of the BBC's murky Dickens drama",
+    "3": "Suzette is a famous kind of these, used to mock the murk of the BBC's A Tale of Two Cities"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 10,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "CHIMNEYS",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Rooftop hideaways where rebel broadcasters tucked away their kit, sometimes using car jacks",
+    "2": "Smoke stacks in London still hiding old pirate radio transmitters",
+    "3": "Santa's way in, and a hiding place for London's forgotten pirate radio transmitters"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 55,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "CLOCKWORK",
+   "article": "a34",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Mechanical-sounding alias of a sound engineer who chronicled an east London underground scene",
+    "2": "Moniker of Andy, author of a book on Clapton's pirate radio stations",
+    "3": "Alias of pirate radio historian Andy, matching a Kubrick title's 'Orange' partner"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 10,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DURGA",
+   "article": "a35",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Figure whose lookalike fighters were cut from a blockbuster after a legal notice",
+    "2": "Hindu goddess whose depiction led to a fight scene being cut from Shah Rukh Khan's King",
+    "3": "Many-armed, tiger-riding goddess at the heart of a row over Shah Rukh Khan's new film"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 35,
+    "3": 88
+   }
+  },
+  {
+   "answer": "BREECHES",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Period legwear in which a comedian's familiar awkwardness was dressed up, to little effect",
+    "2": "Knee-length trousers Larry David wore, with powdered wig, in a flop sketch show",
+    "3": "Old knee-length trousers, as worn by Mr Darcy, donned by Larry David in a TV turkey"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 15,
+    "2": 60,
+    "3": 85
+   }
+  },
+  {
+   "answer": "LOBSTERS",
+   "article": "a40",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Crustaceans blamed for a nasty infection in a much-panned cartoon",
+    "2": "Shellfish that give a cat an STI in Aubrey Plaza's animated flop Kevin",
+    "3": "Clawed shellfish Phoebe from Friends made romantic, dragged into the dire cartoon Kevin"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 10,
+    "2": 30,
+    "3": 90
+   }
+  },
+  {
+   "answer": "LEOTARD",
+   "article": "a31",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Black garment an actor would still try to copy from a childhood pop idol",
+    "2": "Kylie's black one-piece that former Doctor Who Jodie Whittaker longs to pull off",
+    "3": "Gymnast's one-piece, worn by Kylie, that Doctor Who's Jodie Whittaker still covets"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 80,
+    "3": 92
+   }
+  },
+  {
+   "answer": "PAMPHLETS",
+   "article": "a19",
+   "topic": "entertainment",
+   "clues": {
+    "1": "Twenty fragile items usually kept from sunlight, now going on show in London",
+    "2": "Monthly instalments of Bleak House on display at the Dickens Museum",
+    "3": "Thin booklets, the form in which Dickens first issued Bleak House, now on rare display"
+   },
+   "quality": {
+    "1": 4,
+    "2": 3,
+    "3": 4
+   },
+   "guessable": {
+    "1": 20,
+    "2": 20,
+    "3": 80
+   }
+  },
+  {
+   "answer": "BIKES",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Pink transport that staff hop on to save time inside an enormous shed",
+    "2": "Cycles used by engineers to get around Eurostar's vast Temple Mills depot",
+    "3": "Pedal machines, Tour de France style, but pink, ridden round Eurostar's London train depot"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 75,
+    "2": 88,
+    "3": 93
+   }
+  },
+  {
+   "answer": "LEYTON",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "District where a sole tenant has been told to budge up for an uninvited guest",
+    "2": "East London area where Virgin will share Eurostar's train depot",
+    "3": "East London home of Orient football club, and of the depot Eurostar must share with Virgin"
+   },
+   "quality": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "guessable": {
+    "1": 5,
+    "2": 65,
+    "3": 95
+   }
+  },
+  {
+   "answer": "COCKTAIL",
+   "article": "a02",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Signature refreshment a rail boss muses about naming after the French for railway",
+    "2": "Mixed drink, Chemin de Fer, dreamed up for Eurostar's new double-decker trains",
+    "3": "Drink such as a martini; a Eurostar boss fancies a bar serving them on new trains"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 25,
+    "2": 75,
+    "3": 88
+   }
+  },
+  {
+   "answer": "PIGLETS",
+   "article": "a06",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Youngsters seen chewing on mum's tail while she is unable to stop them",
+    "2": "Baby pigs that farrowing crates are meant to stop sows from crushing",
+    "3": "Young animals like Pooh's small friend, central to the EU's plan to end sow crates"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 85,
+    "3": 95
+   }
+  },
+  {
+   "answer": "PETITIONS",
+   "article": "a07",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Sign-up appeals that Downing Street says it has no record of ever receiving",
+    "2": "Online campaigns Reform UK is accused of using to gather voters' personal data",
+    "3": "Lists of signatures, long handed in at No 10, now at the centre of a Reform UK data row"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 40,
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "SHAVING",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Morning grooming task a leader said was interrupted when the taps ran dry",
+    "2": "What Nigeria's President Tinubu was doing when his villa's water went off",
+    "3": "Job done with a razor, which Nigeria's president says a water cut interrupted"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 45,
+    "2": 55,
+    "3": 92
+   }
+  },
+  {
+   "answer": "TORCHES",
+   "article": "a21",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Duty kit a sergeant flagged down a private car to go and recharge",
+    "2": "Rechargeable lights a Nigerian police officer took to market to power up",
+    "3": "Flashlights, as Brits call them, that a Nigerian officer had to charge at a market"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "UMBRELLA",
+   "article": "a26",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Rainy-day item suggested as a secret word to foil voice-cloning tricksters",
+    "2": "Example family safe word a cyber expert gives travellers to beat AI scam calls",
+    "3": "Mary Poppins's flying accessory, suggested to travellers as a secret word against scammers"
+   },
+   "quality": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "1": 25,
+    "2": 10,
+    "3": 93
+   }
+  },
+  {
+   "answer": "CARPENTER",
+   "article": "a15",
+   "topic": "current_affairs",
+   "clues": {
+    "1": "Former trade of a Welsh site manager who says every minute is precious on price work",
+    "2": "Woodworking tradesperson who, on piece rates, has little reason to train an apprentice",
+    "3": "Joseph's trade in the Bible, one facing a shortage of young recruits on UK building sites"
+   },
+   "quality": {
+    "1": 3,
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "1": 30,
+    "2": 35,
+    "3": 95
+   }
+  },
+  {
+   "answer": "AXEL",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Prime ministerial bichon-poo whose planned arrival at No 10 worries Larry the cat's fans",
+    "3": "Figure-skating jump sharing its name with Andy Burnham's Downing Street-bound dog"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 30,
+    "3": 92
+   }
+  },
+  {
+   "answer": "DREAMIES",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Cat treats shaken to lure Larry indoors when world leaders visit No 10",
+    "3": "Crunchy cat snacks in a rattling packet, used to tempt Downing Street's Larry"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 85,
+    "3": 90
+   }
+  },
+  {
+   "answer": "GLADSTONE",
+   "article": "a05",
+   "topic": "other",
+   "clues": {
+    "2": "Black cat who hunted mice at the Treasury before retiring to the countryside",
+    "3": "Victorian Liberal prime minister whose name was given to the Treasury's black cat"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 55,
+    "3": 85
+   }
+  },
+  {
+   "answer": "MANDOLINE",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Kitchen slicer recommended for shredding raw Brussels sprouts into a festive salad",
+    "3": "Sharp slicing tool, spelt much like a lute-like instrument, used to shred sprouts"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 70,
+    "3": 90
+   }
+  },
+  {
+   "answer": "SHALLOT",
+   "article": "a27",
+   "topic": "other",
+   "clues": {
+    "2": "Mild onion relative chopped into a mustardy dressing for raw sprout salad",
+    "3": "Small bulb, a French cooking favourite, that sharpens a raw sprout salad's vinaigrette"
+   },
+   "quality": {
+    "2": 4,
+    "3": 3
+   },
+   "guessable": {
+    "2": 75,
+    "3": 85
+   }
+  },
+  {
+   "answer": "HOVIS",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Bread brand whose advert with a boy pushing a bike uphill is a landmark of nostalgia",
+    "3": "Brown bread maker whose Ridley Scott advert made Gold Hill a symbol of yearning"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 95,
+    "3": 95
+   }
+  },
+  {
+   "answer": "KAMBO",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Frog-secretion detox ritual a writer tried in an east London flat to escape the past",
+    "3": "Amazonian tree-frog ritual of the wellness world, tried by a writer hooked on nostalgia"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 40,
+    "3": 55
+   }
+  },
+  {
+   "answer": "JELLICLE",
+   "article": "a41",
+   "topic": "other",
+   "clues": {
+    "2": "Kitten a nostalgic writer drove about in a toy car at the tender age of three",
+    "3": "T S Eliot's word for his cats, given to a writer's childhood black and white kitten"
+   },
+   "quality": {
+    "2": 4,
+    "3": 4
+   },
+   "guessable": {
+    "2": 5,
+    "3": 85
+   }
+  }
+ ]
+}

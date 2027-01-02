@@ -72,6 +72,7 @@ class LLM:
                     return reply
             else:
                 problem = f"it was not one valid JSON object with {' and '.join(keys)} (are quotes escaped?)"
+            self._write({"role": role, "asked_again_because": problem})
             prompt = (f"{user}\n\nAn earlier reply could not be used: {problem}. "
                       "Reply again, complete and in the format asked for.")
         raise LLMError(f"{role} gave no usable reply in {config.REPLY_TRIES} tries: {problem}")
@@ -127,11 +128,13 @@ class LLM:
         return text, {"tokens_in": tokens_in, "tokens_out": usage.get("output_tokens"), "cost_usd": None}
 
     def _log(self, role, cfg, system, user, seconds, attempt, meta):
+        self._write({"role": role, "model": cfg["model"], "backend": self.backend, "attempt": attempt,
+                     "prompt_sha": hashlib.sha256((system + "\0" + user).encode()).hexdigest()[:16],
+                     "seconds": round(seconds, 2), **meta})
+
+    def _write(self, entry):
         if not self.log_path:
             return
-        entry = {"role": role, "model": cfg["model"], "backend": self.backend, "attempt": attempt,
-                 "prompt_sha": hashlib.sha256((system + "\0" + user).encode()).hexdigest()[:16],
-                 "seconds": round(seconds, 2), **meta}
         with self._lock:
             Path(self.log_path).parent.mkdir(parents=True, exist_ok=True)
             with open(self.log_path, "a", encoding="utf-8") as f:

@@ -1,0 +1,126 @@
+{
+ "round": 1,
+ "date": "2026-12-26",
+ "solved": {
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 6
+ },
+ "predicted": {
+  "sports_fan": 4.79,
+  "entertainment_fan": 4.79,
+  "current_affairs_fan": 4.63
+ },
+ "creator_version_used": 0,
+ "creator_version_saved": 1,
+ "in_band": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.491,
+  "entertainment_fan": 0.494,
+  "current_affairs_fan": 0.461
+ },
+ "clue_levels_used": [
+  "2",
+  "2",
+  "2",
+  "2",
+  "3",
+  "3",
+  "3",
+  "3"
+ ],
+ "diagnosis": "The puzzle was too easy for two of the three readers: the sports and entertainment fans solved 8/8 against about 4.8 predicted, while the current affairs fan landed in band with 6/8. The solve model has already been refitted on this (intercept +0.98, own_topic up to +1.41), so overall difficulty is left to it. The clearest fairness problem is ROONEY. Its clue was meant for any well-informed person, but it offered only a role many people have held plus a reality show result, and the current affairs fan left it blank at both R____Y and R__N_Y. By contrast, the level 3 clues for HOKUSAI and BLOBBY tied the news to a lasting, distinctive fact, and all three readers solved them, two of them with no crossing letters for either word. CHIMNEY was the last word tried by everyone and was left blank once at _H_M___, but 'smoke stack' is a fair pointer and the other two solved it from the same letters, so one blank does not justify a rule.",
+ "weights": {
+  "intercept": [
+   0.0,
+   0.9786,
+   0.6515
+  ],
+  "own_topic": [
+   1.0,
+   1.4091,
+   0.8675
+  ],
+  "headline_self": [
+   0.0,
+   0.7,
+   0.8426
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0,
+   0.0418,
+   0.688
+  ],
+  "clue_overlap": [
+   0.0,
+   0.0564,
+   0.6961
+  ],
+  "directness": [
+   0.5,
+   0.5822,
+   0.6363
+  ],
+  "off_x_directness": [
+   0.0,
+   0.0106,
+   0.8432
+  ],
+  "guessable": [
+   0.0,
+   0.393,
+   0.7189
+  ],
+  "length": [
+   0.0,
+   -0.0417,
+   0.4766
+  ],
+  "crossings": [
+   0.0,
+   -0.0005,
+   0.4794
+  ],
+  "is_sports_fan": [
+   0.0,
+   0.2057,
+   0.4698
+  ],
+  "is_entertainment_fan": [
+   0.0,
+   0.2287,
+   0.4678
+  ],
+  "is_current_affairs_fan": [
+   0.0,
+   -0.1897,
+   0.4643
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R1",
+   "text": "At level 3, pair the day's news with a lasting, widely known fact that points to this answer alone. A broad role many people have held plus a result only followers of the story saw gives other readers nothing to work with.",
+   "reason": "A level 3 clue is meant to be fair to any well-informed person, so it needs an identifying fact that does not depend on having followed that story.",
+   "evidence": "ROONEY (level 3, 'Former England captain crowned winner of I'm a Celebrity') was left blank twice by the current affairs fan, even at R__N_Y. HOKUSAI ('Creator of The Great Wave') and BLOBBY ('Yellow-spotted pink menace of 1990s telly'), also level 3, were solved by all three readers.",
+   "expectation": "When a level 3 clue has a person or other proper name as its answer, readers from outside that topic will not leave it blank once half or more of its letters are in place."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 1
+}

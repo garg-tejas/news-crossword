@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-26",
+ "grid": [
+  "###BLOBBY",
+  "C#####R##",
+  "HOKUSAI##",
+  "I#####G#P",
+  "MURDOCH#U",
+  "N##I##T#P",
+  "E##O##O#P",
+  "Y##ROONEY",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "BLOBBY",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "clue": "Yellow-spotted pink menace of 1990s telly, now judging masked crooners",
+   "topic": "entertainment",
+   "source": {
+    "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "BRIGHTON",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "clue": "Club that hit four past Fulham to climb, for a few hours, to second",
+   "topic": "sports",
+   "source": {
+    "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+    "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CHIMNEY",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "clue": "Burger joint's smoke stack that wafted a beefy haze across a Test match",
+   "topic": "sports",
+   "source": {
+    "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "HOKUSAI",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "clue": "Creator of The Great Wave, now wowing gallery-goers in south London",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+    "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "PUPPY",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "clue": "Young dog that Lulamba reminds his trainer of, being so keen to play",
+   "topic": "sports",
+   "source": {
+    "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+    "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MURDOCH",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "clue": "Media tycoon whose newspaper and TV channel keep attacking JD Vance",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "DIOR",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "clue": "Fashion house whose designer made costumes for a film about Sam Altman",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ROONEY",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "clue": "Former England captain crowned winner of I'm a Celebrity",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "4A",
+     "guess": "HOKUSAI"
+    },
+    {
+     "word": "2D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "5D",
+     "guess": "PUPPY"
+    },
+    {
+     "word": "1A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "7D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "8A",
+     "guess": "ROONEY"
+    },
+    {
+     "word": "3D",
+     "guess": "CHIMNEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ROONEY"
+    },
+    {
+     "word": "1A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "6A",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "4A",
+     "guess": "HOKUSAI"
+    },
+    {
+     "word": "7D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "2D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "5D",
+     "guess": "PUPPY"
+    },
+    {
+     "word": "3D",
+     "guess": "CHIMNEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "MURDOCH"
+    },
+    {
+     "word": "7D",
+     "guess": "DIOR"
+    },
+    {
+     "word": "4A",
+     "guess": "HOKUSAI"
+    },
+    {
+     "word": "5D",
+     "guess": "PUPPY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "BLOBBY"
+    },
+    {
+     "word": "2D",
+     "guess": "BRIGHTON"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

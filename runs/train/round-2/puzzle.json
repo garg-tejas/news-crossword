@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-27",
+ "grid": [
+  "FARAGE###",
+  "#X##U#T##",
+  "#E##S#O##",
+  "#LEOTARD#",
+  "####O#C##",
+  "#O####H##",
+  "#CHIMNEYS",
+  "#H####S##",
+  "LEYTON###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "FARAGE",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "clue": "Politician who once made a show of delivering petitions to No 10 under another banner",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+    "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "AXEL",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "clue": "Prime ministerial bichon-poo whose planned arrival at No 10 worries Larry the cat's fans",
+   "topic": "other",
+   "source": {
+    "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GUSTO",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "clue": "Defender whose whipped cross set up the first of a treble, and who was later booked for diving",
+   "topic": "sports",
+   "source": {
+    "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+    "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "TORCHES",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "clue": "Rechargeable lights a Nigerian police officer took to market to power up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+    "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LEOTARD",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "clue": "Kylie's black one-piece that former Doctor Who Jodie Whittaker longs to pull off",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+    "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "OCHE",
+   "direction": "down",
+   "row": 6,
+   "col": 2,
+   "clue": "Darts term for the throwing line, where Beau Greaves has just made World Championship history",
+   "topic": "sports",
+   "source": {
+    "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "CHIMNEYS",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "clue": "Rooftop hideaways where rebel broadcasters tucked away their kit, sometimes using car jacks",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "LEYTON",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "clue": "District where a sole tenant has been told to budge up for an uninvited guest",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "GUSTO"
+    },
+    {
+     "word": "6D",
+     "guess": "OCHE"
+    },
+    {
+     "word": "4D",
+     "guess": "TORCHES"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "LEOTARD"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "CHIMNEYS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "OCHE"
+    },
+    {
+     "word": "7A",
+     "guess": "CHIMNEYS"
+    },
+    {
+     "word": "5A",
+     "guess": "LEOTARD"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "TORCHES"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "HENDON"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "FARAGE"
+    },
+    {
+     "word": "8A",
+     "guess": "LEYTON"
+    },
+    {
+     "word": "6D",
+     "guess": "OCHE"
+    },
+    {
+     "word": "4D",
+     "guess": "TORCHES"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "CHIMNEYS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

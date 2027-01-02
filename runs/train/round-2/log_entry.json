@@ -1,0 +1,126 @@
+{
+ "round": 2,
+ "date": "2026-12-27",
+ "solved": {
+  "sports_fan": 5,
+  "entertainment_fan": 4,
+  "current_affairs_fan": 5
+ },
+ "predicted": {
+  "sports_fan": 5.73,
+  "entertainment_fan": 5.74,
+  "current_affairs_fan": 5.6
+ },
+ "creator_version_used": 1,
+ "creator_version_saved": 2,
+ "in_band": {
+  "sports_fan": true,
+  "entertainment_fan": false,
+  "current_affairs_fan": true
+ },
+ "gave_up": {
+  "sports_fan": false,
+  "entertainment_fan": false,
+  "current_affairs_fan": false
+ },
+ "p_in_band_predicted": {
+  "sports_fan": 0.569,
+  "entertainment_fan": 0.572,
+  "current_affairs_fan": 0.573
+ },
+ "clue_levels_used": [
+  "1",
+  "1",
+  "1",
+  "1",
+  "2",
+  "2",
+  "2",
+  "3"
+ ],
+ "diagnosis": "Two of three personas landed in band (sports 5, current affairs 5). Entertainment finished one short at 4, against a prediction of 5.74, so the puzzle ran slightly hard overall, which is for the refitted model to handle. The clear fairness failure was AXEL: all three readers left it blank, even at ___L and A___, because its level 2 clue asked for a pet's name that nobody could know without that story, and offered no second route to the word. FARAGE, GUSTO and LEYTON, all at level 1, were each solved only by the fan of their own topic, which is how that level should work; the entertainment fan's HENDON for LEYTON is an ordinary outsider's guess. CHIMNEYS, also level 1, was solved by all three, probably because 'Rooftop' helped once letters were in, but one case is too little for a rule. R1 was not tested, since the only level 3 answer was OCHE, which is not a proper name and was solved by everyone, so it stays unchanged.",
+ "weights": {
+  "intercept": [
+   0.9786,
+   0.4353,
+   0.4786
+  ],
+  "own_topic": [
+   1.4091,
+   2.0276,
+   0.75
+  ],
+  "headline_self": [
+   0.7,
+   0.7821,
+   0.8332
+  ],
+  "headline_other": [
+   0.0,
+   0.0,
+   0.7
+  ],
+  "own_x_headline": [
+   0.0418,
+   0.0246,
+   0.6923
+  ],
+  "clue_overlap": [
+   0.0564,
+   0.0347,
+   0.6922
+  ],
+  "directness": [
+   0.5822,
+   0.5152,
+   0.5573
+  ],
+  "off_x_directness": [
+   0.0106,
+   0.3513,
+   0.7041
+  ],
+  "guessable": [
+   0.393,
+   1.1682,
+   0.635
+  ],
+  "length": [
+   -0.0417,
+   0.3247,
+   0.4454
+  ],
+  "crossings": [
+   -0.0005,
+   0.0298,
+   0.4691
+  ],
+  "is_sports_fan": [
+   0.2057,
+   0.2018,
+   0.438
+  ],
+  "is_entertainment_fan": [
+   0.2287,
+   0.1045,
+   0.4381
+  ],
+  "is_current_affairs_fan": [
+   -0.1897,
+   -0.1975,
+   0.437
+  ]
+ },
+ "rule_changes": [
+  {
+   "op": "add",
+   "id": "R2",
+   "text": "Avoid proposing a name that is known only from one story, such as a pet's or a private individual's, unless the word also has a familiar second sense that the clue can work into its account of the news.",
+   "reason": "Without a life outside the article, such a name cannot have a fair level 2 or 3 clue: readers who missed the story have nothing to reason from, and crossing letters do not help them confirm a guess.",
+   "evidence": "AXEL (level 2, 'Prime ministerial bichon-poo whose planned arrival at No 10 worries Larry the cat's fans') was left blank by all three readers, by the sports and entertainment fans at ___L and by the current affairs fan at A___. The clue never used the word's familiar skating-jump sense.",
+   "expectation": "No level 2 or 3 clue whose answer is a personal or pet name will be left blank by all three readers once at least one crossing letter is in place."
+  }
+ ],
+ "rejected_edits": [],
+ "playbook_size": 2
+}
