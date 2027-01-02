@@ -11,6 +11,14 @@ def cand(answer, article="a01", clues=None):
 
 
 class RaterTests(unittest.TestCase):
+    def test_editor_marks_set_quality_and_missing_ones_keep_the_checker_score(self):
+        class Editor:
+            def call_json(self, *_):
+                return {"marks": [{"i": 0, "mark": 14}, {"i": 1, "mark": "fine"}]}
+        c = [{"answer": "ABC", "clues": {"1": "x", "2": "y"}, "quality": {"1": 3, "2": 4}}]
+        creator.edit(Editor(), c)
+        self.assertEqual({"1": 5.0, "2": 4}, c[0]["quality"])
+
     def test_ratings_are_clamped_and_missing_ones_are_neutral(self):
         class Rater:
             def call_json(self, *args):

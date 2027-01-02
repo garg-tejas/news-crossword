@@ -48,7 +48,8 @@ class StubLLM:
             return {"results": [{"i": i, "bad_clues": [], "scores": {k: 3 + i % 3 for k in "123"}} for i in range(n)]}
         if role == "rater":
             n = len(re.findall(r"^\d+\. ", user, re.M))
-            return {"ratings": [{"i": i, "guessable": i % 101} for i in range(n)]}
+            return {"ratings": [{"i": i, "guessable": i % 101} for i in range(n)],
+                    "marks": [{"i": i, "mark": 1 + i % 10} for i in range(n)]}
         edits = self.edits if self.edits is not None else [
             {"op": "add", "text": "Prefer names that appear in headlines.", "reason": "r",
              "evidence": "e", "expectation": "x"}]

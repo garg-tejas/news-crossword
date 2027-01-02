@@ -17,23 +17,29 @@ From today's articles, propose about {n} candidate answers spread across sports,
 
 Rules for every candidate:
 - answer: {lo}-{hi} letters A-Z, one word or a name that is naturally written closed up. It must literally appear in the text of the article you cite.
-- three clues, defined by who can solve them with no crossing letters:
-  "1" readers only: someone who read the article can be sure of it from a concrete detail of the story; someone who did not read it cannot settle it without crossings, because the clue gives no team, nationality, first name, famous work or everyday association that singles out the answer. Wordplay is welcome.
-  "2" in between: says plainly what sort of thing the answer is plus a story detail; a non-reader can get it with some crossing letters.
-  "3" open to all: a well-informed person gets it without having read the article.
+- clues come in levels, defined by who can solve them with no crossing letters. {levels}
 - every clue, at every level, must name the kind of thing wanted in plain words ("midfielder", "sitcom", "animal", "retailer"), not just "he", "it" or "one", and must read as a complete, vivid little scene on its own: who or what did what, and the odd or telling detail. At least {min_words} words. Someone who has not read the story should understand what is being asked and be curious about it, even when they cannot answer. Too thin: "He says he missed it." Better: "Goalkeeper who slept through his own transfer announcement".
 - house style: as in any newspaper crossword, a surname alone is a normal answer, so describe the person and never write "surname", "by surname" or "first name" in a clue. Vary how clues open.
 - every clue, at every level, must be about this story: say what the answer is or does in the news. A dictionary definition that would work on any day is not allowed.
-- every clue must be answerable from that article, have one clear answer, be at most {cap} characters, and never contain the answer or part of its stem. Clues should be good fun.
+- every clue must be answerable from that article, have one clear answer, be at most {cap} characters, and never contain the answer or part of its stem. Clues should be good fun: prefer a joke, a double meaning, a neat contrast or an odd picture to a summary of the story, as long as the meaning stays exact.
 {playbook}
 Reply with JSON only:
-{{"candidates": [{{"answer": "...", "article": "a01", "clues": {{"1": "...", "2": "...", "3": "..."}}}}]}}"""
+{{"candidates": [{{"answer": "...", "article": "a01", "clues": {shape}}}]}}"""
 
 # Two batches, so that the selection always has both kinds of answer to work with.
 FOCUS = {
     "open": """This batch is for answers OPEN TO ALL: lively, well-known names, places, titles, teams and things that most well-informed people would recognise.""",
-    "readers": """This batch is for answers that REWARD READERS: someone who read the article will remember the answer, but an outsider could not produce it even with half its letters filled in. Choose people, characters, titles, places, animals or objects the story dwells on, from kinds with very many members (a goalkeeper, a film, a village, a lawyer), and never a famous member of its kind: no capitals or big cities, giant companies, superstars or household names. At most half may be people. Everyday words, objects, animals, foods, titles and places in a surprising role in the story are the most fun.""",
+    "readers": """This batch is for answers that REWARD READERS: someone who read the article will remember the answer, but few outsiders know it, so they could not produce it even with half its letters filled in. Choose titles, characters, places, animals, brands, objects, odd words and people the story dwells on, and never a famous member of its kind: no capitals or big cities, giant companies, superstars or household names. At most a third may be people, and then only people with a striking role in the story. Spread them evenly over the three topics.""",
 }
+LEVELS = {
+    "open": """Write two:
+  "2" in between: says plainly what sort of thing the answer is plus a story detail; a non-reader can get it with some crossing letters.
+  "3" open to all: a well-informed person gets it without having read the article.""",
+    "readers": """Write two:
+  "1" readers only: hard because the answer is little known, never because the clue holds back. Be exact and generous: say what the answer is (its country, trade, maker, period or look) and add the best detail of the story, so that an outsider can picture it, learns something, and is pleased to meet the answer afterwards. Too vague: "Town where a coach read the papers". Better: "Basque town with a hanging bridge, where a jobless coach read the papers daily". Only if the answer is an everyday word or a well-known name, leave out whatever would give it away.
+  "2" in between: the same, plus an honest hint to the word itself (its meaning, sound, origin or a famous namesake) that lets an outsider work it out with some crossing letters.""",
+}
+SHAPES = {"open": '{"2": "...", "3": "..."}', "readers": '{"1": "...", "2": "..."}'}
 
 VERIFIER = """You fact-check crossword clues against their source articles. You are not solving the puzzle.
 For each numbered candidate, judge each of its clues: is it accurate, supported by the article, tied to that story (a bare dictionary definition that would work on any day fails), and pointing unambiguously to the given answer? Also fail a clue that is unfair: imagine a reader who read the whole article this morning and sees only the clue and the answer length; if it is too vague for them to settle on this answer over other people or things in the story, it fails. A surname alone is a normal answer and need not be announced. Being hard or impossible for people who did not read the article is fine, and intended for level 1. List the levels of clues that fail. Then score each clue 1-5 as a crossword editor would, for a solver who may not have read the story:
@@ -41,7 +47,12 @@ For each numbered candidate, judge each of its clues: is it accurate, supported 
 Reply with JSON only:
 {"results": [{"i": 0, "bad_clues": ["1"], "scores": {"1": 2, "2": 4, "3": 3}, "reason": "short, only if something is bad"}]}"""
 
-RATER = """You estimate how guessable crossword clues are for the general public. For each numbered item you see an answer and one clue. Imagine 100 well-informed adults who have NOT read the news story behind it. They see only the clue and the number of letters. How many would write this exact answer? Think about how well known the answer is, how strongly the clue points to it, and which other answers fit equally well. Use the whole range from 0 to 100.
+EDITOR = """You are the puzzle editor of a daily newspaper, choosing which clues to print. Readers meet each clue cold, and most have not read the story behind it. For each numbered answer and clue, give marks out of 10 for the pleasure of meeting it, and of learning the answer afterwards even if they did not get it:
+9-10 = a delight: a sharp picture, joke or double meaning, exact about what is wanted, and the answer lands with a click; 7-8 = lively and clear; 5-6 = sound but plain; 3-4 = flat, vague or clumsy, or the answer is just a name that means nothing to them; 1-2 = baffling.
+Be sparing with high marks and use the whole range.
+Reply with JSON only: {"marks": [{"i": 0, "mark": 6}]}"""
+
+RATER = """You estimate how guessable crossword clues are for strong quizzers. For each numbered item you see an answer and one clue. Imagine 100 champion quizzers with an encyclopaedic memory for people, places, sport, music, film and business, who have NOT read the news story behind it. They see only the clue and the number of letters. How many would write this exact answer? Think about how well known the answer is, how strongly the clue points to it, and which other answers fit equally well. Use the whole range from 0 to 100.
 Reply with JSON only: {"ratings": [{"i": 0, "guessable": 40}]}"""
 
 STOPWORDS = set("the a an of to in on at for and or with from by is was are be as that this its his her "
@@ -136,7 +147,8 @@ def write_candidates(llm, edition, playbook):
     def batch(name):
         system = WRITER.format(n=config.CANDIDATES_WANTED[name], lo=config.ANSWER_LEN[0],
                                hi=config.ANSWER_LEN[1], cap=config.CLUE_MAX_CHARS,
-                               min_words=config.CLUE_MIN_WORDS, focus=FOCUS[name], playbook=rules)
+                               min_words=config.CLUE_MIN_WORDS, focus=FOCUS[name], levels=LEVELS[name], shape=SHAPES[name],
+                               playbook=rules)
         return llm.call_json("writer", system, user, "candidates")["candidates"]
 
     with ThreadPoolExecutor(len(FOCUS)) as pool:
@@ -184,6 +196,18 @@ def rate(llm, candidates):
         value = ratings.get(i)
         value = min(100, max(0, value)) if isinstance(value, (int, float)) else 50
         c.setdefault("guessable", {})[level] = value
+    return candidates
+
+
+def edit(llm, candidates):
+    """Marks for how good each clue is to meet, read cold. Replaces the fact-checker's coarse score."""
+    items = [(c, level) for c in candidates for level in c["clues"]]
+    user = "\n".join(f"{i}. {c['answer']}: {c['clues'][level]}" for i, (c, level) in enumerate(items))
+    marks = {m.get("i"): m.get("mark") for m in
+             llm.call_json("rater", EDITOR, user, "marks")["marks"] if isinstance(m, dict)}
+    for i, (c, level) in enumerate(items):
+        if isinstance(marks.get(i), (int, float)):
+            c["quality"][level] = min(10, max(1, marks[i])) / 2
     return candidates
 
 
@@ -317,7 +341,8 @@ def make_puzzle(llm, state, edition, puzzle_id, seconds=config.LAYOUT_SECONDS):
     proposed = write_candidates(llm, edition, state["playbook"])
     valid, rejected = validate(proposed, edition)
     candidates, dropped = verify(llm, edition, valid)
-    rate(llm, candidates)
+    with ThreadPoolExecutor(2) as pool:  # separate fields, so the two can run side by side
+        list(pool.map(lambda step: step(llm, candidates), (rate, edit)))
     seed = hashlib.sha256(f"{edition['date']}|{state['version']}|{puzzle_id}".encode()).hexdigest()
     weights = [state["model"]["mean"][n] for n in model.NAMES]
     with SEARCH_LOCK:  # one timed search at a time, so each gets its full CPU budget
