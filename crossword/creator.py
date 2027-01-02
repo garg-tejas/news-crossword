@@ -29,14 +29,14 @@ Reply with JSON only:
 # Two batches, so that the selection always has both kinds of answer to work with.
 FOCUS = {
     "open": """This batch is for answers OPEN TO ALL: lively, well-known names, places, titles, teams and things that most well-informed people would recognise.""",
-    "readers": """This batch is for answers that REWARD READERS: someone who read the article will remember the answer, but few outsiders know it, so they could not produce it even with half its letters filled in. Choose titles, characters, places, animals, brands, objects, odd words and people the story dwells on, and never a famous member of its kind: no capitals or big cities, giant companies, superstars or household names. At most a third may be people, and then only people with a striking role in the story. Spread them evenly over the three topics.""",
+    "readers": """This batch is for answers that REWARD READERS: names somebody who read the article will remember, but that even a champion quizzer would not have heard of before today, so they could not produce them with half the letters filled in. Comb the stories for the small, particular names they dwell on: a village, street, pub, cafe, farm, boat, horse or dog; a fictional character; a song, album, play, book or podcast title; a small company, product, project or nickname; and, for at most a quarter of the batch, a person whose part in the story is striking or funny (never an analyst, official, spokesperson or squad player who is merely quoted or named). No famous member of its kind, and no everyday words: outsiders can work those out. Spread them evenly over the three topics.""",
 }
 LEVELS = {
     "open": """Write two:
   "2" in between: says plainly what sort of thing the answer is plus a story detail; a non-reader can get it with some crossing letters.
   "3" open to all: a well-informed person gets it without having read the article.""",
     "readers": """Write two:
-  "1" readers only: hard because the answer is little known, never because the clue holds back. Be exact and generous: say what the answer is (its country, trade, maker, period or look) and add the best detail of the story, so that an outsider can picture it, learns something, and is pleased to meet the answer afterwards. Too vague: "Town where a coach read the papers". Better: "Basque town with a hanging bridge, where a jobless coach read the papers daily". Only if the answer is an everyday word or a well-known name, leave out whatever would give it away.
+  "1" readers only: hard because the answer is little known, never because the clue holds back. Be exact and generous: say what the answer is (its country, trade, maker, period or look) and add the best detail of the story, so that an outsider can picture it, learns something, and is pleased to meet the answer afterwards. Too vague: "Place where a coach read the papers". Better: "Basque cafe where a jobless coach read the papers daily, hoping for a call". If the answer does have some fame, rely on details found only in this story, not on its record.
   "2" in between: the same, plus an honest hint to the word itself (its meaning, sound, origin or a famous namesake) that lets an outsider work it out with some crossing letters.""",
 }
 SHAPES = {"open": '{"2": "...", "3": "..."}', "readers": '{"1": "...", "2": "..."}'}
